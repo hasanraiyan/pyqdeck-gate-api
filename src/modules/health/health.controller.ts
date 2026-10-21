@@ -1,6 +1,7 @@
 import type { RequestHandler } from 'express';
-import { healthService } from './health.service';
+import { ok } from '@/common/http/respond';
+import { healthService } from '@/modules/health/health.service';
 
 export const getHealth: RequestHandler = (_req, res) => {
-  res.json(healthService.getStatus());
+  ok(res, healthService.getStatus());
 };

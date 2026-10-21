@@ -1,0 +1,75 @@
+# pyqdeck-gate-api
+
+Backend API for the PYQDeck Gate apps. Express 5 + TypeScript, managed with pnpm.
+
+## Getting started
+
+```bash
+pnpm install
+cp .env.example .env
+pnpm dev          # http://localhost:4000/api/v1/health
+```
+
+Requires Node 22+ (CI uses 24).
+
+## Scripts
+
+| Script           | What it does                                |
+| ---------------- | ------------------------------------------- |
+| `pnpm dev`       | Run with hot reload (tsx)                   |
+| `pnpm build`     | Compile to `dist/` and resolve `@/` aliases |
+| `pnpm start`     | Run the compiled server                     |
+| `pnpm test`      | Run vitest + supertest                      |
+| `pnpm lint`      | ESLint                                      |
+| `pnpm typecheck` | `tsc --noEmit`                              |
+| `pnpm format`    | Prettier                                    |
+
+## Configuration
+
+All settings come from environment variables, validated with zod at startup
+(`src/config/env.ts`). The server refuses to start if one is invalid. See
+`.env.example` for the full list.
+
+## Project structure
+
+```
+src/
+  config/        env validation, logger
+  common/
+    errors/      AppError (client-safe errors)
+    http/        response helpers (ok, created, noContent)
+    middlewares/ error handler, not found, validate
+    utils/       pagination, request id
+  modules/       one folder per feature (see below)
+  routes.ts      mounts module routers under /api/v1
+  app.ts         builds the Express app
+  server.ts      starts the server, graceful shutdown
+tests/           integration tests (supertest)
+```
+
+Imports use the `@/` alias for `src/` (for example `@/common/http/respond`).
+
+## Adding a module
+
+Create `src/modules/<name>/` with the same layers as `health`:
+
+- `<name>.routes.ts` declares routes and attaches `validate(...)`
+- `<name>.controller.ts` reads the request and calls the service, replies with `ok()` / `created()`
+- `<name>.service.ts` business logic, no Express types
+- `<name>.repository.ts` data access (added once the database is chosen)
+- `<name>.schema.ts` zod schemas for body, query and params
+
+Then mount the router in `src/routes.ts`.
+
+## API conventions
+
+- Base path `/api/v1`.
+- Success: `{ "data": ... }`, lists also carry `"meta": { page, limit, total, totalPages }`.
+- Errors: `{ "error": { "code", "message", "details?", "requestId" } }`.
+- Every response has an `x-request-id` header. Send one to correlate across
+  services; otherwise one is generated. It also appears in logs.
+- List endpoints use `paginationQuerySchema` (`?page=1&limit=20`, max 100).
+
+## Not built yet
+
+Database layer, authentication, OpenAPI docs and deployment come after the SRS.

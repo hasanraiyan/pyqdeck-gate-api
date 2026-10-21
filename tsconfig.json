@@ -6,6 +6,7 @@
     "moduleResolution": "Node16",
     "outDir": "dist",
     "rootDir": ".",
+    "paths": { "@/*": ["./src/*"] },
     "strict": true,
     "noUncheckedIndexedAccess": true,
     "noImplicitOverride": true,

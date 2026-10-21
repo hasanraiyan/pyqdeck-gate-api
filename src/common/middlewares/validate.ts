@@ -1,6 +1,6 @@
 import type { RequestHandler } from 'express';
 import { z } from 'zod';
-import { AppError } from '../errors/app-error';
+import { AppError } from '@/common/errors/app-error';
 
 interface Schemas {
   body?: z.ZodType;

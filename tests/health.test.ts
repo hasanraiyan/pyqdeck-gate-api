@@ -1,6 +1,6 @@
 import request from 'supertest';
 import { describe, expect, it } from 'vitest';
-import { createApp } from '../src/app';
+import { createApp } from '@/app';
 
 const app = createApp();
 
@@ -9,9 +9,9 @@ describe('GET /api/v1/health', () => {
     const res = await request(app).get('/api/v1/health');
 
     expect(res.status).toBe(200);
-    expect(res.body.status).toBe('ok');
-    expect(res.body.version).toBeTypeOf('string');
-    expect(res.body.uptimeSeconds).toBeTypeOf('number');
+    expect(res.body.data.status).toBe('ok');
+    expect(res.body.data.version).toBeTypeOf('string');
+    expect(res.body.data.uptimeSeconds).toBeTypeOf('number');
   });
 
   it('returns a JSON 404 for unknown routes', async () => {

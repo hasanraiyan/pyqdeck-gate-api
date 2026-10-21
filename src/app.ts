@@ -4,11 +4,12 @@ import express from 'express';
 import { rateLimit } from 'express-rate-limit';
 import helmet from 'helmet';
 import { pinoHttp } from 'pino-http';
-import { env } from './config/env';
-import { logger } from './config/logger';
-import { errorHandler } from './common/middlewares/error-handler';
-import { notFound } from './common/middlewares/not-found';
-import { apiRouter } from './routes';
+import { env } from '@/config/env';
+import { logger } from '@/config/logger';
+import { errorHandler } from '@/common/middlewares/error-handler';
+import { notFound } from '@/common/middlewares/not-found';
+import { apiRouter } from '@/routes';
+import { genRequestId } from '@/common/utils/request-id';
 
 export function createApp() {
   const app = express();
@@ -16,7 +17,7 @@ export function createApp() {
   app.disable('x-powered-by');
   app.set('trust proxy', 1);
 
-  app.use(pinoHttp({ logger }));
+  app.use(pinoHttp({ logger, genReqId: genRequestId }));
   app.use(helmet());
   app.use(
     cors({
