@@ -1,5 +1,96 @@
 [
   {
+    "id": "cs24s1_q08",
+    "url": "/static/images/cs24s1_q08.png",
+    "width": 1137,
+    "height": 720,
+    "altText": "Pie chart of macronutrient energy contribution: carbohydrates 35%, proteins 20%, unsaturated fat 20%, saturated fat 20%, trans fat 5%"
+  },
+  {
+    "id": "cs24s1_q10",
+    "url": "/static/images/cs24s1_q10.png",
+    "width": 597,
+    "height": 186,
+    "altText": "A dashed line AB with a cross-shaped group of squares on the left and a column of squares on the right"
+  },
+  {
+    "id": "cs24s1_q20",
+    "url": "/static/images/cs24s1_q20.png",
+    "width": 1236,
+    "height": 1056,
+    "altText": "Four ER diagrams (i) to (iv) with entities Instructor, Course, Classroom, Student, Registration or Projects and relationships Teaches, Allocation, Registration and Guides"
+  },
+  {
+    "id": "cs24s1_q28",
+    "url": "/static/images/cs24s1_q28.png",
+    "width": 852,
+    "height": 279,
+    "altText": "Circuit: input X goes straight into an AND gate and also through a NOT gate into the other input of the same AND gate, output Y"
+  },
+  {
+    "id": "cs24s1_q50",
+    "url": "/static/images/cs24s1_q50.png",
+    "width": 435,
+    "height": 414,
+    "altText": "A 5-state DFA, state 1 is the start and accepting state. On 0: 1 to 2, 2 to 3, 3 to 1, 4 to 1, 5 to 4. On 1: 1 to 4, 4 to 5, 5 to 1, 2 to 1, 3 to 2."
+  },
+  {
+    "id": "cs24s1_q64",
+    "url": "/static/images/cs24s1_q64.png",
+    "width": 564,
+    "height": 723,
+    "altText": "Three 2-to-1 multiplexers: M1 takes X1 and X2 with select A, M2 takes X3 and X4 with select B, and M3 takes the outputs Q1 and Q2 with select C and gives output Y"
+  },
+  {
+    "id": "cs24s2_q08",
+    "url": "/static/images/cs24s2_q08.png",
+    "width": 1155,
+    "height": 651,
+    "altText": "Two pie charts of power generation shares. 2007: coal 35%, gas 25%, hydro 30%, solar 5%, wind 5%. 2023: coal 20%, gas 15%, hydro 35%, solar 20%, wind 10%"
+  },
+  {
+    "id": "cs24s2_q22",
+    "url": "/static/images/cs24s2_q22.png",
+    "width": 660,
+    "height": 354,
+    "altText": "Two-state DFA: the start state loops on 0 and moves to the accepting state on 1; the accepting state loops on 0 and moves back to the start state on 1"
+  },
+  {
+    "id": "cs24s2_q41",
+    "url": "/static/images/cs24s2_q41.png",
+    "width": 456,
+    "height": 414,
+    "altText": "NFA with epsilon transitions: start state 1 goes by epsilon to state 2 (accepting) and to state 4; 2 and 3 move to each other on 0; 3 goes by epsilon to state 5 (accepting); 4 and 5 move to each other on 1"
+  },
+  {
+    "id": "cs24s2_q48",
+    "url": "/static/images/cs24s2_q48.png",
+    "width": 579,
+    "height": 243,
+    "altText": "Stack S1 holds 100, 200, 300 and 400 (top) and has room for 4; stack S2 is empty and has room for 2"
+  },
+  {
+    "id": "cs24s2_q50",
+    "url": "/static/images/cs24s2_q50.png",
+    "width": 747,
+    "height": 456,
+    "altText": "Circuit: f1 and f2 feed an AND gate, f3 and f4 feed an OR gate, and the outputs of the AND and OR gates feed an XOR gate that gives Y"
+  },
+  {
+    "id": "cs24s2_q59",
+    "url": "/static/images/cs24s2_q59.png",
+    "width": 864,
+    "height": 372,
+    "altText": "Weighted undirected graph on vertices a to g. Edges: a-b 1, a-f 1, a-g 2, b-c 3, b-g 2, c-d 1, c-g 2, d-e 1, d-g 2, e-f 3, e-g 2, f-g 2"
+  },
+  {
+    "id": "cs24s2_q60",
+    "url": "/static/images/cs24s2_q60.png",
+    "width": 564,
+    "height": 426,
+    "altText": "A graph on eight vertices arranged in an octagon with many chords"
+  },
+  {
     "id": "cs25s1_q05",
     "url": "/static/images/cs25s1_q05.png",
     "width": 786,

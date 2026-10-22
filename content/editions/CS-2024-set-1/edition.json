@@ -1,0 +1,23 @@
+{
+  "paper": "CS",
+  "year": 2024,
+  "session": "Set 1",
+  "organisingInstitute": "IISc Bengaluru",
+  "durationMinutes": 180,
+  "totalQuestions": 65,
+  "totalMarks": 100,
+  "documents": [
+    {
+      "kind": "question_paper",
+      "title": "CS 2024 Set 1 question paper",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/2024/CS124S5.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    },
+    {
+      "kind": "answer_key",
+      "title": "CS 2024 Set 1 answer key",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/2024/CS1FinalAnswerKey.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    }
+  ]
+}

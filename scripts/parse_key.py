@@ -14,9 +14,14 @@ raw, out = sys.argv[1], sys.argv[2]
 pages = json.load(open(raw, encoding="utf-8"))
 lines = [l.strip() for p in pages for l in p["text"].split("\n") if l.strip()]
 
-# Everything after the first "Marks" header cell is data.
-start = lines.index("Marks") + 1
-cells = [l for l in lines[start:] if not l.startswith(("Page ", "Answer Key"))]
+# Everything after the first "Marks" header cell is data. The 2024 keys call it
+# "Mark" and add a title and "Final Answer Key" line to every page.
+start = next(i for i, l in enumerate(lines) if l in ("Marks", "Mark")) + 1
+cells = [
+    l
+    for l in lines[start:]
+    if not l.startswith(("Page ", "Answer Key", "Final Answer Key", "Computer Science"))
+]
 
 rows = [cells[i : i + 6] for i in range(0, len(cells), 6)]
 rows = [r for r in rows if len(r) == 6 and r[0].isdigit()]
