@@ -22,11 +22,13 @@ pnpm gate pdf fetch <answer key url>     work/<NAME>_Keys.pdf
 pnpm gate pdf render work/<NAME>.pdf --outdir work/<name> --scale 1.4      # PNG per page
 pnpm gate edition init <PAPER> <YEAR> --session "Set 2"   # only if the paper has sets
 pnpm gate --json pdf text work/<NAME>_Keys.pdf > work/keys_raw.json
-python scripts/parse_key.py work/keys_raw.json work/key.json            # prints counts by type: check them
+python scripts/parse_key.py work/keys_raw.json work/key.json            # prints counts by type and marks: check them
 pnpm gate topics <PAPER>                                                 # valid topic ids
 ```
 
 Then fill `content/editions/<PAPER>-<YEAR>[-set-N]/edition.json`: `organisingInstitute` (the paper footer says it), `totalQuestions` 65, `totalMarks` 100 (check against the key), and both `documents` (official URLs, `sourcePageUrl` https://gate2027.iitm.ac.in/download). The folder and ids come from the session: "Set 2" gives `CS-2026-set-2`, `ed_cs_2026_set_2`, `q_cs_2026_set_2_07`.
+
+Look at `work/key.json` once before reading the paper: an entry with a `note` has two accepted answers (the first is kept), and a key of `MTA` (marks to all) cannot be stored as it is, see rule "Marks to all" below. Scanned keys (older years) have no text: read the key PNGs and write `work/key.json` by hand in the same shape.
 
 The first 10 questions are General Aptitude (topics `ga-...`, shared by every paper). Technical questions use the `<paper>-...` topic ids.
 
@@ -34,14 +36,14 @@ The first 10 questions are General Aptitude (topics `ga-...`, shared by every pa
 
 Read the page PNGs (`work/<name>/page-NN.png`) with the Read tool, two at a time. Text extraction (`pdf text`) is not enough: math, tables, code and figures need the picture. For each question write an entry in `work/bNN.json` with only: `n`, `content`, `options` (MCQ/MSQ), `topics`, `page`.
 
-- `content`: a string, or a list of strings and blocks. Math is LaTeX in a `math` block (`display: true` for equations on their own line). Code goes in a `code` block with `language` (`c`, `java`, `python`; `text` for assembly/other). Pseudocode in a `pseudocode` block. Tables as `table` blocks (`header`, `rows`). A mixed line of text and formulas is a list. Plain unicode symbols in text are fine (≤ ≥ → ∈ ℝ ² ₁).
+- `content`: a string, or a list of strings and blocks. Math is LaTeX in a `math` block (`display: true` for equations on their own line). Code goes in a `code` block with `language` (`c`, `java`, `python`, `sql`; `text` for assembly/other) and the source in `value` (not `code`). Pseudocode in a `pseudocode` block, also with `value`. `content` is one flat list: a list inside the list is rejected. Tables as `table` blocks (`header`, `rows`). A mixed line of text and formulas is a list. Plain unicode symbols in text are fine (≤ ≥ → ∈ ℝ ² ₁).
 - `options`: `{ "A": "...", "B": [{ "type": "math", "value": "..." }] }`. Options that are formulas or code are blocks; options that are pictures are `image` blocks.
-- Figures: crop from the PDF with `pnpm gate pdf image work/<NAME>.pdf --page <pdf page> --scale 3 --clip x0,y0,x1,y1 --asset cs26s2_q07 --alt "what it shows"`. Page is 595x842 points; the clip is in points from the top-left (a 834x1179 PNG at scale 1.4 means divide pixel positions by 1.4). Then Read `public/images/<id>.png` to check the crop, and reference it as `{ "type": "image", "assetId": "<id>" }`. Name assets `cs26s2_qNN` (paper, year, set, question), `_a`..`_d` for option images.
+- Figures: crop from the PDF with `pnpm gate pdf image work/<NAME>.pdf --page <pdf page> --scale 3 --clip x0,y0,x1,y1 --asset cs26s2_q07 --alt "what it shows"`. Page is 595x842 points; the clip is in points from the top-left (a 834x1179 PNG at scale 1.4 means divide pixel positions by 1.4). Then Read `public/images/<id>.png` to check the crop (and that the `--alt` text says what the picture really shows, for example which nodes a dendrogram joins), and reference it as `{ "type": "image", "assetId": "<id>" }`. Name assets `cs26s2_qNN` (paper, year, set, question), `_a`..`_d` for option images.
 - Topics: pick the most specific leaf from `pnpm gate topics`. One or two per question.
 - `page`: the page of the question paper PDF.
 - Questions that are NAT have no `options`.
 
-Add each batch (5 questions is a good size, 1 or 2 pages at a time):
+Papers where every question has its own page (DA 2024) can take 8 questions per batch; keep to 5 when a batch has many figures. Add each batch (1 or 2 pages at a time for dense pages):
 
 ```bash
 sh scripts/add_batch.sh CS-2026-set-2 work/b01.json
@@ -62,11 +64,12 @@ This fills type, marks and answer from `work/key.json`, validates the whole edit
 pnpm gate edition status        # 65/65, marks 100/100, and the type counts must equal the key's
 pnpm gate validate              # 0 errors, 0 warnings
 pnpm gate q show <edition> 3 17 # read a few back against the paper
-pnpm gate import --publish      # writes to Neon and makes it visible
+pnpm gate import --publish --dry-run   # what would be written: only the new edition (and assets) should be listed
+pnpm gate import --publish --edition <folder>   # writes only that edition to Neon and makes it visible
 curl -s "https://api.gate.pyqdeck.in/api/v1/questions?paper=CS&year=2026&limit=1"
 ```
 
-`import` without `--publish` leaves new questions as drafts; `pnpm gate publish ed_cs_2026_set_2` shows them later. Importing again is safe (rows are matched by id) and quick: editions, syllabus files and assets that did not change since the last import are skipped (`--dry-run` lists what would be written, `--edition <folder>` limits it, `--force` writes everything). Daily flow: `git pull`, `pnpm gate import --publish`, commit, push. Do NOT run `pnpm gate db reset` unless the user asks: it deletes everything.
+`import` without `--publish` leaves new questions as drafts; `pnpm gate publish ed_cs_2026_set_2` shows them later. Importing again is safe (rows are matched by id) and quick: editions, syllabus files and assets that did not change since the last import are skipped (`--dry-run` lists what would be written, `--edition <folder>` limits it, `--force` writes everything). Daily flow: `git pull`, `pnpm gate import --publish`, commit, push. An unfinished edition folder in `content/editions/` is imported like a finished one when no `--edition` is given, so use `--edition <finished folder>` (or keep the unfinished one out) until it is done. Do NOT run `pnpm gate db reset` unless the user asks: it deletes everything.
 
 If a figure image is new, the live server only has it after the API is deployed again (images are baked into the Docker image from `public/images/`). Say so to the user.
 
@@ -77,6 +80,9 @@ If a figure image is new, the live server only has it after the API is deployed 
 Report to the user (in Hinglish): the counts from `edition status`, which figures were cropped, any question where the topic or the reading was a judgment call, and that the API needs a redeploy for new images.
 
 ## Rules of thumb
+
+- Marks to all: if the key says `MTA` for a question, the format has no way to say it. Set that entry in `work/key.json` to the correct value (`"key": "1 to 1"`, with a `note`), add the batch, and tell the user which question it was and what you stored. Never leave the edition at 64/65.
+- Keep this skill's two copies (`~/.claude/skills/add-gate-paper/` and the repo's `.claude/skills/add-gate-paper/`) identical when you change one.
 
 - The official key is the source of truth for type, marks, answers. If a question looks like it contradicts the key, keep the key and tell the user.
 - Both sets of a year are separate editions; some questions may repeat between sets. Add them as they are.

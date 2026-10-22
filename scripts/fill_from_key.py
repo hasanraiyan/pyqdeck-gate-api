@@ -26,6 +26,11 @@ for e in entries:
     if k["type"] == "NAT":
         if e.get("options"):
             sys.exit(f"Q{e['n']}: the key says NAT, so it has no options")
+        if " to " not in raw:
+            sys.exit(
+                f"Q{e['n']}: the key says {raw!r} (marks to all?). Set key to '<value> to <value>' "
+                "in the key file, with a note, then run again."
+            )
         lo, hi = [float(x) for x in raw.split(" to ")]
 
         def num(v):
