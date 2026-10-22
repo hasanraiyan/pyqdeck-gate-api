@@ -36,6 +36,22 @@ export function makeDedupe<T>() {
   };
 }
 
+const registry = new Set<WeakRef<{ clear(): void }>>();
+
+/** Empties every read cache in this process, e.g. after an import. Returns how many were cleared. */
+export function clearAllCaches(): number {
+  let cleared = 0;
+  for (const ref of registry) {
+    const cache = ref.deref();
+    if (!cache) registry.delete(ref);
+    else {
+      cache.clear();
+      cleared++;
+    }
+  }
+  return cleared;
+}
+
 /**
  * Memoizes an async read for `ttlMs`, and lets concurrent calls with the same key share one run.
  * Failures are never kept, so a 404 is looked up again. A `ttlMs` of 0 turns it off.
@@ -43,6 +59,8 @@ export function makeDedupe<T>() {
 export function makeCached(ttlMs: number, max = 500) {
   if (ttlMs <= 0) return <T>(_key: string, fn: () => Promise<T>) => fn();
   const cache = makeCache<unknown>(ttlMs, max);
+  const entry = new WeakRef(cache);
+  registry.add(entry);
   const dedupe = makeDedupe<unknown>();
   return <T>(key: string, fn: () => Promise<T>): Promise<T> => {
     const hit = cache.get(key);

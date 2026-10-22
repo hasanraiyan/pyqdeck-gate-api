@@ -12,6 +12,8 @@ import { notFound } from '@/common/middlewares/not-found';
 import { getDb, type Db } from '@/db/db';
 import type { Embedder } from '@/modules/search/embeddings';
 import { createApiRouter } from '@/routes';
+import { serverTiming } from '@/common/middlewares/server-timing';
+import type { EmbedJob } from '@/modules/search/embed-job';
 import { genRequestId } from '@/common/utils/request-id';
 
 /** `db` and `embedder` are injectable so tests run on an in-process Postgres with no provider. */
@@ -21,6 +23,10 @@ export function createApp(
     embedder?: Embedder;
     cacheTtlMs?: number;
     httpMaxAgeSeconds?: number;
+    staticMaxAgeSeconds?: number;
+    /** Shared with the scheduler in server.ts; created on demand when omitted. */
+    embedJob?: EmbedJob;
+    adminToken?: string;
   } = {},
 ) {
   const app = express();
@@ -28,6 +34,7 @@ export function createApp(
   app.disable('x-powered-by');
   app.set('trust proxy', 1);
 
+  app.use(serverTiming);
   app.use(pinoHttp({ logger, genReqId: genRequestId }));
   app.use(helmet());
   app.use(
@@ -47,7 +54,12 @@ export function createApp(
   );
 
   // Images and other files that questions refer to by asset id.
-  app.use('/static', express.static(path.resolve(__dirname, '../public'), { maxAge: '1d' }));
+  app.use(
+    '/static',
+    express.static(path.resolve(__dirname, '../public'), {
+      maxAge: (options.staticMaxAgeSeconds ?? env.STATIC_CACHE_MAX_AGE_S) * 1000,
+    }),
+  );
 
   app.use(
     '/api/v1',

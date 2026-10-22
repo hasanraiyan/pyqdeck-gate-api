@@ -1,10 +1,32 @@
 import { createApp } from '@/app';
 import { env } from '@/config/env';
 import { logger } from '@/config/logger';
+import { getDb, warmDb } from '@/db/db';
+import { providerEmbedder } from '@/modules/search/embeddings';
+import { EmbedJob, scheduleEmbedSync } from '@/modules/search/embed-job';
 
-const app = createApp();
+// Routes and the scheduler share one job, so they never run two syncs at once.
+const embedJob = new EmbedJob(
+  {
+    query: (text, params) => getDb().query(text, params),
+    transaction: (fn) => getDb().transaction(fn),
+  },
+  providerEmbedder,
+);
+const app = createApp({ embedJob });
 const server = app.listen(env.PORT, () => {
   logger.info(`API listening on port ${env.PORT} (${env.NODE_ENV})`);
+  warmDb(logger, env.DATABASE_KEEPALIVE_MINUTES);
+  if (env.EMBED_ON_START || env.EMBED_INTERVAL_MINUTES > 0) {
+    if (env.EMBEDDING_API_KEY) {
+      scheduleEmbedSync(embedJob, {
+        onStart: env.EMBED_ON_START,
+        intervalMinutes: env.EMBED_INTERVAL_MINUTES,
+      });
+    } else {
+      logger.warn('EMBED_ON_START / EMBED_INTERVAL_MINUTES set but EMBEDDING_API_KEY is missing');
+    }
+  }
 });
 
 function shutdown(signal: string) {
