@@ -13,11 +13,13 @@ export class SearchRepository {
 
   /**
    * A cheap fingerprint of the index: it changes whenever a vector is added, refreshed or
-   * dropped. Zero means the index is not built yet.
+   * dropped. Only published questions count, so zero means the index is not built yet.
    */
   async stamp(): Promise<{ count: number; latest: string }> {
     const { rows } = await this.db.query<{ n: number; latest: string | null }>(
-      `select count(*)::int as n, max(synced_at)::text as latest from question_embeddings`,
+      `select count(*)::int as n, max(e.synced_at)::text as latest
+       from question_embeddings e
+       join questions q on q.id = e.question_id where q.status = 'published'`,
     );
     return { count: rows[0]?.n ?? 0, latest: rows[0]?.latest ?? '' };
   }

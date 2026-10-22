@@ -36,8 +36,12 @@ export class SearchService {
 
   /** `query` is already trimmed and has single spaces. */
   async questions(query: string, filter: QuestionFilter, page: number, limit: number) {
+    const ready = this.currentIndex();
+    // An index that was built is almost always still there, so its check runs alongside the
+    // embedding. An unbuilt one must answer 503 first: the provider call is not free.
+    if (!this.index) await ready;
     const [index, candidates, vector] = await Promise.all([
-      this.currentIndex(),
+      ready,
       this.search.candidates(filter),
       this.embed(query),
     ]);
