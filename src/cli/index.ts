@@ -1,0 +1,412 @@
+import { readFile } from 'node:fs/promises';
+import path from 'node:path';
+import { Command } from 'commander';
+import { isProduction } from '@/config/env';
+import { closeDb, getDb } from '@/db/db';
+import { migrate } from '@/db/migrate';
+import { contentCounts, importContent, resetContent, setEditionStatus } from '@/content/import';
+import { loadContent, type Content } from '@/content/load';
+import {
+  addAsset,
+  addQuestions,
+  editionStatus,
+  initEdition,
+  listTopics,
+  removeQuestions,
+  showQuestions,
+} from '@/cli/ops';
+import { downloadPdf, pdfImage, pdfInfo, pdfText } from '@/cli/pdf';
+
+/**
+ * `pnpm gate ...`: one tool for loading content into PYQDeck Gate. Every
+ * command can print JSON (`--json`) so a script or an assistant can read it.
+ */
+
+const program = new Command('gate')
+  .description('Prepare, check and load PYQDeck Gate content (see CONTENT.md)')
+  .option('--root <folder>', 'the content folder', 'content')
+  .option('--json', 'print JSON instead of text')
+  .showHelpAfterError();
+
+const opts = () => program.opts<{ root: string; json?: boolean }>();
+const root = () => path.resolve(opts().root);
+
+function print(data: unknown, text?: string) {
+  if (opts().json) console.log(JSON.stringify(data, null, 2));
+  else console.log(text ?? (typeof data === 'string' ? data : JSON.stringify(data, null, 2)));
+}
+
+/** Runs a command; any error becomes a message and exit code 1. */
+function run<A extends unknown[]>(fn: (...args: A) => Promise<void>) {
+  return async (...args: A) => {
+    try {
+      await fn(...args);
+    } catch (err) {
+      const message = err instanceof Error ? err.message : String(err);
+      if (opts().json) console.log(JSON.stringify({ error: message }));
+      else console.error(`Error: ${message}`);
+      process.exitCode = 1;
+    } finally {
+      await closeDb();
+    }
+  };
+}
+
+function host() {
+  try {
+    return new URL(process.env.DATABASE_URL ?? '').host || 'unknown host';
+  } catch {
+    return 'unknown host';
+  }
+}
+
+function summarise(content: Content) {
+  const errors = content.issues.filter((i) => i.level === 'error');
+  const warnings = content.issues.filter((i) => i.level === 'warning');
+  const questions = content.editions.reduce((n, e) => n + e.questions.length, 0);
+  const lines = content.issues.map(
+    (i) => `${i.level === 'error' ? 'ERROR  ' : 'warning'} ${i.where}: ${i.message}`,
+  );
+  lines.push(
+    `${lines.length ? '\n' : ''}${content.papers.length} papers, ${content.syllabi.length} syllabus files, ` +
+      `${content.editions.length} editions, ${questions} questions, ${errors.length} errors, ${warnings.length} warnings`,
+  );
+  return {
+    ok: errors.length === 0,
+    data: {
+      ok: errors.length === 0,
+      papers: content.papers.length,
+      syllabus: content.syllabi.length,
+      editions: content.editions.length,
+      questions,
+      errors,
+      warnings,
+    },
+    text: lines.join('\n'),
+  };
+}
+
+// --- check and load --------------------------------------------------------
+
+program
+  .command('validate')
+  .description('check the content files, change nothing')
+  .action(
+    run(async () => {
+      const r = summarise(await loadContent(root()));
+      print(r.data, r.text);
+      if (!r.ok) process.exitCode = 1;
+    }),
+  );
+
+program
+  .command('import')
+  .description('validate, then write to the database (new questions stay drafts)')
+  .option('--publish', 'make the questions visible in the app')
+  .option('--prune', 'delete questions of an edition that are no longer in its file')
+  .option('--dry-run', 'validate and stop')
+  .action(
+    run(async (o: { publish?: boolean; prune?: boolean; dryRun?: boolean }) => {
+      const content = await loadContent(root());
+      const r = summarise(content);
+      if (!r.ok) {
+        print(r.data, `${r.text}\nNothing was written: fix the errors first.`);
+        process.exitCode = 1;
+        return;
+      }
+      if (o.dryRun) {
+        print(r.data, `${r.text}\nDry run: nothing was written.`);
+        return;
+      }
+      const summary = await importContent(getDb(), content, { publish: o.publish, prune: o.prune });
+      print(
+        { database: host(), ...summary },
+        `${r.text}\nWritten to ${host()}: ${JSON.stringify(summary)}${o.publish ? '' : '\nNew questions are drafts: run "gate publish <edition>" to show them.'}`,
+      );
+    }),
+  );
+
+for (const status of ['publish', 'unpublish'] as const) {
+  program
+    .command(`${status} <edition>`)
+    .description(`${status === 'publish' ? 'show' : 'hide'} an edition in the app, e.g. ed_cs_2025`)
+    .action(
+      run(async (edition: string) => {
+        const id = edition.startsWith('ed_')
+          ? edition
+          : `ed_${edition.toLowerCase().replaceAll('-', '_')}`;
+        const n = await setEditionStatus(getDb(), id, status === 'publish' ? 'published' : 'draft');
+        print(
+          { edition: id, questions: n },
+          `${n} questions of ${id} are now ${status === 'publish' ? 'published' : 'drafts'}.`,
+        );
+      }),
+    );
+}
+
+// --- files -----------------------------------------------------------------
+
+program
+  .command('topics [paper]')
+  .description('the topic ids a question may use, from the syllabus files')
+  .action(
+    run(async (paper?: string) => {
+      const rows = await listTopics(root(), paper);
+      const text = rows.length
+        ? rows
+            .map(
+              (r) =>
+                `${r.paper}  ${r.subject}${' '.repeat(Math.max(1, 28 - r.subject.length))}${'  '.repeat(r.depth)}${r.id}  (${r.name})`,
+            )
+            .join('\n')
+        : 'No syllabus files yet (content/syllabus/<PAPER>/<year>.json).';
+      print(rows, text);
+    }),
+  );
+
+const edition = program.command('edition').description('editions (one paper of one year)');
+edition
+  .command('init <paper> <year>')
+  .option('--session <name>', 'for papers held in several sets, e.g. set1')
+  .description('create content/editions/<PAPER>-<year> with empty files')
+  .action(
+    run(async (paper: string, year: string, o: { session?: string }) => {
+      const r = await initEdition(root(), paper, Number(year), o.session);
+      print(
+        r,
+        `Created ${path.relative(process.cwd(), r.dir)} (edition ${r.id}). Fill in edition.json, then add questions.`,
+      );
+    }),
+  );
+edition
+  .command('status')
+  .description('per edition: how many questions, which numbers are missing, errors')
+  .action(
+    run(async () => {
+      const { editions } = await editionStatus(root());
+      const text = editions.length
+        ? editions
+            .map(
+              (e) =>
+                `${e.folder.padEnd(16)} ${String(e.questions).padStart(3)}/${e.expected} questions  marks ${e.marks}/${e.expectedMarks}  ` +
+                `${
+                  Object.entries(e.byType)
+                    .map(([t, n]) => `${t} ${n}`)
+                    .join(', ') || 'empty'
+                }  errors ${e.errors}` +
+                (e.missing.length && e.missing.length < 20
+                  ? `\n${' '.repeat(17)}missing: ${e.missing.join(', ')}`
+                  : ''),
+            )
+            .join('\n')
+        : 'No editions yet.';
+      print(editions, text);
+    }),
+  );
+
+const question = program.command('q').description('questions of an edition');
+question
+  .command('add <edition> [file]')
+  .description(
+    'add questions from a JSON file (a list or one object), or from stdin when no file is given',
+  )
+  .option('--replace', 'overwrite questions with the same number')
+  .action(
+    run(async (ref: string, file: string | undefined, o: { replace?: boolean }) => {
+      const raw = file ? await readFile(file, 'utf8') : await readStdin();
+      const r = await addQuestions(root(), ref, JSON.parse(raw), { replace: o.replace });
+      print(
+        r,
+        `Added ${r.added} (${r.replaced} replaced) to ${r.folder}; it now has ${r.total}.${r.warnings.map((w) => `\nwarning ${w.where}: ${w.message}`).join('')}`,
+      );
+    }),
+  );
+question
+  .command('show <edition> [numbers...]')
+  .description('print questions as text, to check them against the paper')
+  .action(
+    run(async (ref: string, numbers: string[]) => {
+      const out = await showQuestions(root(), ref, numbers.map(Number));
+      print(out, out.join('\n\n'));
+    }),
+  );
+question
+  .command('rm <edition> <numbers...>')
+  .description('remove questions by number')
+  .action(
+    run(async (ref: string, numbers: string[]) => {
+      const r = await removeQuestions(root(), ref, numbers.map(Number));
+      print(r, `Removed ${r.removed}; ${r.total} left.`);
+    }),
+  );
+
+program
+  .command('asset <id> <file>')
+  .description('copy an image into public/images and list it in assets.json')
+  .option('--alt <text>', 'description for screen readers')
+  .option('--width <px>', 'width in pixels')
+  .option('--height <px>', 'height in pixels')
+  .action(
+    run(async (id: string, file: string, o: { alt?: string; width?: string; height?: string }) => {
+      const entry = await addAsset(root(), path.resolve('public'), id, file, {
+        altText: o.alt,
+        width: o.width ? Number(o.width) : undefined,
+        height: o.height ? Number(o.height) : undefined,
+      });
+      print(
+        entry,
+        `Added ${entry.id} -> ${entry.url}. Use it in a question as { "type": "image", "assetId": "${entry.id}" }.`,
+      );
+    }),
+  );
+
+// --- pdf -------------------------------------------------------------------
+
+const pdf = program
+  .command('pdf')
+  .description('read the official PDFs (pages are numbered from 1)');
+pdf
+  .command('fetch <url> [out]')
+  .description('download a PDF (default: work/<name>.pdf)')
+  .action(
+    run(async (url: string, out?: string) => {
+      const target =
+        out ?? path.join('work', path.basename(new URL(url).pathname) || 'download.pdf');
+      const r = await downloadPdf(url, target);
+      print(r, `Saved ${r.file} (${r.bytes} bytes).`);
+    }),
+  );
+pdf
+  .command('info <file>')
+  .description('number of pages and their size in points')
+  .action(
+    run(async (file: string) => {
+      const r = await pdfInfo(file);
+      print(r, `${r.pages} pages. First page ${r.sizes[0]?.width} x ${r.sizes[0]?.height} points.`);
+    }),
+  );
+pdf
+  .command('text <file>')
+  .option('--pages <list>', 'for example 1-3,7 (default: all)')
+  .description('the text of pages; an empty page is a scan, so read it with "pdf image"')
+  .action(
+    run(async (file: string, o: { pages?: string }) => {
+      const r = await pdfText(file, o.pages);
+      print(
+        r,
+        r
+          .map((p) => `--- page ${p.page} ---\n${p.text || '(no text: scanned page?)'}`)
+          .join('\n\n'),
+      );
+    }),
+  );
+pdf
+  .command('image <file>')
+  .requiredOption('--page <n>', 'page number')
+  .option('--clip <x0,y0,x1,y1>', 'only this rectangle, in points from the top-left')
+  .option('--scale <n>', 'zoom, default 2', '2')
+  .option('--out <file>', 'where to save (default work/page-<n>.png)')
+  .option(
+    '--asset <id>',
+    'also add it as an asset (public/images + assets.json) for use in questions',
+  )
+  .option('--alt <text>', 'description when used with --asset')
+  .description('render a page, or a part of it, as a PNG')
+  .action(
+    run(
+      async (
+        file: string,
+        o: {
+          page: string;
+          clip?: string;
+          scale: string;
+          out?: string;
+          asset?: string;
+          alt?: string;
+        },
+      ) => {
+        const clip = o.clip?.split(',').map(Number);
+        if (clip && (clip.length !== 4 || clip.some(Number.isNaN)))
+          throw new Error('--clip needs four numbers: x0,y0,x1,y1');
+        const page = Number(o.page);
+        const out = o.out ?? path.join('work', o.asset ? `${o.asset}.png` : `page-${page}.png`);
+        const r = await pdfImage(file, {
+          page,
+          clip: clip as [number, number, number, number] | undefined,
+          scale: Number(o.scale),
+          out,
+        });
+        if (o.asset) {
+          const entry = await addAsset(root(), path.resolve('public'), o.asset, out, {
+            width: r.width,
+            height: r.height,
+            altText: o.alt,
+          });
+          print(
+            { ...r, asset: entry },
+            `Saved ${r.file} (${r.width}x${r.height}) and added asset ${entry.id}.`,
+          );
+        } else {
+          print(r, `Saved ${r.file} (${r.width}x${r.height}).`);
+        }
+      },
+    ),
+  );
+
+// --- database --------------------------------------------------------------
+
+const db = program.command('db').description('the database in DATABASE_URL');
+db.command('migrate')
+  .description('apply new migrations')
+  .action(
+    run(async () => {
+      const ran = await migrate(getDb());
+      print({ applied: ran }, ran.length ? `Applied: ${ran.join(', ')}` : 'Nothing to apply');
+    }),
+  );
+db.command('stats')
+  .description('what the database holds')
+  .action(
+    run(async () => {
+      const counts = await contentCounts(getDb());
+      print(
+        { database: host(), ...counts },
+        `${host()}\n${Object.entries(counts)
+          .map(([k, v]) => `  ${k}: ${v}`)
+          .join('\n')}`,
+      );
+    }),
+  );
+db.command('reset')
+  .option('--yes', 'confirm: delete ALL content')
+  .description('delete all content (papers, syllabus, questions, answers)')
+  .action(
+    run(async (o: { yes?: boolean }) => {
+      if (isProduction) throw new Error('Refusing to reset with NODE_ENV=production.');
+      const conn = getDb();
+      const before = await contentCounts(conn);
+      if (!o.yes) {
+        print(
+          { database: host(), ...before, reset: false },
+          `${host()} holds ${JSON.stringify(before)}\nThis deletes all of it. Run again with --yes to confirm.`,
+        );
+        process.exitCode = 1;
+        return;
+      }
+      await resetContent(conn);
+      const after = await contentCounts(conn);
+      print(
+        { database: host(), before, after },
+        `Content deleted from ${host()}. Now holds ${JSON.stringify(after)}`,
+      );
+    }),
+  );
+
+async function readStdin() {
+  if (process.stdin.isTTY) throw new Error('Give a file, or pipe JSON in.');
+  const chunks: Buffer[] = [];
+  for await (const chunk of process.stdin) chunks.push(chunk as Buffer);
+  return Buffer.concat(chunks).toString('utf8');
+}
+
+void program.parseAsync(process.argv);

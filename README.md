@@ -29,12 +29,12 @@ Requires Node 22+ (CI uses 24).
 PostgreSQL 15+. Start one locally with `docker compose up -d`, set `DATABASE_URL` in `.env`, then:
 
 ```bash
-pnpm db:migrate   # runs migrations/*.sql that have not run yet
-pnpm db:seed      # loads the placeholder content from seed/ (clears content tables first)
+pnpm gate db migrate   # runs migrations/*.sql that have not run yet
+pnpm gate import --publish   # loads the files in content/ (see CONTENT.md)
 ```
 
 Tests do not need a database: they run the same migrations on PGlite (Postgres in-process).
-The seed files are copies of the app's mock data, so the API returns what the app already expects.
+`seed/` only feeds the tests.
 
 ## Endpoints (read-only, under /api/v1)
 
@@ -49,7 +49,7 @@ The contract is SRS Appendix B in the app repo.
 1. **Database:** create a free Postgres project at neon.com and copy its connection string
    (`postgresql://...?sslmode=require`).
 2. **Load the schema and placeholder content once, from your computer:**
-   `DATABASE_URL="<neon string>" pnpm db:migrate && DATABASE_URL="<neon string>" pnpm db:seed`
+   `DATABASE_URL="<neon string>" pnpm gate db migrate && DATABASE_URL="<neon string>" pnpm gate import --publish`
 3. **API:** on render.com choose New, Blueprint, pick this repo. Set `DATABASE_URL` to the Neon
    string when asked. The `Dockerfile` runs new migrations on every start.
 4. Check `https://<service>.onrender.com/api/v1/health`, then build the app with

@@ -17,21 +17,42 @@ content/
     CS-2024-set1/ ...               a folder per paper and year (and session, when there is one)
 ```
 
-## Commands
+## The `gate` tool
+
+One command, `pnpm gate <command>`. Add `--json` to any command for machine-readable output, `--root <folder>` to use another content folder, and `--help` on any command for its options.
 
 ```bash
-pnpm content validate            # check the files, change nothing
-pnpm content import              # validate, then write to the database (new questions are drafts)
-pnpm content import --dry-run    # validate and stop
-pnpm content import --publish    # also make the questions visible in the app
-pnpm content import --prune      # also delete questions of an edition that are no longer in its file
-pnpm content publish ed_cs_2025  # show an edition in the app
-pnpm content unpublish ed_cs_2025
-pnpm content stats               # what the database holds
-pnpm content reset --yes         # delete ALL content (asks for --yes; refuses with NODE_ENV=production)
+# check and load
+pnpm gate validate                  # check the files, change nothing
+pnpm gate import                    # validate, then write to the database (new questions stay drafts)
+pnpm gate import --dry-run          # validate and stop
+pnpm gate import --publish          # also make the questions visible in the app
+pnpm gate import --prune            # also delete questions of an edition that are no longer in its file
+pnpm gate publish ed_cs_2025        # show an edition in the app   (unpublish hides it)
+
+# prepare files
+pnpm gate topics CS                 # the topic ids a CS question may use
+pnpm gate edition init CS 2025      # create content/editions/CS-2025 (--session set1 for sets)
+pnpm gate edition status            # per edition: done, missing numbers, errors
+pnpm gate q add CS-2025 file.json   # add questions (a list or one object); stdin when no file
+pnpm gate q add CS-2025 --replace   # overwrite questions with the same number
+pnpm gate q show CS-2025 7 8        # print questions as text, to check against the paper
+pnpm gate q rm CS-2025 7            # remove a question
+pnpm gate asset fig_x image.png     # copy an image into public/images and list it in assets.json
+
+# read the official PDFs (pages from 1)
+pnpm gate pdf fetch <url>           # download to work/
+pnpm gate pdf info work/cs2025.pdf
+pnpm gate pdf text work/cs2025.pdf --pages 3-5
+pnpm gate pdf image work/cs2025.pdf --page 4 --clip 40,120,300,300 --asset fig_cs_2025_q9 --alt "A binary tree"
+
+# the database in DATABASE_URL
+pnpm gate db migrate
+pnpm gate db stats
+pnpm gate db reset --yes            # DELETE all content; without --yes it only shows what would go
 ```
 
-The database is the one in `DATABASE_URL`. Importing again is safe: rows are matched by id and updated. A question that was already published stays published.
+`q add` checks the edition after adding and puts the file back if that would make errors, so a bad question never lands in the files. Importing again is safe: rows are matched by id and updated, and a question that was already published stays published.
 
 ## papers.json
 

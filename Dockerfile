@@ -20,4 +20,4 @@ COPY public ./public
 USER node
 EXPOSE 4000
 # Applies any new migrations, then starts the server.
-CMD ["sh", "-c", "node dist/db/cli.js migrate && node dist/server.js"]
+CMD ["sh", "-c", "node dist/cli/index.js db migrate && node dist/server.js"]
