@@ -833,6 +833,55 @@
     "altText": "Circuit: inputs A and B go to a 2:4 decoder Q; outputs D0 and D3 go to inputs 0 and 3 of a 4-to-1 multiplexer M; inputs 1 and 2 of M are tied to 0 and 1; S1 and S0 are the select lines; output Y"
   },
   {
+    "id": "da25_q04",
+    "url": "/static/images/da25_q04.png",
+    "width": 960,
+    "height": 660,
+    "altText": "Venn-style diagram: a rectangle labelled 1, a triangle labelled 2 and an ellipse labelled 3 overlap. The region of rectangle and triangle outside the ellipse is R; the region inside all three is P; the part of the ellipse and triangle outside the rectangle is Q; the ellipse and rectangle only is labelled 4"
+  },
+  {
+    "id": "da25_q08",
+    "url": "/static/images/da25_q08.png",
+    "width": 480,
+    "height": 450,
+    "altText": "A regular dodecagon inscribed in a circle, divided from the centre into twelve numbered triangles 1 to 12; the side of the dodecagon is d"
+  },
+  {
+    "id": "da25_q10",
+    "url": "/static/images/da25_q10.png",
+    "width": 1125,
+    "height": 651,
+    "altText": "Bar chart of the number of shifts against patients per shift: 5 patients in 20 shifts, 6 patients in 40 shifts, 7 patients in 30 shifts, 8 patients in 10 shifts"
+  },
+  {
+    "id": "da25_q42",
+    "url": "/static/images/da25_q42.png",
+    "width": 1020,
+    "height": 420,
+    "altText": "A neural network: inputs u and v feed two ReLU units; weights a (u to upper), b (v to upper), c (u to lower), d (v to lower); the two ReLU units feed an output ReLU unit through weights e (upper) and f (lower), giving y"
+  },
+  {
+    "id": "da25_q43",
+    "url": "/static/images/da25_q43.png",
+    "width": 1340,
+    "height": 500,
+    "altText": "Two game trees. Tree-1: MAX node A has a leaf 2 and a MIN child B; B has a leaf x and a right child leaf 1 shown dotted. Tree-2: MAX node C has MIN children D and E; D has leaves 5 and y; E has a leaf 2 and a right child drawn as a dotted triangle subtree"
+  },
+  {
+    "id": "da25_q44",
+    "url": "/static/images/da25_q44.png",
+    "width": 1440,
+    "height": 600,
+    "altText": "State graph: S to A cost 4, S to E cost 1, A to B cost 2, B to C cost 2, E to C cost 2, C to D cost 3, D to G cost 3. Heuristic values h: A=2, B=2, C=6, D=2, E=6, G=0"
+  },
+  {
+    "id": "da25_q58",
+    "url": "/static/images/da25_q58.png",
+    "width": 800,
+    "height": 340,
+    "altText": "A graph on vertices a to h. Top row: a-b, b-c, c-d. Bottom row: e-f, f-g, g-h. Diagonals: a-f, f-c and c-h"
+  },
+  {
     "id": "da26_q03",
     "url": "/static/images/da26_q03.png",
     "width": 1185,
