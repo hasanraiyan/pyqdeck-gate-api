@@ -1,0 +1,563 @@
+{
+  "paper": "CS",
+  "id": "sv_cs_2027",
+  "label": "GATE 2027 syllabus",
+  "fromYear": 2024,
+  "toYear": 2027,
+  "documentUrl": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/CS_GATE2027_Syllabus.pdf",
+  "sections": [
+    {
+      "name": "Subjects",
+      "subjects": [
+        {
+          "id": "engineering-mathematics",
+          "name": "Engineering Mathematics",
+          "topics": [
+            {
+              "id": "cs-discrete-mathematics",
+              "name": "Discrete Mathematics",
+              "subtopics": [
+                {
+                  "id": "cs-propositional-and-first-order-logic",
+                  "name": "Propositional and first order logic"
+                },
+                {
+                  "id": "cs-sets-relations-functions-partial-orders-and-lattices",
+                  "name": "Sets, relations, functions, partial orders and lattices"
+                },
+                {
+                  "id": "cs-monoids-groups",
+                  "name": "Monoids, groups"
+                },
+                {
+                  "id": "cs-graphs-connectivity-matching-colouring",
+                  "name": "Graphs: connectivity, matching, colouring"
+                },
+                {
+                  "id": "cs-combinatorics-counting-recurrence-relations-generating-funct",
+                  "name": "Combinatorics: counting, recurrence relations, generating functions"
+                }
+              ]
+            },
+            {
+              "id": "cs-linear-algebra",
+              "name": "Linear Algebra",
+              "subtopics": [
+                {
+                  "id": "cs-matrices",
+                  "name": "Matrices"
+                },
+                {
+                  "id": "cs-determinants",
+                  "name": "Determinants"
+                },
+                {
+                  "id": "cs-system-of-linear-equations",
+                  "name": "System of linear equations"
+                },
+                {
+                  "id": "cs-eigenvalues-and-eigenvectors",
+                  "name": "Eigenvalues and eigenvectors"
+                },
+                {
+                  "id": "cs-lu-decomposition",
+                  "name": "LU decomposition"
+                }
+              ]
+            },
+            {
+              "id": "cs-calculus",
+              "name": "Calculus",
+              "subtopics": [
+                {
+                  "id": "cs-limits-continuity-and-differentiability",
+                  "name": "Limits, continuity and differentiability"
+                },
+                {
+                  "id": "cs-maxima-and-minima",
+                  "name": "Maxima and minima"
+                },
+                {
+                  "id": "cs-mean-value-theorem",
+                  "name": "Mean value theorem"
+                },
+                {
+                  "id": "cs-integration",
+                  "name": "Integration"
+                }
+              ]
+            },
+            {
+              "id": "cs-probability-and-statistics",
+              "name": "Probability and Statistics",
+              "subtopics": [
+                {
+                  "id": "cs-random-variables",
+                  "name": "Random variables"
+                },
+                {
+                  "id": "cs-uniform-normal-exponential-poisson-and-binomial-distribution",
+                  "name": "Uniform, normal, exponential, Poisson and binomial distributions"
+                },
+                {
+                  "id": "cs-mean-median-mode-and-standard-deviation",
+                  "name": "Mean, median, mode and standard deviation"
+                },
+                {
+                  "id": "cs-conditional-probability-and-bayes-theorem",
+                  "name": "Conditional probability and Bayes theorem"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "digital-logic",
+          "name": "Digital Logic",
+          "topics": [
+            {
+              "id": "cs-boolean-algebra-and-minimization",
+              "name": "Boolean algebra and minimization",
+              "subtopics": [
+                {
+                  "id": "cs-algebraic-technique",
+                  "name": "Algebraic technique"
+                },
+                {
+                  "id": "cs-karnaugh-map",
+                  "name": "Karnaugh map"
+                },
+                {
+                  "id": "cs-tabular-method",
+                  "name": "Tabular method"
+                }
+              ]
+            },
+            {
+              "id": "cs-design-of-combinational-and-sequential-circuits",
+              "name": "Design of combinational and sequential circuits"
+            },
+            {
+              "id": "cs-number-representation-and-arithmetic-fixed-and-floating-poin",
+              "name": "Number representation and arithmetic (fixed and floating point)"
+            }
+          ]
+        },
+        {
+          "id": "computer-organization-and-architecture",
+          "name": "Computer Organization and Architecture",
+          "topics": [
+            {
+              "id": "cs-instruction-set-and-addressing-modes",
+              "name": "Instruction set and addressing modes"
+            },
+            {
+              "id": "cs-design-of-arithmetic-and-logic-unit-alu",
+              "name": "Design of arithmetic and logic unit (ALU)"
+            },
+            {
+              "id": "cs-design-of-control-unit-hardwired-and-microprogrammed",
+              "name": "Design of control unit (hardwired and microprogrammed)"
+            },
+            {
+              "id": "cs-memory-interfacing-and-hierarchy",
+              "name": "Memory interfacing and hierarchy",
+              "subtopics": [
+                {
+                  "id": "cs-performance",
+                  "name": "Performance"
+                },
+                {
+                  "id": "cs-cache-memory-mapping",
+                  "name": "Cache memory mapping"
+                }
+              ]
+            },
+            {
+              "id": "cs-i-o-interface-interrupt-and-dma",
+              "name": "I/O interface (interrupt and DMA)"
+            },
+            {
+              "id": "cs-instruction-pipelining-and-pipeline-hazards",
+              "name": "Instruction pipelining and pipeline hazards"
+            }
+          ]
+        },
+        {
+          "id": "programming-and-data-structures",
+          "name": "Programming and Data Structures",
+          "topics": [
+            {
+              "id": "cs-programming-in-c",
+              "name": "Programming in C"
+            },
+            {
+              "id": "cs-recursion",
+              "name": "Recursion"
+            },
+            {
+              "id": "cs-data-structures",
+              "name": "Data structures",
+              "subtopics": [
+                {
+                  "id": "cs-arrays",
+                  "name": "Arrays"
+                },
+                {
+                  "id": "cs-stacks",
+                  "name": "Stacks"
+                },
+                {
+                  "id": "cs-queues",
+                  "name": "Queues"
+                },
+                {
+                  "id": "cs-linked-lists",
+                  "name": "Linked lists"
+                },
+                {
+                  "id": "cs-trees",
+                  "name": "Trees"
+                },
+                {
+                  "id": "cs-binary-search-trees",
+                  "name": "Binary search trees"
+                },
+                {
+                  "id": "cs-binary-heaps",
+                  "name": "Binary heaps"
+                },
+                {
+                  "id": "cs-graphs",
+                  "name": "Graphs"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "algorithms",
+          "name": "Algorithms",
+          "topics": [
+            {
+              "id": "cs-searching",
+              "name": "Searching"
+            },
+            {
+              "id": "cs-sorting",
+              "name": "Sorting"
+            },
+            {
+              "id": "cs-hashing",
+              "name": "Hashing"
+            },
+            {
+              "id": "cs-asymptotic-worst-case-time-and-space-complexity",
+              "name": "Asymptotic worst case time and space complexity"
+            },
+            {
+              "id": "cs-algorithm-design-techniques",
+              "name": "Algorithm design techniques",
+              "subtopics": [
+                {
+                  "id": "cs-greedy",
+                  "name": "Greedy"
+                },
+                {
+                  "id": "cs-dynamic-programming",
+                  "name": "Dynamic programming"
+                },
+                {
+                  "id": "cs-divide-and-conquer",
+                  "name": "Divide and conquer"
+                }
+              ]
+            },
+            {
+              "id": "cs-graph-algorithms",
+              "name": "Graph algorithms",
+              "subtopics": [
+                {
+                  "id": "cs-graph-traversals",
+                  "name": "Graph traversals"
+                },
+                {
+                  "id": "cs-minimum-spanning-trees",
+                  "name": "Minimum spanning trees"
+                },
+                {
+                  "id": "cs-shortest-paths",
+                  "name": "Shortest paths"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "theory-of-computation",
+          "name": "Theory of Computation",
+          "topics": [
+            {
+              "id": "cs-regular-expressions-and-finite-automata",
+              "name": "Regular expressions and finite automata"
+            },
+            {
+              "id": "cs-context-free-grammars-and-push-down-automata",
+              "name": "Context-free grammars and push-down automata"
+            },
+            {
+              "id": "cs-regular-and-context-free-languages-pumping-lemma",
+              "name": "Regular and context-free languages, pumping lemma"
+            },
+            {
+              "id": "cs-turing-machines-and-undecidability",
+              "name": "Turing machines and undecidability"
+            }
+          ]
+        },
+        {
+          "id": "compiler-design",
+          "name": "Compiler Design",
+          "topics": [
+            {
+              "id": "cs-lexical-analysis",
+              "name": "Lexical analysis"
+            },
+            {
+              "id": "cs-parsing",
+              "name": "Parsing"
+            },
+            {
+              "id": "cs-syntax-directed-translation",
+              "name": "Syntax-directed translation"
+            },
+            {
+              "id": "cs-runtime-environments",
+              "name": "Runtime environments"
+            },
+            {
+              "id": "cs-intermediate-code-generation",
+              "name": "Intermediate code generation"
+            },
+            {
+              "id": "cs-local-optimisation",
+              "name": "Local optimisation"
+            },
+            {
+              "id": "cs-data-flow-analyses",
+              "name": "Data flow analyses",
+              "subtopics": [
+                {
+                  "id": "cs-constant-propagation",
+                  "name": "Constant propagation"
+                },
+                {
+                  "id": "cs-liveness-analysis",
+                  "name": "Liveness analysis"
+                },
+                {
+                  "id": "cs-common-sub-expression-elimination",
+                  "name": "Common sub expression elimination"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "operating-system",
+          "name": "Operating System",
+          "topics": [
+            {
+              "id": "cs-system-calls",
+              "name": "System calls"
+            },
+            {
+              "id": "cs-processes",
+              "name": "Processes"
+            },
+            {
+              "id": "cs-threads",
+              "name": "Threads"
+            },
+            {
+              "id": "cs-inter-process-communication",
+              "name": "Inter-process communication"
+            },
+            {
+              "id": "cs-concurrency-and-synchronization",
+              "name": "Concurrency and synchronization"
+            },
+            {
+              "id": "cs-deadlock",
+              "name": "Deadlock"
+            },
+            {
+              "id": "cs-cpu-and-i-o-scheduling",
+              "name": "CPU and I/O scheduling"
+            },
+            {
+              "id": "cs-memory-management-and-virtual-memory",
+              "name": "Memory management and virtual memory"
+            },
+            {
+              "id": "cs-file-systems",
+              "name": "File systems"
+            }
+          ]
+        },
+        {
+          "id": "databases",
+          "name": "Databases",
+          "topics": [
+            {
+              "id": "cs-er-model",
+              "name": "ER-model"
+            },
+            {
+              "id": "cs-relational-model",
+              "name": "Relational model",
+              "subtopics": [
+                {
+                  "id": "cs-relational-algebra",
+                  "name": "Relational algebra"
+                },
+                {
+                  "id": "cs-tuple-calculus",
+                  "name": "Tuple calculus"
+                },
+                {
+                  "id": "cs-sql",
+                  "name": "SQL"
+                }
+              ]
+            },
+            {
+              "id": "cs-integrity-constraints",
+              "name": "Integrity constraints"
+            },
+            {
+              "id": "cs-normal-forms",
+              "name": "Normal forms"
+            },
+            {
+              "id": "cs-file-organization",
+              "name": "File organization"
+            },
+            {
+              "id": "cs-indexing-b-and-b-trees",
+              "name": "Indexing (B and B+ trees)"
+            },
+            {
+              "id": "cs-transactions-and-concurrency-control",
+              "name": "Transactions and concurrency control"
+            }
+          ]
+        },
+        {
+          "id": "computer-networks",
+          "name": "Computer Networks",
+          "topics": [
+            {
+              "id": "cs-principles-of-layering",
+              "name": "Principles of layering"
+            },
+            {
+              "id": "cs-basics-of-switching-and-performance-metrics",
+              "name": "Basics of switching and performance metrics",
+              "subtopics": [
+                {
+                  "id": "cs-circuit-switching",
+                  "name": "Circuit switching"
+                },
+                {
+                  "id": "cs-packet-switching",
+                  "name": "Packet switching"
+                },
+                {
+                  "id": "cs-virtual-circuit-switching",
+                  "name": "Virtual circuit switching"
+                },
+                {
+                  "id": "cs-performance-metrics",
+                  "name": "Performance metrics"
+                }
+              ]
+            },
+            {
+              "id": "cs-data-link-layer",
+              "name": "Data link layer",
+              "subtopics": [
+                {
+                  "id": "cs-error-detection",
+                  "name": "Error detection"
+                },
+                {
+                  "id": "cs-medium-access-control",
+                  "name": "Medium access control"
+                },
+                {
+                  "id": "cs-ethernet",
+                  "name": "Ethernet"
+                }
+              ]
+            },
+            {
+              "id": "cs-routing",
+              "name": "Routing",
+              "subtopics": [
+                {
+                  "id": "cs-distance-vector-routing",
+                  "name": "Distance vector routing"
+                },
+                {
+                  "id": "cs-link-state-routing",
+                  "name": "Link state routing"
+                }
+              ]
+            },
+            {
+              "id": "cs-ipv4",
+              "name": "IPv4",
+              "subtopics": [
+                {
+                  "id": "cs-fragmentation",
+                  "name": "Fragmentation"
+                },
+                {
+                  "id": "cs-cidr-notation",
+                  "name": "CIDR notation"
+                },
+                {
+                  "id": "cs-network-address-translation",
+                  "name": "Network address translation"
+                }
+              ]
+            },
+            {
+              "id": "cs-tcp",
+              "name": "TCP",
+              "subtopics": [
+                {
+                  "id": "cs-flow-control",
+                  "name": "Flow control"
+                },
+                {
+                  "id": "cs-congestion-control",
+                  "name": "Congestion control"
+                },
+                {
+                  "id": "cs-socket-api",
+                  "name": "Socket API"
+                }
+              ]
+            },
+            {
+              "id": "cs-dns-and-http",
+              "name": "DNS and HTTP"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

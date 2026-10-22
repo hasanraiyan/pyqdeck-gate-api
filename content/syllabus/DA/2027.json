@@ -1,0 +1,581 @@
+{
+  "paper": "DA",
+  "id": "sv_da_2027",
+  "label": "GATE 2027 syllabus",
+  "fromYear": 2024,
+  "toYear": 2027,
+  "documentUrl": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/DA_GATE2027_Syllabus.pdf",
+  "sections": [
+    {
+      "name": "Subjects",
+      "subjects": [
+        {
+          "id": "probability-and-statistics",
+          "name": "Probability and Statistics",
+          "topics": [
+            {
+              "id": "da-counting-permutation-and-combinations",
+              "name": "Counting (permutation and combinations)"
+            },
+            {
+              "id": "da-probability-axioms-sample-space-and-events",
+              "name": "Probability axioms, sample space and events"
+            },
+            {
+              "id": "da-independent-events-and-mutually-exclusive-events",
+              "name": "Independent events and mutually exclusive events"
+            },
+            {
+              "id": "da-marginal-conditional-and-joint-probability",
+              "name": "Marginal, conditional and joint probability"
+            },
+            {
+              "id": "da-bayes-theorem",
+              "name": "Bayes theorem"
+            },
+            {
+              "id": "da-conditional-expectation-and-variance",
+              "name": "Conditional expectation and variance"
+            },
+            {
+              "id": "da-mean-median-mode-and-standard-deviation",
+              "name": "Mean, median, mode and standard deviation"
+            },
+            {
+              "id": "da-correlation-and-covariance",
+              "name": "Correlation and covariance"
+            },
+            {
+              "id": "da-random-variables",
+              "name": "Random variables",
+              "subtopics": [
+                {
+                  "id": "da-discrete-random-variables-and-probability-mass-functions",
+                  "name": "Discrete random variables and probability mass functions"
+                },
+                {
+                  "id": "da-continuous-random-variables-and-probability-distribution-fun",
+                  "name": "Continuous random variables and probability distribution function"
+                },
+                {
+                  "id": "da-cumulative-distribution-function",
+                  "name": "Cumulative distribution function"
+                },
+                {
+                  "id": "da-conditional-pdf",
+                  "name": "Conditional PDF"
+                }
+              ]
+            },
+            {
+              "id": "da-probability-distributions",
+              "name": "Probability distributions",
+              "subtopics": [
+                {
+                  "id": "da-uniform",
+                  "name": "Uniform"
+                },
+                {
+                  "id": "da-bernoulli",
+                  "name": "Bernoulli"
+                },
+                {
+                  "id": "da-binomial",
+                  "name": "Binomial"
+                },
+                {
+                  "id": "da-exponential",
+                  "name": "Exponential"
+                },
+                {
+                  "id": "da-poisson",
+                  "name": "Poisson"
+                },
+                {
+                  "id": "da-normal-and-standard-normal",
+                  "name": "Normal and standard normal"
+                },
+                {
+                  "id": "da-t-distribution",
+                  "name": "t-distribution"
+                },
+                {
+                  "id": "da-chi-squared",
+                  "name": "Chi-squared"
+                }
+              ]
+            },
+            {
+              "id": "da-central-limit-theorem",
+              "name": "Central limit theorem"
+            },
+            {
+              "id": "da-confidence-interval",
+              "name": "Confidence interval"
+            },
+            {
+              "id": "da-hypothesis-tests",
+              "name": "Hypothesis tests",
+              "subtopics": [
+                {
+                  "id": "da-z-test",
+                  "name": "z-test"
+                },
+                {
+                  "id": "da-t-test",
+                  "name": "t-test"
+                },
+                {
+                  "id": "da-chi-squared-test",
+                  "name": "Chi-squared test"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "linear-algebra",
+          "name": "Linear Algebra",
+          "topics": [
+            {
+              "id": "da-vector-space-and-subspaces",
+              "name": "Vector space and subspaces"
+            },
+            {
+              "id": "da-linear-dependence-and-independence-of-vectors",
+              "name": "Linear dependence and independence of vectors"
+            },
+            {
+              "id": "da-matrices-and-their-properties",
+              "name": "Matrices and their properties",
+              "subtopics": [
+                {
+                  "id": "da-matrices",
+                  "name": "Matrices"
+                },
+                {
+                  "id": "da-projection-matrix",
+                  "name": "Projection matrix"
+                },
+                {
+                  "id": "da-orthogonal-matrix",
+                  "name": "Orthogonal matrix"
+                },
+                {
+                  "id": "da-idempotent-matrix",
+                  "name": "Idempotent matrix"
+                },
+                {
+                  "id": "da-partition-matrix",
+                  "name": "Partition matrix"
+                }
+              ]
+            },
+            {
+              "id": "da-quadratic-forms",
+              "name": "Quadratic forms"
+            },
+            {
+              "id": "da-systems-of-linear-equations",
+              "name": "Systems of linear equations",
+              "subtopics": [
+                {
+                  "id": "da-solutions-of-linear-systems",
+                  "name": "Solutions of linear systems"
+                },
+                {
+                  "id": "da-gaussian-elimination",
+                  "name": "Gaussian elimination"
+                }
+              ]
+            },
+            {
+              "id": "da-eigenvalues-and-eigenvectors",
+              "name": "Eigenvalues and eigenvectors"
+            },
+            {
+              "id": "da-determinant-rank-and-nullity",
+              "name": "Determinant, rank and nullity"
+            },
+            {
+              "id": "da-projections",
+              "name": "Projections"
+            },
+            {
+              "id": "da-lu-decomposition",
+              "name": "LU decomposition"
+            },
+            {
+              "id": "da-singular-value-decomposition",
+              "name": "Singular value decomposition"
+            }
+          ]
+        },
+        {
+          "id": "calculus-and-optimization",
+          "name": "Calculus and Optimization",
+          "topics": [
+            {
+              "id": "da-functions-of-a-single-variable",
+              "name": "Functions of a single variable"
+            },
+            {
+              "id": "da-limit-continuity-and-differentiability",
+              "name": "Limit, continuity and differentiability"
+            },
+            {
+              "id": "da-taylor-series",
+              "name": "Taylor series"
+            },
+            {
+              "id": "da-maxima-and-minima",
+              "name": "Maxima and minima"
+            },
+            {
+              "id": "da-optimization-involving-a-single-variable",
+              "name": "Optimization involving a single variable"
+            }
+          ]
+        },
+        {
+          "id": "programming-data-structures-and-algorithms",
+          "name": "Programming, Data Structures and Algorithms",
+          "topics": [
+            {
+              "id": "da-programming-in-python",
+              "name": "Programming in Python"
+            },
+            {
+              "id": "da-basic-data-structures",
+              "name": "Basic data structures",
+              "subtopics": [
+                {
+                  "id": "da-stacks",
+                  "name": "Stacks"
+                },
+                {
+                  "id": "da-queues",
+                  "name": "Queues"
+                },
+                {
+                  "id": "da-linked-lists",
+                  "name": "Linked lists"
+                },
+                {
+                  "id": "da-trees",
+                  "name": "Trees"
+                },
+                {
+                  "id": "da-hash-tables",
+                  "name": "Hash tables"
+                }
+              ]
+            },
+            {
+              "id": "da-search-algorithms",
+              "name": "Search algorithms",
+              "subtopics": [
+                {
+                  "id": "da-linear-search",
+                  "name": "Linear search"
+                },
+                {
+                  "id": "da-binary-search",
+                  "name": "Binary search"
+                }
+              ]
+            },
+            {
+              "id": "da-basic-sorting-algorithms",
+              "name": "Basic sorting algorithms",
+              "subtopics": [
+                {
+                  "id": "da-selection-sort",
+                  "name": "Selection sort"
+                },
+                {
+                  "id": "da-bubble-sort",
+                  "name": "Bubble sort"
+                },
+                {
+                  "id": "da-insertion-sort",
+                  "name": "Insertion sort"
+                }
+              ]
+            },
+            {
+              "id": "da-divide-and-conquer",
+              "name": "Divide and conquer",
+              "subtopics": [
+                {
+                  "id": "da-mergesort",
+                  "name": "Mergesort"
+                },
+                {
+                  "id": "da-quicksort",
+                  "name": "Quicksort"
+                }
+              ]
+            },
+            {
+              "id": "da-introduction-to-graph-theory",
+              "name": "Introduction to graph theory"
+            },
+            {
+              "id": "da-basic-graph-algorithms",
+              "name": "Basic graph algorithms",
+              "subtopics": [
+                {
+                  "id": "da-graph-traversals",
+                  "name": "Graph traversals"
+                },
+                {
+                  "id": "da-shortest-path",
+                  "name": "Shortest path"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "database-management-and-warehousing",
+          "name": "Database Management and Warehousing",
+          "topics": [
+            {
+              "id": "da-er-model",
+              "name": "ER-model"
+            },
+            {
+              "id": "da-relational-model",
+              "name": "Relational model",
+              "subtopics": [
+                {
+                  "id": "da-relational-algebra",
+                  "name": "Relational algebra"
+                },
+                {
+                  "id": "da-tuple-calculus",
+                  "name": "Tuple calculus"
+                },
+                {
+                  "id": "da-sql",
+                  "name": "SQL"
+                }
+              ]
+            },
+            {
+              "id": "da-integrity-constraints",
+              "name": "Integrity constraints"
+            },
+            {
+              "id": "da-normal-form",
+              "name": "Normal form"
+            },
+            {
+              "id": "da-file-organization",
+              "name": "File organization"
+            },
+            {
+              "id": "da-indexing",
+              "name": "Indexing"
+            },
+            {
+              "id": "da-data-types",
+              "name": "Data types"
+            },
+            {
+              "id": "da-data-transformation",
+              "name": "Data transformation",
+              "subtopics": [
+                {
+                  "id": "da-normalization",
+                  "name": "Normalization"
+                },
+                {
+                  "id": "da-discretization",
+                  "name": "Discretization"
+                },
+                {
+                  "id": "da-sampling",
+                  "name": "Sampling"
+                },
+                {
+                  "id": "da-compression",
+                  "name": "Compression"
+                }
+              ]
+            },
+            {
+              "id": "da-data-warehouse-modelling",
+              "name": "Data warehouse modelling",
+              "subtopics": [
+                {
+                  "id": "da-schema-for-multidimensional-data-models",
+                  "name": "Schema for multidimensional data models"
+                },
+                {
+                  "id": "da-concept-hierarchies",
+                  "name": "Concept hierarchies"
+                },
+                {
+                  "id": "da-measures-categorization-and-computations",
+                  "name": "Measures: categorization and computations"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "machine-learning",
+          "name": "Machine Learning",
+          "topics": [
+            {
+              "id": "da-supervised-learning",
+              "name": "Supervised learning",
+              "subtopics": [
+                {
+                  "id": "da-regression-and-classification-problems",
+                  "name": "Regression and classification problems"
+                },
+                {
+                  "id": "da-simple-linear-regression",
+                  "name": "Simple linear regression"
+                },
+                {
+                  "id": "da-multiple-linear-regression",
+                  "name": "Multiple linear regression"
+                },
+                {
+                  "id": "da-ridge-regression",
+                  "name": "Ridge regression"
+                },
+                {
+                  "id": "da-logistic-regression",
+                  "name": "Logistic regression"
+                },
+                {
+                  "id": "da-k-nearest-neighbour",
+                  "name": "k-nearest neighbour"
+                },
+                {
+                  "id": "da-naive-bayes-classifier",
+                  "name": "Naive Bayes classifier"
+                },
+                {
+                  "id": "da-linear-discriminant-analysis",
+                  "name": "Linear discriminant analysis"
+                },
+                {
+                  "id": "da-support-vector-machine",
+                  "name": "Support vector machine"
+                },
+                {
+                  "id": "da-decision-trees",
+                  "name": "Decision trees"
+                },
+                {
+                  "id": "da-bias-variance-trade-off",
+                  "name": "Bias-variance trade-off"
+                },
+                {
+                  "id": "da-cross-validation-leave-one-out-k-fold",
+                  "name": "Cross-validation (leave-one-out, k-fold)"
+                },
+                {
+                  "id": "da-multi-layer-perceptron",
+                  "name": "Multi-layer perceptron"
+                },
+                {
+                  "id": "da-feed-forward-neural-network",
+                  "name": "Feed-forward neural network"
+                }
+              ]
+            },
+            {
+              "id": "da-unsupervised-learning",
+              "name": "Unsupervised learning",
+              "subtopics": [
+                {
+                  "id": "da-clustering-algorithms",
+                  "name": "Clustering algorithms"
+                },
+                {
+                  "id": "da-k-means-and-k-medoid",
+                  "name": "k-means and k-medoid"
+                },
+                {
+                  "id": "da-hierarchical-clustering-top-down-bottom-up-single-linkage-mu",
+                  "name": "Hierarchical clustering (top-down, bottom-up, single-linkage, multiple-linkage)"
+                },
+                {
+                  "id": "da-dimensionality-reduction",
+                  "name": "Dimensionality reduction"
+                },
+                {
+                  "id": "da-principal-component-analysis",
+                  "name": "Principal component analysis"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ai",
+          "name": "AI",
+          "topics": [
+            {
+              "id": "da-search",
+              "name": "Search",
+              "subtopics": [
+                {
+                  "id": "da-informed-search",
+                  "name": "Informed search"
+                },
+                {
+                  "id": "da-uninformed-search",
+                  "name": "Uninformed search"
+                },
+                {
+                  "id": "da-adversarial-search",
+                  "name": "Adversarial search"
+                }
+              ]
+            },
+            {
+              "id": "da-logic",
+              "name": "Logic",
+              "subtopics": [
+                {
+                  "id": "da-propositional-logic",
+                  "name": "Propositional logic"
+                },
+                {
+                  "id": "da-predicate-logic",
+                  "name": "Predicate logic"
+                }
+              ]
+            },
+            {
+              "id": "da-reasoning-under-uncertainty",
+              "name": "Reasoning under uncertainty",
+              "subtopics": [
+                {
+                  "id": "da-conditional-independence-representation",
+                  "name": "Conditional independence representation"
+                },
+                {
+                  "id": "da-exact-inference-through-variable-elimination",
+                  "name": "Exact inference through variable elimination"
+                },
+                {
+                  "id": "da-approximate-inference-through-sampling",
+                  "name": "Approximate inference through sampling"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
