@@ -179,6 +179,27 @@ describe('questions', () => {
     }
   });
 
+  it('filters by several topics at once (any of them)', async () => {
+    const one = await get('/questions?topic=sorting-searching&limit=100');
+    const two = await get('/questions?topic=sorting-searching,complexity&limit=100');
+    const union = new Set(
+      [...(await get('/questions?topic=complexity&limit=100')).body.data, ...one.body.data].map(
+        (q: Json) => q.id,
+      ),
+    );
+    expect(two.body.meta.total).toBe(union.size);
+  });
+
+  it('opens a subject badge with the same questions it counted', async () => {
+    const syllabus = (await get('/papers/CS/syllabus?version=sv_cs_v2023')).body.data;
+    const algorithms = syllabus.sections
+      .flatMap((s: Json) => s.subjects)
+      .find((s: Json) => s.id === 'algorithms');
+    const ids = algorithms.topics.map((t: Json) => t.id).join(',');
+    const list = await get(`/questions?paper=CS&topic=${ids}&yearFrom=2023&yearTo=2025&limit=100`);
+    expect(list.body.meta.total).toBe(algorithms.questionCount);
+  });
+
   it('keeps the shape of the mock questions', async () => {
     const mock = JSON.parse(
       readFileSync(path.join(__dirname, '../seed/questions.json'), 'utf8'),

@@ -102,7 +102,8 @@ export interface QuestionFilter {
   yearTo?: number;
   session?: string;
   subject?: string;
-  topic?: string;
+  /** Any of these topics, each with its subtopics. */
+  topics?: string[];
   type?: string;
   marks?: number;
 }
@@ -347,16 +348,16 @@ function buildWhere(f: QuestionFilter) {
       f.subject,
     );
   }
-  if (f.topic) {
+  if (f.topics?.length) {
     // A topic includes all its subtopics.
     add(
       `exists (select 1 from question_topics qt where qt.question_id = q.id and qt.topic_id in (
          with recursive tree as (
-           select id from topics where id = ?
+           select id from topics where id = any(?)
            union all
            select c.id from topics c join tree on c.parent_id = tree.id
          ) select id from tree))`,
-      f.topic,
+      f.topics,
     );
   }
   return { where: `where ${clauses.join(' and ')}`, params };
