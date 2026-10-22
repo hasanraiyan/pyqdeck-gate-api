@@ -4,7 +4,13 @@ import { Command } from 'commander';
 import { isProduction } from '@/config/env';
 import { closeDb, getDb } from '@/db/db';
 import { migrate } from '@/db/migrate';
-import { contentCounts, importContent, resetContent, setEditionStatus } from '@/content/import';
+import {
+  contentCounts,
+  importContent,
+  pendingChanges,
+  resetContent,
+  setEditionStatus,
+} from '@/content/import';
 import { loadContent, type Content } from '@/content/load';
 import {
   addAsset,
@@ -120,27 +126,49 @@ program
   .description('validate, then write to the database (new questions stay drafts)')
   .option('--publish', 'make the questions visible in the app')
   .option('--prune', 'delete questions of an edition that are no longer in its file')
-  .option('--dry-run', 'validate and stop')
+  .option('--edition <name...>', 'only these editions, e.g. DA-2024 or ed_da_2024')
+  .option('--force', 'write everything again, even what did not change since the last import')
+  .option('--dry-run', 'validate, list what would be written, and stop')
   .action(
-    run(async (o: { publish?: boolean; prune?: boolean; dryRun?: boolean }) => {
-      const content = await loadContent(root());
-      const r = summarise(content);
-      if (!r.ok) {
-        print(r.data, `${r.text}\nNothing was written: fix the errors first.`);
-        process.exitCode = 1;
-        return;
-      }
-      if (o.dryRun) {
-        print(r.data, `${r.text}\nDry run: nothing was written.`);
-        return;
-      }
-      const summary = await importContent(getDb(), content, { publish: o.publish, prune: o.prune });
-      if (o.publish) await embedAfterPublish();
-      print(
-        { database: host(), ...summary },
-        `${r.text}\nWritten to ${host()}: ${JSON.stringify(summary)}${o.publish ? '' : '\nNew questions are drafts: run "gate publish <edition>" to show them.'}`,
-      );
-    }),
+    run(
+      async (o: {
+        publish?: boolean;
+        prune?: boolean;
+        dryRun?: boolean;
+        force?: boolean;
+        edition?: string[];
+      }) => {
+        const content = await loadContent(root());
+        const r = summarise(content);
+        if (!r.ok) {
+          print(r.data, `${r.text}\nNothing was written: fix the errors first.`);
+          process.exitCode = 1;
+          return;
+        }
+        const options = {
+          publish: o.publish,
+          prune: o.prune,
+          force: o.force,
+          editions: o.edition,
+        };
+        if (o.dryRun) {
+          const p = await pendingChanges(getDb(), content, options);
+          const list =
+            p.changed.length > 0 ? p.changed.map((c) => `  ${c}`).join('\n') : '  (nothing)';
+          print(
+            { ...r.data, ...p },
+            `${r.text}\nWould write ${p.changed.length}, skip ${p.unchanged} unchanged:\n${list}\nDry run: nothing was written.`,
+          );
+          return;
+        }
+        const summary = await importContent(getDb(), content, options);
+        if (o.publish) await embedAfterPublish();
+        print(
+          { database: host(), ...summary },
+          `${r.text}\nWritten to ${host()}: ${JSON.stringify(summary)}${o.publish ? '' : '\nNew questions are drafts: run "gate publish <edition>" to show them.'}`,
+        );
+      },
+    ),
   );
 
 for (const status of ['publish', 'unpublish'] as const) {

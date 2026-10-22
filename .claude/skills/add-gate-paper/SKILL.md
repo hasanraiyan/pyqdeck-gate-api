@@ -66,7 +66,7 @@ pnpm gate import --publish      # writes to Neon and makes it visible
 curl -s "https://api.gate.pyqdeck.in/api/v1/questions?paper=CS&year=2026&limit=1"
 ```
 
-`import` without `--publish` leaves new questions as drafts; `pnpm gate publish ed_cs_2026_set_2` shows them later. Importing again is safe (rows are matched by id). Do NOT run `pnpm gate db reset` unless the user asks: it deletes everything.
+`import` without `--publish` leaves new questions as drafts; `pnpm gate publish ed_cs_2026_set_2` shows them later. Importing again is safe (rows are matched by id) and quick: editions, syllabus files and assets that did not change since the last import are skipped (`--dry-run` lists what would be written, `--edition <folder>` limits it, `--force` writes everything). Daily flow: `git pull`, `pnpm gate import --publish`, commit, push. Do NOT run `pnpm gate db reset` unless the user asks: it deletes everything.
 
 If a figure image is new, the live server only has it after the API is deployed again (images are baked into the Docker image from `public/images/`). Say so to the user.
 

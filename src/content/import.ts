@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import type { Db } from '@/db/db';
 import { questionId, type Content, type LoadedEdition } from '@/content/load';
 import type { SyllabusFile, TopicNode } from '@/content/schema';
@@ -7,6 +8,10 @@ export interface ImportOptions {
   publish?: boolean;
   /** Delete questions of an edition that are no longer in its file. */
   prune?: boolean;
+  /** Write everything again, even what the last import already wrote. */
+  force?: boolean;
+  /** Only these editions, by folder name (CS-2025-set-2) or id (ed_cs_2025_set_2). */
+  editions?: string[];
 }
 
 export interface ImportSummary {
@@ -16,6 +21,8 @@ export interface ImportSummary {
   questions: number;
   published: number;
   pruned: number;
+  /** Editions, syllabus files and the asset list that were left alone because they did not change. */
+  skipped: number;
 }
 
 /** Every content table, children first. Used by the reset command. */
@@ -31,6 +38,7 @@ export const CONTENT_TABLES = [
   'subjects',
   'editions',
   'papers',
+  'content_hashes',
 ];
 
 export async function resetContent(db: Db) {
@@ -60,11 +68,59 @@ export async function contentCounts(db: Db) {
 
 const json = (v: unknown) => JSON.stringify(v);
 
+const hashOf = (v: unknown) => createHash('sha256').update(json(v)).digest('hex');
+
+const editionPart = (e: LoadedEdition, options: ImportOptions) => ({
+  file: e.file,
+  scheme: e.scheme,
+  questions: e.questions,
+  publish: options.publish ?? false,
+  prune: options.prune ?? false,
+});
+
+/** Which editions, syllabus files and assets an import would write now. Reads only. */
+export async function pendingChanges(db: Db, content: Content, options: ImportOptions = {}) {
+  const stored = new Map(
+    (
+      await db.query<{ kind: string; id: string; hash: string }>(
+        'select kind, id, hash from content_hashes',
+      )
+    ).rows.map((r) => [`${r.kind}:${r.id}`, r.hash]),
+  );
+  const parts: [string, string, unknown][] = [
+    ...content.syllabi.map((s) => ['syllabus', s.id, s] as [string, string, unknown]),
+    ['assets', 'all', content.assets],
+    ...selectEditions(content, options).map(
+      (e) => ['edition', e.id, editionPart(e, options)] as [string, string, unknown],
+    ),
+  ];
+  const changed = parts
+    .filter(([kind, id, v]) => options.force || stored.get(`${kind}:${id}`) !== hashOf(v))
+    .map(([kind, id]) => `${kind} ${id}`);
+  return { changed, unchanged: parts.length - changed.length };
+}
+
+function selectEditions(content: Content, options: ImportOptions) {
+  if (!options.editions?.length) return content.editions;
+  const wanted = options.editions.map((w) => w.toLowerCase());
+  const match = (e: LoadedEdition) =>
+    wanted.includes(e.folder.toLowerCase()) || wanted.includes(e.id);
+  const unknown = wanted.filter(
+    (w) => !content.editions.some((e) => e.folder.toLowerCase() === w || e.id === w),
+  );
+  if (unknown.length > 0)
+    throw new Error(`No such edition in content/editions: ${unknown.join(', ')}`);
+  return content.editions.filter(match);
+}
+
 /**
  * Writes loaded content to the database in one transaction. Safe to run
  * again: rows are matched by id and updated, nothing is deleted unless
  * `prune` is set. Large lists go in as one JSON parameter, so the number of
  * round trips does not grow with the number of questions.
+ *
+ * An edition, a syllabus file or the asset list whose content is the same as
+ * at the last import is skipped (see `content_hashes`), unless `force` is set.
  */
 export async function importContent(
   db: Db,
@@ -78,9 +134,34 @@ export async function importContent(
     questions: 0,
     published: 0,
     pruned: 0,
+    skipped: 0,
   };
 
+  const editions = selectEditions(content, options);
+
   await db.transaction(async (tx) => {
+    const stored = new Map(
+      (
+        await tx.query<{ kind: string; id: string; hash: string }>(
+          'select kind, id, hash from content_hashes',
+        )
+      ).rows.map((r) => [`${r.kind}:${r.id}`, r.hash]),
+    );
+    // True when this part is new or changed; records its hash so the next run can skip it.
+    const changed = async (kind: string, id: string, value: unknown) => {
+      const hash = hashOf(value);
+      if (!options.force && stored.get(`${kind}:${id}`) === hash) {
+        summary.skipped++;
+        return false;
+      }
+      await tx.query(
+        `insert into content_hashes (kind, id, hash) values ($1,$2,$3)
+         on conflict (kind, id) do update set hash = excluded.hash, imported_at = now()`,
+        [kind, id, hash],
+      );
+      return true;
+    };
+
     for (const [i, p] of content.papers.entries()) {
       await tx.query(
         `insert into papers (id, code, name, sort_order) values ($1,$2,$3,$4)
@@ -91,20 +172,24 @@ export async function importContent(
     }
 
     for (const s of content.syllabi) {
+      if (!(await changed('syllabus', s.id, s))) continue;
       await importSyllabus(tx, s);
       summary.syllabusVersions++;
     }
 
-    for (const a of content.assets) {
-      await tx.query(
-        `insert into assets (id, url, width, height, alt_text) values ($1,$2,$3,$4,$5)
-         on conflict (id) do update set url = excluded.url, width = excluded.width,
-           height = excluded.height, alt_text = excluded.alt_text`,
-        [a.id, a.url, a.width ?? null, a.height ?? null, a.altText ?? null],
-      );
+    if (await changed('assets', 'all', content.assets)) {
+      for (const a of content.assets) {
+        await tx.query(
+          `insert into assets (id, url, width, height, alt_text) values ($1,$2,$3,$4,$5)
+           on conflict (id) do update set url = excluded.url, width = excluded.width,
+             height = excluded.height, alt_text = excluded.alt_text`,
+          [a.id, a.url, a.width ?? null, a.height ?? null, a.altText ?? null],
+        );
+      }
     }
 
-    for (const e of content.editions) {
+    for (const e of editions) {
+      if (!(await changed('edition', e.id, editionPart(e, options)))) continue;
       const done = await importEdition(tx, e, options);
       summary.editions++;
       summary.questions += done.questions;
