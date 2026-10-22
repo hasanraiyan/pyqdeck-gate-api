@@ -7,7 +7,10 @@ import { SearchRepository } from '@/modules/search/search.repository';
 
 const HOUR = 60 * 60 * 1000;
 
-const unavailable = (message: string) => new AppError(503, message, 'SERVICE_UNAVAILABLE');
+const unavailable = (message: string, retryAfterSeconds = 5) =>
+  new AppError(503, message, 'SERVICE_UNAVAILABLE', undefined, {
+    'Retry-After': String(retryAfterSeconds),
+  });
 
 // Float32 halves the memory of the index; the sum is still kept in double precision.
 const dot = (a: Float32Array, b: Float32Array) => {
@@ -70,7 +73,7 @@ export class SearchService {
     if (!published.includes(questionId)) throw AppError.notFound('Question not found');
     const vectors = await index;
     const own = vectors.get(questionId);
-    if (!own) throw unavailable('Search is being prepared. Try again in a little while.');
+    if (!own) throw unavailable('Search is being prepared. Try again in a little while.', 30);
     const ids = published
       .filter((id) => id !== questionId && vectors.has(id))
       .map((id) => ({ id, score: dot(vectors.get(id)!, own) }))
@@ -83,7 +86,8 @@ export class SearchService {
   /** The vectors in memory, reloaded when the index fingerprint changed (a sync ran). */
   private async currentIndex(): Promise<Index> {
     const { count, latest } = await this.search.stamp();
-    if (count === 0) throw unavailable('Search is being prepared. Try again in a little while.');
+    if (count === 0)
+      throw unavailable('Search is being prepared. Try again in a little while.', 30);
     const stamp = `${count}:${latest}`;
     if (this.index?.stamp === stamp) return this.index.vectors;
     return this.loadIndex(stamp, async () => {

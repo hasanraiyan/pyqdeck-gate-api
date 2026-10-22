@@ -10,6 +10,7 @@ export const errorHandler: ErrorRequestHandler = (err, req, res, next) => {
   res.removeHeader('Cache-Control');
 
   if (err instanceof AppError) {
+    if (err.headers) res.set(err.headers);
     res.status(err.statusCode).json({
       error: { code: err.code, message: err.message, details: err.details, requestId: req.id },
     });

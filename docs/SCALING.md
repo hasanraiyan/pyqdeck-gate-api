@@ -53,3 +53,8 @@ change when `--compare` is given. `--search` adds `/search` (one embedding call 
 - A run from your laptop includes the network to Render. Run it once local and once against production: the
   difference is network + hosting, the local number is the code + Neon.
 - The first line (cold check) times one request before the test, so a sleeping Render/Neon shows up there.
+
+## Deploys without 502s
+
+- `server.keepAliveTimeout` is 65 s (Node's default of 5 s is shorter than what Render and Cloudflare keep idle connections, and a request sent on a connection that is just being closed shows up as a 502).
+- On SIGTERM the server stops accepting connections, sets `Connection: close` on answers, lets running requests finish (up to 25 s), closes the database pool and exits 0. A second signal exits at once.

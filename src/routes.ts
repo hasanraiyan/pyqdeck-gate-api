@@ -6,6 +6,7 @@ import { createSearchRouter } from '@/modules/search/search.routes';
 import { env } from '@/config/env';
 import { createAdminRouter } from '@/modules/admin/admin.routes';
 import { EmbedJob } from '@/modules/search/embed-job';
+import { createDocsRouter } from '@/modules/docs/docs.routes';
 import { healthRouter } from '@/modules/health/health.routes';
 
 /** Mounts every module under /api/v1. Add new module routers here. */
@@ -21,6 +22,7 @@ export function createApiRouter(
 ) {
   const apiRouter = Router();
   apiRouter.use('/health', healthRouter);
+  apiRouter.use(createDocsRouter());
   // The database is only opened by the first query, so the app starts without one.
   const lazyDb: Db = {
     query: (text, params) => getDb().query(text, params),

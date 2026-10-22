@@ -44,6 +44,11 @@ Tests do not need a database: they run the same migrations on PGlite (Postgres i
 `/questions/:id/answer`, `/assets/:id`, `/documents/:id/download` (redirect).
 The contract is SRS Appendix B in the app repo.
 
+Interactive docs: `/api/v1/docs` (Swagger UI). The machine-readable spec is `/api/v1/openapi.json` (OpenAPI 3.1),
+built from the same zod schemas that validate requests. Generate a typed client from it, for example
+`npx openapi-typescript https://<api>/api/v1/openapi.json -o api.d.ts`. A test fails when a route and the spec drift apart,
+so a new endpoint must be added to `src/modules/docs/openapi.ts`.
+
 ## Deploy (free: Render + Neon)
 
 1. **Database:** create a free Postgres project at neon.com and copy its connection string
@@ -101,7 +106,8 @@ Then mount the router in `src/routes.ts`.
 - Base path `/api/v1`.
 - Success: `{ "data": ... }`, lists also carry `"meta": { page, limit, total, totalPages }`.
 - Errors: `{ "error": { "code", "message", "details?", "requestId" } }`.
-- Every response has an `x-request-id` header. Send one to correlate across
+- Every error, including `429` (`RATE_LIMITED`, with `Retry-After`) and `503`, has this shape (a test checks it).
+- Every response has an `x-request-id` header, readable from browser apps (CORS exposes it). Send one to correlate across
   services; otherwise one is generated. It also appears in logs.
 - List endpoints use `paginationQuerySchema` (`?page=1&limit=20`, max 100).
 

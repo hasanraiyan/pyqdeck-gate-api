@@ -1,0 +1,531 @@
+import { z } from 'zod';
+import { healthService } from '@/modules/health/health.service';
+import {
+  codeParam,
+  idParam,
+  questionsQuery,
+  syllabusQuery,
+} from '@/modules/content/content.schema';
+import { searchQuery, similarQuery } from '@/modules/search/search.schema';
+
+type Json = Record<string, unknown>;
+
+// ---- Response bodies, named so a generated client gets readable type names ----------------------
+
+const models = z.registry<{ id: string }>();
+const named = <T extends z.ZodType>(id: string, schema: T): T => {
+  models.add(schema, { id });
+  return schema;
+};
+
+named('Paper', z.object({ id: z.string(), code: z.string(), name: z.string() }));
+named(
+  'Edition',
+  z.object({
+    id: z.string(),
+    paperCode: z.string(),
+    year: z.number().int(),
+    session: z.string().nullable(),
+    organisingInstitute: z.string().nullable(),
+    durationMinutes: z.number().int(),
+    totalQuestions: z.number().int(),
+    totalMarks: z.number(),
+    markingScheme: z.unknown(),
+  }),
+);
+named(
+  'Document',
+  z.object({
+    id: z.string(),
+    kind: z.string(),
+    title: z.string(),
+    officialUrl: z.string(),
+    sourcePageUrl: z.string().optional(),
+  }),
+);
+const SyllabusVersion = named(
+  'SyllabusVersion',
+  z.object({
+    id: z.string(),
+    label: z.string(),
+    fromYear: z.number().int(),
+    toYear: z.number().int(),
+    document: z.object({ id: z.string(), officialUrl: z.string() }).optional(),
+  }),
+);
+const TopicNode = named(
+  'TopicNode',
+  z.object({
+    id: z.string(),
+    name: z.string(),
+    questionCount: z.number().int(),
+    get subtopics() {
+      return z.array(TopicNode);
+    },
+  }),
+);
+named(
+  'Syllabus',
+  z.object({
+    paper: z.object({ code: z.string(), name: z.string() }),
+    version: SyllabusVersion,
+    sections: z.array(
+      z.object({
+        name: z.string(),
+        officialCode: z.string().nullable(),
+        subjects: z.array(
+          z.object({
+            id: z.string(),
+            name: z.string(),
+            shared: z.boolean(),
+            questionCount: z.number().int(),
+            topics: z.array(TopicNode),
+          }),
+        ),
+      }),
+    ),
+  }),
+);
+const TopicRef = named(
+  'TopicRef',
+  z.object({ id: z.string(), name: z.string(), subject: z.string() }),
+);
+named(
+  'Question',
+  z.object({
+    id: z.string(),
+    paper: z.object({ code: z.string(), name: z.string() }),
+    edition: z.object({ id: z.string(), year: z.number().int(), session: z.string().nullable() }),
+    originalNumber: z.number().int(),
+    type: z.enum(['MCQ', 'MSQ', 'NAT']),
+    marks: z.number(),
+    negativeMarks: z.number(),
+    content: z.unknown().describe('Question body (structured blocks)'),
+    options: z.unknown().describe('Answer options; empty for NAT'),
+    topics: z.array(TopicRef),
+    source: z.object({ documentId: z.string(), page: z.number().int().nullable() }).optional(),
+    version: z.number().int(),
+  }),
+);
+named(
+  'Answer',
+  z.object({
+    questionId: z.string(),
+    type: z.enum(['MCQ', 'MSQ', 'NAT']),
+    answerKeyVersion: z.number().int(),
+    correctOptions: z.array(z.string()).optional(),
+    numeric: z
+      .union([
+        z.object({ exact: z.number() }),
+        z.object({ min: z.number().nullable(), max: z.number().nullable() }),
+      ])
+      .optional(),
+    unit: z.string().nullable().optional(),
+    precision: z.number().nullable().optional(),
+  }),
+);
+named(
+  'Asset',
+  z.object({
+    id: z.string(),
+    url: z.string(),
+    width: z.number().nullable(),
+    height: z.number().nullable(),
+    altText: z.string().nullable(),
+  }),
+);
+named(
+  'PageMeta',
+  z.object({
+    page: z.number().int(),
+    limit: z.number().int(),
+    total: z.number().int(),
+    totalPages: z.number().int(),
+  }),
+);
+named(
+  'Error',
+  z.object({
+    error: z.object({
+      code: z.string().describe('Stable machine-readable code, e.g. NOT_FOUND'),
+      message: z.string(),
+      details: z.unknown().optional(),
+      requestId: z.string().describe('Same value as the X-Request-Id response header'),
+    }),
+  }),
+);
+const Health = z.object({
+  status: z.literal('ok'),
+  version: z.string(),
+  uptimeSeconds: z.number(),
+  timestamp: z.string(),
+});
+
+// ---- Conversion helpers --------------------------------------------------------------------------
+
+/** A zod schema as JSON Schema, with the parts OpenAPI does not want removed. */
+function clean(node: unknown): unknown {
+  if (Array.isArray(node)) return node.map(clean);
+  if (node && typeof node === 'object') {
+    const out: Json = {};
+    for (const [k, v] of Object.entries(node)) {
+      if (k === '$schema' || k === '$id') continue;
+      if (k === 'additionalProperties' && v === false) continue;
+      // zod writes the safe-integer range for every integer; it says nothing useful.
+      if ((k === 'minimum' || k === 'maximum') && Math.abs(Number(v)) === Number.MAX_SAFE_INTEGER) {
+        continue;
+      }
+      out[k] = clean(v);
+    }
+    return out;
+  }
+  return node;
+}
+
+/** Splits an object schema into OpenAPI parameters (one per property). */
+function parameters(schema: z.ZodType, where: 'query' | 'path'): Json[] {
+  const js = z.toJSONSchema(schema, { io: 'input', unrepresentable: 'any' }) as {
+    properties?: Record<string, Json>;
+    required?: string[];
+    allOf?: { properties?: Record<string, Json>; required?: string[] }[];
+  };
+  const parts = [js, ...(js.allOf ?? [])];
+  const out: Json[] = [];
+  for (const part of parts) {
+    for (const [name, prop] of Object.entries(part.properties ?? {})) {
+      out.push({
+        name,
+        in: where,
+        required: where === 'path' || (part.required ?? []).includes(name),
+        schema: clean(prop),
+      });
+    }
+  }
+  return out;
+}
+
+const ref = (name: string) => ({ $ref: `#/components/schemas/${name}` });
+const envelope = (data: Json, paged = false) => ({
+  type: 'object',
+  properties: { data, ...(paged ? { meta: ref('PageMeta') } : {}) },
+  required: ['data'],
+});
+const list = (name: string) => ({ type: 'array', items: ref(name) });
+
+// ---- The operations ----------------------------------------------------------------------------
+
+interface Operation {
+  method: 'get' | 'post';
+  path: string;
+  tag: string;
+  summary: string;
+  description?: string;
+  params?: z.ZodType;
+  query?: z.ZodType;
+  /** The `data` part of the success body. Omit for a redirect. */
+  data?: Json;
+  paged?: boolean;
+  /** Other statuses this operation can answer. */
+  errors?: number[];
+  admin?: boolean;
+  redirect?: boolean;
+  limited?: boolean;
+}
+
+const QUESTION_FILTERS =
+  'Filters: `paper` and `topic` take comma-separated lists; `year`, `yearFrom`, `yearTo`, `session`, `subject`, `type` (MCQ, MSQ, NAT), `marks`, `edition`. Pages are 1-based, `limit` is at most 100.';
+
+export const operations: Operation[] = [
+  {
+    method: 'get',
+    path: '/health',
+    tag: 'Health',
+    summary: 'Is the server up',
+    data: z.toJSONSchema(Health) as Json,
+  },
+  {
+    method: 'get',
+    path: '/health/db',
+    tag: 'Health',
+    summary: 'Is the database up (also wakes it)',
+    data: {
+      type: 'object',
+      properties: { status: { type: 'string' }, database: { type: 'string' } },
+    },
+    errors: [500],
+  },
+  { method: 'get', path: '/papers', tag: 'Content', summary: 'All papers', data: list('Paper') },
+  {
+    method: 'get',
+    path: '/papers/{code}',
+    tag: 'Content',
+    summary: 'Editions (years and sessions) of a paper',
+    params: codeParam,
+    data: list('Edition'),
+    errors: [404],
+  },
+  {
+    method: 'get',
+    path: '/papers/{code}/syllabus/versions',
+    tag: 'Syllabus',
+    summary: 'Syllabus versions of a paper',
+    params: codeParam,
+    data: list('SyllabusVersion'),
+    errors: [404],
+  },
+  {
+    method: 'get',
+    path: '/papers/{code}/syllabus',
+    tag: 'Syllabus',
+    summary: 'Syllabus tree with question counts',
+    description: 'The latest version unless `version` is given.',
+    params: codeParam,
+    query: syllabusQuery,
+    data: ref('Syllabus'),
+    errors: [404],
+  },
+  {
+    method: 'get',
+    path: '/editions/{id}',
+    tag: 'Content',
+    summary: 'One edition',
+    params: idParam,
+    data: ref('Edition'),
+    errors: [404],
+  },
+  {
+    method: 'get',
+    path: '/editions/{id}/questions',
+    tag: 'Questions',
+    summary: 'Questions of an edition',
+    description: QUESTION_FILTERS,
+    params: idParam,
+    query: questionsQuery,
+    data: list('Question'),
+    paged: true,
+    errors: [404],
+  },
+  {
+    method: 'get',
+    path: '/editions/{id}/answer-key',
+    tag: 'Questions',
+    summary: 'Answers of every question in an edition',
+    params: idParam,
+    data: list('Answer'),
+    errors: [404],
+  },
+  {
+    method: 'get',
+    path: '/editions/{id}/documents',
+    tag: 'Documents',
+    summary: 'Official documents (question paper, answer key) of an edition',
+    params: idParam,
+    data: list('Document'),
+    errors: [404],
+  },
+  {
+    method: 'get',
+    path: '/syllabus-versions/{id}/documents',
+    tag: 'Documents',
+    summary: 'Official documents of a syllabus version',
+    params: idParam,
+    data: list('Document'),
+    errors: [404],
+  },
+  {
+    method: 'get',
+    path: '/questions',
+    tag: 'Questions',
+    summary: 'Search questions with filters',
+    description: QUESTION_FILTERS,
+    query: questionsQuery,
+    data: list('Question'),
+    paged: true,
+  },
+  {
+    method: 'get',
+    path: '/questions/{id}',
+    tag: 'Questions',
+    summary: 'One question (never carries the answer)',
+    params: idParam,
+    data: ref('Question'),
+    errors: [404],
+  },
+  {
+    method: 'get',
+    path: '/questions/{id}/answer',
+    tag: 'Questions',
+    summary: 'The answer of one question',
+    params: idParam,
+    data: ref('Answer'),
+    errors: [404],
+  },
+  {
+    method: 'get',
+    path: '/questions/{id}/similar',
+    tag: 'Search',
+    summary: 'Questions similar to this one',
+    params: idParam,
+    query: similarQuery,
+    data: list('Question'),
+    errors: [404, 503],
+    limited: true,
+  },
+  {
+    method: 'get',
+    path: '/search',
+    tag: 'Search',
+    summary: 'Find questions by meaning',
+    description: `Needs the search index. ${QUESTION_FILTERS}`,
+    query: searchQuery,
+    data: list('Question'),
+    paged: true,
+    errors: [503],
+    limited: true,
+  },
+  {
+    method: 'get',
+    path: '/assets/{id}',
+    tag: 'Content',
+    summary: 'An image used in a question, with its full address',
+    params: idParam,
+    data: ref('Asset'),
+    errors: [404],
+  },
+  {
+    method: 'get',
+    path: '/documents/{id}/download',
+    tag: 'Documents',
+    summary: 'Redirects to the official PDF',
+    params: idParam,
+    redirect: true,
+    errors: [404],
+  },
+  {
+    method: 'post',
+    path: '/admin/cache/clear',
+    tag: 'Admin',
+    summary: 'Drop the in-memory caches (after an import)',
+    description:
+      'Only exists when the server has `ADMIN_TOKEN`. Send `Authorization: Bearer <token>`.',
+    admin: true,
+    data: { type: 'object', properties: { cleared: { type: 'integer' } } },
+  },
+  {
+    method: 'get',
+    path: '/admin/embed',
+    tag: 'Admin',
+    summary: 'State of the search index sync',
+    admin: true,
+    data: { type: 'object', additionalProperties: true },
+  },
+  {
+    method: 'post',
+    path: '/admin/embed',
+    tag: 'Admin',
+    summary: 'Start the search index sync in the background',
+    admin: true,
+    data: { type: 'object', additionalProperties: true },
+  },
+];
+
+const errorResponse = (description: string, headers?: Json) => ({
+  description,
+  ...(headers ? { headers } : {}),
+  content: { 'application/json': { schema: ref('Error') } },
+});
+
+const ERROR_TEXT: Record<number, string> = {
+  400: 'Validation failed (`details` says which field)',
+  401: 'Missing or wrong admin token',
+  404: 'Not found',
+  429: 'Rate limit reached; wait `Retry-After` seconds',
+  500: 'Unexpected error; quote the `requestId`',
+  503: 'Not ready or provider down; wait `Retry-After` seconds',
+};
+
+function operationJson(op: Operation): Json {
+  const params = [
+    ...(op.params ? parameters(op.params, 'path') : []),
+    ...(op.query ? parameters(op.query, 'query') : []),
+  ];
+  const retry = {
+    'Retry-After': { description: 'Seconds to wait', schema: { type: 'integer' } },
+  };
+  const errors = new Set<number>([
+    ...(op.errors ?? []),
+    ...(op.query ? [400] : []),
+    ...(op.params ? [400] : []),
+    ...(op.admin ? [401] : []),
+    429,
+    500,
+  ]);
+  const responses: Record<string, Json> = op.redirect
+    ? {
+        '302': {
+          description: 'Redirect to the official document',
+          headers: { Location: { schema: { type: 'string' } } },
+        },
+      }
+    : {
+        '200': {
+          description: 'OK',
+          headers: { 'X-Request-Id': { schema: { type: 'string' } } },
+          content: {
+            'application/json': { schema: envelope(op.data ?? {}, op.paged) },
+          },
+        },
+      };
+  for (const status of [...errors].sort()) {
+    responses[String(status)] = errorResponse(
+      ERROR_TEXT[status] ?? 'Error',
+      status === 429 || status === 503 ? retry : undefined,
+    );
+  }
+  return {
+    tags: [op.tag],
+    summary: op.summary,
+    ...(op.description ? { description: op.description } : {}),
+    operationId: `${op.method}${op.path
+      .replace(/\{(\w+)\}/g, '-by-$1')
+      .split(/[^a-zA-Z0-9]+/)
+      .filter(Boolean)
+      .map((w) => w[0]!.toUpperCase() + w.slice(1))
+      .join('')}`,
+    ...(params.length ? { parameters: params } : {}),
+    ...(op.admin ? { security: [{ adminToken: [] }] } : {}),
+    responses,
+  };
+}
+
+/** The OpenAPI 3.1 document for everything under /api/v1. */
+export function buildOpenApi(): Json {
+  const converted = z.toJSONSchema(models, {
+    uri: (id) => `#/components/schemas/${id}`,
+    io: 'output',
+    unrepresentable: 'any',
+  }) as { schemas: Record<string, unknown> };
+
+  const paths: Record<string, Json> = {};
+  for (const op of operations) {
+    (paths[op.path] ??= {})[op.method] = operationJson(op);
+  }
+  return {
+    openapi: '3.1.0',
+    info: {
+      title: 'PYQDeck Gate API',
+      version: healthService.getStatus().version,
+      description:
+        'Read-only previous-year GATE questions, answers and syllabus. Success bodies are `{ data, meta? }`; errors are `{ error: { code, message, details?, requestId } }`.',
+    },
+    servers: [{ url: '/api/v1' }],
+    tags: ['Health', 'Content', 'Syllabus', 'Questions', 'Documents', 'Search', 'Admin'].map(
+      (name) => ({ name }),
+    ),
+    paths,
+    components: {
+      schemas: clean(converted.schemas) as Json,
+      securitySchemes: { adminToken: { type: 'http', scheme: 'bearer' } },
+    },
+  };
+}
