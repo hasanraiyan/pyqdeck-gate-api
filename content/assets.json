@@ -1,5 +1,75 @@
 [
   {
+    "id": "cs20_q05",
+    "url": "/static/images/cs20_q05.png",
+    "width": 876,
+    "height": 462,
+    "altText": "Network of nodes 1, a, b, c, d, e, f and 2 with directed edges and travel costs"
+  },
+  {
+    "id": "cs20_q08",
+    "url": "/static/images/cs20_q08.png",
+    "width": 519,
+    "height": 504,
+    "altText": "Annular ring with outer radius b and inner radius a, with blue circles painted touching the outer and inner edges"
+  },
+  {
+    "id": "cs20_q10",
+    "url": "/static/images/cs20_q10.png",
+    "width": 810,
+    "height": 630,
+    "altText": "Bar graph of revenue in million rupees for 2014 to 2018: 500, 700, 800, 600, 400"
+  },
+  {
+    "id": "cs20_q14",
+    "url": "/static/images/cs20_q14.png",
+    "width": 1002,
+    "height": 447,
+    "altText": "Data path with bus connecting MAR, MDR, IR, PC, registers R0 to R7, TEMP1, TEMP2 and the ALU"
+  },
+  {
+    "id": "cs20_q38",
+    "url": "/static/images/cs20_q38.png",
+    "width": 1005,
+    "height": 351,
+    "altText": "Circuit with inputs a, b, c: b goes through a NOT gate into an AND gate with c, and the AND output and a feed an OR gate giving z"
+  },
+  {
+    "id": "cs20_q47",
+    "url": "/static/images/cs20_q47.png",
+    "width": 1044,
+    "height": 150,
+    "altText": "Schedule: T1 RA, T2 RB, T2 WB, T1 RC, T2 RD, T1 WD, T2 WC, T1 WB, T1 Commit, T2 Commit"
+  },
+  {
+    "id": "cs20_q47_a",
+    "url": "/static/images/cs20_q47_a.png",
+    "width": 981,
+    "height": 144,
+    "altText": "Schedule A: T2 does RB, WB, RD first; then T1 does RA, RC, WD, WB; then T2 does WC; T1 commits, then T2 commits"
+  },
+  {
+    "id": "cs20_q47_b",
+    "url": "/static/images/cs20_q47_b.png",
+    "width": 981,
+    "height": 132,
+    "altText": "Schedule B: T1 does RA, RC, WD, WB; then T2 does RB, WB, RD, WC; T1 commits, then T2 commits"
+  },
+  {
+    "id": "cs20_q47_c",
+    "url": "/static/images/cs20_q47_c.png",
+    "width": 981,
+    "height": 135,
+    "altText": "Schedule C: T1 does RA, RC, WD; then T2 does RB, WB, RD; T1 does WB; T2 does WC; T1 commits, then T2 commits"
+  },
+  {
+    "id": "cs20_q47_d",
+    "url": "/static/images/cs20_q47_d.png",
+    "width": 981,
+    "height": 135,
+    "altText": "Schedule D: T2 does RB, WB, RD, WC first; then T1 does RA, RC, WD, WB and commits; T2 commits last"
+  },
+  {
     "id": "cs21s1_q02_a",
     "url": "/static/images/cs21s1_q02_a.png",
     "width": 186,
