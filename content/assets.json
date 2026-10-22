@@ -54,5 +54,54 @@
     "width": 654,
     "height": 774,
     "altText": "Control flow graph: B1 (a = b + i) branches to B2 (a = g*k; f = d - f; a = c*4) and B3 (t = g*k; b = c + m), both leading to B4 (x = g*k; y = b + i) then B5 (z = c + m)"
+  },
+  {
+    "id": "cs26s2_q02",
+    "url": "/static/images/cs26s2_q02.png",
+    "width": 1158,
+    "height": 687,
+    "altText": "Panel I: a black square PQRS with one cut-out part. Panel II: four shapes (i) to (iv)."
+  },
+  {
+    "id": "cs26s2_q07",
+    "url": "/static/images/cs26s2_q07.png",
+    "width": 1158,
+    "height": 879,
+    "altText": "Panel I: a 3 by 3 grid of dot-pattern tiles with two tiles missing. Panel II: four options (i) to (iv), each a pair of tiles."
+  },
+  {
+    "id": "cs26s2_q08",
+    "url": "/static/images/cs26s2_q08.png",
+    "width": 1035,
+    "height": 510,
+    "altText": "Two intercity highway systems: (i) a 4 by 4 grid of cities and (ii) five cities joined by roads in an irregular shape"
+  },
+  {
+    "id": "cs26s2_q09",
+    "url": "/static/images/cs26s2_q09.png",
+    "width": 1134,
+    "height": 816,
+    "altText": "Panel I: an empty 4 by 4 grid with row numbers 3,1,2,2 and column numbers 2,2,2,2. Panel II: four shaded grids (i) to (iv)."
+  },
+  {
+    "id": "cs26s2_q45",
+    "url": "/static/images/cs26s2_q45.png",
+    "width": 660,
+    "height": 570,
+    "altText": "Control flow graph: ENTRY, B1 (a = b + c) leading to B2 (d = a + e) and B3 (e = a + f); B3 loops back to B1; B2 leads to B4 (g = d + e), then EXIT"
+  },
+  {
+    "id": "cs26s2_q47",
+    "url": "/static/images/cs26s2_q47.png",
+    "width": 1224,
+    "height": 642,
+    "altText": "Two finite automata D1 and D2 over the alphabet 0 and 1, each with a start state that is also the accepting state"
+  },
+  {
+    "id": "cs26s2_q59",
+    "url": "/static/images/cs26s2_q59.png",
+    "width": 996,
+    "height": 384,
+    "altText": "Circuit: inputs A and B go to a 2:4 decoder Q; outputs D0 and D3 go to inputs 0 and 3 of a 4-to-1 multiplexer M; inputs 1 and 2 of M are tied to 0 and 1; S1 and S0 are the select lines; output Y"
   }
 ]

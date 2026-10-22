@@ -1,0 +1,84 @@
+---
+name: add-gate-paper
+description: Add a real GATE question paper (one paper, one year, one set) to PYQDeck Gate - download the official question paper and answer key PDFs, read every page as an image, write the questions in the content format, check, import into the Neon database and publish. Use when the user gives a GATE question paper PDF link (e.g. https://gate2027.iitm.ac.in/static/doc/download/2026/QPs/CS2.pdf), asks to add a paper/year/set, or asks to add a syllabus.
+---
+
+# Add a GATE paper to PYQDeck Gate
+
+Work in `pyqdeck-gate-api` (the backend repo). The format is in `CONTENT.md`; the tool is `pnpm gate` (`pnpm gate --help`). Content goes through files in `content/`, then the importer writes it to the database in `DATABASE_URL` (Neon, the same one the live API `https://api.gate.pyqdeck.in` reads). Never type answers, marks or types by hand: they come from the official answer key.
+
+## 0. Find the files
+
+- Question papers: `https://gate2027.iitm.ac.in/static/doc/download/<YEAR>/QPs/<NAME>.pdf` (CS1, CS2, DA, ...).
+- Answer keys: `https://gate2027.iitm.ac.in/static/doc/download/<YEAR>/Keys/<NAME>_Keys.pdf`.
+- Not sure of the names? `curl -s https://gate2027.iitm.ac.in/download -A "Mozilla/5.0" | grep -o 'static/doc/download/<YEAR>[^"]*'`. Older years use another pattern (`<year>/cs_<year>.pdf`).
+- Syllabus: `https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/<CODE>_GATE2027_Syllabus.pdf`.
+
+## 1. Set up
+
+```bash
+pnpm gate pdf fetch <question paper url> work/<NAME>.pdf
+pnpm gate pdf fetch <answer key url>     work/<NAME>_Keys.pdf
+pnpm gate pdf render work/<NAME>.pdf --outdir work/<name> --scale 1.4      # PNG per page
+pnpm gate edition init <PAPER> <YEAR> --session "Set 2"   # only if the paper has sets
+pnpm gate --json pdf text work/<NAME>_Keys.pdf > work/keys_raw.json
+python scripts/parse_key.py work/keys_raw.json work/key.json            # prints counts by type: check them
+pnpm gate topics <PAPER>                                                 # valid topic ids
+```
+
+Then fill `content/editions/<PAPER>-<YEAR>[-set-N]/edition.json`: `organisingInstitute` (the paper footer says it), `totalQuestions` 65, `totalMarks` 100 (check against the key), and both `documents` (official URLs, `sourcePageUrl` https://gate2027.iitm.ac.in/download). The folder and ids come from the session: "Set 2" gives `CS-2026-set-2`, `ed_cs_2026_set_2`, `q_cs_2026_set_2_07`.
+
+The first 10 questions are General Aptitude (topics `ga-...`, shared by every paper). Technical questions use the `<paper>-...` topic ids.
+
+## 2. Read the paper, two pages at a time
+
+Read the page PNGs (`work/<name>/page-NN.png`) with the Read tool, two at a time. Text extraction (`pdf text`) is not enough: math, tables, code and figures need the picture. For each question write an entry in `work/bNN.json` with only: `n`, `content`, `options` (MCQ/MSQ), `topics`, `page`.
+
+- `content`: a string, or a list of strings and blocks. Math is LaTeX in a `math` block (`display: true` for equations on their own line). Code goes in a `code` block with `language` (`c`, `java`, `python`; `text` for assembly/other). Pseudocode in a `pseudocode` block. Tables as `table` blocks (`header`, `rows`). A mixed line of text and formulas is a list. Plain unicode symbols in text are fine (≤ ≥ → ∈ ℝ ² ₁).
+- `options`: `{ "A": "...", "B": [{ "type": "math", "value": "..." }] }`. Options that are formulas or code are blocks; options that are pictures are `image` blocks.
+- Figures: crop from the PDF with `pnpm gate pdf image work/<NAME>.pdf --page <pdf page> --scale 3 --clip x0,y0,x1,y1 --asset cs26s2_q07 --alt "what it shows"`. Page is 595x842 points; the clip is in points from the top-left (a 834x1179 PNG at scale 1.4 means divide pixel positions by 1.4). Then Read `public/images/<id>.png` to check the crop, and reference it as `{ "type": "image", "assetId": "<id>" }`. Name assets `cs26s2_qNN` (paper, year, set, question), `_a`..`_d` for option images.
+- Topics: pick the most specific leaf from `pnpm gate topics`. One or two per question.
+- `page`: the page of the question paper PDF.
+- Questions that are NAT have no `options`.
+
+Add each batch (5 questions is a good size, 1 or 2 pages at a time):
+
+```bash
+sh scripts/add_batch.sh CS-2026-set-2 work/b01.json
+```
+
+This fills type, marks and answer from `work/key.json`, validates the whole edition, and puts the file back if anything is wrong. It refuses a question number that already exists (use `pnpm gate q add ... --replace` to redo one).
+
+## 3. Write the files in UTF-8 (this has bitten us)
+
+- Create JSON with the Write tool, not shell heredocs: quotes and backslashes break in the shell.
+- In JSON every LaTeX backslash is doubled: `"\\frac{1}{2}"`.
+- If you edit a file with Python, always `open(path, encoding='utf-8')` and write with `encoding='utf-8'`. A file written in the Windows default encoding turned `’` into a broken character once; `pnpm gate validate` now rejects any `�`.
+- Curly quotes and dashes in the paper: keep them as the real characters (’ “ ” –).
+
+## 4. Check, import, verify
+
+```bash
+pnpm gate edition status        # 65/65, marks 100/100, and the type counts must equal the key's
+pnpm gate validate              # 0 errors, 0 warnings
+pnpm gate q show <edition> 3 17 # read a few back against the paper
+pnpm gate import --publish      # writes to Neon and makes it visible
+curl -s "https://api.gate.pyqdeck.in/api/v1/questions?paper=CS&year=2026&limit=1"
+```
+
+`import` without `--publish` leaves new questions as drafts; `pnpm gate publish ed_cs_2026_set_2` shows them later. Importing again is safe (rows are matched by id). Do NOT run `pnpm gate db reset` unless the user asks: it deletes everything.
+
+If a figure image is new, the live server only has it after the API is deployed again (images are baked into the Docker image from `public/images/`). Say so to the user.
+
+## 5. Finish
+
+`pnpm lint && pnpm typecheck && pnpm test`, then commit and push the backend (`content/`, `public/images/`, `scripts/` changes). Commit messages end with the usual Co-Authored-By lines. `work/` is gitignored.
+
+Report to the user (in Hinglish): the counts from `edition status`, which figures were cropped, any question where the topic or the reading was a judgment call, and that the API needs a redeploy for new images.
+
+## Rules of thumb
+
+- The official key is the source of truth for type, marks, answers. If a question looks like it contradicts the key, keep the key and tell the user.
+- Both sets of a year are separate editions; some questions may repeat between sets. Add them as they are.
+- Do not paraphrase the question text. Copy it as printed.
+- Do not skip a hard question (figures, circuits): crop the figure and put it in.
