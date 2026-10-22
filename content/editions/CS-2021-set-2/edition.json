@@ -1,0 +1,23 @@
+{
+  "paper": "CS",
+  "year": 2021,
+  "session": "Set 2",
+  "organisingInstitute": "IIT Bombay",
+  "durationMinutes": 180,
+  "totalQuestions": 65,
+  "totalMarks": 100,
+  "documents": [
+    {
+      "kind": "question_paper",
+      "title": "CS 2021 question papers (Set 1 and Set 2)",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/2021/cs_2021.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    },
+    {
+      "kind": "answer_key",
+      "title": "CS 2021 answer keys (Set 1 and Set 2)",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/cs_merged_2021.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    }
+  ]
+}

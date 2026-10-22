@@ -1,5 +1,131 @@
 [
   {
+    "id": "cs21s1_q02_a",
+    "url": "/static/images/cs21s1_q02_a.png",
+    "width": 186,
+    "height": 165,
+    "altText": "A chevron-shaped polygon pointing right"
+  },
+  {
+    "id": "cs21s1_q02_b",
+    "url": "/static/images/cs21s1_q02_b.png",
+    "width": 213,
+    "height": 186,
+    "altText": "A triangle"
+  },
+  {
+    "id": "cs21s1_q02_c",
+    "url": "/static/images/cs21s1_q02_c.png",
+    "width": 186,
+    "height": 168,
+    "altText": "A square"
+  },
+  {
+    "id": "cs21s1_q02_d",
+    "url": "/static/images/cs21s1_q02_d.png",
+    "width": 246,
+    "height": 189,
+    "altText": "A trapezium"
+  },
+  {
+    "id": "cs21s1_q04",
+    "url": "/static/images/cs21s1_q04.png",
+    "width": 1041,
+    "height": 273,
+    "altText": "A circular sheet is folded in half along a vertical line, then folded again along a horizontal line; in the final folded quarter a long horizontal slot is punched near the top fold and a small square notch near the bottom fold"
+  },
+  {
+    "id": "cs21s1_q04_a",
+    "url": "/static/images/cs21s1_q04_a.png",
+    "width": 264,
+    "height": 267,
+    "altText": "Circle with a central hole, two long horizontal slots above and below it, and two small upright slots left and right"
+  },
+  {
+    "id": "cs21s1_q04_b",
+    "url": "/static/images/cs21s1_q04_b.png",
+    "width": 255,
+    "height": 255,
+    "altText": "Circle with a central hole, two small horizontal slots left and right, and two long horizontal slots above and below"
+  },
+  {
+    "id": "cs21s1_q04_c",
+    "url": "/static/images/cs21s1_q04_c.png",
+    "width": 255,
+    "height": 252,
+    "altText": "Circle with a central hole, two long upright slots left and right, and two small horizontal slots above and below"
+  },
+  {
+    "id": "cs21s1_q04_d",
+    "url": "/static/images/cs21s1_q04_d.png",
+    "width": 255,
+    "height": 255,
+    "altText": "Circle with a central hole, two long upright slots left and right, and two small upright slots above and below"
+  },
+  {
+    "id": "cs21s1_q17",
+    "url": "/static/images/cs21s1_q17.png",
+    "width": 940,
+    "height": 590,
+    "altText": "An undirected graph on a 3 by 3 grid of vertices with edge weights 0.1 and 0.9: top row 0.1, 0.1; verticals from the top row 0.9, 0.9, 0.9; middle row 0.1, 0.9; verticals from the middle row 0.1, 0.1, 0.1; bottom row 0.9, 0.1"
+  },
+  {
+    "id": "cs21s1_q38",
+    "url": "/static/images/cs21s1_q38.png",
+    "width": 1060,
+    "height": 360,
+    "altText": "A 3-bit counter built from three T flip-flops TP, TQ and TR on a common clock pulse; the outputs P, Q, R and their complements P', Q', R' are wired to the T inputs of the following stages"
+  },
+  {
+    "id": "cs21s1_q48_a",
+    "url": "/static/images/cs21s1_q48_a.png",
+    "width": 660,
+    "height": 222,
+    "altText": "DFA with four states in a row, start at the left. On 0 the first state goes to the second; the first loops on 1; the second loops on 0 and goes to the third on 1; the third goes back to the second on 0 and to the accepting fourth state on 1; the fourth loops on 1 and goes back to the second on 0"
+  },
+  {
+    "id": "cs21s1_q48_b",
+    "url": "/static/images/cs21s1_q48_b.png",
+    "width": 660,
+    "height": 186,
+    "altText": "DFA with four states in a row, start at the left; the same first three states as the others, but the accepting fourth state loops on both 0 and 1"
+  },
+  {
+    "id": "cs21s1_q48_c",
+    "url": "/static/images/cs21s1_q48_c.png",
+    "width": 660,
+    "height": 255,
+    "altText": "DFA with four states in a row, start at the left; the accepting fourth state goes back to the third state on 1 and to the second state on 0"
+  },
+  {
+    "id": "cs21s1_q48_d",
+    "url": "/static/images/cs21s1_q48_d.png",
+    "width": 660,
+    "height": 282,
+    "altText": "DFA with four states in a row, start at the left; the accepting fourth state goes back to the first state on 1 and to the second state on 0"
+  },
+  {
+    "id": "cs21s1_q57",
+    "url": "/static/images/cs21s1_q57.png",
+    "width": 980,
+    "height": 268,
+    "altText": "Hash table of size 4 with slots 00, 01, 10, 11. Slot 00 is empty. Slot 01 holds a tree whose root splits into a leaf on 0 and a node on 1, and that node splits into leaves on 0 and 1. Slot 10 holds a root with two leaves, 0 and 1. Slot 11 holds a single key"
+  },
+  {
+    "id": "cs21s1_q61",
+    "url": "/static/images/cs21s1_q61.png",
+    "width": 1440,
+    "height": 260,
+    "altText": "PDA with states q0 (start), q1, q2 and q3 (accepting). q0 goes to q1 on ε, ε → #. q1 loops on a, ε → A and goes to q2 on ε, ε → ε. q2 loops on b, A → ε and goes to q3 on ε, A → A"
+  },
+  {
+    "id": "cs21s1_q64",
+    "url": "/static/images/cs21s1_q64.png",
+    "width": 552,
+    "height": 352,
+    "altText": "Channel graph: transmitted H goes to received H with 0.3 and to received L with 0.7; transmitted L goes to received H with 0.8 and to received L with 0.2"
+  },
+  {
     "id": "cs22_q05",
     "url": "/static/images/cs22_q05.png",
     "width": 270,
