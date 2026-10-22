@@ -27,6 +27,11 @@ const schema = z.object({
   CORS_ORIGINS: z.string().default('*'),
   RATE_LIMIT_WINDOW_MS: z.coerce.number().int().positive().default(6000_000),
   RATE_LIMIT_MAX: z.coerce.number().int().positive().default(120000),
+  /** Behind Cloudflare: count rate limits per `CF-Connecting-IP` (the real visitor) instead of the edge IP. */
+  TRUST_CLOUDFLARE_IP: z
+    .enum(['true', 'false'])
+    .default('false')
+    .transform((v) => v === 'true'),
   /** Search embeds the query, so it has its own, smaller limit per window. */
   SEARCH_RATE_LIMIT_MAX: z.coerce.number().int().positive().default(30),
   /** Results less similar than this are dropped. Calibrate on the real corpus. */
