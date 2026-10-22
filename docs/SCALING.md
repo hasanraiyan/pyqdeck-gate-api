@@ -8,6 +8,8 @@ What the code does, and what must be set up outside it.
 - Images under `/static` are cached for `STATIC_CACHE_MAX_AGE_S` (default 7 days). Give a changed picture a new file name.
 - Responses are gzip/brotli compressed. Every response carries `Server-Timing: app;dur=<ms>`.
 - Search keeps vectors as `Float32Array` in memory and repeats of a query skip the embedding call.
+- On start the server opens a database connection (so the first request does not wait for Neon to wake) and runs `select 1` every `DATABASE_KEEPALIVE_MINUTES` (default 4) while it is awake. It logs a warning when `DATABASE_URL` is a direct Neon address instead of the `-pooler` one.
+- `sslmode=require` in `DATABASE_URL` is read as `verify-full` (what `pg` already does), which removes the SSL warning.
 - `GET /api/v1/health` is instant; `GET /api/v1/health/db` also queries the database (wakes Neon).
 
 ## After importing content

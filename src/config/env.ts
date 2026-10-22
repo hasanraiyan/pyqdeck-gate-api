@@ -22,6 +22,8 @@ const schema = z.object({
     .transform((v) => v === 'true'),
   /** Repeat that sync every N minutes while the server is awake. 0 = off. */
   EMBED_INTERVAL_MINUTES: z.coerce.number().int().min(0).default(0),
+  /** While the server is awake, run `select 1` this often so Neon (suspends after ~5 min idle) stays warm. 0 = off. */
+  DATABASE_KEEPALIVE_MINUTES: z.coerce.number().int().min(0).default(4),
   CORS_ORIGINS: z.string().default('*'),
   RATE_LIMIT_WINDOW_MS: z.coerce.number().int().positive().default(60_000),
   RATE_LIMIT_MAX: z.coerce.number().int().positive().default(120),
