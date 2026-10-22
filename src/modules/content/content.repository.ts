@@ -1,0 +1,363 @@
+import type { Db } from '@/db/db';
+
+export interface PaperRow {
+  id: string;
+  code: string;
+  name: string;
+}
+
+export interface EditionRow {
+  id: string;
+  paperCode: string;
+  year: number;
+  session: string | null;
+  organisingInstitute: string | null;
+  durationMinutes: number;
+  totalQuestions: number;
+  totalMarks: number;
+  markingScheme: unknown;
+}
+
+export interface DocumentRow {
+  id: string;
+  kind: string;
+  title: string;
+  officialUrl: string;
+  sourcePageUrl: string | null;
+  editionId: string | null;
+  syllabusVersionId: string | null;
+}
+
+export interface VersionRow {
+  id: string;
+  paperCode: string;
+  label: string;
+  fromYear: number;
+  toYear: number;
+  tree: SyllabusTree;
+}
+
+export interface TreeTopic {
+  id: string;
+  name: string;
+  subtopics?: TreeTopic[];
+}
+export interface SyllabusTree {
+  sections: {
+    name: string;
+    officialCode?: string | null;
+    subjects: { id: string; name: string; topics: TreeTopic[] }[];
+  }[];
+}
+
+export interface AssetRow {
+  id: string;
+  url: string;
+  width: number | null;
+  height: number | null;
+  altText: string | null;
+}
+
+export interface AnswerRow {
+  questionId: string;
+  type: string;
+  answerKeyVersion: number;
+  correctOptions: string[] | null;
+  numericExact: number | null;
+  numericMin: number | null;
+  numericMax: number | null;
+  unit: string | null;
+  precision: number | null;
+}
+
+export interface QuestionRow {
+  id: string;
+  paperCode: string;
+  paperName: string;
+  editionId: string;
+  year: number;
+  session: string | null;
+  originalNumber: number;
+  type: string;
+  marks: number;
+  negativeMarks: number;
+  content: unknown;
+  options: unknown;
+  sourceDocumentId: string | null;
+  sourcePage: number | null;
+  version: number;
+}
+
+export interface TopicRef {
+  id: string;
+  name: string;
+  subject: string;
+}
+
+export interface QuestionFilter {
+  papers?: string[];
+  edition?: string;
+  year?: number;
+  yearFrom?: number;
+  yearTo?: number;
+  session?: string;
+  subject?: string;
+  topic?: string;
+  type?: string;
+  marks?: number;
+}
+
+const EDITION_COLUMNS = `id, paper_code as "paperCode", year, session,
+  organising_institute as "organisingInstitute", duration_minutes as "durationMinutes",
+  total_questions as "totalQuestions", total_marks as "totalMarks",
+  marking_scheme as "markingScheme"`;
+
+const DOCUMENT_COLUMNS = `id, kind, title, official_url as "officialUrl",
+  source_page_url as "sourcePageUrl", edition_id as "editionId",
+  syllabus_version_id as "syllabusVersionId"`;
+
+const VERSION_COLUMNS = `id, paper_code as "paperCode", label, from_year as "fromYear",
+  to_year as "toYear", tree`;
+
+/** All SQL for the read API. Published questions only. */
+export class ContentRepository {
+  constructor(private readonly db: Db) {}
+
+  async papers(): Promise<PaperRow[]> {
+    const { rows } = await this.db.query<PaperRow>(
+      'select id, code, name from papers order by sort_order, code',
+    );
+    return rows;
+  }
+
+  async paperExists(code: string): Promise<boolean> {
+    const { rows } = await this.db.query('select 1 from papers where code = $1', [code]);
+    return rows.length > 0;
+  }
+
+  async paper(code: string): Promise<PaperRow | undefined> {
+    const { rows } = await this.db.query<PaperRow>(
+      'select id, code, name from papers where code = $1',
+      [code],
+    );
+    return rows[0];
+  }
+
+  async editions(paperCode: string): Promise<EditionRow[]> {
+    const { rows } = await this.db.query<EditionRow>(
+      `select ${EDITION_COLUMNS} from editions where paper_code = $1
+       order by year desc, session nulls first`,
+      [paperCode],
+    );
+    return rows;
+  }
+
+  async edition(id: string): Promise<EditionRow | undefined> {
+    const { rows } = await this.db.query<EditionRow>(
+      `select ${EDITION_COLUMNS} from editions where id = $1`,
+      [id],
+    );
+    return rows[0];
+  }
+
+  async versions(paperCode: string): Promise<VersionRow[]> {
+    const { rows } = await this.db.query<VersionRow>(
+      `select ${VERSION_COLUMNS} from syllabus_versions where paper_code = $1
+       order by to_year desc, from_year desc`,
+      [paperCode],
+    );
+    return rows;
+  }
+
+  async version(id: string): Promise<VersionRow | undefined> {
+    const { rows } = await this.db.query<VersionRow>(
+      `select ${VERSION_COLUMNS} from syllabus_versions where id = $1`,
+      [id],
+    );
+    return rows[0];
+  }
+
+  /** The syllabus PDF document of each version. */
+  async syllabusDocuments(versionIds: string[]): Promise<DocumentRow[]> {
+    if (versionIds.length === 0) return [];
+    const { rows } = await this.db.query<DocumentRow>(
+      `select ${DOCUMENT_COLUMNS} from documents
+       where kind = 'syllabus' and syllabus_version_id = any($1) order by id`,
+      [versionIds],
+    );
+    return rows;
+  }
+
+  async editionDocuments(editionId: string): Promise<DocumentRow[]> {
+    const { rows } = await this.db.query<DocumentRow>(
+      `select ${DOCUMENT_COLUMNS} from documents where edition_id = $1
+       order by kind desc, id`, // question paper before answer key
+      [editionId],
+    );
+    return rows;
+  }
+
+  async document(id: string): Promise<DocumentRow | undefined> {
+    const { rows } = await this.db.query<DocumentRow>(
+      `select ${DOCUMENT_COLUMNS} from documents where id = $1`,
+      [id],
+    );
+    return rows[0];
+  }
+
+  async asset(id: string): Promise<AssetRow | undefined> {
+    const { rows } = await this.db.query<AssetRow>(
+      `select id, url, width, height, alt_text as "altText" from assets where id = $1`,
+      [id],
+    );
+    return rows[0];
+  }
+
+  /** Subject ids that appear in more than one paper's syllabus. */
+  async sharedSubjectIds(): Promise<Set<string>> {
+    const { rows } = await this.db.query<{ id: string }>(
+      `select subject_id as id from paper_subjects group by subject_id
+       having count(distinct paper_code) > 1`,
+    );
+    return new Set(rows.map((r) => r.id));
+  }
+
+  /**
+   * (question, topic) pairs of a paper's published questions in a year range.
+   * The caller rolls them up the tree, so a question that touches two topics
+   * of one subject is still counted once for that subject.
+   */
+  async topicHits(
+    paperCode: string,
+    fromYear: number,
+    toYear: number,
+  ): Promise<{ questionId: string; topicId: string }[]> {
+    const { rows } = await this.db.query<{ questionId: string; topicId: string }>(
+      `select qt.question_id as "questionId", qt.topic_id as "topicId"
+       from question_topics qt
+       join questions q on q.id = qt.question_id
+       join editions e on e.id = q.edition_id
+       where q.status = 'published' and e.paper_code = $1 and e.year between $2 and $3`,
+      [paperCode, fromYear, toYear],
+    );
+    return rows;
+  }
+
+  async questions(
+    filter: QuestionFilter,
+    offset: number,
+    limit: number,
+  ): Promise<{ rows: QuestionRow[]; total: number }> {
+    const { where, params } = buildWhere(filter);
+    const total = await this.db.query<{ total: number }>(
+      `select count(*)::int as total from questions q
+       join editions e on e.id = q.edition_id ${where}`,
+      params,
+    );
+    const { rows } = await this.db.query<QuestionRow>(
+      `${QUESTION_SELECT} ${where}
+       order by e.year desc, e.paper_code, q.original_number
+       limit $${params.length + 1} offset $${params.length + 2}`,
+      [...params, limit, offset],
+    );
+    return { rows, total: total.rows[0]?.total ?? 0 };
+  }
+
+  async question(id: string): Promise<QuestionRow | undefined> {
+    const { rows } = await this.db.query<QuestionRow>(
+      `${QUESTION_SELECT} where q.id = $1 and q.status = 'published'`,
+      [id],
+    );
+    return rows[0];
+  }
+
+  async topicsOf(questionIds: string[]): Promise<Map<string, TopicRef[]>> {
+    const map = new Map<string, TopicRef[]>();
+    if (questionIds.length === 0) return map;
+    const { rows } = await this.db.query<TopicRef & { questionId: string }>(
+      `select qt.question_id as "questionId", t.id, t.name, s.name as subject
+       from question_topics qt
+       join topics t on t.id = qt.topic_id
+       join subjects s on s.id = t.subject_id
+       where qt.question_id = any($1)
+       order by qt.question_id, qt.position`,
+      [questionIds],
+    );
+    for (const r of rows) {
+      const list = map.get(r.questionId) ?? [];
+      list.push({ id: r.id, name: r.name, subject: r.subject });
+      map.set(r.questionId, list);
+    }
+    return map;
+  }
+
+  async answer(questionId: string): Promise<AnswerRow | undefined> {
+    const { rows } = await this.db.query<AnswerRow>(
+      `${ANSWER_SELECT} join questions q on q.id = a.question_id
+       where a.question_id = $1 and q.status = 'published'`,
+      [questionId],
+    );
+    return rows[0];
+  }
+
+  async answerKey(editionId: string): Promise<AnswerRow[]> {
+    const { rows } = await this.db.query<AnswerRow>(
+      `${ANSWER_SELECT} join questions q on q.id = a.question_id
+       where q.edition_id = $1 and q.status = 'published' order by q.original_number`,
+      [editionId],
+    );
+    return rows;
+  }
+}
+
+const QUESTION_SELECT = `select q.id, e.paper_code as "paperCode", p.name as "paperName",
+    q.edition_id as "editionId", e.year, e.session, q.original_number as "originalNumber",
+    q.type, q.marks, q.negative_marks as "negativeMarks", q.content, q.options,
+    q.source_document_id as "sourceDocumentId", q.source_page as "sourcePage", q.version
+  from questions q
+  join editions e on e.id = q.edition_id
+  join papers p on p.code = e.paper_code`;
+
+const ANSWER_SELECT = `select a.question_id as "questionId", a.type,
+    a.answer_key_version as "answerKeyVersion", a.correct_options as "correctOptions",
+    a.numeric_exact as "numericExact", a.numeric_min as "numericMin",
+    a.numeric_max as "numericMax", a.unit, a.precision
+  from answers a`;
+
+/** WHERE clause for the question list. Filters combine with AND. */
+function buildWhere(f: QuestionFilter) {
+  const params: unknown[] = [];
+  const clauses = [`q.status = 'published'`];
+  const add = (sql: string, value: unknown) => {
+    params.push(value);
+    clauses.push(sql.replace('?', `$${params.length}`));
+  };
+  if (f.papers?.length) add('e.paper_code = any(?)', f.papers);
+  if (f.edition) add('q.edition_id = ?', f.edition);
+  if (f.year !== undefined) add('e.year = ?', f.year);
+  if (f.yearFrom !== undefined) add('e.year >= ?', f.yearFrom);
+  if (f.yearTo !== undefined) add('e.year <= ?', f.yearTo);
+  if (f.session) add('e.session = ?', f.session);
+  if (f.type) add('q.type = ?', f.type);
+  if (f.marks !== undefined) add('q.marks = ?', f.marks);
+  if (f.subject) {
+    add(
+      `exists (select 1 from question_topics qt join topics t on t.id = qt.topic_id
+               where qt.question_id = q.id and t.subject_id = ?)`,
+      f.subject,
+    );
+  }
+  if (f.topic) {
+    // A topic includes all its subtopics.
+    add(
+      `exists (select 1 from question_topics qt where qt.question_id = q.id and qt.topic_id in (
+         with recursive tree as (
+           select id from topics where id = ?
+           union all
+           select c.id from topics c join tree on c.parent_id = tree.id
+         ) select id from tree))`,
+      f.topic,
+    );
+  }
+  return { where: `where ${clauses.join(' and ')}`, params };
+}

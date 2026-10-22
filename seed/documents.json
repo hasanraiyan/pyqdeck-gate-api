@@ -1,0 +1,146 @@
+[
+  {
+    "id": "doc_cs_2025_qp",
+    "kind": "question_paper",
+    "editionId": "ed_cs_2025",
+    "title": "CS 2025 question paper",
+    "officialUrl": "https://example.org/gate/2025/CS.pdf",
+    "sourcePageUrl": "https://example.org/gate/2025"
+  },
+  {
+    "id": "doc_cs_2025_key",
+    "kind": "answer_key",
+    "editionId": "ed_cs_2025",
+    "title": "CS 2025 answer key",
+    "officialUrl": "https://example.org/gate/2025/CS_Keys.pdf",
+    "sourcePageUrl": "https://example.org/gate/2025"
+  },
+  {
+    "id": "doc_cs_2026_qp",
+    "kind": "question_paper",
+    "editionId": "ed_cs_2026",
+    "title": "CS 2026 question paper",
+    "officialUrl": "https://example.org/gate/2026/CS.pdf",
+    "sourcePageUrl": "https://example.org/gate/2026"
+  },
+  {
+    "id": "doc_cs_2026_key",
+    "kind": "answer_key",
+    "editionId": "ed_cs_2026",
+    "title": "CS 2026 answer key",
+    "officialUrl": "https://example.org/gate/2026/CS_Keys.pdf",
+    "sourcePageUrl": "https://example.org/gate/2026"
+  },
+  {
+    "id": "doc_ec_2025_qp",
+    "kind": "question_paper",
+    "editionId": "ed_ec_2025",
+    "title": "EC 2025 question paper",
+    "officialUrl": "https://example.org/gate/2025/EC.pdf",
+    "sourcePageUrl": "https://example.org/gate/2025"
+  },
+  {
+    "id": "doc_ec_2025_key",
+    "kind": "answer_key",
+    "editionId": "ed_ec_2025",
+    "title": "EC 2025 answer key",
+    "officialUrl": "https://example.org/gate/2025/EC_Keys.pdf",
+    "sourcePageUrl": "https://example.org/gate/2025"
+  },
+  {
+    "id": "doc_ec_2026_qp",
+    "kind": "question_paper",
+    "editionId": "ed_ec_2026",
+    "title": "EC 2026 question paper",
+    "officialUrl": "https://example.org/gate/2026/EC.pdf",
+    "sourcePageUrl": "https://example.org/gate/2026"
+  },
+  {
+    "id": "doc_ec_2026_key",
+    "kind": "answer_key",
+    "editionId": "ed_ec_2026",
+    "title": "EC 2026 answer key",
+    "officialUrl": "https://example.org/gate/2026/EC_Keys.pdf",
+    "sourcePageUrl": "https://example.org/gate/2026"
+  },
+  {
+    "id": "doc_me_2025_qp",
+    "kind": "question_paper",
+    "editionId": "ed_me_2025",
+    "title": "ME 2025 question paper",
+    "officialUrl": "https://example.org/gate/2025/ME.pdf",
+    "sourcePageUrl": "https://example.org/gate/2025"
+  },
+  {
+    "id": "doc_me_2025_key",
+    "kind": "answer_key",
+    "editionId": "ed_me_2025",
+    "title": "ME 2025 answer key",
+    "officialUrl": "https://example.org/gate/2025/ME_Keys.pdf",
+    "sourcePageUrl": "https://example.org/gate/2025"
+  },
+  {
+    "id": "doc_me_2026_qp",
+    "kind": "question_paper",
+    "editionId": "ed_me_2026",
+    "title": "ME 2026 question paper",
+    "officialUrl": "https://example.org/gate/2026/ME.pdf",
+    "sourcePageUrl": "https://example.org/gate/2026"
+  },
+  {
+    "id": "doc_me_2026_key",
+    "kind": "answer_key",
+    "editionId": "ed_me_2026",
+    "title": "ME 2026 answer key",
+    "officialUrl": "https://example.org/gate/2026/ME_Keys.pdf",
+    "sourcePageUrl": "https://example.org/gate/2026"
+  },
+  {
+    "id": "doc_cs_v2026_syllabus",
+    "kind": "syllabus",
+    "syllabusVersionId": "sv_cs_v2026",
+    "title": "CS GATE 2026 syllabus",
+    "officialUrl": "https://example.org/gate/syllabus/CS_v2026.pdf",
+    "sourcePageUrl": "https://example.org/gate/syllabus"
+  },
+  {
+    "id": "doc_cs_v2023_syllabus",
+    "kind": "syllabus",
+    "syllabusVersionId": "sv_cs_v2023",
+    "title": "CS GATE 2023-2025 syllabus",
+    "officialUrl": "https://example.org/gate/syllabus/CS_v2023.pdf",
+    "sourcePageUrl": "https://example.org/gate/syllabus"
+  },
+  {
+    "id": "doc_ec_v2026_syllabus",
+    "kind": "syllabus",
+    "syllabusVersionId": "sv_ec_v2026",
+    "title": "EC GATE 2026 syllabus",
+    "officialUrl": "https://example.org/gate/syllabus/EC_v2026.pdf",
+    "sourcePageUrl": "https://example.org/gate/syllabus"
+  },
+  {
+    "id": "doc_ec_v2023_syllabus",
+    "kind": "syllabus",
+    "syllabusVersionId": "sv_ec_v2023",
+    "title": "EC GATE 2023-2025 syllabus",
+    "officialUrl": "https://example.org/gate/syllabus/EC_v2023.pdf",
+    "sourcePageUrl": "https://example.org/gate/syllabus"
+  },
+  {
+    "id": "doc_me_v2026_syllabus",
+    "kind": "syllabus",
+    "syllabusVersionId": "sv_me_v2026",
+    "title": "ME GATE 2026 syllabus",
+    "officialUrl": "https://example.org/gate/syllabus/ME_v2026.pdf",
+    "sourcePageUrl": "https://example.org/gate/syllabus"
+  },
+  {
+    "id": "doc_me_v2023_syllabus",
+    "kind": "syllabus",
+    "syllabusVersionId": "sv_me_v2023",
+    "title": "ME GATE 2023-2025 syllabus",
+    "officialUrl": "https://example.org/gate/syllabus/ME_v2023.pdf",
+    "sourcePageUrl": "https://example.org/gate/syllabus"
+  }
+]

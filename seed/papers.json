@@ -1,0 +1,17 @@
+[
+  {
+    "id": "p_cs",
+    "code": "CS",
+    "name": "Computer Science and Information Technology"
+  },
+  {
+    "id": "p_ec",
+    "code": "EC",
+    "name": "Electronics and Communication Engineering"
+  },
+  {
+    "id": "p_me",
+    "code": "ME",
+    "name": "Mechanical Engineering"
+  }
+]

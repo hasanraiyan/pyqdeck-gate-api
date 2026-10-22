@@ -1,0 +1,443 @@
+{
+  "CS": {
+    "versions": [
+      {
+        "id": "sv_cs_v2026",
+        "label": "GATE 2026 syllabus",
+        "fromYear": 2026,
+        "toYear": 2026,
+        "document": {
+          "id": "doc_cs_v2026_syllabus",
+          "officialUrl": "https://example.org/gate/syllabus/CS_v2026.pdf"
+        }
+      },
+      {
+        "id": "sv_cs_v2023",
+        "label": "GATE 2023-2025 syllabus",
+        "fromYear": 2023,
+        "toYear": 2025,
+        "document": {
+          "id": "doc_cs_v2023_syllabus",
+          "officialUrl": "https://example.org/gate/syllabus/CS_v2023.pdf"
+        }
+      }
+    ],
+    "trees": {
+      "sv_cs_v2026": {
+        "sections": [
+          {
+            "name": "Core subjects (placeholder)",
+            "officialCode": "A",
+            "subjects": [
+              {
+                "id": "engineering-mathematics",
+                "name": "Engineering Mathematics",
+                "topics": [
+                  {
+                    "id": "linear-algebra",
+                    "name": "Linear Algebra",
+                    "subtopics": []
+                  },
+                  {
+                    "id": "calculus",
+                    "name": "Calculus",
+                    "subtopics": []
+                  },
+                  {
+                    "id": "probability-statistics",
+                    "name": "Probability and Statistics",
+                    "subtopics": []
+                  }
+                ]
+              },
+              {
+                "id": "data-structures",
+                "name": "Data Structures",
+                "topics": [
+                  {
+                    "id": "arrays-linked-lists",
+                    "name": "Arrays and Linked Lists",
+                    "subtopics": []
+                  },
+                  {
+                    "id": "trees-graphs",
+                    "name": "Trees and Graphs",
+                    "subtopics": []
+                  }
+                ]
+              },
+              {
+                "id": "algorithms",
+                "name": "Algorithms",
+                "topics": [
+                  {
+                    "id": "sorting-searching",
+                    "name": "Sorting and Searching",
+                    "subtopics": []
+                  },
+                  {
+                    "id": "complexity",
+                    "name": "Complexity Analysis",
+                    "subtopics": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "sv_cs_v2023": {
+        "sections": [
+          {
+            "name": "Core subjects (placeholder)",
+            "officialCode": "A",
+            "subjects": [
+              {
+                "id": "engineering-mathematics",
+                "name": "Engineering Mathematics",
+                "topics": [
+                  {
+                    "id": "linear-algebra",
+                    "name": "Linear Algebra",
+                    "subtopics": []
+                  },
+                  {
+                    "id": "calculus",
+                    "name": "Calculus",
+                    "subtopics": []
+                  },
+                  {
+                    "id": "probability-statistics",
+                    "name": "Probability and Statistics",
+                    "subtopics": []
+                  }
+                ]
+              },
+              {
+                "id": "data-structures",
+                "name": "Data Structures",
+                "topics": [
+                  {
+                    "id": "arrays-linked-lists",
+                    "name": "Arrays and Linked Lists",
+                    "subtopics": []
+                  },
+                  {
+                    "id": "trees-graphs",
+                    "name": "Trees and Graphs",
+                    "subtopics": []
+                  }
+                ]
+              },
+              {
+                "id": "algorithms",
+                "name": "Algorithms",
+                "topics": [
+                  {
+                    "id": "sorting-searching",
+                    "name": "Sorting and Searching",
+                    "subtopics": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "EC": {
+    "versions": [
+      {
+        "id": "sv_ec_v2026",
+        "label": "GATE 2026 syllabus",
+        "fromYear": 2026,
+        "toYear": 2026,
+        "document": {
+          "id": "doc_ec_v2026_syllabus",
+          "officialUrl": "https://example.org/gate/syllabus/EC_v2026.pdf"
+        }
+      },
+      {
+        "id": "sv_ec_v2023",
+        "label": "GATE 2023-2025 syllabus",
+        "fromYear": 2023,
+        "toYear": 2025,
+        "document": {
+          "id": "doc_ec_v2023_syllabus",
+          "officialUrl": "https://example.org/gate/syllabus/EC_v2023.pdf"
+        }
+      }
+    ],
+    "trees": {
+      "sv_ec_v2026": {
+        "sections": [
+          {
+            "name": "Core subjects (placeholder)",
+            "officialCode": "A",
+            "subjects": [
+              {
+                "id": "engineering-mathematics",
+                "name": "Engineering Mathematics",
+                "topics": [
+                  {
+                    "id": "linear-algebra",
+                    "name": "Linear Algebra",
+                    "subtopics": []
+                  },
+                  {
+                    "id": "calculus",
+                    "name": "Calculus",
+                    "subtopics": []
+                  },
+                  {
+                    "id": "probability-statistics",
+                    "name": "Probability and Statistics",
+                    "subtopics": []
+                  }
+                ]
+              },
+              {
+                "id": "signals-and-systems",
+                "name": "Signals and Systems",
+                "topics": [
+                  {
+                    "id": "fourier-transform",
+                    "name": "Fourier Transform",
+                    "subtopics": []
+                  },
+                  {
+                    "id": "sampling",
+                    "name": "Sampling",
+                    "subtopics": []
+                  }
+                ]
+              },
+              {
+                "id": "analog-circuits",
+                "name": "Analog Circuits",
+                "topics": [
+                  {
+                    "id": "diodes",
+                    "name": "Diodes",
+                    "subtopics": []
+                  },
+                  {
+                    "id": "amplifiers",
+                    "name": "Amplifiers",
+                    "subtopics": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "sv_ec_v2023": {
+        "sections": [
+          {
+            "name": "Core subjects (placeholder)",
+            "officialCode": "A",
+            "subjects": [
+              {
+                "id": "engineering-mathematics",
+                "name": "Engineering Mathematics",
+                "topics": [
+                  {
+                    "id": "linear-algebra",
+                    "name": "Linear Algebra",
+                    "subtopics": []
+                  },
+                  {
+                    "id": "calculus",
+                    "name": "Calculus",
+                    "subtopics": []
+                  },
+                  {
+                    "id": "probability-statistics",
+                    "name": "Probability and Statistics",
+                    "subtopics": []
+                  }
+                ]
+              },
+              {
+                "id": "signals-and-systems",
+                "name": "Signals and Systems",
+                "topics": [
+                  {
+                    "id": "fourier-transform",
+                    "name": "Fourier Transform",
+                    "subtopics": []
+                  },
+                  {
+                    "id": "sampling",
+                    "name": "Sampling",
+                    "subtopics": []
+                  }
+                ]
+              },
+              {
+                "id": "analog-circuits",
+                "name": "Analog Circuits",
+                "topics": [
+                  {
+                    "id": "diodes",
+                    "name": "Diodes",
+                    "subtopics": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "ME": {
+    "versions": [
+      {
+        "id": "sv_me_v2026",
+        "label": "GATE 2026 syllabus",
+        "fromYear": 2026,
+        "toYear": 2026,
+        "document": {
+          "id": "doc_me_v2026_syllabus",
+          "officialUrl": "https://example.org/gate/syllabus/ME_v2026.pdf"
+        }
+      },
+      {
+        "id": "sv_me_v2023",
+        "label": "GATE 2023-2025 syllabus",
+        "fromYear": 2023,
+        "toYear": 2025,
+        "document": {
+          "id": "doc_me_v2023_syllabus",
+          "officialUrl": "https://example.org/gate/syllabus/ME_v2023.pdf"
+        }
+      }
+    ],
+    "trees": {
+      "sv_me_v2026": {
+        "sections": [
+          {
+            "name": "Core subjects (placeholder)",
+            "officialCode": "A",
+            "subjects": [
+              {
+                "id": "engineering-mathematics",
+                "name": "Engineering Mathematics",
+                "topics": [
+                  {
+                    "id": "linear-algebra",
+                    "name": "Linear Algebra",
+                    "subtopics": []
+                  },
+                  {
+                    "id": "calculus",
+                    "name": "Calculus",
+                    "subtopics": []
+                  },
+                  {
+                    "id": "probability-statistics",
+                    "name": "Probability and Statistics",
+                    "subtopics": []
+                  }
+                ]
+              },
+              {
+                "id": "thermodynamics",
+                "name": "Thermodynamics",
+                "topics": [
+                  {
+                    "id": "laws-of-thermodynamics",
+                    "name": "Laws of Thermodynamics",
+                    "subtopics": []
+                  },
+                  {
+                    "id": "cycles",
+                    "name": "Power Cycles",
+                    "subtopics": []
+                  }
+                ]
+              },
+              {
+                "id": "fluid-mechanics",
+                "name": "Fluid Mechanics",
+                "topics": [
+                  {
+                    "id": "bernoulli",
+                    "name": "Bernoulli Equation",
+                    "subtopics": []
+                  },
+                  {
+                    "id": "boundary-layer",
+                    "name": "Boundary Layer",
+                    "subtopics": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "sv_me_v2023": {
+        "sections": [
+          {
+            "name": "Core subjects (placeholder)",
+            "officialCode": "A",
+            "subjects": [
+              {
+                "id": "engineering-mathematics",
+                "name": "Engineering Mathematics",
+                "topics": [
+                  {
+                    "id": "linear-algebra",
+                    "name": "Linear Algebra",
+                    "subtopics": []
+                  },
+                  {
+                    "id": "calculus",
+                    "name": "Calculus",
+                    "subtopics": []
+                  },
+                  {
+                    "id": "probability-statistics",
+                    "name": "Probability and Statistics",
+                    "subtopics": []
+                  }
+                ]
+              },
+              {
+                "id": "thermodynamics",
+                "name": "Thermodynamics",
+                "topics": [
+                  {
+                    "id": "laws-of-thermodynamics",
+                    "name": "Laws of Thermodynamics",
+                    "subtopics": []
+                  },
+                  {
+                    "id": "cycles",
+                    "name": "Power Cycles",
+                    "subtopics": []
+                  }
+                ]
+              },
+              {
+                "id": "fluid-mechanics",
+                "name": "Fluid Mechanics",
+                "topics": [
+                  {
+                    "id": "bernoulli",
+                    "name": "Bernoulli Equation",
+                    "subtopics": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,302 @@
+[
+  {
+    "id": "ed_cs_2025",
+    "paperCode": "CS",
+    "year": 2025,
+    "session": null,
+    "organisingInstitute": "Example Institute (placeholder)",
+    "durationMinutes": 180,
+    "totalQuestions": 10,
+    "totalMarks": 15,
+    "markingScheme": {
+      "rules": [
+        {
+          "type": "MCQ",
+          "marks": 1,
+          "negativeMarks": 0.3333333333333333,
+          "partialMarking": false
+        },
+        {
+          "type": "MCQ",
+          "marks": 2,
+          "negativeMarks": 0.6666666666666666,
+          "partialMarking": false
+        },
+        {
+          "type": "MSQ",
+          "marks": 1,
+          "negativeMarks": 0,
+          "partialMarking": false
+        },
+        {
+          "type": "MSQ",
+          "marks": 2,
+          "negativeMarks": 0,
+          "partialMarking": false
+        },
+        {
+          "type": "NAT",
+          "marks": 1,
+          "negativeMarks": 0,
+          "partialMarking": false
+        },
+        {
+          "type": "NAT",
+          "marks": 2,
+          "negativeMarks": 0,
+          "partialMarking": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "ed_cs_2026",
+    "paperCode": "CS",
+    "year": 2026,
+    "session": null,
+    "organisingInstitute": "Example Institute (placeholder)",
+    "durationMinutes": 180,
+    "totalQuestions": 10,
+    "totalMarks": 15,
+    "markingScheme": {
+      "rules": [
+        {
+          "type": "MCQ",
+          "marks": 1,
+          "negativeMarks": 0.3333333333333333,
+          "partialMarking": false
+        },
+        {
+          "type": "MCQ",
+          "marks": 2,
+          "negativeMarks": 0.6666666666666666,
+          "partialMarking": false
+        },
+        {
+          "type": "MSQ",
+          "marks": 1,
+          "negativeMarks": 0,
+          "partialMarking": false
+        },
+        {
+          "type": "MSQ",
+          "marks": 2,
+          "negativeMarks": 0,
+          "partialMarking": false
+        },
+        {
+          "type": "NAT",
+          "marks": 1,
+          "negativeMarks": 0,
+          "partialMarking": false
+        },
+        {
+          "type": "NAT",
+          "marks": 2,
+          "negativeMarks": 0,
+          "partialMarking": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "ed_ec_2025",
+    "paperCode": "EC",
+    "year": 2025,
+    "session": null,
+    "organisingInstitute": "Example Institute (placeholder)",
+    "durationMinutes": 180,
+    "totalQuestions": 10,
+    "totalMarks": 15,
+    "markingScheme": {
+      "rules": [
+        {
+          "type": "MCQ",
+          "marks": 1,
+          "negativeMarks": 0.3333333333333333,
+          "partialMarking": false
+        },
+        {
+          "type": "MCQ",
+          "marks": 2,
+          "negativeMarks": 0.6666666666666666,
+          "partialMarking": false
+        },
+        {
+          "type": "MSQ",
+          "marks": 1,
+          "negativeMarks": 0,
+          "partialMarking": false
+        },
+        {
+          "type": "MSQ",
+          "marks": 2,
+          "negativeMarks": 0,
+          "partialMarking": false
+        },
+        {
+          "type": "NAT",
+          "marks": 1,
+          "negativeMarks": 0,
+          "partialMarking": false
+        },
+        {
+          "type": "NAT",
+          "marks": 2,
+          "negativeMarks": 0,
+          "partialMarking": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "ed_ec_2026",
+    "paperCode": "EC",
+    "year": 2026,
+    "session": null,
+    "organisingInstitute": "Example Institute (placeholder)",
+    "durationMinutes": 180,
+    "totalQuestions": 10,
+    "totalMarks": 15,
+    "markingScheme": {
+      "rules": [
+        {
+          "type": "MCQ",
+          "marks": 1,
+          "negativeMarks": 0.3333333333333333,
+          "partialMarking": false
+        },
+        {
+          "type": "MCQ",
+          "marks": 2,
+          "negativeMarks": 0.6666666666666666,
+          "partialMarking": false
+        },
+        {
+          "type": "MSQ",
+          "marks": 1,
+          "negativeMarks": 0,
+          "partialMarking": false
+        },
+        {
+          "type": "MSQ",
+          "marks": 2,
+          "negativeMarks": 0,
+          "partialMarking": false
+        },
+        {
+          "type": "NAT",
+          "marks": 1,
+          "negativeMarks": 0,
+          "partialMarking": false
+        },
+        {
+          "type": "NAT",
+          "marks": 2,
+          "negativeMarks": 0,
+          "partialMarking": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "ed_me_2025",
+    "paperCode": "ME",
+    "year": 2025,
+    "session": null,
+    "organisingInstitute": "Example Institute (placeholder)",
+    "durationMinutes": 180,
+    "totalQuestions": 10,
+    "totalMarks": 15,
+    "markingScheme": {
+      "rules": [
+        {
+          "type": "MCQ",
+          "marks": 1,
+          "negativeMarks": 0.3333333333333333,
+          "partialMarking": false
+        },
+        {
+          "type": "MCQ",
+          "marks": 2,
+          "negativeMarks": 0.6666666666666666,
+          "partialMarking": false
+        },
+        {
+          "type": "MSQ",
+          "marks": 1,
+          "negativeMarks": 0,
+          "partialMarking": false
+        },
+        {
+          "type": "MSQ",
+          "marks": 2,
+          "negativeMarks": 0,
+          "partialMarking": false
+        },
+        {
+          "type": "NAT",
+          "marks": 1,
+          "negativeMarks": 0,
+          "partialMarking": false
+        },
+        {
+          "type": "NAT",
+          "marks": 2,
+          "negativeMarks": 0,
+          "partialMarking": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "ed_me_2026",
+    "paperCode": "ME",
+    "year": 2026,
+    "session": null,
+    "organisingInstitute": "Example Institute (placeholder)",
+    "durationMinutes": 180,
+    "totalQuestions": 10,
+    "totalMarks": 15,
+    "markingScheme": {
+      "rules": [
+        {
+          "type": "MCQ",
+          "marks": 1,
+          "negativeMarks": 0.3333333333333333,
+          "partialMarking": false
+        },
+        {
+          "type": "MCQ",
+          "marks": 2,
+          "negativeMarks": 0.6666666666666666,
+          "partialMarking": false
+        },
+        {
+          "type": "MSQ",
+          "marks": 1,
+          "negativeMarks": 0,
+          "partialMarking": false
+        },
+        {
+          "type": "MSQ",
+          "marks": 2,
+          "negativeMarks": 0,
+          "partialMarking": false
+        },
+        {
+          "type": "NAT",
+          "marks": 1,
+          "negativeMarks": 0,
+          "partialMarking": false
+        },
+        {
+          "type": "NAT",
+          "marks": 2,
+          "negativeMarks": 0,
+          "partialMarking": false
+        }
+      ]
+    }
+  }
+]

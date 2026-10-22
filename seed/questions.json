@@ -1,0 +1,3974 @@
+[
+  {
+    "id": "q_cs_2025_01",
+    "paper": {
+      "code": "CS",
+      "name": "Computer Science and Information Technology"
+    },
+    "edition": {
+      "id": "ed_cs_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333333333333333,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 1 for CS 2025 on Probability and Statistics. This is illustrative content, not a real GATE question."
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "probability-statistics",
+        "name": "Probability and Statistics",
+        "subject": "Engineering Mathematics"
+      },
+      {
+        "id": "sorting-searching",
+        "name": "Sorting and Searching",
+        "subject": "Algorithms"
+      }
+    ],
+    "source": {
+      "documentId": "doc_cs_2025_qp",
+      "page": 1
+    },
+    "version": 1
+  },
+  {
+    "id": "q_cs_2025_02",
+    "paper": {
+      "code": "CS",
+      "name": "Computer Science and Information Technology"
+    },
+    "edition": {
+      "id": "ed_cs_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333333333333333,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 2 for CS 2025 on Arrays and Linked Lists. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "math",
+        "format": "latex",
+        "value": "\\int_0^1 x^2\\,dx = \\frac{1}{3}",
+        "display": true
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "arrays-linked-lists",
+        "name": "Arrays and Linked Lists",
+        "subject": "Data Structures"
+      }
+    ],
+    "source": {
+      "documentId": "doc_cs_2025_qp",
+      "page": 1
+    },
+    "version": 1
+  },
+  {
+    "id": "q_cs_2025_03",
+    "paper": {
+      "code": "CS",
+      "name": "Computer Science and Information Technology"
+    },
+    "edition": {
+      "id": "ed_cs_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333333333333333,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 3 for CS 2025 on Trees and Graphs. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "code",
+        "language": "c",
+        "value": "int sum(int n) {\n    int s = 0;\n    for (int i = 1; i <= n; i++)\n        s += i;\n    return s;\n}"
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "trees-graphs",
+        "name": "Trees and Graphs",
+        "subject": "Data Structures"
+      }
+    ],
+    "source": {
+      "documentId": "doc_cs_2025_qp",
+      "page": 1
+    },
+    "version": 1
+  },
+  {
+    "id": "q_cs_2025_04",
+    "paper": {
+      "code": "CS",
+      "name": "Computer Science and Information Technology"
+    },
+    "edition": {
+      "id": "ed_cs_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 4,
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6666666666666666,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 4 for CS 2025 on Sorting and Searching. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "table",
+        "header": ["Input", "Output"],
+        "rows": [
+          ["1", "2"],
+          ["2", "4"],
+          ["3", "6"]
+        ]
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "sorting-searching",
+        "name": "Sorting and Searching",
+        "subject": "Algorithms"
+      }
+    ],
+    "source": {
+      "documentId": "doc_cs_2025_qp",
+      "page": 2
+    },
+    "version": 1
+  },
+  {
+    "id": "q_cs_2025_05",
+    "paper": {
+      "code": "CS",
+      "name": "Computer Science and Information Technology"
+    },
+    "edition": {
+      "id": "ed_cs_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 5,
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6666666666666666,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 5 for CS 2025 on Complexity Analysis. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "image",
+        "assetId": "ast_mock_diagram",
+        "caption": "Figure: placeholder diagram"
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "complexity",
+        "name": "Complexity Analysis",
+        "subject": "Algorithms"
+      },
+      {
+        "id": "probability-statistics",
+        "name": "Probability and Statistics",
+        "subject": "Engineering Mathematics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_cs_2025_qp",
+      "page": 2
+    },
+    "version": 1
+  },
+  {
+    "id": "q_cs_2025_06",
+    "paper": {
+      "code": "CS",
+      "name": "Computer Science and Information Technology"
+    },
+    "edition": {
+      "id": "ed_cs_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 6,
+    "type": "MSQ",
+    "marks": 1,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 6 for CS 2025 on Linear Algebra. This is illustrative content, not a real GATE question."
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "math",
+            "format": "latex",
+            "value": "x^2 + 1",
+            "display": false
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "linear-algebra",
+        "name": "Linear Algebra",
+        "subject": "Engineering Mathematics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_cs_2025_qp",
+      "page": 2
+    },
+    "version": 1
+  },
+  {
+    "id": "q_cs_2025_07",
+    "paper": {
+      "code": "CS",
+      "name": "Computer Science and Information Technology"
+    },
+    "edition": {
+      "id": "ed_cs_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 7,
+    "type": "MSQ",
+    "marks": 2,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 7 for CS 2025 on Calculus. This is illustrative content, not a real GATE question."
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "calculus",
+        "name": "Calculus",
+        "subject": "Engineering Mathematics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_cs_2025_qp",
+      "page": 3
+    },
+    "version": 1
+  },
+  {
+    "id": "q_cs_2025_08",
+    "paper": {
+      "code": "CS",
+      "name": "Computer Science and Information Technology"
+    },
+    "edition": {
+      "id": "ed_cs_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 8,
+    "type": "NAT",
+    "marks": 1,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 8 for CS 2025 on Probability and Statistics. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "math",
+        "format": "latex",
+        "value": "\\int_0^1 x^2\\,dx = \\frac{1}{3}",
+        "display": true
+      }
+    ],
+    "options": [],
+    "topics": [
+      {
+        "id": "probability-statistics",
+        "name": "Probability and Statistics",
+        "subject": "Engineering Mathematics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_cs_2025_qp",
+      "page": 3
+    },
+    "version": 1
+  },
+  {
+    "id": "q_cs_2025_09",
+    "paper": {
+      "code": "CS",
+      "name": "Computer Science and Information Technology"
+    },
+    "edition": {
+      "id": "ed_cs_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 9,
+    "type": "NAT",
+    "marks": 2,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 9 for CS 2025 on Arrays and Linked Lists. This is illustrative content, not a real GATE question."
+      }
+    ],
+    "options": [],
+    "topics": [
+      {
+        "id": "arrays-linked-lists",
+        "name": "Arrays and Linked Lists",
+        "subject": "Data Structures"
+      },
+      {
+        "id": "complexity",
+        "name": "Complexity Analysis",
+        "subject": "Algorithms"
+      }
+    ],
+    "source": {
+      "documentId": "doc_cs_2025_qp",
+      "page": 3
+    },
+    "version": 1
+  },
+  {
+    "id": "q_cs_2025_10",
+    "paper": {
+      "code": "CS",
+      "name": "Computer Science and Information Technology"
+    },
+    "edition": {
+      "id": "ed_cs_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 10,
+    "type": "NAT",
+    "marks": 2,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 10 for CS 2025 on Trees and Graphs. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "code",
+        "language": "c",
+        "value": "int sum(int n) {\n    int s = 0;\n    for (int i = 1; i <= n; i++)\n        s += i;\n    return s;\n}"
+      }
+    ],
+    "options": [],
+    "topics": [
+      {
+        "id": "trees-graphs",
+        "name": "Trees and Graphs",
+        "subject": "Data Structures"
+      }
+    ],
+    "source": {
+      "documentId": "doc_cs_2025_qp",
+      "page": 4
+    },
+    "version": 1
+  },
+  {
+    "id": "q_cs_2026_01",
+    "paper": {
+      "code": "CS",
+      "name": "Computer Science and Information Technology"
+    },
+    "edition": {
+      "id": "ed_cs_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333333333333333,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 1 for CS 2026 on Arrays and Linked Lists. This is illustrative content, not a real GATE question."
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "arrays-linked-lists",
+        "name": "Arrays and Linked Lists",
+        "subject": "Data Structures"
+      },
+      {
+        "id": "complexity",
+        "name": "Complexity Analysis",
+        "subject": "Algorithms"
+      }
+    ],
+    "source": {
+      "documentId": "doc_cs_2026_qp",
+      "page": 1
+    },
+    "version": 1
+  },
+  {
+    "id": "q_cs_2026_02",
+    "paper": {
+      "code": "CS",
+      "name": "Computer Science and Information Technology"
+    },
+    "edition": {
+      "id": "ed_cs_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333333333333333,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 2 for CS 2026 on Trees and Graphs. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "math",
+        "format": "latex",
+        "value": "\\int_0^1 x^2\\,dx = \\frac{1}{3}",
+        "display": true
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "trees-graphs",
+        "name": "Trees and Graphs",
+        "subject": "Data Structures"
+      }
+    ],
+    "source": {
+      "documentId": "doc_cs_2026_qp",
+      "page": 1
+    },
+    "version": 1
+  },
+  {
+    "id": "q_cs_2026_03",
+    "paper": {
+      "code": "CS",
+      "name": "Computer Science and Information Technology"
+    },
+    "edition": {
+      "id": "ed_cs_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333333333333333,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 3 for CS 2026 on Sorting and Searching. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "code",
+        "language": "c",
+        "value": "int sum(int n) {\n    int s = 0;\n    for (int i = 1; i <= n; i++)\n        s += i;\n    return s;\n}"
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "sorting-searching",
+        "name": "Sorting and Searching",
+        "subject": "Algorithms"
+      }
+    ],
+    "source": {
+      "documentId": "doc_cs_2026_qp",
+      "page": 1
+    },
+    "version": 1
+  },
+  {
+    "id": "q_cs_2026_04",
+    "paper": {
+      "code": "CS",
+      "name": "Computer Science and Information Technology"
+    },
+    "edition": {
+      "id": "ed_cs_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 4,
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6666666666666666,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 4 for CS 2026 on Complexity Analysis. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "table",
+        "header": ["Input", "Output"],
+        "rows": [
+          ["1", "2"],
+          ["2", "4"],
+          ["3", "6"]
+        ]
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "complexity",
+        "name": "Complexity Analysis",
+        "subject": "Algorithms"
+      }
+    ],
+    "source": {
+      "documentId": "doc_cs_2026_qp",
+      "page": 2
+    },
+    "version": 1
+  },
+  {
+    "id": "q_cs_2026_05",
+    "paper": {
+      "code": "CS",
+      "name": "Computer Science and Information Technology"
+    },
+    "edition": {
+      "id": "ed_cs_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 5,
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6666666666666666,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 5 for CS 2026 on Linear Algebra. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "image",
+        "assetId": "ast_mock_diagram",
+        "caption": "Figure: placeholder diagram"
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "linear-algebra",
+        "name": "Linear Algebra",
+        "subject": "Engineering Mathematics"
+      },
+      {
+        "id": "arrays-linked-lists",
+        "name": "Arrays and Linked Lists",
+        "subject": "Data Structures"
+      }
+    ],
+    "source": {
+      "documentId": "doc_cs_2026_qp",
+      "page": 2
+    },
+    "version": 1
+  },
+  {
+    "id": "q_cs_2026_06",
+    "paper": {
+      "code": "CS",
+      "name": "Computer Science and Information Technology"
+    },
+    "edition": {
+      "id": "ed_cs_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 6,
+    "type": "MSQ",
+    "marks": 1,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 6 for CS 2026 on Calculus. This is illustrative content, not a real GATE question."
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "math",
+            "format": "latex",
+            "value": "x^2 + 1",
+            "display": false
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "calculus",
+        "name": "Calculus",
+        "subject": "Engineering Mathematics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_cs_2026_qp",
+      "page": 2
+    },
+    "version": 1
+  },
+  {
+    "id": "q_cs_2026_07",
+    "paper": {
+      "code": "CS",
+      "name": "Computer Science and Information Technology"
+    },
+    "edition": {
+      "id": "ed_cs_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 7,
+    "type": "MSQ",
+    "marks": 2,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 7 for CS 2026 on Probability and Statistics. This is illustrative content, not a real GATE question."
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "probability-statistics",
+        "name": "Probability and Statistics",
+        "subject": "Engineering Mathematics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_cs_2026_qp",
+      "page": 3
+    },
+    "version": 1
+  },
+  {
+    "id": "q_cs_2026_08",
+    "paper": {
+      "code": "CS",
+      "name": "Computer Science and Information Technology"
+    },
+    "edition": {
+      "id": "ed_cs_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 8,
+    "type": "NAT",
+    "marks": 1,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 8 for CS 2026 on Arrays and Linked Lists. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "math",
+        "format": "latex",
+        "value": "\\int_0^1 x^2\\,dx = \\frac{1}{3}",
+        "display": true
+      }
+    ],
+    "options": [],
+    "topics": [
+      {
+        "id": "arrays-linked-lists",
+        "name": "Arrays and Linked Lists",
+        "subject": "Data Structures"
+      }
+    ],
+    "source": {
+      "documentId": "doc_cs_2026_qp",
+      "page": 3
+    },
+    "version": 1
+  },
+  {
+    "id": "q_cs_2026_09",
+    "paper": {
+      "code": "CS",
+      "name": "Computer Science and Information Technology"
+    },
+    "edition": {
+      "id": "ed_cs_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 9,
+    "type": "NAT",
+    "marks": 2,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 9 for CS 2026 on Trees and Graphs. This is illustrative content, not a real GATE question."
+      }
+    ],
+    "options": [],
+    "topics": [
+      {
+        "id": "trees-graphs",
+        "name": "Trees and Graphs",
+        "subject": "Data Structures"
+      },
+      {
+        "id": "linear-algebra",
+        "name": "Linear Algebra",
+        "subject": "Engineering Mathematics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_cs_2026_qp",
+      "page": 3
+    },
+    "version": 1
+  },
+  {
+    "id": "q_cs_2026_10",
+    "paper": {
+      "code": "CS",
+      "name": "Computer Science and Information Technology"
+    },
+    "edition": {
+      "id": "ed_cs_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 10,
+    "type": "NAT",
+    "marks": 2,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 10 for CS 2026 on Sorting and Searching. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "code",
+        "language": "c",
+        "value": "int sum(int n) {\n    int s = 0;\n    for (int i = 1; i <= n; i++)\n        s += i;\n    return s;\n}"
+      }
+    ],
+    "options": [],
+    "topics": [
+      {
+        "id": "sorting-searching",
+        "name": "Sorting and Searching",
+        "subject": "Algorithms"
+      }
+    ],
+    "source": {
+      "documentId": "doc_cs_2026_qp",
+      "page": 4
+    },
+    "version": 1
+  },
+  {
+    "id": "q_ec_2025_01",
+    "paper": {
+      "code": "EC",
+      "name": "Electronics and Communication Engineering"
+    },
+    "edition": {
+      "id": "ed_ec_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333333333333333,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 1 for EC 2025 on Probability and Statistics. This is illustrative content, not a real GATE question."
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "probability-statistics",
+        "name": "Probability and Statistics",
+        "subject": "Engineering Mathematics"
+      },
+      {
+        "id": "diodes",
+        "name": "Diodes",
+        "subject": "Analog Circuits"
+      }
+    ],
+    "source": {
+      "documentId": "doc_ec_2025_qp",
+      "page": 1
+    },
+    "version": 1
+  },
+  {
+    "id": "q_ec_2025_02",
+    "paper": {
+      "code": "EC",
+      "name": "Electronics and Communication Engineering"
+    },
+    "edition": {
+      "id": "ed_ec_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333333333333333,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 2 for EC 2025 on Fourier Transform. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "math",
+        "format": "latex",
+        "value": "\\int_0^1 x^2\\,dx = \\frac{1}{3}",
+        "display": true
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "fourier-transform",
+        "name": "Fourier Transform",
+        "subject": "Signals and Systems"
+      }
+    ],
+    "source": {
+      "documentId": "doc_ec_2025_qp",
+      "page": 1
+    },
+    "version": 1
+  },
+  {
+    "id": "q_ec_2025_03",
+    "paper": {
+      "code": "EC",
+      "name": "Electronics and Communication Engineering"
+    },
+    "edition": {
+      "id": "ed_ec_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333333333333333,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 3 for EC 2025 on Sampling. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "code",
+        "language": "c",
+        "value": "int sum(int n) {\n    int s = 0;\n    for (int i = 1; i <= n; i++)\n        s += i;\n    return s;\n}"
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "sampling",
+        "name": "Sampling",
+        "subject": "Signals and Systems"
+      }
+    ],
+    "source": {
+      "documentId": "doc_ec_2025_qp",
+      "page": 1
+    },
+    "version": 1
+  },
+  {
+    "id": "q_ec_2025_04",
+    "paper": {
+      "code": "EC",
+      "name": "Electronics and Communication Engineering"
+    },
+    "edition": {
+      "id": "ed_ec_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 4,
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6666666666666666,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 4 for EC 2025 on Diodes. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "table",
+        "header": ["Input", "Output"],
+        "rows": [
+          ["1", "2"],
+          ["2", "4"],
+          ["3", "6"]
+        ]
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "diodes",
+        "name": "Diodes",
+        "subject": "Analog Circuits"
+      }
+    ],
+    "source": {
+      "documentId": "doc_ec_2025_qp",
+      "page": 2
+    },
+    "version": 1
+  },
+  {
+    "id": "q_ec_2025_05",
+    "paper": {
+      "code": "EC",
+      "name": "Electronics and Communication Engineering"
+    },
+    "edition": {
+      "id": "ed_ec_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 5,
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6666666666666666,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 5 for EC 2025 on Amplifiers. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "image",
+        "assetId": "ast_mock_diagram",
+        "caption": "Figure: placeholder diagram"
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "amplifiers",
+        "name": "Amplifiers",
+        "subject": "Analog Circuits"
+      },
+      {
+        "id": "probability-statistics",
+        "name": "Probability and Statistics",
+        "subject": "Engineering Mathematics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_ec_2025_qp",
+      "page": 2
+    },
+    "version": 1
+  },
+  {
+    "id": "q_ec_2025_06",
+    "paper": {
+      "code": "EC",
+      "name": "Electronics and Communication Engineering"
+    },
+    "edition": {
+      "id": "ed_ec_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 6,
+    "type": "MSQ",
+    "marks": 1,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 6 for EC 2025 on Linear Algebra. This is illustrative content, not a real GATE question."
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "math",
+            "format": "latex",
+            "value": "x^2 + 1",
+            "display": false
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "linear-algebra",
+        "name": "Linear Algebra",
+        "subject": "Engineering Mathematics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_ec_2025_qp",
+      "page": 2
+    },
+    "version": 1
+  },
+  {
+    "id": "q_ec_2025_07",
+    "paper": {
+      "code": "EC",
+      "name": "Electronics and Communication Engineering"
+    },
+    "edition": {
+      "id": "ed_ec_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 7,
+    "type": "MSQ",
+    "marks": 2,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 7 for EC 2025 on Calculus. This is illustrative content, not a real GATE question."
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "calculus",
+        "name": "Calculus",
+        "subject": "Engineering Mathematics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_ec_2025_qp",
+      "page": 3
+    },
+    "version": 1
+  },
+  {
+    "id": "q_ec_2025_08",
+    "paper": {
+      "code": "EC",
+      "name": "Electronics and Communication Engineering"
+    },
+    "edition": {
+      "id": "ed_ec_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 8,
+    "type": "NAT",
+    "marks": 1,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 8 for EC 2025 on Probability and Statistics. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "math",
+        "format": "latex",
+        "value": "\\int_0^1 x^2\\,dx = \\frac{1}{3}",
+        "display": true
+      }
+    ],
+    "options": [],
+    "topics": [
+      {
+        "id": "probability-statistics",
+        "name": "Probability and Statistics",
+        "subject": "Engineering Mathematics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_ec_2025_qp",
+      "page": 3
+    },
+    "version": 1
+  },
+  {
+    "id": "q_ec_2025_09",
+    "paper": {
+      "code": "EC",
+      "name": "Electronics and Communication Engineering"
+    },
+    "edition": {
+      "id": "ed_ec_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 9,
+    "type": "NAT",
+    "marks": 2,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 9 for EC 2025 on Fourier Transform. This is illustrative content, not a real GATE question."
+      }
+    ],
+    "options": [],
+    "topics": [
+      {
+        "id": "fourier-transform",
+        "name": "Fourier Transform",
+        "subject": "Signals and Systems"
+      },
+      {
+        "id": "amplifiers",
+        "name": "Amplifiers",
+        "subject": "Analog Circuits"
+      }
+    ],
+    "source": {
+      "documentId": "doc_ec_2025_qp",
+      "page": 3
+    },
+    "version": 1
+  },
+  {
+    "id": "q_ec_2025_10",
+    "paper": {
+      "code": "EC",
+      "name": "Electronics and Communication Engineering"
+    },
+    "edition": {
+      "id": "ed_ec_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 10,
+    "type": "NAT",
+    "marks": 2,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 10 for EC 2025 on Sampling. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "code",
+        "language": "c",
+        "value": "int sum(int n) {\n    int s = 0;\n    for (int i = 1; i <= n; i++)\n        s += i;\n    return s;\n}"
+      }
+    ],
+    "options": [],
+    "topics": [
+      {
+        "id": "sampling",
+        "name": "Sampling",
+        "subject": "Signals and Systems"
+      }
+    ],
+    "source": {
+      "documentId": "doc_ec_2025_qp",
+      "page": 4
+    },
+    "version": 1
+  },
+  {
+    "id": "q_ec_2026_01",
+    "paper": {
+      "code": "EC",
+      "name": "Electronics and Communication Engineering"
+    },
+    "edition": {
+      "id": "ed_ec_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333333333333333,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 1 for EC 2026 on Fourier Transform. This is illustrative content, not a real GATE question."
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "fourier-transform",
+        "name": "Fourier Transform",
+        "subject": "Signals and Systems"
+      },
+      {
+        "id": "amplifiers",
+        "name": "Amplifiers",
+        "subject": "Analog Circuits"
+      }
+    ],
+    "source": {
+      "documentId": "doc_ec_2026_qp",
+      "page": 1
+    },
+    "version": 1
+  },
+  {
+    "id": "q_ec_2026_02",
+    "paper": {
+      "code": "EC",
+      "name": "Electronics and Communication Engineering"
+    },
+    "edition": {
+      "id": "ed_ec_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333333333333333,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 2 for EC 2026 on Sampling. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "math",
+        "format": "latex",
+        "value": "\\int_0^1 x^2\\,dx = \\frac{1}{3}",
+        "display": true
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "sampling",
+        "name": "Sampling",
+        "subject": "Signals and Systems"
+      }
+    ],
+    "source": {
+      "documentId": "doc_ec_2026_qp",
+      "page": 1
+    },
+    "version": 1
+  },
+  {
+    "id": "q_ec_2026_03",
+    "paper": {
+      "code": "EC",
+      "name": "Electronics and Communication Engineering"
+    },
+    "edition": {
+      "id": "ed_ec_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333333333333333,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 3 for EC 2026 on Diodes. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "code",
+        "language": "c",
+        "value": "int sum(int n) {\n    int s = 0;\n    for (int i = 1; i <= n; i++)\n        s += i;\n    return s;\n}"
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "diodes",
+        "name": "Diodes",
+        "subject": "Analog Circuits"
+      }
+    ],
+    "source": {
+      "documentId": "doc_ec_2026_qp",
+      "page": 1
+    },
+    "version": 1
+  },
+  {
+    "id": "q_ec_2026_04",
+    "paper": {
+      "code": "EC",
+      "name": "Electronics and Communication Engineering"
+    },
+    "edition": {
+      "id": "ed_ec_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 4,
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6666666666666666,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 4 for EC 2026 on Amplifiers. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "table",
+        "header": ["Input", "Output"],
+        "rows": [
+          ["1", "2"],
+          ["2", "4"],
+          ["3", "6"]
+        ]
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "amplifiers",
+        "name": "Amplifiers",
+        "subject": "Analog Circuits"
+      }
+    ],
+    "source": {
+      "documentId": "doc_ec_2026_qp",
+      "page": 2
+    },
+    "version": 1
+  },
+  {
+    "id": "q_ec_2026_05",
+    "paper": {
+      "code": "EC",
+      "name": "Electronics and Communication Engineering"
+    },
+    "edition": {
+      "id": "ed_ec_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 5,
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6666666666666666,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 5 for EC 2026 on Linear Algebra. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "image",
+        "assetId": "ast_mock_diagram",
+        "caption": "Figure: placeholder diagram"
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "linear-algebra",
+        "name": "Linear Algebra",
+        "subject": "Engineering Mathematics"
+      },
+      {
+        "id": "fourier-transform",
+        "name": "Fourier Transform",
+        "subject": "Signals and Systems"
+      }
+    ],
+    "source": {
+      "documentId": "doc_ec_2026_qp",
+      "page": 2
+    },
+    "version": 1
+  },
+  {
+    "id": "q_ec_2026_06",
+    "paper": {
+      "code": "EC",
+      "name": "Electronics and Communication Engineering"
+    },
+    "edition": {
+      "id": "ed_ec_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 6,
+    "type": "MSQ",
+    "marks": 1,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 6 for EC 2026 on Calculus. This is illustrative content, not a real GATE question."
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "math",
+            "format": "latex",
+            "value": "x^2 + 1",
+            "display": false
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "calculus",
+        "name": "Calculus",
+        "subject": "Engineering Mathematics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_ec_2026_qp",
+      "page": 2
+    },
+    "version": 1
+  },
+  {
+    "id": "q_ec_2026_07",
+    "paper": {
+      "code": "EC",
+      "name": "Electronics and Communication Engineering"
+    },
+    "edition": {
+      "id": "ed_ec_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 7,
+    "type": "MSQ",
+    "marks": 2,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 7 for EC 2026 on Probability and Statistics. This is illustrative content, not a real GATE question."
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "probability-statistics",
+        "name": "Probability and Statistics",
+        "subject": "Engineering Mathematics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_ec_2026_qp",
+      "page": 3
+    },
+    "version": 1
+  },
+  {
+    "id": "q_ec_2026_08",
+    "paper": {
+      "code": "EC",
+      "name": "Electronics and Communication Engineering"
+    },
+    "edition": {
+      "id": "ed_ec_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 8,
+    "type": "NAT",
+    "marks": 1,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 8 for EC 2026 on Fourier Transform. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "math",
+        "format": "latex",
+        "value": "\\int_0^1 x^2\\,dx = \\frac{1}{3}",
+        "display": true
+      }
+    ],
+    "options": [],
+    "topics": [
+      {
+        "id": "fourier-transform",
+        "name": "Fourier Transform",
+        "subject": "Signals and Systems"
+      }
+    ],
+    "source": {
+      "documentId": "doc_ec_2026_qp",
+      "page": 3
+    },
+    "version": 1
+  },
+  {
+    "id": "q_ec_2026_09",
+    "paper": {
+      "code": "EC",
+      "name": "Electronics and Communication Engineering"
+    },
+    "edition": {
+      "id": "ed_ec_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 9,
+    "type": "NAT",
+    "marks": 2,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 9 for EC 2026 on Sampling. This is illustrative content, not a real GATE question."
+      }
+    ],
+    "options": [],
+    "topics": [
+      {
+        "id": "sampling",
+        "name": "Sampling",
+        "subject": "Signals and Systems"
+      },
+      {
+        "id": "linear-algebra",
+        "name": "Linear Algebra",
+        "subject": "Engineering Mathematics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_ec_2026_qp",
+      "page": 3
+    },
+    "version": 1
+  },
+  {
+    "id": "q_ec_2026_10",
+    "paper": {
+      "code": "EC",
+      "name": "Electronics and Communication Engineering"
+    },
+    "edition": {
+      "id": "ed_ec_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 10,
+    "type": "NAT",
+    "marks": 2,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 10 for EC 2026 on Diodes. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "code",
+        "language": "c",
+        "value": "int sum(int n) {\n    int s = 0;\n    for (int i = 1; i <= n; i++)\n        s += i;\n    return s;\n}"
+      }
+    ],
+    "options": [],
+    "topics": [
+      {
+        "id": "diodes",
+        "name": "Diodes",
+        "subject": "Analog Circuits"
+      }
+    ],
+    "source": {
+      "documentId": "doc_ec_2026_qp",
+      "page": 4
+    },
+    "version": 1
+  },
+  {
+    "id": "q_me_2025_01",
+    "paper": {
+      "code": "ME",
+      "name": "Mechanical Engineering"
+    },
+    "edition": {
+      "id": "ed_me_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333333333333333,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 1 for ME 2025 on Probability and Statistics. This is illustrative content, not a real GATE question."
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "probability-statistics",
+        "name": "Probability and Statistics",
+        "subject": "Engineering Mathematics"
+      },
+      {
+        "id": "bernoulli",
+        "name": "Bernoulli Equation",
+        "subject": "Fluid Mechanics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_me_2025_qp",
+      "page": 1
+    },
+    "version": 1
+  },
+  {
+    "id": "q_me_2025_02",
+    "paper": {
+      "code": "ME",
+      "name": "Mechanical Engineering"
+    },
+    "edition": {
+      "id": "ed_me_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333333333333333,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 2 for ME 2025 on Laws of Thermodynamics. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "math",
+        "format": "latex",
+        "value": "\\int_0^1 x^2\\,dx = \\frac{1}{3}",
+        "display": true
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "laws-of-thermodynamics",
+        "name": "Laws of Thermodynamics",
+        "subject": "Thermodynamics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_me_2025_qp",
+      "page": 1
+    },
+    "version": 1
+  },
+  {
+    "id": "q_me_2025_03",
+    "paper": {
+      "code": "ME",
+      "name": "Mechanical Engineering"
+    },
+    "edition": {
+      "id": "ed_me_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333333333333333,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 3 for ME 2025 on Power Cycles. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "code",
+        "language": "c",
+        "value": "int sum(int n) {\n    int s = 0;\n    for (int i = 1; i <= n; i++)\n        s += i;\n    return s;\n}"
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "cycles",
+        "name": "Power Cycles",
+        "subject": "Thermodynamics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_me_2025_qp",
+      "page": 1
+    },
+    "version": 1
+  },
+  {
+    "id": "q_me_2025_04",
+    "paper": {
+      "code": "ME",
+      "name": "Mechanical Engineering"
+    },
+    "edition": {
+      "id": "ed_me_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 4,
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6666666666666666,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 4 for ME 2025 on Bernoulli Equation. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "table",
+        "header": ["Input", "Output"],
+        "rows": [
+          ["1", "2"],
+          ["2", "4"],
+          ["3", "6"]
+        ]
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "bernoulli",
+        "name": "Bernoulli Equation",
+        "subject": "Fluid Mechanics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_me_2025_qp",
+      "page": 2
+    },
+    "version": 1
+  },
+  {
+    "id": "q_me_2025_05",
+    "paper": {
+      "code": "ME",
+      "name": "Mechanical Engineering"
+    },
+    "edition": {
+      "id": "ed_me_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 5,
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6666666666666666,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 5 for ME 2025 on Boundary Layer. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "image",
+        "assetId": "ast_mock_diagram",
+        "caption": "Figure: placeholder diagram"
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "boundary-layer",
+        "name": "Boundary Layer",
+        "subject": "Fluid Mechanics"
+      },
+      {
+        "id": "probability-statistics",
+        "name": "Probability and Statistics",
+        "subject": "Engineering Mathematics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_me_2025_qp",
+      "page": 2
+    },
+    "version": 1
+  },
+  {
+    "id": "q_me_2025_06",
+    "paper": {
+      "code": "ME",
+      "name": "Mechanical Engineering"
+    },
+    "edition": {
+      "id": "ed_me_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 6,
+    "type": "MSQ",
+    "marks": 1,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 6 for ME 2025 on Linear Algebra. This is illustrative content, not a real GATE question."
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "math",
+            "format": "latex",
+            "value": "x^2 + 1",
+            "display": false
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "linear-algebra",
+        "name": "Linear Algebra",
+        "subject": "Engineering Mathematics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_me_2025_qp",
+      "page": 2
+    },
+    "version": 1
+  },
+  {
+    "id": "q_me_2025_07",
+    "paper": {
+      "code": "ME",
+      "name": "Mechanical Engineering"
+    },
+    "edition": {
+      "id": "ed_me_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 7,
+    "type": "MSQ",
+    "marks": 2,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 7 for ME 2025 on Calculus. This is illustrative content, not a real GATE question."
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "calculus",
+        "name": "Calculus",
+        "subject": "Engineering Mathematics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_me_2025_qp",
+      "page": 3
+    },
+    "version": 1
+  },
+  {
+    "id": "q_me_2025_08",
+    "paper": {
+      "code": "ME",
+      "name": "Mechanical Engineering"
+    },
+    "edition": {
+      "id": "ed_me_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 8,
+    "type": "NAT",
+    "marks": 1,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 8 for ME 2025 on Probability and Statistics. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "math",
+        "format": "latex",
+        "value": "\\int_0^1 x^2\\,dx = \\frac{1}{3}",
+        "display": true
+      }
+    ],
+    "options": [],
+    "topics": [
+      {
+        "id": "probability-statistics",
+        "name": "Probability and Statistics",
+        "subject": "Engineering Mathematics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_me_2025_qp",
+      "page": 3
+    },
+    "version": 1
+  },
+  {
+    "id": "q_me_2025_09",
+    "paper": {
+      "code": "ME",
+      "name": "Mechanical Engineering"
+    },
+    "edition": {
+      "id": "ed_me_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 9,
+    "type": "NAT",
+    "marks": 2,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 9 for ME 2025 on Laws of Thermodynamics. This is illustrative content, not a real GATE question."
+      }
+    ],
+    "options": [],
+    "topics": [
+      {
+        "id": "laws-of-thermodynamics",
+        "name": "Laws of Thermodynamics",
+        "subject": "Thermodynamics"
+      },
+      {
+        "id": "boundary-layer",
+        "name": "Boundary Layer",
+        "subject": "Fluid Mechanics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_me_2025_qp",
+      "page": 3
+    },
+    "version": 1
+  },
+  {
+    "id": "q_me_2025_10",
+    "paper": {
+      "code": "ME",
+      "name": "Mechanical Engineering"
+    },
+    "edition": {
+      "id": "ed_me_2025",
+      "year": 2025,
+      "session": null
+    },
+    "originalNumber": 10,
+    "type": "NAT",
+    "marks": 2,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 10 for ME 2025 on Power Cycles. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "code",
+        "language": "c",
+        "value": "int sum(int n) {\n    int s = 0;\n    for (int i = 1; i <= n; i++)\n        s += i;\n    return s;\n}"
+      }
+    ],
+    "options": [],
+    "topics": [
+      {
+        "id": "cycles",
+        "name": "Power Cycles",
+        "subject": "Thermodynamics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_me_2025_qp",
+      "page": 4
+    },
+    "version": 1
+  },
+  {
+    "id": "q_me_2026_01",
+    "paper": {
+      "code": "ME",
+      "name": "Mechanical Engineering"
+    },
+    "edition": {
+      "id": "ed_me_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333333333333333,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 1 for ME 2026 on Laws of Thermodynamics. This is illustrative content, not a real GATE question."
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "laws-of-thermodynamics",
+        "name": "Laws of Thermodynamics",
+        "subject": "Thermodynamics"
+      },
+      {
+        "id": "boundary-layer",
+        "name": "Boundary Layer",
+        "subject": "Fluid Mechanics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_me_2026_qp",
+      "page": 1
+    },
+    "version": 1
+  },
+  {
+    "id": "q_me_2026_02",
+    "paper": {
+      "code": "ME",
+      "name": "Mechanical Engineering"
+    },
+    "edition": {
+      "id": "ed_me_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333333333333333,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 2 for ME 2026 on Power Cycles. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "math",
+        "format": "latex",
+        "value": "\\int_0^1 x^2\\,dx = \\frac{1}{3}",
+        "display": true
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "cycles",
+        "name": "Power Cycles",
+        "subject": "Thermodynamics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_me_2026_qp",
+      "page": 1
+    },
+    "version": 1
+  },
+  {
+    "id": "q_me_2026_03",
+    "paper": {
+      "code": "ME",
+      "name": "Mechanical Engineering"
+    },
+    "edition": {
+      "id": "ed_me_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333333333333333,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 3 for ME 2026 on Bernoulli Equation. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "code",
+        "language": "c",
+        "value": "int sum(int n) {\n    int s = 0;\n    for (int i = 1; i <= n; i++)\n        s += i;\n    return s;\n}"
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "bernoulli",
+        "name": "Bernoulli Equation",
+        "subject": "Fluid Mechanics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_me_2026_qp",
+      "page": 1
+    },
+    "version": 1
+  },
+  {
+    "id": "q_me_2026_04",
+    "paper": {
+      "code": "ME",
+      "name": "Mechanical Engineering"
+    },
+    "edition": {
+      "id": "ed_me_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 4,
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6666666666666666,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 4 for ME 2026 on Boundary Layer. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "table",
+        "header": ["Input", "Output"],
+        "rows": [
+          ["1", "2"],
+          ["2", "4"],
+          ["3", "6"]
+        ]
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "boundary-layer",
+        "name": "Boundary Layer",
+        "subject": "Fluid Mechanics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_me_2026_qp",
+      "page": 2
+    },
+    "version": 1
+  },
+  {
+    "id": "q_me_2026_05",
+    "paper": {
+      "code": "ME",
+      "name": "Mechanical Engineering"
+    },
+    "edition": {
+      "id": "ed_me_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 5,
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6666666666666666,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 5 for ME 2026 on Linear Algebra. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "image",
+        "assetId": "ast_mock_diagram",
+        "caption": "Figure: placeholder diagram"
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "linear-algebra",
+        "name": "Linear Algebra",
+        "subject": "Engineering Mathematics"
+      },
+      {
+        "id": "laws-of-thermodynamics",
+        "name": "Laws of Thermodynamics",
+        "subject": "Thermodynamics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_me_2026_qp",
+      "page": 2
+    },
+    "version": 1
+  },
+  {
+    "id": "q_me_2026_06",
+    "paper": {
+      "code": "ME",
+      "name": "Mechanical Engineering"
+    },
+    "edition": {
+      "id": "ed_me_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 6,
+    "type": "MSQ",
+    "marks": 1,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 6 for ME 2026 on Calculus. This is illustrative content, not a real GATE question."
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "math",
+            "format": "latex",
+            "value": "x^2 + 1",
+            "display": false
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "calculus",
+        "name": "Calculus",
+        "subject": "Engineering Mathematics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_me_2026_qp",
+      "page": 2
+    },
+    "version": 1
+  },
+  {
+    "id": "q_me_2026_07",
+    "paper": {
+      "code": "ME",
+      "name": "Mechanical Engineering"
+    },
+    "edition": {
+      "id": "ed_me_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 7,
+    "type": "MSQ",
+    "marks": 2,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 7 for ME 2026 on Probability and Statistics. This is illustrative content, not a real GATE question."
+      }
+    ],
+    "options": [
+      {
+        "label": "A",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option A"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option B"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option C"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "content": [
+          {
+            "type": "text",
+            "text": "Placeholder option D"
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "probability-statistics",
+        "name": "Probability and Statistics",
+        "subject": "Engineering Mathematics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_me_2026_qp",
+      "page": 3
+    },
+    "version": 1
+  },
+  {
+    "id": "q_me_2026_08",
+    "paper": {
+      "code": "ME",
+      "name": "Mechanical Engineering"
+    },
+    "edition": {
+      "id": "ed_me_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 8,
+    "type": "NAT",
+    "marks": 1,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 8 for ME 2026 on Laws of Thermodynamics. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "math",
+        "format": "latex",
+        "value": "\\int_0^1 x^2\\,dx = \\frac{1}{3}",
+        "display": true
+      }
+    ],
+    "options": [],
+    "topics": [
+      {
+        "id": "laws-of-thermodynamics",
+        "name": "Laws of Thermodynamics",
+        "subject": "Thermodynamics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_me_2026_qp",
+      "page": 3
+    },
+    "version": 1
+  },
+  {
+    "id": "q_me_2026_09",
+    "paper": {
+      "code": "ME",
+      "name": "Mechanical Engineering"
+    },
+    "edition": {
+      "id": "ed_me_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 9,
+    "type": "NAT",
+    "marks": 2,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 9 for ME 2026 on Power Cycles. This is illustrative content, not a real GATE question."
+      }
+    ],
+    "options": [],
+    "topics": [
+      {
+        "id": "cycles",
+        "name": "Power Cycles",
+        "subject": "Thermodynamics"
+      },
+      {
+        "id": "linear-algebra",
+        "name": "Linear Algebra",
+        "subject": "Engineering Mathematics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_me_2026_qp",
+      "page": 3
+    },
+    "version": 1
+  },
+  {
+    "id": "q_me_2026_10",
+    "paper": {
+      "code": "ME",
+      "name": "Mechanical Engineering"
+    },
+    "edition": {
+      "id": "ed_me_2026",
+      "year": 2026,
+      "session": null
+    },
+    "originalNumber": 10,
+    "type": "NAT",
+    "marks": 2,
+    "negativeMarks": 0,
+    "content": [
+      {
+        "type": "text",
+        "text": "Placeholder question 10 for ME 2026 on Bernoulli Equation. This is illustrative content, not a real GATE question."
+      },
+      {
+        "type": "code",
+        "language": "c",
+        "value": "int sum(int n) {\n    int s = 0;\n    for (int i = 1; i <= n; i++)\n        s += i;\n    return s;\n}"
+      }
+    ],
+    "options": [],
+    "topics": [
+      {
+        "id": "bernoulli",
+        "name": "Bernoulli Equation",
+        "subject": "Fluid Mechanics"
+      }
+    ],
+    "source": {
+      "documentId": "doc_me_2026_qp",
+      "page": 4
+    },
+    "version": 1
+  }
+]

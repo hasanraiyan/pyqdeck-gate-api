@@ -8,10 +8,12 @@ import { env } from '@/config/env';
 import { logger } from '@/config/logger';
 import { errorHandler } from '@/common/middlewares/error-handler';
 import { notFound } from '@/common/middlewares/not-found';
-import { apiRouter } from '@/routes';
+import { getDb, type Db } from '@/db/db';
+import { createApiRouter } from '@/routes';
 import { genRequestId } from '@/common/utils/request-id';
 
-export function createApp() {
+/** `db` is injectable so tests can run on an in-process Postgres. */
+export function createApp(options: { db?: Db } = {}) {
   const app = express();
 
   app.disable('x-powered-by');
@@ -35,7 +37,10 @@ export function createApp() {
     }),
   );
 
-  app.use('/api/v1', apiRouter);
+  app.use(
+    '/api/v1',
+    createApiRouter(() => options.db ?? getDb()),
+  );
 
   app.use(notFound);
   app.use(errorHandler);

@@ -24,6 +24,26 @@ Requires Node 22+ (CI uses 24).
 | `pnpm typecheck` | `tsc --noEmit`                              |
 | `pnpm format`    | Prettier                                    |
 
+## Database
+
+PostgreSQL 15+. Start one locally with `docker compose up -d`, set `DATABASE_URL` in `.env`, then:
+
+```bash
+pnpm db:migrate   # runs migrations/*.sql that have not run yet
+pnpm db:seed      # loads the placeholder content from seed/ (clears content tables first)
+```
+
+Tests do not need a database: they run the same migrations on PGlite (Postgres in-process).
+The seed files are copies of the app's mock data, so the API returns what the app already expects.
+
+## Endpoints (read-only, under /api/v1)
+
+`/papers`, `/papers/:code`, `/papers/:code/syllabus[?version=]`, `/papers/:code/syllabus/versions`,
+`/editions/:id`, `/editions/:id/questions`, `/editions/:id/answer-key`, `/editions/:id/documents`,
+`/syllabus-versions/:id/documents`, `/questions` (filters, page, limit), `/questions/:id`,
+`/questions/:id/answer`, `/assets/:id`, `/documents/:id/download` (redirect).
+The contract is SRS Appendix B in the app repo.
+
 ## Configuration
 
 All settings come from environment variables, validated with zod at startup
