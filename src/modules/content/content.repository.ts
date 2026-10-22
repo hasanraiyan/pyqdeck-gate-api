@@ -86,6 +86,7 @@ export interface QuestionRow {
   sourceDocumentId: string | null;
   sourcePage: number | null;
   version: number;
+  topics: TopicRef[];
 }
 
 export interface TopicRef {
@@ -189,6 +190,18 @@ export class ContentRepository {
     return rows;
   }
 
+  /** The syllabus PDF document of every version of a paper, in one query. */
+  async syllabusDocumentsOfPaper(paperCode: string): Promise<DocumentRow[]> {
+    const { rows } = await this.db.query<DocumentRow>(
+      `select ${DOCUMENT_COLUMNS} from documents
+       where kind = 'syllabus'
+         and syllabus_version_id in (select id from syllabus_versions where paper_code = $1)
+       order by id`,
+      [paperCode],
+    );
+    return rows;
+  }
+
   async editionDocuments(editionId: string): Promise<DocumentRow[]> {
     const { rows } = await this.db.query<DocumentRow>(
       `select ${DOCUMENT_COLUMNS} from documents where edition_id = $1
@@ -250,18 +263,21 @@ export class ContentRepository {
     limit: number,
   ): Promise<{ rows: QuestionRow[]; total: number }> {
     const { where, params } = buildWhere(filter);
-    const total = await this.db.query<{ total: number }>(
-      `select count(*)::int as total from questions q
-       join editions e on e.id = q.edition_id ${where}`,
-      params,
-    );
-    const { rows } = await this.db.query<QuestionRow>(
-      `${QUESTION_SELECT} ${where}
-       order by e.year desc, e.paper_code, e.session nulls first, q.original_number
-       limit $${params.length + 1} offset $${params.length + 2}`,
-      [...params, limit, offset],
-    );
-    return { rows, total: total.rows[0]?.total ?? 0 };
+    // Independent of each other, so they share one round trip.
+    const [total, page] = await Promise.all([
+      this.db.query<{ total: number }>(
+        `select count(*)::int as total from questions q
+         join editions e on e.id = q.edition_id ${where}`,
+        params,
+      ),
+      this.db.query<QuestionRow>(
+        `${QUESTION_SELECT} ${where}
+         order by e.year desc, e.paper_code, e.session nulls first, q.original_number
+         limit $${params.length + 1} offset $${params.length + 2}`,
+        [...params, limit, offset],
+      ),
+    ]);
+    return { rows: page.rows, total: total.rows[0]?.total ?? 0 };
   }
 
   async question(id: string): Promise<QuestionRow | undefined> {
@@ -280,26 +296,6 @@ export class ContentRepository {
       [ids],
     );
     return rows;
-  }
-
-  async topicsOf(questionIds: string[]): Promise<Map<string, TopicRef[]>> {
-    const map = new Map<string, TopicRef[]>();
-    if (questionIds.length === 0) return map;
-    const { rows } = await this.db.query<TopicRef & { questionId: string }>(
-      `select qt.question_id as "questionId", t.id, t.name, s.name as subject
-       from question_topics qt
-       join topics t on t.id = qt.topic_id
-       join subjects s on s.id = t.subject_id
-       where qt.question_id = any($1)
-       order by qt.question_id, qt.position`,
-      [questionIds],
-    );
-    for (const r of rows) {
-      const list = map.get(r.questionId) ?? [];
-      list.push({ id: r.id, name: r.name, subject: r.subject });
-      map.set(r.questionId, list);
-    }
-    return map;
   }
 
   async answer(questionId: string): Promise<AnswerRow | undefined> {
@@ -324,7 +320,13 @@ export class ContentRepository {
 const QUESTION_SELECT = `select q.id, e.paper_code as "paperCode", p.name as "paperName",
     q.edition_id as "editionId", e.year, e.session, q.original_number as "originalNumber",
     q.type, q.marks, q.negative_marks as "negativeMarks", q.content, q.options,
-    q.source_document_id as "sourceDocumentId", q.source_page as "sourcePage", q.version
+    q.source_document_id as "sourceDocumentId", q.source_page as "sourcePage", q.version,
+    coalesce((select json_agg(json_build_object('id', t.id, 'name', t.name, 'subject', s.name)
+                              order by qt.position, t.id)
+              from question_topics qt
+              join topics t on t.id = qt.topic_id
+              join subjects s on s.id = t.subject_id
+              where qt.question_id = q.id), '[]'::json) as topics
   from questions q
   join editions e on e.id = q.edition_id
   join papers p on p.code = e.paper_code`;

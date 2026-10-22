@@ -15,7 +15,14 @@ import { createApiRouter } from '@/routes';
 import { genRequestId } from '@/common/utils/request-id';
 
 /** `db` and `embedder` are injectable so tests run on an in-process Postgres with no provider. */
-export function createApp(options: { db?: Db; embedder?: Embedder } = {}) {
+export function createApp(
+  options: {
+    db?: Db;
+    embedder?: Embedder;
+    cacheTtlMs?: number;
+    httpMaxAgeSeconds?: number;
+  } = {},
+) {
   const app = express();
 
   app.disable('x-powered-by');
@@ -44,7 +51,7 @@ export function createApp(options: { db?: Db; embedder?: Embedder } = {}) {
 
   app.use(
     '/api/v1',
-    createApiRouter(() => options.db ?? getDb(), options.embedder),
+    createApiRouter(() => options.db ?? getDb(), options.embedder, options),
   );
 
   app.use(notFound);

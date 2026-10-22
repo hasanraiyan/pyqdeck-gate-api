@@ -28,6 +28,8 @@ export function getDb(): Db {
       max: env.DATABASE_POOL_MAX,
       // A sleeping database (Neon) needs a few seconds to wake up.
       connectionTimeoutMillis: 15_000,
+      // Keeps idle sockets alive so a pooled connection is not silently dropped between requests.
+      keepAlive: true,
     });
   }
   return wrapPool(pool);

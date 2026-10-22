@@ -7,6 +7,10 @@ const schema = z.object({
   LOG_LEVEL: z.enum(['fatal', 'error', 'warn', 'info', 'debug', 'trace', 'silent']).default('info'),
   DATABASE_URL: z.string().optional(),
   DATABASE_POOL_MAX: z.coerce.number().int().positive().default(10),
+  /** How long read endpoints keep an answer in memory. Content only changes on import; 0 disables. */
+  CONTENT_CACHE_TTL_MS: z.coerce.number().int().min(0).default(300_000),
+  /** `Cache-Control: max-age` sent on read endpoints, so apps and CDNs skip repeat requests. 0 disables. */
+  HTTP_CACHE_MAX_AGE_S: z.coerce.number().int().min(0).default(60),
   CORS_ORIGINS: z.string().default('*'),
   RATE_LIMIT_WINDOW_MS: z.coerce.number().int().positive().default(60_000),
   RATE_LIMIT_MAX: z.coerce.number().int().positive().default(120),

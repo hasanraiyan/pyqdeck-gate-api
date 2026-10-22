@@ -9,11 +9,23 @@ const HOUR = 60 * 60 * 1000;
 
 const unavailable = (message: string) => new AppError(503, message, 'SERVICE_UNAVAILABLE');
 
+const dot = (a: Float64Array, b: Float64Array) => {
+  let sum = 0;
+  for (let i = 0, n = Math.min(a.length, b.length); i < n; i++) sum += a[i]! * b[i]!;
+  return sum;
+};
+
+type Index = Map<string, Float64Array>;
+
 export class SearchService {
   // The same query twice costs one provider call; concurrent identical
   // queries share one call.
   private readonly vectors = makeCache<number[]>(HOUR, 300);
   private readonly dedupe = makeDedupe<number[]>();
+  // All question vectors, kept in memory (a few hundred) and reloaded only when the
+  // index changes. Ranking them here replaces a per-row SQL function over every question.
+  private index?: { stamp: string; vectors: Index };
+  private readonly loadIndex = makeDedupe<Index>();
 
   constructor(
     private readonly search: SearchRepository,
@@ -24,15 +36,22 @@ export class SearchService {
 
   /** `query` is already trimmed and has single spaces. */
   async questions(query: string, filter: QuestionFilter, page: number, limit: number) {
-    await this.requireIndex();
-    const vector = await this.embed(query);
-    const { ids, total } = await this.search.rank(
-      vector,
-      filter,
-      this.floor,
-      (page - 1) * limit,
-      limit,
-    );
+    const [index, candidates, vector] = await Promise.all([
+      this.currentIndex(),
+      this.search.candidates(filter),
+      this.embed(query),
+    ]);
+    const q = Float64Array.from(vector);
+    const scored: { id: string; score: number }[] = [];
+    for (const id of candidates) {
+      const v = index.get(id);
+      if (!v) continue;
+      const score = dot(v, q);
+      if (score >= this.floor) scored.push({ id, score });
+    }
+    scored.sort((a, b) => b.score - a.score || (a.id < b.id ? -1 : 1));
+    const total = scored.length;
+    const ids = scored.slice((page - 1) * limit, page * limit).map((s) => s.id);
     return {
       items: await this.load(ids),
       meta: { page, limit, total, totalPages: Math.max(1, Math.ceil(total / limit)) },
@@ -40,16 +59,34 @@ export class SearchService {
   }
 
   async similar(questionId: string, limit: number) {
-    if (!(await this.content.question(questionId))) throw AppError.notFound('Question not found');
-    const vector = await this.search.vectorOf(questionId);
-    if (!vector) throw unavailable('Search is being prepared. Try again in a little while.');
-    return this.load(await this.search.nearest(vector, questionId, limit));
+    const index = this.currentIndex();
+    index.catch(() => {}); // surfaced below, after the 404 check
+    const published = await this.search.candidates({});
+    if (!published.includes(questionId)) throw AppError.notFound('Question not found');
+    const vectors = await index;
+    const own = vectors.get(questionId);
+    if (!own) throw unavailable('Search is being prepared. Try again in a little while.');
+    const ids = published
+      .filter((id) => id !== questionId && vectors.has(id))
+      .map((id) => ({ id, score: dot(vectors.get(id)!, own) }))
+      .sort((a, b) => b.score - a.score || (a.id < b.id ? -1 : 1))
+      .slice(0, limit)
+      .map((s) => s.id);
+    return this.load(ids);
   }
 
-  private async requireIndex() {
-    if ((await this.search.indexedCount()) === 0) {
-      throw unavailable('Search is being prepared. Try again in a little while.');
-    }
+  /** The vectors in memory, reloaded when the index fingerprint changed (a sync ran). */
+  private async currentIndex(): Promise<Index> {
+    const { count, latest } = await this.search.stamp();
+    if (count === 0) throw unavailable('Search is being prepared. Try again in a little while.');
+    const stamp = `${count}:${latest}`;
+    if (this.index?.stamp === stamp) return this.index.vectors;
+    return this.loadIndex(stamp, async () => {
+      const vectors: Index = new Map();
+      for (const [id, v] of await this.search.vectors()) vectors.set(id, Float64Array.from(v));
+      this.index = { stamp, vectors };
+      return vectors;
+    });
   }
 
   private embed(query: string): Promise<number[]> {
@@ -72,12 +109,10 @@ export class SearchService {
 
   /** Full questions in the order of `ids`. Never carries an answer (FR-API-02). */
   private async load(ids: string[]) {
-    const rows = await this.content.questionsByIds(ids);
-    const topics = await this.content.topicsOf(ids);
-    const byId = new Map(rows.map((r) => [r.id, r]));
+    const byId = new Map((await this.content.questionsByIds(ids)).map((r) => [r.id, r]));
     return ids.flatMap((id) => {
       const row = byId.get(id);
-      return row ? [questionJson(row, topics.get(id) ?? [])] : [];
+      return row ? [questionJson(row)] : [];
     });
   }
 }

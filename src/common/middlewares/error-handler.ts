@@ -7,6 +7,7 @@ export const errorHandler: ErrorRequestHandler = (err, req, res, next) => {
     next(err);
     return;
   }
+  res.removeHeader('Cache-Control');
 
   if (err instanceof AppError) {
     res.status(err.statusCode).json({

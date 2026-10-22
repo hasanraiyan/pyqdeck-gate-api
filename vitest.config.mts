@@ -8,6 +8,11 @@ export default defineConfig({
   test: {
     environment: 'node',
     include: ['tests/**/*.test.ts', 'src/**/*.test.ts'],
-    env: { NODE_ENV: 'test', LOG_LEVEL: 'silent' },
+    env: {
+      NODE_ENV: 'test',
+      LOG_LEVEL: 'silent',
+      CONTENT_CACHE_TTL_MS: '0',
+      HTTP_CACHE_MAX_AGE_S: '0',
+    },
   },
 });
