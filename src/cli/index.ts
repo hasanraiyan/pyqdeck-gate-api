@@ -68,7 +68,7 @@ function host() {
  */
 async function embedAfterPublish() {
   try {
-    const r = await syncEmbeddings(getDb(), providerEmbedder);
+    const r = await syncEmbeddings(getDb(), providerEmbedder, (m) => console.error(m));
     if (!opts().json) console.log(`Search index: ${JSON.stringify(r)}`);
   } catch (err) {
     const message = err instanceof Error ? err.message : String(err);
@@ -167,7 +167,7 @@ program
   .description('bring the search index in step with the published questions')
   .action(
     run(async () => {
-      const r = await syncEmbeddings(getDb(), providerEmbedder);
+      const r = await syncEmbeddings(getDb(), providerEmbedder, (m) => console.error(m));
       print(
         { database: host(), ...r },
         `${host()}: ${r.added} added, ${r.refreshed} refreshed, ${r.dropped} dropped, ${r.total} published questions.`,

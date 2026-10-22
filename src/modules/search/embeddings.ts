@@ -17,12 +17,14 @@ export interface Embedder {
 
 // The provider caps the `input` array at 32 strings per request.
 const BATCH_SIZE = 32;
-const TIMEOUT_MS = 8000;
+// A search must not hang; indexing a batch of 32 is allowed to take longer.
+const QUERY_TIMEOUT_MS = 8000;
+const BATCH_TIMEOUT_MS = 60_000;
 const RETRIES = 2;
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-async function request(input: string | string[]): Promise<number[][]> {
+async function request(input: string | string[], timeoutMs: number): Promise<number[][]> {
   if (!env.EMBEDDING_API_KEY) throw new EmbeddingError('EMBEDDING_API_KEY is not set');
   let lastError: unknown;
   for (let attempt = 0; attempt <= RETRIES; attempt++) {
@@ -40,13 +42,18 @@ async function request(input: string | string[]): Promise<number[][]> {
           dimensions: env.EMBEDDING_DIMENSIONS,
           encoding_format: 'float',
         }),
-        signal: AbortSignal.timeout(TIMEOUT_MS),
+        signal: AbortSignal.timeout(timeoutMs),
       });
       if (!res.ok) throw new Error(`provider answered ${res.status}`);
       const body = (await res.json()) as { data: { index: number; embedding: number[] }[] };
       return body.data.sort((a, b) => a.index - b.index).map((d) => d.embedding);
     } catch (err) {
       lastError = err;
+      if (input instanceof Array) {
+        console.error(
+          `  attempt ${attempt + 1} failed: ${err instanceof Error ? err.message : String(err)}`,
+        );
+      }
     }
   }
   throw new EmbeddingError(
@@ -57,7 +64,7 @@ async function request(input: string | string[]): Promise<number[][]> {
 export const providerEmbedder: Embedder = {
   model: env.EMBEDDING_MODEL,
   embedQuery: async (text) => {
-    const [vector] = await request(text);
+    const [vector] = await request(text, QUERY_TIMEOUT_MS);
     if (!vector) throw new EmbeddingError('Embedding provider returned no vector');
     return vector;
   },
@@ -65,7 +72,7 @@ export const providerEmbedder: Embedder = {
     const out: number[][] = [];
     for (let i = 0; i < texts.length; i += BATCH_SIZE) {
       if (i > 0) await sleep(500);
-      out.push(...(await request(texts.slice(i, i + BATCH_SIZE))));
+      out.push(...(await request(texts.slice(i, i + BATCH_SIZE), BATCH_TIMEOUT_MS)));
     }
     return out;
   },

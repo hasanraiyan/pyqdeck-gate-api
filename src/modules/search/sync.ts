@@ -18,7 +18,11 @@ export interface SyncSummary {
  * missing, refresh what is stale, drop what is gone. Idempotent, so the
  * second run changes nothing.
  */
-export async function syncEmbeddings(db: Db, embedder: Embedder): Promise<SyncSummary> {
+export async function syncEmbeddings(
+  db: Db,
+  embedder: Embedder,
+  onProgress: (message: string) => void = () => {},
+): Promise<SyncSummary> {
   const repo = new SearchRepository(db);
   const have = new Map((await repo.indexed()).map((r) => [r.questionId, r]));
   const questions = await repo.publishedContent();
@@ -36,8 +40,20 @@ export async function syncEmbeddings(db: Db, embedder: Embedder): Promise<SyncSu
     todo.push({ questionId: q.id, text });
   }
 
-  const vectors = await embedder.embedDocuments(todo.map((t) => t.text));
-  await repo.upsert(todo.map((t, i) => ({ ...t, embedding: vectors[i]!, model: embedder.model })));
+  // One batch at a time, saved as it finishes: progress is visible in the
+  // database, and a failed run resumes where it stopped.
+  const BATCH = 32;
+  onProgress(
+    `${questions.length} published questions, ${todo.length} to embed (${added} new, ${refreshed} stale)`,
+  );
+  for (let i = 0; i < todo.length; i += BATCH) {
+    const batch = todo.slice(i, i + BATCH);
+    const vectors = await embedder.embedDocuments(batch.map((t) => t.text));
+    await repo.upsert(
+      batch.map((t, j) => ({ ...t, embedding: vectors[j]!, model: embedder.model })),
+    );
+    onProgress(`embedded ${Math.min(i + BATCH, todo.length)}/${todo.length}`);
+  }
   const dropped = await repo.dropGone();
   return { added, refreshed, dropped, total: questions.length };
 }
