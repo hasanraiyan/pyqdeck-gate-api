@@ -25,8 +25,8 @@ const schema = z.object({
   /** While the server is awake, run `select 1` this often so Neon (suspends after ~5 min idle) stays warm. 0 = off. */
   DATABASE_KEEPALIVE_MINUTES: z.coerce.number().int().min(0).default(4),
   CORS_ORIGINS: z.string().default('*'),
-  RATE_LIMIT_WINDOW_MS: z.coerce.number().int().positive().default(6000_000),
-  RATE_LIMIT_MAX: z.coerce.number().int().positive().default(120000),
+  RATE_LIMIT_WINDOW_MS: z.coerce.number().int().positive().default(60_000),
+  RATE_LIMIT_MAX: z.coerce.number().int().positive().default(120),
   /** Behind Cloudflare: count rate limits per `CF-Connecting-IP` (the real visitor) instead of the edge IP. */
   TRUST_CLOUDFLARE_IP: z
     .enum(['true', 'false'])
