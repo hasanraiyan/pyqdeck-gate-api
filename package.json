@@ -12,7 +12,8 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "db:migrate": "tsx src/db/cli.ts migrate",
-    "db:seed": "tsx src/db/cli.ts seed"
+    "db:seed": "tsx src/db/cli.ts seed",
+    "content": "tsx src/content/cli.ts"
   },
   "type": "commonjs",
   "dependencies": {

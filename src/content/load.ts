@@ -1,0 +1,272 @@
+import { readdir, readFile } from 'node:fs/promises';
+import path from 'node:path';
+import { z } from 'zod';
+import {
+  assetsFile,
+  editionFile,
+  papersFile,
+  questionsFile,
+  standardScheme,
+  syllabusFile,
+  type Block,
+  type EditionFile,
+  type QuestionInput,
+  type SyllabusFile,
+  type TopicNode,
+} from '@/content/schema';
+
+export interface Issue {
+  level: 'error' | 'warning';
+  where: string;
+  message: string;
+}
+
+export interface LoadedEdition {
+  /** Folder name, for messages. */
+  folder: string;
+  id: string;
+  paper: string;
+  file: EditionFile;
+  scheme: ReturnType<typeof standardScheme>;
+  questions: QuestionInput[];
+}
+
+export interface Content {
+  papers: { code: string; name: string }[];
+  syllabi: SyllabusFile[];
+  editions: LoadedEdition[];
+  assets: z.infer<typeof assetsFile>;
+  issues: Issue[];
+}
+
+const pad = (n: number) => String(n).padStart(2, '0');
+
+export const editionId = (paper: string, year: number, session?: string) =>
+  `ed_${paper.toLowerCase()}_${year}${session ? `_${session.toLowerCase()}` : ''}`;
+
+export const questionId = (edition: string, n: number) => `q_${edition.slice(3)}_${pad(n)}`;
+
+async function readJson(file: string): Promise<unknown> {
+  return JSON.parse(await readFile(file, 'utf8'));
+}
+
+async function exists(file: string) {
+  try {
+    await readFile(file);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+function parse<T extends z.ZodType>(schema: T, data: unknown, where: string, issues: Issue[]) {
+  const result = schema.safeParse(data);
+  if (result.success) return result.data as z.infer<T>;
+  for (const i of result.error.issues) {
+    issues.push({
+      level: 'error',
+      where: `${where} > ${i.path.join('.') || '(root)'}`,
+      message: i.message,
+    });
+  }
+  return undefined;
+}
+
+async function readFiles(dir: string, issues: Issue[]) {
+  const out: { file: string; data: unknown }[] = [];
+  const walk = async (d: string) => {
+    for (const entry of await readdir(d, { withFileTypes: true })) {
+      const full = path.join(d, entry.name);
+      if (entry.isDirectory()) await walk(full);
+      else if (entry.name.endsWith('.json')) {
+        try {
+          out.push({ file: full, data: await readJson(full) });
+        } catch (err) {
+          issues.push({
+            level: 'error',
+            where: full,
+            message: `not valid JSON: ${(err as Error).message}`,
+          });
+        }
+      }
+    }
+  };
+  await walk(dir);
+  return out;
+}
+
+/** Reads and checks a content folder. Nothing touches the database here. */
+export async function loadContent(root: string): Promise<Content> {
+  const issues: Issue[] = [];
+  const rel = (f: string) => path.relative(root, f).replaceAll('\\', '/');
+
+  const papersPath = path.join(root, 'papers.json');
+  const papers = (await exists(papersPath))
+    ? (parse(papersFile, await readJson(papersPath), 'papers.json', issues) ?? [])
+    : [];
+
+  const assetsPath = path.join(root, 'assets.json');
+  const assets = (await exists(assetsPath))
+    ? (parse(assetsFile, await readJson(assetsPath), 'assets.json', issues) ?? [])
+    : [];
+
+  const syllabi: SyllabusFile[] = [];
+  const syllabusDir = path.join(root, 'syllabus');
+  try {
+    for (const { file, data } of await readFiles(syllabusDir, issues)) {
+      const s = parse(syllabusFile, data, rel(file), issues);
+      if (s) syllabi.push(s);
+    }
+  } catch {
+    // No syllabus folder: fine when only editions are imported.
+  }
+
+  const editions: LoadedEdition[] = [];
+  const editionsDir = path.join(root, 'editions');
+  let folders: string[] = [];
+  try {
+    folders = (await readdir(editionsDir, { withFileTypes: true }))
+      .filter((e) => e.isDirectory())
+      .map((e) => e.name);
+  } catch {
+    // No editions folder.
+  }
+  for (const folder of folders.sort()) {
+    const editionPath = path.join(editionsDir, folder, 'edition.json');
+    const questionsPath = path.join(editionsDir, folder, 'questions.json');
+    if (!(await exists(editionPath))) {
+      issues.push({
+        level: 'error',
+        where: `editions/${folder}`,
+        message: 'edition.json is missing',
+      });
+      continue;
+    }
+    const file = parse(
+      editionFile,
+      await readJson(editionPath),
+      `editions/${folder}/edition.json`,
+      issues,
+    );
+    const questions = (await exists(questionsPath))
+      ? parse(
+          questionsFile,
+          await readJson(questionsPath),
+          `editions/${folder}/questions.json`,
+          issues,
+        )
+      : [];
+    if (!file || !questions) continue;
+    editions.push({
+      folder,
+      id: editionId(file.paper, file.year, file.session),
+      paper: file.paper,
+      file,
+      scheme: file.markingScheme
+        ? { rules: file.markingScheme.rules.map((r) => ({ ...r })) }
+        : standardScheme(),
+      questions,
+    });
+  }
+
+  check({ papers, syllabi, editions, assets, issues });
+  return { papers, syllabi, editions, assets, issues };
+}
+
+function topicIds(nodes: TopicNode[]): string[] {
+  return nodes.flatMap((n) => [n.id, ...topicIds(n.subtopics ?? [])]);
+}
+
+function imageIds(blocks: Block[]) {
+  return blocks.filter((b) => b.type === 'image').map((b) => (b as { assetId: string }).assetId);
+}
+
+/** Cross-file rules: everything an import must be able to rely on. */
+function check(c: Omit<Content, 'issues'> & { issues: Issue[] }) {
+  const { issues } = c;
+  const err = (where: string, message: string) => issues.push({ level: 'error', where, message });
+  const warn = (where: string, message: string) =>
+    issues.push({ level: 'warning', where, message });
+
+  const paperCodes = new Set(c.papers.map((p) => p.code));
+  const topicsByPaper = new Map<string, Set<string>>();
+  for (const s of c.syllabi) {
+    if (!paperCodes.has(s.paper)) err(`syllabus ${s.id}`, `paper ${s.paper} is not in papers.json`);
+    const set = topicsByPaper.get(s.paper) ?? new Set<string>();
+    for (const section of s.sections)
+      for (const subject of section.subjects) topicIds(subject.topics).forEach((t) => set.add(t));
+    topicsByPaper.set(s.paper, set);
+  }
+  const seenVersions = new Set<string>();
+  for (const s of c.syllabi) {
+    if (seenVersions.has(s.id)) err(`syllabus ${s.id}`, 'two files use this version id');
+    seenVersions.add(s.id);
+    if (s.fromYear > s.toYear) err(`syllabus ${s.id}`, 'fromYear is after toYear');
+  }
+
+  const assetIds = new Set(c.assets.map((a) => a.id));
+  const seenEditions = new Set<string>();
+
+  for (const e of c.editions) {
+    const at = `editions/${e.folder}`;
+    if (!paperCodes.has(e.paper)) err(at, `paper ${e.paper} is not in papers.json`);
+    if (seenEditions.has(e.id)) err(at, `another folder is the same edition (${e.id})`);
+    seenEditions.add(e.id);
+    const known = topicsByPaper.get(e.paper) ?? new Set<string>();
+    const seenNumbers = new Set<number>();
+
+    for (const q of e.questions) {
+      const where = `${at} > Q${q.n}`;
+      if (seenNumbers.has(q.n)) err(where, 'question number used twice');
+      seenNumbers.add(q.n);
+
+      if (!e.scheme.rules.some((r) => r.type === q.type && r.marks === q.marks)) {
+        err(where, `the marking scheme has no rule for ${q.type} of ${q.marks} marks`);
+      }
+      for (const t of q.topics) {
+        if (!known.has(t)) err(where, `topic "${t}" is not in any ${e.paper} syllabus file`);
+      }
+
+      const labels = (q.options ?? []).map((o) => o.label);
+      if (q.type === 'NAT') {
+        if (labels.length > 0) err(where, 'a NAT question has no options');
+        const a = q.answer;
+        if (a.options) {
+          err(where, 'a NAT answer is a number or { min, max }');
+        } else {
+          const range = a.min !== undefined && a.max !== undefined;
+          if (a.exact === undefined && !range) err(where, 'give exact, or both min and max');
+          if (range && a.min! > a.max!) err(where, 'answer min is more than max');
+        }
+      } else {
+        if (labels.length < 2) err(where, `${q.type} needs at least two options`);
+        if (new Set(labels).size !== labels.length) err(where, 'an option label is used twice');
+        if (!q.answer.options) {
+          err(where, `a ${q.type} answer is option labels like "A" or ["A","C"]`);
+        } else {
+          for (const o of q.answer.options)
+            if (!labels.includes(o)) err(where, `answer ${o} is not one of the options`);
+          if (q.type === 'MCQ' && q.answer.options.length !== 1)
+            err(where, 'an MCQ has exactly one correct option');
+        }
+      }
+
+      const blocksOf = [
+        ...(Array.isArray(q.content) ? q.content : []),
+        ...(q.options ?? []).flatMap((o) => (Array.isArray(o.content) ? o.content : [])),
+      ] as Block[];
+      for (const a of imageIds(blocksOf)) {
+        if (!assetIds.has(a))
+          warn(where, `image "${a}" is not in assets.json (fine if it is already in the database)`);
+      }
+    }
+
+    if (e.questions.length > 0 && e.questions.length !== e.file.totalQuestions) {
+      warn(at, `${e.questions.length} questions, but totalQuestions is ${e.file.totalQuestions}`);
+    }
+    const marks = e.questions.reduce((sum, q) => sum + q.marks, 0);
+    if (e.questions.length === e.file.totalQuestions && marks !== e.file.totalMarks) {
+      warn(at, `the marks add up to ${marks}, but totalMarks is ${e.file.totalMarks}`);
+    }
+  }
+}

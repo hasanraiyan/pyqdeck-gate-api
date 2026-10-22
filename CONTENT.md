@@ -1,0 +1,167 @@
+# Content format
+
+Everything the app shows (papers, syllabus, questions, answers) comes from JSON files in the `content/` folder. One command checks them, one loads them into the database. Short forms are allowed; the importer fills in the rest.
+
+```
+content/
+  papers.json
+  assets.json                       (only when questions use images)
+  syllabus/
+    CS/2027.json                    one file per syllabus version
+    DA/2027.json
+  editions/
+    CS-2025/
+      edition.json
+      questions.json
+    DA-2025/ ...
+    CS-2024-set1/ ...               a folder per paper and year (and session, when there is one)
+```
+
+## Commands
+
+```bash
+pnpm content validate            # check the files, change nothing
+pnpm content import              # validate, then write to the database (new questions are drafts)
+pnpm content import --dry-run    # validate and stop
+pnpm content import --publish    # also make the questions visible in the app
+pnpm content import --prune      # also delete questions of an edition that are no longer in its file
+pnpm content publish ed_cs_2025  # show an edition in the app
+pnpm content unpublish ed_cs_2025
+pnpm content stats               # what the database holds
+pnpm content reset --yes         # delete ALL content (asks for --yes; refuses with NODE_ENV=production)
+```
+
+The database is the one in `DATABASE_URL`. Importing again is safe: rows are matched by id and updated. A question that was already published stays published.
+
+## papers.json
+
+```json
+[
+  { "code": "CS", "name": "Computer Science and Information Technology" },
+  { "code": "DA", "name": "Data Science and Artificial Intelligence" }
+]
+```
+
+## syllabus/CS/2027.json
+
+```json
+{
+  "paper": "CS",
+  "id": "sv_cs_2027",
+  "label": "GATE 2027 syllabus",
+  "fromYear": 2027,
+  "toYear": 2027,
+  "documentUrl": "https://official-site/CS-syllabus.pdf",
+  "sections": [
+    {
+      "name": "Core subjects",
+      "officialCode": "CS",
+      "subjects": [
+        {
+          "id": "algorithms",
+          "name": "Algorithms",
+          "topics": [
+            { "id": "sorting", "name": "Sorting" },
+            {
+              "id": "complexity",
+              "name": "Complexity",
+              "subtopics": [{ "id": "recurrences", "name": "Recurrences" }]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+
+- Ids are lowercase letters, digits, `-` and `_`.
+- **Subject and topic ids are shared by all papers and years.** Use the same id for Algorithms in CS and in DA, and the app marks it "shared". A topic id belongs to one subject for good.
+- `fromYear` to `toYear` is the years of questions this syllabus covers. A question counts for a syllabus version when its edition's year is inside.
+- `documentUrl` is optional; it adds the PDF icon in the app.
+
+## editions/CS-2025/edition.json
+
+```json
+{
+  "paper": "CS",
+  "year": 2025,
+  "session": "set1",
+  "organisingInstitute": "IIT Roorkee",
+  "durationMinutes": 180,
+  "totalQuestions": 65,
+  "totalMarks": 100,
+  "documents": [
+    { "kind": "question_paper", "title": "CS 2025 question paper", "officialUrl": "https://..." },
+    { "kind": "answer_key", "title": "CS 2025 answer key", "officialUrl": "https://..." }
+  ]
+}
+```
+
+Only `paper` and `year` are required. Defaults: 180 minutes, 65 questions, 100 marks, and the standard GATE marking scheme (MCQ loses 1/3 or 2/3, MSQ and NAT lose nothing). Give `markingScheme: { "rules": [...] }` to change it. `session` is for papers held in several sets.
+
+The edition id is made from the paper, year and session: `ed_cs_2025`, `ed_cs_2024_set1`. Question ids: `q_cs_2025_07`.
+
+## editions/CS-2025/questions.json
+
+A list. Smallest useful question:
+
+```json
+{
+  "n": 7,
+  "type": "MCQ",
+  "marks": 1,
+  "content": "Which sort is stable?",
+  "options": { "A": "Quick sort", "B": "Merge sort", "C": "Heap sort", "D": "Selection sort" },
+  "topics": ["sorting"],
+  "answer": "B",
+  "page": 3
+}
+```
+
+| Field           | Meaning                                                                                                                         |
+| --------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| `n`             | Question number in the paper.                                                                                                   |
+| `type`          | `MCQ` (one correct), `MSQ` (one or more), `NAT` (a number).                                                                     |
+| `marks`         | 1 or 2. Negative marks come from the edition's scheme.                                                                          |
+| `content`       | A string (one plain text block) or a list of blocks, below.                                                                     |
+| `options`       | MCQ and MSQ only. `{ "A": ..., "B": ... }`; each value is a string or a list of blocks.                                         |
+| `topics`        | One or more topic ids from the syllabus files of this paper.                                                                    |
+| `answer`        | MCQ `"B"`; MSQ `["A","C"]`; NAT `12`, or a range `{ "min": 11.9, "max": 12.1 }`. NAT can also carry `"unit"` and `"precision"`. |
+| `page`          | Page of the question paper PDF (adds "see source" in the app).                                                                  |
+| `negativeMarks` | Only to override the scheme for one question.                                                                                   |
+
+### Blocks
+
+A list item can be a plain string (text) or one of:
+
+```json
+{ "type": "text", "text": "Plain text" }
+{ "type": "markdown", "text": "**bold**, lists, `inline code`, fenced code" }
+{ "type": "math", "value": "\\frac{1}{3}", "display": true }
+{ "type": "code", "language": "c", "value": "int main() { return 0; }" }
+{ "type": "pseudocode", "value": "for i = 1 to n ..." }
+{ "type": "table", "header": ["Input", "Output"], "rows": [["1", "2"]] }
+{ "type": "image", "assetId": "fig_cs_2025_q4", "caption": "Figure 1" }
+```
+
+- Math is LaTeX without the surrounding `$`. In JSON every backslash is doubled: `"\\log n"`.
+- Mixed text and formulas are written as a list: `["The value of", {"type":"math","value":"x^2"}, "is"]`.
+- Code `language`: `c`, `cpp`, `java` or `python`. Without it the app reads C.
+- Images: list them in `assets.json` and put the file in the API's `public/images/` folder; the url is `/static/images/<file>`.
+
+```json
+[
+  {
+    "id": "fig_cs_2025_q4",
+    "url": "/static/images/cs_2025_q4.png",
+    "width": 400,
+    "height": 200,
+    "altText": "A binary tree"
+  }
+]
+```
+
+## What the checker rejects
+
+An answer that is not one of the options; an MCQ with more than one correct option; a NAT with options, or without a number; a topic that is not in any syllabus file of the paper; marks without a rule in the scheme; a question number used twice; bad JSON. It warns (but does not stop) when the number of questions or the marks do not add up to the edition's totals, or when an image is not in `assets.json`.

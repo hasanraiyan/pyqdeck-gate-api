@@ -1,0 +1,46 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which sort is stable?",
+      { "type": "math", "value": "O(n \\log n)", "display": false }
+    ],
+    "options": { "A": "Quick sort", "B": "Merge sort", "C": "Heap sort", "D": "Selection sort" },
+    "topics": ["sorting"],
+    "answer": "B",
+    "page": 2
+  },
+  {
+    "n": 2,
+    "type": "MSQ",
+    "marks": 2,
+    "content": "Select the correct statements about recurrences.",
+    "options": { "A": "One", "B": "Two", "C": "Three", "D": "Four" },
+    "topics": ["recurrences", "complexity"],
+    "answer": ["A", "C"]
+  },
+  {
+    "n": 3,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "What does this print?",
+      { "type": "code", "language": "c", "value": "int a[3] = {1,2,3};\nprintf(\"%d\", *(a+1));" }
+    ],
+    "topics": ["c-pointers"],
+    "answer": 2
+  },
+  {
+    "n": 4,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      { "type": "text", "text": "Height of the tree shown." },
+      { "type": "image", "assetId": "fig_cs_2025_q4" }
+    ],
+    "topics": ["complexity"],
+    "answer": { "min": 11.9, "max": 12.1, "precision": 1 }
+  }
+]

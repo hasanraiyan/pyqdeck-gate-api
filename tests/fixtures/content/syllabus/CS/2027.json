@@ -1,0 +1,33 @@
+{
+  "paper": "CS",
+  "id": "sv_cs_2027",
+  "label": "GATE 2027 syllabus",
+  "fromYear": 2023,
+  "toYear": 2027,
+  "documentUrl": "https://example.org/cs-syllabus.pdf",
+  "sections": [
+    {
+      "name": "Core subjects",
+      "officialCode": "CS",
+      "subjects": [
+        {
+          "id": "algorithms",
+          "name": "Algorithms",
+          "topics": [
+            { "id": "sorting", "name": "Sorting" },
+            {
+              "id": "complexity",
+              "name": "Complexity",
+              "subtopics": [{ "id": "recurrences", "name": "Recurrences" }]
+            }
+          ]
+        },
+        {
+          "id": "programming",
+          "name": "Programming",
+          "topics": [{ "id": "c-pointers", "name": "C pointers" }]
+        }
+      ]
+    }
+  ]
+}
