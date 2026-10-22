@@ -1,0 +1,22 @@
+{
+  "paper": "BM",
+  "year": 2024,
+  "totalQuestions": 65,
+  "totalMarks": 100,
+  "documents": [
+    {
+      "kind": "question_paper",
+      "title": "BM 2024 question paper",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/2024/BM24S3.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    },
+    {
+      "kind": "answer_key",
+      "title": "BM 2024 final answer key",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/2024/BMFinalAnswerKey.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    }
+  ],
+  "organisingInstitute": "IISc Bengaluru",
+  "durationMinutes": 180
+}

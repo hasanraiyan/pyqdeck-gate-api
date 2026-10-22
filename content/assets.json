@@ -1,5 +1,187 @@
 [
   {
+    "id": "bm24_q08",
+    "url": "/static/images/bm24_q08.png",
+    "width": 1101,
+    "height": 717,
+    "altText": "Combo chart for technologies T1 to T4: bars show installed capacity (MW) of 20, 30, 15, 40 on the right axis; crosses show electricity generation (MWh) of 10000, 9000, 7000, 12000 on the left axis"
+  },
+  {
+    "id": "bm24_q09",
+    "url": "/static/images/bm24_q09.png",
+    "width": 360,
+    "height": 357,
+    "altText": "A 4 by 4 grid. Rows: 1 1 2 blank; 2 X 3 blank; 2 X 4 blank; 1 2 X blank. The fourth column is empty"
+  },
+  {
+    "id": "bm24_q20_a",
+    "url": "/static/images/bm24_q20_a.png",
+    "width": 300,
+    "height": 264,
+    "altText": "Cumulative release versus time: rises quickly to a peak and then falls"
+  },
+  {
+    "id": "bm24_q20_b",
+    "url": "/static/images/bm24_q20_b.png",
+    "width": 300,
+    "height": 264,
+    "altText": "Cumulative release versus time: a straight line rising steadily (zero-order release)"
+  },
+  {
+    "id": "bm24_q20_c",
+    "url": "/static/images/bm24_q20_c.png",
+    "width": 300,
+    "height": 261,
+    "altText": "Cumulative release versus time: a sigmoidal curve that rises slowly at first, then quickly, and then levels off"
+  },
+  {
+    "id": "bm24_q20_d",
+    "url": "/static/images/bm24_q20_d.png",
+    "width": 300,
+    "height": 267,
+    "altText": "Cumulative release versus time: a straight line falling"
+  },
+  {
+    "id": "bm24_q21",
+    "url": "/static/images/bm24_q21.png",
+    "width": 429,
+    "height": 417,
+    "altText": "A 2-to-1 multiplexer with select input clk; input 1 is fed back from the output Q and input 0 is D"
+  },
+  {
+    "id": "bm24_q23",
+    "url": "/static/images/bm24_q23.png",
+    "width": 372,
+    "height": 270,
+    "altText": "Bode magnitude plot: flat at 0 dB then falling beyond the corner frequency of 1 kHz"
+  },
+  {
+    "id": "bm24_q30",
+    "url": "/static/images/bm24_q30.png",
+    "width": 831,
+    "height": 387,
+    "altText": "Periodic square wave alternating between +1 and -1 with the time axis in seconds, marked at 0, 1, 3 and 5, with a width of 2 indicated"
+  },
+  {
+    "id": "bm24_q34",
+    "url": "/static/images/bm24_q34.png",
+    "width": 738,
+    "height": 369,
+    "altText": "Ultrasound transducer beam directed at 45 degrees onto an artery with blood flow along the artery"
+  },
+  {
+    "id": "bm24_q39",
+    "url": "/static/images/bm24_q39.png",
+    "width": 783,
+    "height": 366,
+    "altText": "Circuit: source Vs = 2 sin(2 pi t) V in series with a 1 ohm resistor, then a Zener diode in series with a 1 V battery across the output Vo"
+  },
+  {
+    "id": "bm24_q39_a",
+    "url": "/static/images/bm24_q39_a.png",
+    "width": 966,
+    "height": 279,
+    "altText": "Vo waveform A: stays at -1 V and dips down to -2 V in each cycle"
+  },
+  {
+    "id": "bm24_q39_b",
+    "url": "/static/images/bm24_q39_b.png",
+    "width": 966,
+    "height": 267,
+    "altText": "Vo waveform B: clipped at +1 V on positive half-cycles, swings down to -2 V on negative half-cycles"
+  },
+  {
+    "id": "bm24_q39_c",
+    "url": "/static/images/bm24_q39_c.png",
+    "width": 966,
+    "height": 246,
+    "altText": "Vo waveform C: positive pulses up to +1 V, zero otherwise"
+  },
+  {
+    "id": "bm24_q39_d",
+    "url": "/static/images/bm24_q39_d.png",
+    "width": 966,
+    "height": 246,
+    "altText": "Vo waveform D: square-like wave between +1 V and -1 V"
+  },
+  {
+    "id": "bm24_q41",
+    "url": "/static/images/bm24_q41.png",
+    "width": 540,
+    "height": 492,
+    "altText": "Normalised curves over time: molecular weight (MW) falls first, then strength, and mass falls last and most sharply"
+  },
+  {
+    "id": "bm24_q43",
+    "url": "/static/images/bm24_q43.png",
+    "width": 1170,
+    "height": 240,
+    "altText": "Catheter filled with liquid, pressure P applied at the left end, with a diaphragm at the right end"
+  },
+  {
+    "id": "bm24_q45",
+    "url": "/static/images/bm24_q45.png",
+    "width": 1272,
+    "height": 273,
+    "altText": "Block diagram: EEG signal into a high pass filter (cut-off fh), then a low pass filter (cut-off fl), then an A/D converter sampling at fs"
+  },
+  {
+    "id": "bm24_q46",
+    "url": "/static/images/bm24_q46.png",
+    "width": 546,
+    "height": 441,
+    "altText": "Circuit: a 1 ohm resistor in series with a 5 V source, a 1 A current source and a load in parallel, with load current IL"
+  },
+  {
+    "id": "bm24_q48",
+    "url": "/static/images/bm24_q48.png",
+    "width": 558,
+    "height": 480,
+    "altText": "Attenuation coefficient versus photon energy (50, 100, 150 keV) for bone (dashed), DCA (solid, with a sharp step near 40 keV) and water (dash-dot, lowest). Below about 75 keV DCA is lower than bone around the step and higher just after it; above about 75 keV DCA is below bone"
+  },
+  {
+    "id": "bm24_q50",
+    "url": "/static/images/bm24_q50.png",
+    "width": 816,
+    "height": 471,
+    "altText": "Closed path in the xy-plane: from the origin (0,0) right to (1,0), up to (1,1), left to (0,1), and down back to the origin"
+  },
+  {
+    "id": "bm24_q56",
+    "url": "/static/images/bm24_q56.png",
+    "width": 909,
+    "height": 495,
+    "altText": "Parallel circuit driven by the current source I = sin(t) A: a 1 H inductor, a 1 F capacitor and a 2 ohm resistor, with node voltage v"
+  },
+  {
+    "id": "bm24_q57",
+    "url": "/static/images/bm24_q57.png",
+    "width": 822,
+    "height": 444,
+    "altText": "Circuit: a voltage-controlled voltage source V in series with a 1 ohm resistor, a 1 ohm shunt resistor across which the control voltage V is measured, and a further 1 ohm series resistor leading to terminals A and B with impedance ZAB looking in"
+  },
+  {
+    "id": "bm24_q60",
+    "url": "/static/images/bm24_q60.png",
+    "width": 822,
+    "height": 486,
+    "altText": "Bridge circuit driven by sin(t) V: a 1 H inductor, a 1 ohm resistor, a second 1 ohm resistor and a 1 F capacitor in the four arms, with an ideal diode and an ammeter across the middle branch"
+  },
+  {
+    "id": "bm24_q61",
+    "url": "/static/images/bm24_q61.png",
+    "width": 582,
+    "height": 510,
+    "altText": "Source v(t) in series with an infinite capacitor (short circuit for AC) and a 1 ohm resistor"
+  },
+  {
+    "id": "bm24_q65",
+    "url": "/static/images/bm24_q65.png",
+    "width": 780,
+    "height": 456,
+    "altText": "Arm with points O, P and Q along the lower arm; a cable at angle theta from Q passes over a pulley carrying a hanging weight, with tension force F"
+  },
+  {
     "id": "bm25_q04",
     "url": "/static/images/bm25_q04.png",
     "width": 1197,

@@ -1,0 +1,1742 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "If ‘→’ denotes increasing order of intensity, then the meaning of the words [simmer → seethe → smolder] is analogous to [break → raze → ________ ].",
+      "Which one of the given options is appropriate to fill the blank?"
+    ],
+    "options": {
+      "A": "obfuscate",
+      "B": "obliterate",
+      "C": "fracture",
+      "D": "fissure"
+    },
+    "topics": [
+      "ga-analogy"
+    ],
+    "answer": "B",
+    "page": 1
+  },
+  {
+    "n": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "In a locality, the houses are numbered in the following way:",
+      "The house-numbers on one side of a road are consecutive odd integers starting from 301, while the house-numbers on the other side of the road are consecutive even numbers starting from 302. The total number of houses is the same on both sides of the road.",
+      "If the difference of the sum of the house-numbers between the two sides of the road is 27, then the number of houses on each side of the road is"
+    ],
+    "options": {
+      "A": "27",
+      "B": "52",
+      "C": "54",
+      "D": "26"
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "A",
+    "page": 2
+  },
+  {
+    "n": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "For positive integers ",
+      {
+        "type": "math",
+        "value": "p"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "q"
+      },
+      ", with ",
+      {
+        "type": "math",
+        "value": "\\frac{p}{q} \\ne 1"
+      },
+      ", ",
+      {
+        "type": "math",
+        "value": "\\left(\\frac{p}{q}\\right)^{\\frac{p}{q}} = p^{\\left(\\frac{p}{q} - 1\\right)}"
+      },
+      ". Then,"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "q^p = p^q"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "q^p = p^{2q}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\sqrt{q} = \\sqrt{p}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\sqrt[p]{q} = \\sqrt[q]{p}"
+        }
+      ]
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "A",
+    "page": 2
+  },
+  {
+    "n": 4,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which one of the given options is a possible value of ",
+      {
+        "type": "math",
+        "value": "x"
+      },
+      " in the following sequence?",
+      {
+        "type": "math",
+        "value": "3, 7, 15, x, 63, 127, 255",
+        "display": true
+      }
+    ],
+    "options": {
+      "A": "35",
+      "B": "40",
+      "C": "45",
+      "D": "31"
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "D",
+    "page": 3
+  },
+  {
+    "n": 5,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "On a given day, how many times will the second-hand and the minute-hand of a clock cross each other during the clock time 12:05:00 hours to 12:55:00 hours?",
+    "options": {
+      "A": "51",
+      "B": "49",
+      "C": "50",
+      "D": "55"
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "C",
+    "page": 3
+  },
+  {
+    "n": 6,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "In the given text, the blanks are numbered (i)−(iv). Select the best match for all the blanks.",
+      "From the ancient Athenian arena to the modern Olympic stadiums, athletics ___(i)___ the potential for a spectacle. The crowd ___(ii)___ with bated breath as the Olympian artist twists his body, stretching the javelin behind him. Twelve strides in, he begins to cross-step. Six cross-steps ___(iii)___ in an abrupt stop on his left foot. As his body ___(iv)___ like a door turning on a hinge, the javelin is launched skyward at a precise angle."
+    ],
+    "options": {
+      "A": "(i) hold (ii) waits (iii) culminates (iv) pivot",
+      "B": "(i) holds (ii) wait (iii) culminates (iv) pivot",
+      "C": "(i) hold (ii) wait (iii) culminate (iv) pivots",
+      "D": "(i) holds (ii) waits (iii) culminate (iv) pivots"
+    },
+    "topics": [
+      "ga-basic-english-grammar-tenses-articles-adjectives-preposition"
+    ],
+    "answer": "D",
+    "page": 4
+  },
+  {
+    "n": 7,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Three distinct sets of indistinguishable twins are to be seated at a circular table that has 8 identical chairs. Unique seating arrangements are defined by the relative positions of the people.",
+      "How many unique seating arrangements are possible such that each person is sitting next to their twin?"
+    ],
+    "options": {
+      "A": "12",
+      "B": "14",
+      "C": "10",
+      "D": "28"
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "A",
+    "page": 5
+  },
+  {
+    "n": 8,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The chart given below compares the Installed Capacity (MW) of four power generation technologies, T1, T2, T3, and T4, and their Electricity Generation (MWh) in a time of 1000 hours (h).",
+      {
+        "type": "image",
+        "assetId": "bm24_q08"
+      },
+      "The Capacity Factor of a power generation technology is:",
+      {
+        "type": "math",
+        "value": "\\text{Capacity Factor} = \\frac{\\text{Electricity Generation (MWh)}}{\\text{Installed Capacity (MW)} \\times 1000\\text{ (h)}}",
+        "display": true
+      },
+      "Which one of the given technologies has the highest Capacity Factor?"
+    ],
+    "options": {
+      "A": "T1",
+      "B": "T2",
+      "C": "T3",
+      "D": "T4"
+    },
+    "topics": [
+      "ga-data-interpretation-graphs-plots-maps-and-tables"
+    ],
+    "answer": "A",
+    "page": 6
+  },
+  {
+    "n": 9,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "In the 4 × 4 array shown below, each cell of the first three columns has either a cross (X) or a number, as per the given rule.",
+      {
+        "type": "image",
+        "assetId": "bm24_q09"
+      },
+      "Rule: The number in a cell represents the count of crosses around its immediate neighboring cells (left, right, top, bottom, diagonals).",
+      "As per this rule, the maximum number of crosses possible in the empty column is"
+    ],
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "2",
+      "D": "3"
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "C",
+    "page": 7
+  },
+  {
+    "n": 10,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "During a half-moon phase, the Earth-Moon-Sun form a right triangle. If the Moon-Earth-Sun angle at this half-moon phase is 89.85°, the ratio of the Earth-Sun and Earth-Moon distances is closest to"
+    ],
+    "options": {
+      "A": "328",
+      "B": "382",
+      "C": "238",
+      "D": "283"
+    },
+    "topics": [
+      "ga-mensuration-and-geometry"
+    ],
+    "answer": "B",
+    "page": 8
+  },
+  {
+    "n": 11,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "What is the value of the following complex line integral counter-clockwise?",
+      {
+        "type": "math",
+        "value": "\\oint_{|z|=3} \\frac{8}{z(z-2)(z-4)}\\, dz",
+        "display": true
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "+j2\\pi"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "-j2\\pi"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "-j10\\pi"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "+j10\\pi"
+        }
+      ]
+    },
+    "topics": [
+      "bm-residue-theorem"
+    ],
+    "answer": "B",
+    "page": 9
+  },
+  {
+    "n": 12,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "To solve the equation ",
+      {
+        "type": "math",
+        "value": "x = 2\\cos x"
+      },
+      " using Newton-Raphson’s method, which one of the following iterations should be used?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "x_{n+1} = x_n - \\frac{x_n - 2\\cos x_n}{1 + 2\\sin x_n}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "x_{n+1} = x_n + \\frac{x_n - 2\\cos x_n}{1 + 2\\sin x_n}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "x_{n+1} = x_n + \\frac{1 + 2\\sin x_n}{x_n - 2\\cos x_n}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "x_{n+1} = x_n - \\frac{1 + 2\\sin x_n}{x_n - 2\\cos x_n}"
+        }
+      ]
+    },
+    "topics": [
+      "bm-numerical-solutions-of-nonlinear-algebraic-equations"
+    ],
+    "answer": "A",
+    "page": 9
+  },
+  {
+    "n": 13,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "During the repolarization phase of a neuron, the cell is brought back to the resting potential by the action of a Sodium-Potassium pump. Which one of the following statements is TRUE for the active transport of Na⁺ and K⁺ ions through the cell membrane?",
+    "options": {
+      "A": "For every 3 Na⁺ transported out of the cell 2 K⁺ is transported into the cell.",
+      "B": "For every 3 Na⁺ transported into the cell 2 K⁺ is transported out of the cell.",
+      "C": "For every 2 Na⁺ transported out of the cell 3 K⁺ is transported into the cell.",
+      "D": "The ratio of Na⁺ and K⁺ transport is always equal to one."
+    },
+    "topics": [
+      "bm-nervous-system"
+    ],
+    "answer": "A",
+    "page": 10
+  },
+  {
+    "n": 14,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "The cardiac rhythm in a healthy human heart originates from _____.",
+    "options": {
+      "A": "Sinu-atrial node (SA)",
+      "B": "Atrio-ventricular node (AV)",
+      "C": "Aorta",
+      "D": "Right atria"
+    },
+    "topics": [
+      "bm-circulatory-system"
+    ],
+    "answer": "A",
+    "page": 10
+  },
+  {
+    "n": 15,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following events is NOT typically encountered in diagnostic X-ray projection radiography?",
+    "options": {
+      "A": "Pair production",
+      "B": "Photoelectric absorption",
+      "C": "Compton scattering",
+      "D": "Characteristic radiation"
+    },
+    "topics": [
+      "bm-x-ray"
+    ],
+    "answer": "A",
+    "page": 11
+  },
+  {
+    "n": 16,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which of the following statements is TRUE for a PET imaging system?",
+    "options": {
+      "A": "Two coincident photons of 511 keV energy are detected 180° apart.",
+      "B": "Photons of 51.1 keV energy are detected 360° around the body.",
+      "C": "Photons of energy 511 keV are detected 360° around the body.",
+      "D": "Coincident photons with 51.1 keV energy are detected 180° apart."
+    },
+    "topics": [
+      "bm-positron-emission-tomography"
+    ],
+    "answer": "A",
+    "page": 11
+  },
+  {
+    "n": 17,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Consider the following layers: subcutaneous fat, viable epidermis, stratum corneum, and dermis. Which one of the following represents the correct sequence of the layers from skin surface to within?",
+    "options": {
+      "A": "Dermis, subcutaneous fat, viable epidermis, stratum corneum",
+      "B": "Dermis, viable epidermis, subcutaneous fat, stratum corneum",
+      "C": "Stratum corneum, viable epidermis, dermis, subcutaneous fat",
+      "D": "Viable epidermis, stratum corneum, dermis, subcutaneous fat"
+    },
+    "topics": [
+      "bm-types-of-tissues-and-organ-systems"
+    ],
+    "answer": "C",
+    "page": 12
+  },
+  {
+    "n": 18,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Bioglass 45S5 has a composition of ________.",
+    "options": {
+      "A": "45 wt% SiO₂ and 5:1 molar ratio of Calcium to Phosphorus.",
+      "B": "45 wt% Hydroxyapatite and 5 wt% SiO₂.",
+      "C": "45 wt% Hydroxyapatite and 5:1 molar ratio of CaO and Ca₃(PO₄)₂.",
+      "D": "45 wt% SiO₂ and 5 wt% Hydroxyapatite."
+    },
+    "topics": [
+      "bm-ceramic"
+    ],
+    "answer": "A",
+    "page": 12
+  },
+  {
+    "n": 19,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Macrophages that are resident in the liver are ___________________.",
+    "options": {
+      "A": "Histiocyte cells",
+      "B": "Langerhans cells",
+      "C": "Kupffer cells",
+      "D": "Fibroblast cells"
+    },
+    "topics": [
+      "bm-types-of-tissues-and-organ-systems"
+    ],
+    "answer": "C",
+    "page": 13
+  },
+  {
+    "n": 20,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following drug release kinetic curves will be ideal for developing an implantable slow-release drug delivery device?",
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "bm24_q20_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "bm24_q20_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "bm24_q20_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "bm24_q20_d"
+        }
+      ]
+    },
+    "topics": [
+      "bm-basic-properties-of-biomaterials"
+    ],
+    "answer": "B",
+    "page": 14
+  },
+  {
+    "n": 21,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The circuit shown in the figure functions as which one of the following digital circuit blocks?",
+      {
+        "type": "image",
+        "assetId": "bm24_q21"
+      }
+    ],
+    "options": {
+      "A": "Negative level triggered D-latch",
+      "B": "Positive level triggered D-latch",
+      "C": "Negative edge triggered D-flip-flop",
+      "D": "Positive edge triggered D-flip-flop"
+    },
+    "topics": [
+      "bm-mux-and-demux"
+    ],
+    "answer": "A",
+    "page": 15
+  },
+  {
+    "n": 22,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The Fourier transform of ",
+      {
+        "type": "math",
+        "value": "e^{-|2t|}"
+      },
+      " is _________."
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{4}{4 - \\omega^2}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{4}{4 + \\omega^2}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{2}{2 + \\omega}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{2}{2 - \\omega}"
+        }
+      ]
+    },
+    "topics": [
+      "bm-laplace-and-fourier-transforms"
+    ],
+    "answer": "B",
+    "page": 15
+  },
+  {
+    "n": 23,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The Bode plot of a 2nd order low pass filter is shown in the figure below. What is the frequency at which the attenuation is 80 dB?",
+      {
+        "type": "image",
+        "assetId": "bm24_q23"
+      }
+    ],
+    "options": {
+      "A": "10 kHz",
+      "B": "10 MHz",
+      "C": "100 kHz",
+      "D": "100 MHz"
+    },
+    "topics": [
+      "bm-bode-plot"
+    ],
+    "answer": "C",
+    "page": 16
+  },
+  {
+    "n": 24,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The input ",
+      {
+        "type": "math",
+        "value": "x(t)"
+      },
+      " and the output ",
+      {
+        "type": "math",
+        "value": "y(t)"
+      },
+      " of a linear time invariant system are related as follows:",
+      {
+        "type": "math",
+        "value": "y(t) + \\frac{dy(t)}{dt} + 0.5\\frac{d^2y(t)}{dt^2} = x(t) + 0.1\\frac{dx(t)}{dt}",
+        "display": true
+      },
+      "What is the Laplace transform of the impulse response of the system?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{0.5s^2 + s + 1}{0.1s + 1}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{0.1s + 1}{0.5s^2 + s + 1}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{0.1s + s^2}{s^2 + s + 0.5}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{s^2 + s + 0.5}{0.1s^2 + s}"
+        }
+      ]
+    },
+    "topics": [
+      "bm-transfer-function-and-frequency-response-of-first-and-second"
+    ],
+    "answer": "B",
+    "page": 16
+  },
+  {
+    "n": 25,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Match the different chambers/locations of a healthy human heart in Column-1 to the ranges of diastolic pressures in Column-2.",
+      {
+        "type": "table",
+        "header": [
+          "Column-1",
+          "Column-2"
+        ],
+        "rows": [
+          [
+            "(P) Arterial",
+            "(I) 2-6 mm Hg"
+          ],
+          [
+            "(Q) Pulmonary artery",
+            "(II) 8-12 mm Hg"
+          ],
+          [
+            "(R) Right ventricle",
+            "(III) 60-80 mm Hg"
+          ]
+        ]
+      }
+    ],
+    "options": {
+      "A": "(P) – (II), (Q) – (III), (R) – (I)",
+      "B": "(P) – (II), (Q) – (I), (R) – (III)",
+      "C": "(P) – (III), (Q) – (II), (R) – (I)",
+      "D": "(P) – (III), (Q) – (I), (R) – (II)"
+    },
+    "topics": [
+      "bm-circulatory-system"
+    ],
+    "answer": "C",
+    "page": 17
+  },
+  {
+    "n": 26,
+    "type": "MSQ",
+    "marks": 1,
+    "content": "Which of the following is/are NOT TRUE about photoreceptor cells in a healthy human retina?",
+    "options": {
+      "A": "The distribution of rod and cone cells is uniform all over the retina.",
+      "B": "The number of rods are higher than the number of cones in the retina.",
+      "C": "Rods contain photopsin pigment.",
+      "D": "Cones are responsible for colour vision in bright light."
+    },
+    "topics": [
+      "bm-types-of-tissues-and-organ-systems"
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "page": 17
+  },
+  {
+    "n": 27,
+    "type": "MSQ",
+    "marks": 1,
+    "content": "A monochromatic beam of γ-ray photons is incident on a homogenous tissue. Which of the following relationships hold(s) TRUE for the half-value layer thickness?",
+    "options": {
+      "A": "The first half-value layer is thicker than the second half-value layer.",
+      "B": "The second half-value layer is thicker than the first half-value layer.",
+      "C": "All the half-value layers have equal thickness.",
+      "D": "The ratio of thickness of the first and second half-value layers change based on the intensity of the incident beam."
+    },
+    "topics": [
+      "bm-x-ray"
+    ],
+    "answer": [
+      "C"
+    ],
+    "page": 18
+  },
+  {
+    "n": 28,
+    "type": "NAT",
+    "marks": 1,
+    "content": "A group of four people were residing together when a new virus was detected. If the probability of each person being infected is 0.1, then the probability that at least two of them are infected is _____. Give your answer rounded off to 3 decimal places.",
+    "topics": [
+      "bm-conditional-probability"
+    ],
+    "answer": {
+      "min": 0.05,
+      "max": 0.055
+    },
+    "page": 18
+  },
+  {
+    "n": 29,
+    "type": "NAT",
+    "marks": 1,
+    "content": "A random noise signal with Gaussian distribution has a mean of zero and a standard deviation of 1 mV. The probability that an instantaneous measurement of this signal is greater than 2 mV or lesser than -2 mV is ______. Give your answer as a percentage rounded off to the nearest integer.",
+    "topics": [
+      "bm-discrete-and-continuous-distributions-normal-poisson-and-bin"
+    ],
+    "answer": {
+      "min": 4,
+      "max": 5
+    },
+    "page": 18
+  },
+  {
+    "n": 30,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The trigonometric Fourier series expansion of the periodic function in the figure has coefficients ",
+      {
+        "type": "math",
+        "value": "\\{a_n\\}"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "\\{b_n\\}"
+      },
+      " for cosine and sine terms, respectively. The value of ",
+      {
+        "type": "math",
+        "value": "a_1/a_3"
+      },
+      " is __________. Give your answer rounded off to 1 decimal place.",
+      {
+        "type": "image",
+        "assetId": "bm24_q30"
+      }
+    ],
+    "topics": [
+      "bm-fourier-series"
+    ],
+    "answer": -3,
+    "page": 19
+  },
+  {
+    "n": 31,
+    "type": "NAT",
+    "marks": 1,
+    "content": "A cylindrical engineered tissue was developed with a diameter of 2 cm, height of 3 cm and Young’s modulus of 20 MPa. If an axial tensile force of 10 N is applied, the percentage change in the height of the tissue is ______ %. Give your answer rounded off to 2 decimal places.",
+    "topics": [
+      "bm-definition-of-stress-and-strain"
+    ],
+    "answer": {
+      "min": 0.15,
+      "max": 0.17
+    },
+    "page": 19
+  },
+  {
+    "n": 32,
+    "type": "NAT",
+    "marks": 1,
+    "content": "The measured current through a device is 5 A, the voltage measured across the device is 20 V. The ammeter and the voltmeter used for these measurements have a measurement uncertainty of 1% each. The maximum error in estimation of impedance of the device is _______ mΩ. Give your answer rounded to the nearest integer.",
+    "topics": [
+      "bm-expression-of-uncertainty-accuracy-and-precision-index-propa"
+    ],
+    "answer": {
+      "min": 79,
+      "max": 81
+    },
+    "page": 19
+  },
+  {
+    "n": 33,
+    "type": "NAT",
+    "marks": 1,
+    "content": "The Larmor frequency of a Na nucleus when placed in a magnetic field strength of 3 T is ____________. (The gyromagnetic ratio of Na is given as γ = 11.26 MHz/T.) Give your answer in MHz rounded off to the nearest integer.",
+    "topics": [
+      "bm-magnetic-resonance-imaging"
+    ],
+    "answer": {
+      "min": 33,
+      "max": 34
+    },
+    "page": 19
+  },
+  {
+    "n": 34,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "A Doppler ultrasound transducer operating at 5 MHz gave maximum output frequency shift of 3 kHz. The velocity of sound in blood is 1500 m/s. If the probe was held at an angle of 45° to the direction of blood flow, the maximum velocity of blood flow through the artery is ______ m/s. (Give your answer rounded off to two decimal places.)",
+      {
+        "type": "image",
+        "assetId": "bm24_q34"
+      }
+    ],
+    "topics": [
+      "bm-ultrasound"
+    ],
+    "answer": {
+      "min": 0.6,
+      "max": 0.65
+    },
+    "page": 20
+  },
+  {
+    "n": 35,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The wavelength of the peak emission from a human body at a temperature of 37°C due to black-body radiation is ______ μm. The value of Wien’s displacement constant is ",
+      {
+        "type": "math",
+        "value": "2.898 \\times 10^{-3}"
+      },
+      " m K. (Give your answer rounded off to 2 decimal places.)"
+    ],
+    "topics": [
+      "bm-optical"
+    ],
+    "answer": {
+      "min": 9.3,
+      "max": 9.7
+    },
+    "page": 20
+  },
+  {
+    "n": 36,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "If ",
+      {
+        "type": "math",
+        "value": "A = \\begin{pmatrix} 1 & -1 \\\\ 2 & -2 \\end{pmatrix}"
+      },
+      ", the eigenvalues of ",
+      {
+        "type": "math",
+        "value": "A"
+      },
+      " are ______________."
+    ],
+    "options": {
+      "A": "−1 and 0.",
+      "B": "−1 and +1.",
+      "C": "−1 and −1.",
+      "D": "+1 and 0."
+    },
+    "topics": [
+      "bm-eigenvalues-and-eigenvectors"
+    ],
+    "answer": "A",
+    "page": 21
+  },
+  {
+    "n": 37,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider a system of the following two partial differential equations:",
+      {
+        "type": "math",
+        "value": "\\frac{\\partial \\alpha}{\\partial x} = -2\\frac{\\partial \\beta}{\\partial t}",
+        "display": true
+      },
+      {
+        "type": "math",
+        "value": "\\frac{\\partial \\beta}{\\partial x} = -2\\frac{\\partial \\alpha}{\\partial t}",
+        "display": true
+      },
+      "Which one of the following choices is a possible solution for the system?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\alpha(t,x) = (x-t)^2 + (x+t)^2 \\text{ and } \\beta(t,x) = (x-t)^2 - (x+t)^2."
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\alpha(t,x) = (x-2t)^2 + (x+2t)^2 \\text{ and } \\beta(t,x) = (x-2t)^2 - (x+2t)^2."
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\alpha(t,x) = \\left(x-\\frac{t}{2}\\right)^2 + \\left(x+\\frac{t}{2}\\right)^2 \\text{ and } \\beta(t,x) = \\left(x-\\frac{t}{2}\\right)^2 - \\left(x+\\frac{t}{2}\\right)^2."
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\alpha(t,x) = \\left(x-\\frac{t}{2}\\right)^2 + 2\\left(x+\\frac{t}{2}\\right)^2 \\text{ and } \\beta(t,x) = 2\\left(x-\\frac{t}{2}\\right)^2 - \\left(x+\\frac{t}{2}\\right)^2."
+        }
+      ]
+    },
+    "topics": [
+      "bm-solution-of-partial-differential-equations"
+    ],
+    "answer": "C",
+    "page": 21
+  },
+  {
+    "n": 38,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "The end-diastolic ventricular volume is found to be 125 mL and the end-systolic ventricular volume is found to be 50 mL. If the heart rate is 65 beats/minute, what is the cardiac output in liters per minute? (Rounded off to 2 decimal places.)",
+    "options": {
+      "A": "3.25",
+      "B": "4.88",
+      "C": "5.20",
+      "D": "3.00"
+    },
+    "topics": [
+      "bm-circulatory-system"
+    ],
+    "answer": "B",
+    "page": 22
+  },
+  {
+    "n": 39,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Which of the following waveforms represents the output ",
+      {
+        "type": "math",
+        "value": "V_o"
+      },
+      " of the circuit given below? The Zener diode used has a Zener breakdown voltage of 1 V and can be assumed ideal while in forward bias.",
+      {
+        "type": "image",
+        "assetId": "bm24_q39"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "bm24_q39_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "bm24_q39_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "bm24_q39_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "bm24_q39_d"
+        }
+      ]
+    },
+    "topics": [
+      "bm-basic-characteristics-and-applications-of-diode-bjt-and-mosf"
+    ],
+    "answer": "C",
+    "page": 23
+  },
+  {
+    "n": 40,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "In magnetic resonance imaging (MRI), pulse repetition time (",
+      {
+        "type": "math",
+        "value": "TR"
+      },
+      "), time to echo (",
+      {
+        "type": "math",
+        "value": "TE"
+      },
+      "), ",
+      {
+        "type": "math",
+        "value": "T_1"
+      },
+      " relaxation time, ",
+      {
+        "type": "math",
+        "value": "T_2"
+      },
+      " relaxation time are some of the important pulse sequence design parameters. Which one of the following specifications is used for proton density weighted imaging?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "TR \\gg T_1,\\ TE \\ll T_2"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "TR \\gg T_1,\\ TE \\gg T_2"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "TR \\ll T_1,\\ TE \\ll T_2"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "TR \\ll T_1,\\ TE \\gg T_2"
+        }
+      ]
+    },
+    "topics": [
+      "bm-magnetic-resonance-imaging"
+    ],
+    "answer": "A",
+    "page": 24
+  },
+  {
+    "n": 41,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "An orthopaedic implant when monitored over 6 months showed the following normalized curves for polymer molecular weight (MW), mass of implant and mechanical strength. Among the choices, what is the most probable reason for the observed changes?",
+      {
+        "type": "image",
+        "assetId": "bm24_q41"
+      }
+    ],
+    "options": {
+      "A": "Bulk erosion",
+      "B": "Surface erosion",
+      "C": "Bulk initially followed by surface erosion",
+      "D": "No erosion but mechanical breakage due to injury"
+    },
+    "topics": [
+      "bm-biodegradability"
+    ],
+    "answer": "A",
+    "page": 25
+  },
+  {
+    "n": 42,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "In an attempt to integrate engineered tissue with native tissue, three samples of engineered tissue, X, Y, Z, with identical material properties, were co-cultured adjacent to three different native tissues (bone, cartilage and liver). The adhesive strengths of X, Y, Z were observed after 8 weeks as follows.",
+      "Adhesive strength for X = 150 kPa, Y= 250 kPa, Z= 350 kPa",
+      "Match the native tissue that were used to co-culture X, Y and Z from the following.",
+      "I: Liver Tissue",
+      "II: Articular Cartilage",
+      "III: Devitalized Bone"
+    ],
+    "options": {
+      "A": "X with I, Y with II and Z with III",
+      "B": "X with II, Y with III and Z with I",
+      "C": "X with I, Y with III and Z with II",
+      "D": "X with III, Y with II and Z with I"
+    },
+    "topics": [
+      "bm-basics-of-tissue-engineering"
+    ],
+    "answer": "A",
+    "page": 26
+  },
+  {
+    "n": 43,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "In a catheter-sensor system to measure blood pressure (P) as shown in the below figure, the liquid resistance (",
+      {
+        "type": "math",
+        "value": "R_L"
+      },
+      ") of the catheter is due to friction between shearing molecules flowing through the catheter. Which of the following is TRUE for ",
+      {
+        "type": "math",
+        "value": "R_L"
+      },
+      " if only the radius of the catheter is doubled. Assume that the pressure difference across the catheter segment is fixed.",
+      {
+        "type": "image",
+        "assetId": "bm24_q43"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "R_L"
+        },
+        " will decrease by 16 times"
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "R_L"
+        },
+        " will decrease by 8 times"
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "R_L"
+        },
+        " will decrease by 4 times"
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "R_L"
+        },
+        " will decrease by 2 times"
+      ]
+    },
+    "topics": [
+      "bm-principles-of-measuring-blood-pressure-body-temperature-volu"
+    ],
+    "answer": "A",
+    "page": 27
+  },
+  {
+    "n": 44,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "What is the value of the following integral using the residue integration method?",
+      {
+        "type": "math",
+        "value": "\\int_{-\\infty}^{\\infty} \\frac{dx}{1 + x^4}",
+        "display": true
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{\\pi}{\\sqrt{2}}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{\\pi}{2\\sqrt{2}}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{\\pi}{4}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{\\pi}{2}"
+        }
+      ]
+    },
+    "topics": [
+      "bm-residue-theorem"
+    ],
+    "answer": "A",
+    "page": 27
+  },
+  {
+    "n": 45,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A neurologist needs to observe the alpha wave in EEG recordings of a patient. The system block diagram with ideal filter blocks is shown below. Which one of the following design choices is correct?",
+      {
+        "type": "image",
+        "assetId": "bm24_q45"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "f_h = 8\\text{ Hz}, f_l = 12\\text{ Hz}, f_s = 12\\text{ Hz}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "f_h = 4\\text{ Hz}, f_l = 6\\text{ Hz}, f_s = 24\\text{ Hz}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "f_h = 6\\text{ Hz}, f_l = 4\\text{ Hz}, f_s = 12\\text{ Hz}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "f_h = 8\\text{ Hz}, f_l = 12\\text{ Hz}, f_s = 48\\text{ Hz}"
+        }
+      ]
+    },
+    "topics": [
+      "bm-eeg",
+      "bm-sampling-theorem"
+    ],
+    "answer": "D",
+    "page": 28
+  },
+  {
+    "n": 46,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "In the circuit below, what is the value of ",
+      {
+        "type": "math",
+        "value": "I_L"
+      },
+      " to transfer the maximum power to load?",
+      {
+        "type": "image",
+        "assetId": "bm24_q46"
+      }
+    ],
+    "options": {
+      "A": "3 A",
+      "B": "6 A",
+      "C": "4 A",
+      "D": "2 A"
+    },
+    "topics": [
+      "bm-network-theorems-superposition-thevenin-norton-maximum-power"
+    ],
+    "answer": "A",
+    "page": 29
+  },
+  {
+    "n": 47,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "A mechanical ventilator operating in volume controlled mode is set to deliver 600mL of tidal volume (TV) with a flow rate of 40 L/min. The frequency of breathing is set to 10 breaths per minute. If the flow rate is doubled which one of the following happens?",
+    "options": {
+      "A": "The inspiratory time will increase.",
+      "B": "The expiratory time will increase.",
+      "C": "The tidal volume will increase.",
+      "D": "The frequency of breathing will decrease."
+    },
+    "topics": [
+      "bm-ventilator"
+    ],
+    "answer": "B",
+    "page": 29
+  },
+  {
+    "n": 48,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "The X-ray attenuation coefficients as a function of photon energy for three materials are shown in the figure below. A tissue phantom containing these three materials is imaged at two different X-ray photon energies of 50 keV and 150 keV. When the developed X-ray film is viewed, which of the following statements is/are TRUE?",
+      {
+        "type": "image",
+        "assetId": "bm24_q48"
+      }
+    ],
+    "options": {
+      "A": "Bone will appear relatively brighter than DCA in 50 keV.",
+      "B": "DCA will appear relatively brighter than bone in 50 keV.",
+      "C": "Bone will appear relatively brighter than DCA in 150 keV.",
+      "D": "DCA will appear relatively brighter than bone in 150 keV."
+    },
+    "topics": [
+      "bm-x-ray"
+    ],
+    "answer": [
+      "B",
+      "C"
+    ],
+    "page": 30
+  },
+  {
+    "n": 49,
+    "type": "MSQ",
+    "marks": 2,
+    "content": "Which of the following is/are TRUE for a surface electromyography (sEMG) signal of a muscle experiencing fatigue?",
+    "options": {
+      "A": "The median frequency of power spectral density of sEMG will decrease.",
+      "B": "The median frequency of power spectral density of sEMG will increase.",
+      "C": "The root mean square (RMS) value of sEMG will increase.",
+      "D": "The root mean square (RMS) value of sEMG will decrease."
+    },
+    "topics": [
+      "bm-emg"
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "page": 31
+  },
+  {
+    "n": 50,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "For ",
+      {
+        "type": "math",
+        "value": "\\vec{F} = (x + y)\\hat{i} + (x + y)\\hat{j}"
+      },
+      " the value of ",
+      {
+        "type": "math",
+        "value": "\\oint \\vec{F} \\cdot d\\vec{r}"
+      },
+      " along the path shown in the figure is ______. Give your answer as an integer.",
+      {
+        "type": "image",
+        "assetId": "bm24_q50"
+      }
+    ],
+    "topics": [
+      "bm-line-surface-and-volume-integrals"
+    ],
+    "answer": 0,
+    "page": 31
+  },
+  {
+    "n": 51,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The approximate total cross sectional areas of various types of blood vessels are given below. It was estimated that the velocity of blood in the aorta is 30 cms⁻¹. The time it will take for the blood to travel through a capillary of length 0.5 mm is _____ seconds. Give your answer rounded off to two decimal places.",
+      {
+        "type": "table",
+        "header": [
+          "Vessel Type",
+          "Approximate total cross sectional area (cm²)"
+        ],
+        "rows": [
+          [
+            "Aorta",
+            "4.5"
+          ],
+          [
+            "Artery",
+            "20"
+          ],
+          [
+            "Arteriole",
+            "400"
+          ],
+          [
+            "Capillary",
+            "4500"
+          ],
+          [
+            "Venule",
+            "40"
+          ],
+          [
+            "Vein",
+            "15"
+          ]
+        ]
+      }
+    ],
+    "topics": [
+      "bm-circulatory-system"
+    ],
+    "answer": {
+      "min": 1.6,
+      "max": 1.7
+    },
+    "page": 32
+  },
+  {
+    "n": 52,
+    "type": "NAT",
+    "marks": 2,
+    "content": "A DNA extract solution with a concentration of 15 ng/μL placed in a micro-cuvette of sample thickness 0.5 mm gave an absorbance of 0.24 at a wavelength of 260 nm in a spectrophotometer. After further concentration, the sample was found to give an absorbance of 0.38 at the same wavelength under identical conditions. The final concentration of the sample is ______ ng/μL. (Give your answer rounded off to 2 decimal places.)",
+    "topics": [
+      "bm-optical"
+    ],
+    "answer": {
+      "min": 23,
+      "max": 24
+    },
+    "page": 32
+  },
+  {
+    "n": 53,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "An X-ray beam of initial intensity ",
+      {
+        "type": "math",
+        "value": "I_0"
+      },
+      " of 70 keV imaging the chest is assumed to undergo attenuation through the muscle tissue for a thickness of 16 cm and further through the bone tissue for a thickness of 4 cm. The half value layer (HVL) thicknesses for the muscle and bone are 3.5 cm and 1.8 cm, respectively. The percentage of X-ray intensity transmitted through the body is ______. Give your answer rounded off to 2 decimal places."
+    ],
+    "topics": [
+      "bm-x-ray"
+    ],
+    "answer": {
+      "min": 0.89,
+      "max": 1
+    },
+    "page": 32
+  },
+  {
+    "n": 54,
+    "type": "NAT",
+    "marks": 2,
+    "content": "A person standing one meter away from a 4000 curie radioactive source receives a lethal dose of radiation in about 5 minutes. At 3 meters away from the same source, the time in which he will receive the same lethal dose is ______ minutes. Give your answer rounded off to the nearest integer.",
+    "topics": [
+      "bm-safety-and-regulatory-aspects-of-biomedical-instruments"
+    ],
+    "answer": {
+      "min": 44,
+      "max": 46
+    },
+    "page": 33
+  },
+  {
+    "n": 55,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "If a circular ultrasound transducer of radius ",
+      {
+        "type": "math",
+        "value": "a = 8"
+      },
+      " mm operating at a central frequency of 1 MHz has a pressure beam pattern in a medium as given below:",
+      {
+        "type": "math",
+        "value": "P(r, 0) \\propto \\sin\\frac{ka^2}{4r}",
+        "display": true
+      },
+      "Here, ",
+      {
+        "type": "math",
+        "value": "k"
+      },
+      " is the wave number, ",
+      {
+        "type": "math",
+        "value": "r"
+      },
+      " is the axial distance from the center of aperture. The speed of sound in the medium is 1600 ms⁻¹.",
+      "The reduction in intensity between ",
+      {
+        "type": "math",
+        "value": "r = 8"
+      },
+      " cm and ",
+      {
+        "type": "math",
+        "value": "r = 16"
+      },
+      " cm is ______ dB. Give your answer as a positive quantity rounded off to two decimal places."
+    ],
+    "topics": [
+      "bm-ultrasound"
+    ],
+    "answer": {
+      "min": 5.2,
+      "max": 5.4
+    },
+    "page": 33
+  },
+  {
+    "n": 56,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The source in the figure is a current source and the circuit is in steady state. At ",
+      {
+        "type": "math",
+        "value": "t = 0.5\\pi"
+      },
+      " seconds, the value of v in the circuit given below is _____ volts. Give your answer rounded off to 2 decimal digits.",
+      {
+        "type": "image",
+        "assetId": "bm24_q56"
+      }
+    ],
+    "topics": [
+      "bm-phasor-analysis-impedance-and-admittance"
+    ],
+    "answer": {
+      "min": 1.98,
+      "max": 2.02
+    },
+    "page": 33
+  },
+  {
+    "n": 57,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The equivalent impedance, ",
+      {
+        "type": "math",
+        "value": "Z_{AB}"
+      },
+      ", in the circuit given below is _____ Ω. Give your answer rounded off to one decimal place.",
+      {
+        "type": "image",
+        "assetId": "bm24_q57"
+      }
+    ],
+    "topics": [
+      "bm-network-theorems-superposition-thevenin-norton-maximum-power"
+    ],
+    "answer": 2,
+    "page": 34
+  },
+  {
+    "n": 58,
+    "type": "NAT",
+    "marks": 2,
+    "content": "The bandwidth of ECG signal ranges from 0.5 Hz to 100 Hz. If a single ADC is used to digitize data from 8 ECG channels then the minimum ADC sampling rate is ______ Hz. Give your answer rounded off to the nearest integer.",
+    "topics": [
+      "bm-principles-of-adc-and-dac",
+      "bm-sampling-theorem"
+    ],
+    "answer": 1600,
+    "page": 34
+  },
+  {
+    "n": 59,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "If ",
+      {
+        "type": "math",
+        "value": "x[n] = u[n] - u[n-5]"
+      },
+      ", and ",
+      {
+        "type": "math",
+        "value": "h[n] = \\delta[n] - \\delta[n-1]"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "y[n] = x[n] * h[n]"
+      },
+      ", then the value of ",
+      {
+        "type": "math",
+        "value": "\\sum_{n=-\\infty}^{\\infty} y[n]"
+      },
+      " is ______. Give your answer rounded off to the nearest integer."
+    ],
+    "topics": [
+      "bm-convolution-and-correlation"
+    ],
+    "answer": 0,
+    "page": 34
+  },
+  {
+    "n": 60,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "In the figure below, the diode is ideal. The current reading shown in the ammeter is _____ A. Give your answer rounded off to the nearest integer.",
+      {
+        "type": "image",
+        "assetId": "bm24_q60"
+      }
+    ],
+    "topics": [
+      "bm-transient-analysis-of-rlc-circuits-with-dc-excitation"
+    ],
+    "answer": 0,
+    "page": 35
+  },
+  {
+    "n": 61,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "In the figure below, the Fourier series of ",
+      {
+        "type": "math",
+        "value": "v(t)"
+      },
+      ", in volts, is given as:",
+      {
+        "type": "math",
+        "value": "v(t) = v_0 + 2\\cos(\\omega_0 t) + 5\\cos(3\\omega_0 t) + \\cos(5\\omega_0 t)",
+        "display": true
+      },
+      "The capacitor is a short circuit for all AC signals. The power absorbed by the 1Ω resistor is _____ W. Give your answer rounded off to the nearest integer.",
+      {
+        "type": "image",
+        "assetId": "bm24_q61"
+      }
+    ],
+    "topics": [
+      "bm-peak-average-and-rms-values-of-ac-quantities"
+    ],
+    "answer": 15,
+    "page": 35
+  },
+  {
+    "n": 62,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "An artificial fore-arm has a moment-of-inertia around the center of mass as ",
+      {
+        "type": "math",
+        "value": "0.3\\,\\text{kg.m}^2"
+      },
+      ". The mass of the artificial fore-arm is 3 kg. If the distance from the elbow joint to the center of mass of the fore-arm is 20 cm, the moment-of-inertia of the fore-arm about the elbow joint is ______ ",
+      {
+        "type": "math",
+        "value": "\\text{kg.m}^2"
+      },
+      ". Give your answer rounded off to two decimal places."
+    ],
+    "topics": [
+      "bm-biomechanical-analysis-of-joints"
+    ],
+    "answer": {
+      "min": 0.4,
+      "max": 0.45
+    },
+    "page": 36
+  },
+  {
+    "n": 63,
+    "type": "NAT",
+    "marks": 2,
+    "content": "A bio-potential signal of 4 mV on the skin surface was fed to an amplifier with a differential gain of 2000. The noise in the signal is 1000 mV. If the amplifier output produces a noise output of 200 mV, the common mode rejection ratio of the amplifier is ______ dB. Give your answer rounded off to the nearest integer.",
+    "topics": [
+      "bm-instrumentation-amplifier"
+    ],
+    "answer": 80,
+    "page": 36
+  },
+  {
+    "n": 64,
+    "type": "NAT",
+    "marks": 2,
+    "content": "In a motor nerve conduction velocity experiment, the distance between the distal and the recording sites is 4 cm and the distance between the proximal and the recording sites is 24 cm. The distal and proximal latencies were recorded as 6 ms and 10 ms, respectively. The nerve conduction velocity is _____ meters per second. Give your answer rounded off to the nearest integer.",
+    "topics": [
+      "bm-origin-of-bio-potentials-and-their-measurement-techniques"
+    ],
+    "answer": 50,
+    "page": 36
+  },
+  {
+    "n": 65,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A person creates an apparatus as shown in the figure to exercise the extensor muscle of the hand. It is given that OP = 0.15 m, OQ = 0.35 m, ",
+      {
+        "type": "math",
+        "value": "\\theta = 30^\\circ"
+      },
+      ", the weight of the lower arm = 20 N, the center of mass of the lower arm is at point P, the magnitude of the applied tensile force F = 50 N. If the extensor muscle is acting with a moment arm of 0.25 m, the muscle force required to hold the hand at the position shown in the figure is _____ N. Give your answer rounded off to the nearest integer.",
+      {
+        "type": "image",
+        "assetId": "bm24_q65"
+      }
+    ],
+    "topics": [
+      "bm-biomechanical-analysis-of-joints"
+    ],
+    "answer": {
+      "min": 22,
+      "max": 24
+    },
+    "page": 37
+  }
+]
