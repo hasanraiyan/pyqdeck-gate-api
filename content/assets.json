@@ -126,6 +126,111 @@
     "altText": "Channel graph: transmitted H goes to received H with 0.3 and to received L with 0.7; transmitted L goes to received H with 0.8 and to received L with 0.2"
   },
   {
+    "id": "cs21s2_q02",
+    "url": "/static/images/cs21s2_q02.png",
+    "width": 294,
+    "height": 288,
+    "altText": "A transparent square sheet with a vertical dotted fold line in the middle; on the left half a curve rising to the fold with two short tick marks above it, on the right half a curve descending from the fold with three short tick marks"
+  },
+  {
+    "id": "cs21s2_q02_a",
+    "url": "/static/images/cs21s2_q02_a.png",
+    "width": 294,
+    "height": 294,
+    "altText": "Folded sheet: two curves meeting at the fold edge and spreading apart to the right, the upper one with two upright ticks above it and the lower one with two short horizontal ticks inside"
+  },
+  {
+    "id": "cs21s2_q02_b",
+    "url": "/static/images/cs21s2_q02_b.png",
+    "width": 294,
+    "height": 291,
+    "altText": "Folded sheet: a leaf-shaped lens in the lower half, with two stepped chevron marks inside it pointing left"
+  },
+  {
+    "id": "cs21s2_q02_c",
+    "url": "/static/images/cs21s2_q02_c.png",
+    "width": 294,
+    "height": 288,
+    "altText": "Folded sheet: a slim leaf-shaped lens running from the fold edge down to the right edge, with two parallel slanted lines inside"
+  },
+  {
+    "id": "cs21s2_q02_d",
+    "url": "/static/images/cs21s2_q02_d.png",
+    "width": 294,
+    "height": 291,
+    "altText": "Folded sheet: a leaf-shaped lens in the lower half with two small stepped marks inside it"
+  },
+  {
+    "id": "cs21s2_q07",
+    "url": "/static/images/cs21s2_q07.png",
+    "width": 288,
+    "height": 372,
+    "altText": "A jigsaw piece: a tall straight right-hand edge with rectangular teeth sticking out to the left at five different heights and lengths"
+  },
+  {
+    "id": "cs21s2_q07_a",
+    "url": "/static/images/cs21s2_q07_a.png",
+    "width": 366,
+    "height": 279,
+    "altText": "Jigsaw piece option A: a rectangular base with five rectangular towers of different heights and widths on its top edge"
+  },
+  {
+    "id": "cs21s2_q07_b",
+    "url": "/static/images/cs21s2_q07_b.png",
+    "width": 366,
+    "height": 270,
+    "altText": "Jigsaw piece option B: a rectangular base with five rectangular towers on its top edge, arranged differently from A"
+  },
+  {
+    "id": "cs21s2_q07_c",
+    "url": "/static/images/cs21s2_q07_c.png",
+    "width": 366,
+    "height": 270,
+    "altText": "Jigsaw piece option C: a rectangular base with five rectangular towers on its top edge, arranged differently from A and B"
+  },
+  {
+    "id": "cs21s2_q07_d",
+    "url": "/static/images/cs21s2_q07_d.png",
+    "width": 366,
+    "height": 264,
+    "altText": "Jigsaw piece option D: a rectangular base with rectangular towers and notches on its top edge in a different arrangement"
+  },
+  {
+    "id": "cs21s2_q09",
+    "url": "/static/images/cs21s2_q09.png",
+    "width": 1050,
+    "height": 615,
+    "altText": "Bar chart of units sold (hatched) and net profit in rupees (solid) for three years. Year 1: 100 units, profit 240. Year 2: 200 units, profit 296. Year 3: 300 units, profit 210"
+  },
+  {
+    "id": "cs21s2_q27",
+    "url": "/static/images/cs21s2_q27.png",
+    "width": 1040,
+    "height": 510,
+    "altText": "A DFA: the start state goes on 0 to an upper state and on 1 to a lower state. The upper state goes on 0 to an upper-right state and on 1 to a lower-right state; the lower state goes on 0 to the upper-right state and on 1 to the lower-right state, so the two pairs cross. Both right states go on 0,1 to the accepting state, which loops on 0,1"
+  },
+  {
+    "id": "cs21s2_q52",
+    "url": "/static/images/cs21s2_q52.png",
+    "width": 632,
+    "height": 440,
+    "altText": "Router R at the top is connected to neighbouring routers X, Y and Z below it. Each neighbour has further links shown with dots. Router Q hangs below Y and router P hangs below Z"
+  },
+  {
+    "id": "cs21s2_q53",
+    "url": "/static/images/cs21s2_q53.png",
+    "width": 740,
+    "height": 740,
+    "altText": "A directed graph on a 4 by 4 grid of vertices. Top row: arrows right, left, right. Second row: all right. Third row: left, right, left (from the right edge). Bottom row: all right. Vertical edges: first column goes up in the top two links and down in the bottom link; second column goes down in the top link and up in the lower two; third column goes up in the top two links and down in the bottom link; fourth column goes up throughout. S marks the bottom-left vertex"
+  },
+  {
+    "id": "cs21s2_q65",
+    "url": "/static/images/cs21s2_q65.png",
+    "width": 975,
+    "height": 550,
+    "altText": "A directed acyclic graph with source s at the bottom left. s to c weight 1 (up) and s to a weight 9 (right); c to f weight 9 (up) and c to d weight 1 (right); a to d weight 1 (up) and a to b weight 1 (right); f to g weight 1; d to g weight 9 (up) and d to e weight 9 (right); b to e weight 1 (up); g to t weight 1; e to t weight 9 (up)"
+  },
+  {
     "id": "cs22_q05",
     "url": "/static/images/cs22_q05.png",
     "width": 270,
