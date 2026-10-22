@@ -1,0 +1,3124 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "If ‘→’ denotes increasing order of intensity, then the meaning of the words [sick → infirm → moribund] is analogous to [silly → _______ → daft].",
+      "Which one of the given options is appropriate to fill the blank?"
+    ],
+    "options": {
+      "A": "frown",
+      "B": "fawn",
+      "C": "vein",
+      "D": "vain"
+    },
+    "topics": [
+      "ga-analogy",
+      "ga-basic-vocabulary-words-idioms-and-phrases-in-context"
+    ],
+    "answer": "D",
+    "page": 1
+  },
+  {
+    "n": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The 15 parts of the given figure are to be painted such that no two adjacent parts with shared boundaries (excluding corners) have the same color. The minimum number of colors required is",
+      {
+        "type": "image",
+        "assetId": "da24_q02"
+      }
+    ],
+    "options": {
+      "A": "4",
+      "B": "3",
+      "C": "5",
+      "D": "6"
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction",
+      "ga-spatial-aptitude"
+    ],
+    "answer": "A",
+    "page": 2
+  },
+  {
+    "n": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "How many 4-digit positive integers divisible by 3 can be formed using only the digits ",
+      {
+        "type": "math",
+        "value": "\\{1, 3, 4, 6, 7\\}"
+      },
+      ", such that no digit appears more than once in a number?"
+    ],
+    "options": {
+      "A": "24",
+      "B": "48",
+      "C": "72",
+      "D": "12"
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "B",
+    "page": 3
+  },
+  {
+    "n": 4,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The sum of the following infinite series is",
+      {
+        "type": "math",
+        "value": "2 + \\frac{1}{2} + \\frac{1}{3} + \\frac{1}{4} + \\frac{1}{8} + \\frac{1}{9} + \\frac{1}{16} + \\frac{1}{27} + \\cdots",
+        "display": true
+      }
+    ],
+    "options": {
+      "A": "11/3",
+      "B": "7/2",
+      "C": "13/4",
+      "D": "9/2"
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "B",
+    "page": 3
+  },
+  {
+    "n": 5,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "In an election, the share of valid votes received by the four candidates A, B, C, and D is represented by the pie chart shown. The total number of votes cast in the election were 1,15,000, out of which 5,000 were invalid.",
+      {
+        "type": "image",
+        "assetId": "da24_q05"
+      },
+      "Based on the data provided, the total number of valid votes received by the candidates B and C is"
+    ],
+    "options": {
+      "A": "45,000",
+      "B": "49,500",
+      "C": "51,750",
+      "D": "54,000"
+    },
+    "topics": [
+      "ga-data-interpretation-graphs-plots-maps-and-tables"
+    ],
+    "answer": "B",
+    "page": 4
+  },
+  {
+    "n": 6,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Thousands of years ago, some people began dairy farming. This coincided with a number of mutations in a particular gene that resulted in these people developing the ability to digest dairy milk.",
+      "Based on the given passage, which of the following can be inferred?"
+    ],
+    "options": {
+      "A": "All human beings can digest dairy milk.",
+      "B": "No human being can digest dairy milk.",
+      "C": "Digestion of dairy milk is essential for human beings.",
+      "D": "In human beings, digestion of dairy milk resulted from a mutated gene."
+    },
+    "topics": [
+      "ga-reading-and-comprehension",
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "D",
+    "page": 5
+  },
+  {
+    "n": 7,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "The probability of a boy or a girl being born is 1/2. For a family having only three children, what is the probability of having two girls and one boy?",
+    "options": {
+      "A": "3/8",
+      "B": "1/8",
+      "C": "1/4",
+      "D": "1/2"
+    },
+    "topics": [
+      "ga-elementary-statistics-and-probability"
+    ],
+    "answer": "A",
+    "page": 5
+  },
+  {
+    "n": 8,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Person 1 and Person 2 invest in three mutual funds A, B, and C. The amounts they invest in each of these mutual funds are given in the table.",
+      {
+        "type": "table",
+        "header": [
+          "",
+          "Mutual fund A",
+          "Mutual fund B",
+          "Mutual fund C"
+        ],
+        "rows": [
+          [
+            "Person 1",
+            "₹10,000",
+            "₹20,000",
+            "₹20,000"
+          ],
+          [
+            "Person 2",
+            "₹20,000",
+            "₹15,000",
+            "₹15,000"
+          ]
+        ]
+      },
+      "At the end of one year, the total amount that Person 1 gets is ₹500 more than Person 2. The annual rate of return for the mutual funds B and C is 15% each. What is the annual rate of return for the mutual fund A?"
+    ],
+    "options": {
+      "A": "7.5%",
+      "B": "10%",
+      "C": "15%",
+      "D": "20%"
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "B",
+    "page": 6
+  },
+  {
+    "n": 9,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Three different views of a dice are shown in the figure below.",
+      {
+        "type": "image",
+        "assetId": "da24_q09"
+      },
+      "The piece of paper that can be folded to make this dice is"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "da24_q09_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "da24_q09_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "da24_q09_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "da24_q09_d"
+        }
+      ]
+    },
+    "topics": [
+      "ga-paper-folding-cutting-and-patterns-in-2-and-3-dimensions"
+    ],
+    "answer": "A",
+    "page": 7
+  },
+  {
+    "n": 10,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Visualize two identical right circular cones such that one is inverted over the other and they share a common circular base. If a cutting plane passes through the vertices of the assembled cones, what shape does the outer boundary of the resulting cross-section make?",
+    "options": {
+      "A": "A rhombus",
+      "B": "A triangle",
+      "C": "An ellipse",
+      "D": "A hexagon"
+    },
+    "topics": [
+      "ga-paper-folding-cutting-and-patterns-in-2-and-3-dimensions",
+      "ga-mensuration-and-geometry"
+    ],
+    "answer": "A",
+    "page": 8
+  },
+  {
+    "n": 11,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the following statements:",
+      "(i) The mean and variance of a Poisson random variable are equal.",
+      "(ii) For a standard normal random variable, the mean is zero and the variance is one.",
+      "Which ONE of the following options is correct?"
+    ],
+    "options": {
+      "A": "Both (i) and (ii) are true",
+      "B": "(i) is true and (ii) is false",
+      "C": "(ii) is true and (i) is false",
+      "D": "Both (i) and (ii) are false"
+    },
+    "topics": [
+      "da-poisson",
+      "da-normal-and-standard-normal"
+    ],
+    "answer": "A",
+    "page": 9
+  },
+  {
+    "n": 12,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Three fair coins are tossed independently. ",
+      {
+        "type": "math",
+        "value": "T"
+      },
+      " is the event that two or more tosses result in heads. ",
+      {
+        "type": "math",
+        "value": "S"
+      },
+      " is the event that two or more tosses result in tails.",
+      "What is the probability of the event ",
+      {
+        "type": "math",
+        "value": "T \\cap S"
+      },
+      " ?"
+    ],
+    "options": {
+      "A": "0",
+      "B": "0.5",
+      "C": "0.25",
+      "D": "1"
+    },
+    "topics": [
+      "da-probability-axioms-sample-space-and-events",
+      "da-independent-events-and-mutually-exclusive-events"
+    ],
+    "answer": "A",
+    "page": 9
+  },
+  {
+    "n": 13,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the matrix ",
+      {
+        "type": "math",
+        "value": "\\boldsymbol{M} = \\begin{bmatrix} 2 & -1 \\\\ 3 & 1 \\end{bmatrix}",
+        "display": false
+      },
+      ".",
+      "Which ONE of the following statements is TRUE?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "The eigenvalues of "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{M}"
+        },
+        {
+          "type": "text",
+          "text": " are non-negative and real."
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "The eigenvalues of "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{M}"
+        },
+        {
+          "type": "text",
+          "text": " are complex conjugate pairs."
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "One eigenvalue of "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{M}"
+        },
+        {
+          "type": "text",
+          "text": " is positive and real, and another eigenvalue of "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{M}"
+        },
+        {
+          "type": "text",
+          "text": " is zero."
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "One eigenvalue of "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{M}"
+        },
+        {
+          "type": "text",
+          "text": " is non-negative and real, and another eigenvalue of "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{M}"
+        },
+        {
+          "type": "text",
+          "text": " is negative and real."
+        }
+      ]
+    },
+    "topics": [
+      "da-eigenvalues-and-eigenvectors"
+    ],
+    "answer": "B",
+    "page": 10
+  },
+  {
+    "n": 14,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider performing depth-first search (DFS) on an undirected and unweighted graph ",
+      {
+        "type": "math",
+        "value": "G"
+      },
+      " starting at vertex ",
+      {
+        "type": "math",
+        "value": "s"
+      },
+      ". For any vertex ",
+      {
+        "type": "math",
+        "value": "u"
+      },
+      " in ",
+      {
+        "type": "math",
+        "value": "G"
+      },
+      ", ",
+      {
+        "type": "math",
+        "value": "d[u]"
+      },
+      " is the length of the shortest path from ",
+      {
+        "type": "math",
+        "value": "s"
+      },
+      " to ",
+      {
+        "type": "math",
+        "value": "u"
+      },
+      ". Let ",
+      {
+        "type": "math",
+        "value": "(u, v)"
+      },
+      " be an edge in ",
+      {
+        "type": "math",
+        "value": "G"
+      },
+      " such that ",
+      {
+        "type": "math",
+        "value": "d[u] < d[v]"
+      },
+      ". If the edge ",
+      {
+        "type": "math",
+        "value": "(u, v)"
+      },
+      " is explored first in the direction from ",
+      {
+        "type": "math",
+        "value": "u"
+      },
+      " to ",
+      {
+        "type": "math",
+        "value": "v"
+      },
+      " during the above DFS, then ",
+      {
+        "type": "math",
+        "value": "(u, v)"
+      },
+      " becomes a ______ edge."
+    ],
+    "options": {
+      "A": "tree",
+      "B": "cross",
+      "C": "back",
+      "D": "gray"
+    },
+    "topics": [
+      "da-graph-traversals"
+    ],
+    "answer": "A",
+    "page": 10
+  },
+  {
+    "n": 15,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "For any twice differentiable function ",
+      {
+        "type": "math",
+        "value": "f: \\mathbb{R} \\to \\mathbb{R}"
+      },
+      ", if at some ",
+      {
+        "type": "math",
+        "value": "x^* \\in \\mathbb{R}"
+      },
+      ", ",
+      {
+        "type": "math",
+        "value": "f'(x^*) = 0"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "f''(x^*) > 0"
+      },
+      ", then the function ",
+      {
+        "type": "math",
+        "value": "f"
+      },
+      " necessarily has a ______ at ",
+      {
+        "type": "math",
+        "value": "x = x^*"
+      },
+      ".",
+      "Note: ℝ denotes the set of real numbers."
+    ],
+    "options": {
+      "A": "local minimum",
+      "B": "global minimum",
+      "C": "local maximum",
+      "D": "global maximum"
+    },
+    "topics": [
+      "da-maxima-and-minima"
+    ],
+    "answer": "A",
+    "page": 11
+  },
+  {
+    "n": 16,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Match the items in Column 1 with the items in Column 2 in the following table:",
+      {
+        "type": "table",
+        "header": [
+          "Column 1",
+          "Column 2"
+        ],
+        "rows": [
+          [
+            "(p) First In First Out",
+            "(i) Stacks"
+          ],
+          [
+            "(q) Lookup Operation",
+            "(ii) Queues"
+          ],
+          [
+            "(r) Last In First Out",
+            "(iii) Hash Tables"
+          ]
+        ]
+      }
+    ],
+    "options": {
+      "A": "(p) − (ii), (q) − (iii), (r) − (i)",
+      "B": "(p) − (ii), (q) − (i), (r) − (iii)",
+      "C": "(p) − (i), (q) − (ii), (r) − (iii)",
+      "D": "(p) − (i), (q) − (iii), (r) − (ii)"
+    },
+    "topics": [
+      "da-basic-data-structures",
+      "da-stacks",
+      "da-queues",
+      "da-hash-tables"
+    ],
+    "answer": "A",
+    "page": 11
+  },
+  {
+    "n": 17,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the dataset with six datapoints: ",
+      {
+        "type": "math",
+        "value": "\\{(\\boldsymbol{x}_1, y_1), (\\boldsymbol{x}_2, y_2), \\ldots, (\\boldsymbol{x}_6, y_6)\\}"
+      },
+      ", where ",
+      {
+        "type": "math",
+        "value": "\\boldsymbol{x}_1 = \\begin{bmatrix} 1 \\\\ 0 \\end{bmatrix}, \\boldsymbol{x}_2 = \\begin{bmatrix} 0 \\\\ 1 \\end{bmatrix}, \\boldsymbol{x}_3 = \\begin{bmatrix} 0 \\\\ -1 \\end{bmatrix}, \\boldsymbol{x}_4 = \\begin{bmatrix} -1 \\\\ 0 \\end{bmatrix}, \\boldsymbol{x}_5 = \\begin{bmatrix} 2 \\\\ 2 \\end{bmatrix}, \\boldsymbol{x}_6 = \\begin{bmatrix} -2 \\\\ -2 \\end{bmatrix}"
+      },
+      " and the labels are given by ",
+      {
+        "type": "math",
+        "value": "y_1 = y_2 = y_5 = 1"
+      },
+      ", and ",
+      {
+        "type": "math",
+        "value": "y_3 = y_4 = y_6 = -1"
+      },
+      ". A hard margin linear support vector machine is trained on the above dataset.",
+      "Which ONE of the following sets is a possible set of support vectors?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\{\\boldsymbol{x}_1, \\boldsymbol{x}_2, \\boldsymbol{x}_5\\}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\{\\boldsymbol{x}_3, \\boldsymbol{x}_4, \\boldsymbol{x}_5\\}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\{\\boldsymbol{x}_4, \\boldsymbol{x}_5\\}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\{\\boldsymbol{x}_1, \\boldsymbol{x}_2, \\boldsymbol{x}_3, \\boldsymbol{x}_4\\}"
+        }
+      ]
+    },
+    "topics": [
+      "da-support-vector-machine"
+    ],
+    "answer": "D",
+    "page": 12
+  },
+  {
+    "n": 18,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Match the items in Column 1 with the items in Column 2 in the following table:",
+      {
+        "type": "table",
+        "header": [
+          "Column 1",
+          "Column 2"
+        ],
+        "rows": [
+          [
+            "(p) Principal Component Analysis",
+            "(i) Discriminative Model"
+          ],
+          [
+            "(q) Naïve Bayes Classification",
+            "(ii) Dimensionality Reduction"
+          ],
+          [
+            "(r) Logistic Regression",
+            "(iii) Generative Model"
+          ]
+        ]
+      }
+    ],
+    "options": {
+      "A": "(p) − (iii), (q) − (i), (r) − (ii)",
+      "B": "(p) − (ii), (q) − (i), (r) − (iii)",
+      "C": "(p) − (ii), (q) − (iii), (r) − (i)",
+      "D": "(p) − (iii), (q) − (ii), (r) − (i)"
+    },
+    "topics": [
+      "da-principal-component-analysis",
+      "da-naive-bayes-classifier",
+      "da-logistic-regression"
+    ],
+    "answer": "C",
+    "page": 12
+  },
+  {
+    "n": 19,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Euclidean distance based ",
+      {
+        "type": "math",
+        "value": "k"
+      },
+      "-means clustering algorithm was run on a dataset of 100 points with ",
+      {
+        "type": "math",
+        "value": "k = 3"
+      },
+      ". If the points ",
+      {
+        "type": "math",
+        "value": "\\begin{bmatrix} 1 \\\\ 1 \\end{bmatrix}"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "\\begin{bmatrix} -1 \\\\ 1 \\end{bmatrix}"
+      },
+      " are both part of cluster 3, then which ONE of the following points is necessarily also part of cluster 3?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\begin{bmatrix} 0 \\\\ 0 \\end{bmatrix}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\begin{bmatrix} 0 \\\\ 2 \\end{bmatrix}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\begin{bmatrix} 2 \\\\ 0 \\end{bmatrix}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\begin{bmatrix} 0 \\\\ 1 \\end{bmatrix}"
+        }
+      ]
+    },
+    "topics": [
+      "da-k-means-and-k-medoid"
+    ],
+    "answer": "D",
+    "page": 13
+  },
+  {
+    "n": 20,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Given a dataset with ",
+      {
+        "type": "math",
+        "value": "K"
+      },
+      " binary-valued attributes (where ",
+      {
+        "type": "math",
+        "value": "K > 2"
+      },
+      ") for a two-class classification task, the number of parameters to be estimated for learning a naïve Bayes classifier is"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "2^K + 1"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "2K + 1"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "2^{K+1} + 1"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "K^2 + 1"
+        }
+      ]
+    },
+    "topics": [
+      "da-naive-bayes-classifier"
+    ],
+    "answer": "B",
+    "page": 13
+  },
+  {
+    "n": 21,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider performing uniform hashing on an open address hash table with load factor ",
+      {
+        "type": "math",
+        "value": "\\alpha = \\frac{n}{m} < 1"
+      },
+      ", where ",
+      {
+        "type": "math",
+        "value": "n"
+      },
+      " elements are stored in the table with ",
+      {
+        "type": "math",
+        "value": "m"
+      },
+      " slots. The expected number of probes in an unsuccessful search is at most ",
+      {
+        "type": "math",
+        "value": "\\frac{1}{1-\\alpha}"
+      },
+      ".",
+      "Inserting an element in this hash table requires at most ______ probes, on average."
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\ln\\left(\\frac{1}{1-\\alpha}\\right)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{1-\\alpha}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "1 + \\frac{\\alpha}{2}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{1+\\alpha}"
+        }
+      ]
+    },
+    "topics": [
+      "da-hash-tables"
+    ],
+    "answer": "B",
+    "page": 14
+  },
+  {
+    "n": 22,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "For any binary classification dataset, let ",
+      {
+        "type": "math",
+        "value": "S_B \\in \\mathbb{R}^{d \\times d}"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "S_W \\in \\mathbb{R}^{d \\times d}"
+      },
+      " be the between-class and within-class scatter (covariance) matrices, respectively. The Fisher linear discriminant is defined by ",
+      {
+        "type": "math",
+        "value": "u^* \\in \\mathbb{R}^d"
+      },
+      ", that maximizes",
+      {
+        "type": "math",
+        "value": "J(u) = \\frac{u^T S_B u}{u^T S_W u}",
+        "display": true
+      },
+      "If ",
+      {
+        "type": "math",
+        "value": "\\lambda = J(u^*)"
+      },
+      ", ",
+      {
+        "type": "math",
+        "value": "S_W"
+      },
+      " is non-singular and ",
+      {
+        "type": "math",
+        "value": "S_B \\neq 0"
+      },
+      ", then ",
+      {
+        "type": "math",
+        "value": "(u^*, \\lambda)"
+      },
+      " must satisfy which ONE of the following equations?",
+      "Note: ℝ denotes the set of real numbers."
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "S_W^{-1} S_B u^* = \\lambda u^*"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "S_W u^* = \\lambda S_B u^*"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "S_B S_W u^* = \\lambda u^*"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "{u^*}^T u^* = \\lambda^2"
+        }
+      ]
+    },
+    "topics": [
+      "da-linear-discriminant-analysis"
+    ],
+    "answer": "A",
+    "page": 14
+  },
+  {
+    "n": 23,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Let ",
+      {
+        "type": "math",
+        "value": "h_1"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "h_2"
+      },
+      " be two admissible heuristics used in ",
+      {
+        "type": "math",
+        "value": "A^*"
+      },
+      " search.",
+      "Which ONE of the following expressions is always an admissible heuristic?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "h_1 + h_2"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "h_1 \\times h_2"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "h_1 / h_2, (h_2 \\neq 0)"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "|h_1 - h_2|"
+        }
+      ]
+    },
+    "topics": [
+      "da-informed-search"
+    ],
+    "answer": "D",
+    "page": 15
+  },
+  {
+    "n": 24,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider five random variables ",
+      {
+        "type": "math",
+        "value": "U, V, W, X"
+      },
+      ", and ",
+      {
+        "type": "math",
+        "value": "Y"
+      },
+      " whose joint distribution satisfies:",
+      {
+        "type": "math",
+        "value": "P(U,V,W,X,Y) = P(U)P(V)P(W|U,V)P(X|W)P(Y|W)",
+        "display": true
+      },
+      "Which ONE of the following statements is FALSE?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "Y"
+        },
+        {
+          "type": "text",
+          "text": " is conditionally independent of "
+        },
+        {
+          "type": "math",
+          "value": "V"
+        },
+        {
+          "type": "text",
+          "text": " given "
+        },
+        {
+          "type": "math",
+          "value": "W"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "X"
+        },
+        {
+          "type": "text",
+          "text": " is conditionally independent of "
+        },
+        {
+          "type": "math",
+          "value": "U"
+        },
+        {
+          "type": "text",
+          "text": " given "
+        },
+        {
+          "type": "math",
+          "value": "W"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "U"
+        },
+        {
+          "type": "text",
+          "text": " and "
+        },
+        {
+          "type": "math",
+          "value": "V"
+        },
+        {
+          "type": "text",
+          "text": " are conditionally independent given "
+        },
+        {
+          "type": "math",
+          "value": "W"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "Y"
+        },
+        {
+          "type": "text",
+          "text": " and "
+        },
+        {
+          "type": "math",
+          "value": "X"
+        },
+        {
+          "type": "text",
+          "text": " are conditionally independent given "
+        },
+        {
+          "type": "math",
+          "value": "W"
+        }
+      ]
+    },
+    "topics": [
+      "da-conditional-independence-representation"
+    ],
+    "answer": "C",
+    "page": 15
+  },
+  {
+    "n": 25,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the following statement:",
+      "In adversarial search, α−β pruning can be applied to game trees of any depth where α is the (m) value choice we have formed so far at any choice point along the path for the MAX player and β is the (n) value choice we have formed so far at any choice point along the path for the MIN player.",
+      "Which ONE of the following choices of (m) and (n) makes the above statement valid?"
+    ],
+    "options": {
+      "A": "(m) = highest, (n) = highest",
+      "B": "(m) = lowest, (n) = highest",
+      "C": "(m) = highest, (n) = lowest",
+      "D": "(m) = lowest, (n) = lowest"
+    },
+    "topics": [
+      "da-adversarial-search"
+    ],
+    "answer": "C",
+    "page": 16
+  },
+  {
+    "n": 26,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider a database that includes the following relations:",
+      "Defender(name, rating, side, goals)",
+      "Forward(name, rating, assists, goals)",
+      "Team(name, club, price)",
+      "Which ONE of the following relational algebra expressions checks that every name occurring in Team appears in either Defender or Forward, where ϕ denotes the empty set?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\Pi_{name}(\\text{Team}) \\setminus (\\Pi_{name}(\\text{Defender}) \\cap \\Pi_{name}(\\text{Forward})) = \\phi"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "(\\Pi_{name}(\\text{Defender}) \\cap \\Pi_{name}(\\text{Forward})) \\setminus \\Pi_{name}(\\text{Team}) = \\phi"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\Pi_{name}(\\text{Team}) \\setminus (\\Pi_{name}(\\text{Defender}) \\cup \\Pi_{name}(\\text{Forward})) = \\phi"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "(\\Pi_{name}(\\text{Defender}) \\cup \\Pi_{name}(\\text{Forward})) \\setminus \\Pi_{name}(\\text{Team}) = \\phi"
+        }
+      ]
+    },
+    "topics": [
+      "da-relational-algebra"
+    ],
+    "answer": "C",
+    "page": 16
+  },
+  {
+    "n": 27,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Let the minimum, maximum, mean and standard deviation values for the attribute ",
+      {
+        "type": "math",
+        "value": "\\textit{income}"
+      },
+      " of data scientists be ₹46000, ₹170000, ₹96000, and ₹21000, respectively. The ",
+      {
+        "type": "math",
+        "value": "z"
+      },
+      "-score normalized ",
+      {
+        "type": "math",
+        "value": "\\textit{income}"
+      },
+      " value of ₹106000 is closest to which ONE of the following options?"
+    ],
+    "options": {
+      "A": "0.217",
+      "B": "0.476",
+      "C": "0.623",
+      "D": "2.304"
+    },
+    "topics": [
+      "da-data-transformation",
+      "da-normalization"
+    ],
+    "answer": "B",
+    "page": 17
+  },
+  {
+    "n": 28,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      "Consider the following tree traversals on a full binary tree:",
+      "(i) Preorder",
+      "(ii) Inorder",
+      "(iii) Postorder",
+      "Which of the following traversal options is/are sufficient to uniquely reconstruct the full binary tree?"
+    ],
+    "options": {
+      "A": "(i) and (ii)",
+      "B": "(ii) and (iii)",
+      "C": "(i) and (iii)",
+      "D": "(ii) only"
+    },
+    "topics": [
+      "da-trees"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "page": 17
+  },
+  {
+    "n": 29,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      "Let ",
+      {
+        "type": "math",
+        "value": "x"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "y"
+      },
+      " be two propositions. Which of the following statements is a tautology/are tautologies?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "(\\neg x \\wedge y) \\Rightarrow (y \\Rightarrow x)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "(x \\wedge \\neg y) \\Rightarrow (\\neg x \\Rightarrow y)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "(\\neg x \\wedge y) \\Rightarrow (\\neg x \\Rightarrow y)"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "(x \\wedge \\neg y) \\Rightarrow (y \\Rightarrow x)"
+        }
+      ]
+    },
+    "topics": [
+      "da-propositional-logic"
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "page": 18
+  },
+  {
+    "n": 30,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Consider sorting the following array of integers in ascending order using an in-place Quicksort algorithm that uses the last element as the pivot.",
+      {
+        "type": "table",
+        "header": [],
+        "rows": [
+          [
+            "60",
+            "70",
+            "80",
+            "90",
+            "100"
+          ]
+        ]
+      },
+      "The minimum number of swaps performed during this Quicksort is ______."
+    ],
+    "topics": [
+      "da-quicksort"
+    ],
+    "answer": 0,
+    "page": 18
+  },
+  {
+    "n": 31,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Consider the following two tables named Raider and Team in a relational database maintained by a Kabaddi league. The attribute ID in table Team references the primary key of the Raider table, ID.",
+      "Raider",
+      {
+        "type": "table",
+        "header": [
+          "ID",
+          "Name",
+          "Raids",
+          "RaidPoints"
+        ],
+        "rows": [
+          [
+            "1",
+            "Arjun",
+            "200",
+            "250"
+          ],
+          [
+            "2",
+            "Ankush",
+            "190",
+            "219"
+          ],
+          [
+            "3",
+            "Sunil",
+            "150",
+            "200"
+          ],
+          [
+            "4",
+            "Reza",
+            "150",
+            "190"
+          ],
+          [
+            "5",
+            "Pratham",
+            "175",
+            "220"
+          ],
+          [
+            "6",
+            "Gopal",
+            "193",
+            "215"
+          ]
+        ]
+      },
+      "Team",
+      {
+        "type": "table",
+        "header": [
+          "City",
+          "ID",
+          "BidPoints"
+        ],
+        "rows": [
+          [
+            "Jaipur",
+            "2",
+            "200"
+          ],
+          [
+            "Patna",
+            "3",
+            "195"
+          ],
+          [
+            "Hyderabad",
+            "5",
+            "175"
+          ],
+          [
+            "Jaipur",
+            "1",
+            "250"
+          ],
+          [
+            "Patna",
+            "4",
+            "200"
+          ],
+          [
+            "Jaipur",
+            "6",
+            "200"
+          ]
+        ]
+      },
+      "The SQL query described below is executed on this database:",
+      {
+        "type": "code",
+        "language": "sql",
+        "value": "SELECT *\nFROM Raider, Team\nWHERE Raider.ID=Team.ID AND City=“Jaipur” AND\nRaidPoints > 200;"
+      },
+      "The number of rows returned by this query is ______."
+    ],
+    "topics": [
+      "da-sql"
+    ],
+    "answer": 3,
+    "page": 19
+  },
+  {
+    "n": 32,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The fundamental operations in a double-ended queue D are:",
+      {
+        "type": "code",
+        "language": "text",
+        "value": "insertFirst(e) – Insert a new element e at the beginning of D.\ninsertLast(e) – Insert a new element e at the end of D.\nremoveFirst() – Remove and return the first element of D.\nremoveLast() – Remove and return the last element of D."
+      },
+      "In an empty double-ended queue, the following operations are performed:",
+      {
+        "type": "code",
+        "language": "text",
+        "value": "insertFirst(10)\ninsertLast(32)\na ← removeFirst()\ninsertLast(28)\ninsertLast(17)\na ← removeFirst()\na ← removeLast()"
+      },
+      "The value of a is ______."
+    ],
+    "topics": [
+      "da-queues"
+    ],
+    "answer": 17,
+    "page": 20
+  },
+  {
+    "n": 33,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Let ",
+      {
+        "type": "math",
+        "value": "f: \\mathbb{R} \\to \\mathbb{R}"
+      },
+      " be the function ",
+      {
+        "type": "math",
+        "value": "f(x) = \\frac{1}{1+e^{-x}}"
+      },
+      ".",
+      "The value of the derivative of ",
+      {
+        "type": "math",
+        "value": "f"
+      },
+      " at ",
+      {
+        "type": "math",
+        "value": "x"
+      },
+      " where ",
+      {
+        "type": "math",
+        "value": "f(x) = 0.4"
+      },
+      " is ______ (rounded off to two decimal places).",
+      "Note: ℝ denotes the set of real numbers."
+    ],
+    "topics": [
+      "da-limit-continuity-and-differentiability",
+      "da-functions-of-a-single-variable"
+    ],
+    "answer": 0.24,
+    "page": 20
+  },
+  {
+    "n": 34,
+    "type": "NAT",
+    "marks": 1,
+    "content": "The sample average of 50 data points is 40. The updated sample average after including a new data point taking the value of 142 is ______.",
+    "topics": [
+      "da-mean-median-mode-and-standard-deviation"
+    ],
+    "answer": 42,
+    "page": 21
+  },
+  {
+    "n": 35,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Consider the ",
+      {
+        "type": "math",
+        "value": "3 \\times 3"
+      },
+      " matrix ",
+      {
+        "type": "math",
+        "value": "\\boldsymbol{M} = \\begin{bmatrix} 1 & 2 & 3 \\\\ 3 & 1 & 3 \\\\ 4 & 3 & 6 \\end{bmatrix}"
+      },
+      ".",
+      "The determinant of ",
+      {
+        "type": "math",
+        "value": "(\\boldsymbol{M}^2 + 12\\boldsymbol{M})"
+      },
+      " is ______."
+    ],
+    "topics": [
+      "da-determinant-rank-and-nullity",
+      "da-eigenvalues-and-eigenvectors"
+    ],
+    "answer": 0,
+    "page": 21
+  },
+  {
+    "n": 36,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "A fair six-sided die (with faces numbered 1, 2, 3, 4, 5, 6) is repeatedly thrown independently. What is the expected number of times the die is thrown until two consecutive throws of even numbers are seen?",
+    "options": {
+      "A": "2",
+      "B": "4",
+      "C": "6",
+      "D": "8"
+    },
+    "topics": [
+      "da-conditional-expectation-and-variance",
+      "da-discrete-random-variables-and-probability-mass-functions"
+    ],
+    "answer": "C",
+    "page": 21
+  },
+  {
+    "n": 37,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Let ",
+      {
+        "type": "math",
+        "value": "f: \\mathbb{R} \\to \\mathbb{R}"
+      },
+      " be a function. Note: ℝ denotes the set of real numbers.",
+      {
+        "type": "math",
+        "value": "f(x) = \\begin{cases} -x, & \\text{if } x < -2 \\\\ ax^2 + bx + c, & \\text{if } x \\in [-2, 2] \\\\ x, & \\text{if } x > 2 \\end{cases}",
+        "display": true
+      },
+      "Which ONE of the following choices gives the values of ",
+      {
+        "type": "math",
+        "value": "a, b, c"
+      },
+      " that make the function ",
+      {
+        "type": "math",
+        "value": "f"
+      },
+      " continuous and differentiable?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "a = \\frac{1}{4}, b = 0, c = 1"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "a = \\frac{1}{2}, b = 0, c = 0"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "a = 0, b = 0, c = 0"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "a = 1, b = 1, c = -4"
+        }
+      ]
+    },
+    "topics": [
+      "da-limit-continuity-and-differentiability"
+    ],
+    "answer": "A",
+    "page": 22
+  },
+  {
+    "n": 38,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following Python code:",
+      {
+        "type": "code",
+        "language": "python",
+        "value": "def count(child_dict, i):\n    if i not in child_dict.keys():\n        return 1\n    ans = 1\n    for j in child_dict[i]:\n        ans += count(child_dict, j)\n    return ans\n\nchild_dict = dict()\nchild_dict[0] = [1,2]\nchild_dict[1] = [3,4,5]\nchild_dict[2] = [6,7,8]\nprint(count(child_dict,0))"
+      },
+      "Which ONE of the following is the output of this code?"
+    ],
+    "options": {
+      "A": "6",
+      "B": "1",
+      "C": "8",
+      "D": "9"
+    },
+    "topics": [
+      "da-programming-in-python",
+      "da-trees"
+    ],
+    "answer": "D",
+    "page": 23
+  },
+  {
+    "n": 39,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the function computeS(X) whose pseudocode is given below:",
+      {
+        "type": "pseudocode",
+        "value": "computeS(X)\nS[1] ← 1\nfor i ← 2 to length(X)\n    S[i] ← 1\n    if X[i−1] ≤ X[i]\n        S[i] ← S[i] + S[i−1]\n    end if\nend for\nreturn S"
+      },
+      "Which ONE of the following values is returned by the function computeS(X) for X = [6, 3, 5, 4, 10]?"
+    ],
+    "options": {
+      "A": "[1, 1, 2, 3, 4]",
+      "B": "[1, 1, 2, 3, 3]",
+      "C": "[1, 1, 2, 1, 2]",
+      "D": "[1, 1, 2, 1, 5]"
+    },
+    "topics": [
+      "da-programming-in-python",
+      "da-basic-data-structures"
+    ],
+    "answer": "C",
+    "page": 24
+  },
+  {
+    "n": 40,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Let ",
+      {
+        "type": "math",
+        "value": "F(n)"
+      },
+      " denote the maximum number of comparisons made while searching for an entry in a sorted array of size ",
+      {
+        "type": "math",
+        "value": "n"
+      },
+      " using binary search.",
+      "Which ONE of the following options is TRUE?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "F(n) = F(\\lfloor n/2 \\rfloor) + 1"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "F(n) = F(\\lfloor n/2 \\rfloor) + F(\\lceil n/2 \\rceil)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "F(n) = F(\\lfloor n/2 \\rfloor)"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "F(n) = F(n-1) + 1"
+        }
+      ]
+    },
+    "topics": [
+      "da-binary-search"
+    ],
+    "answer": "A",
+    "page": 25
+  },
+  {
+    "n": 41,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following Python function:",
+      {
+        "type": "code",
+        "language": "python",
+        "value": "def fun(D, s1, s2):\n    if s1 < s2:\n        D[s1], D[s2] = D[s2], D[s1]\n        fun(D, s1+1, s2-1)"
+      },
+      "What does this Python function fun() do? Select the ONE appropriate option below."
+    ],
+    "options": {
+      "A": "It finds the smallest element in D from index s1 to s2, both inclusive.",
+      "B": "It performs a merge sort in-place on this list D between indices s1 and s2, both inclusive.",
+      "C": "It reverses the list D between indices s1 and s2, both inclusive.",
+      "D": "It swaps the elements in D at indices s1 and s2, and leaves the remaining elements unchanged."
+    },
+    "topics": [
+      "da-programming-in-python"
+    ],
+    "answer": "C",
+    "page": 25
+  },
+  {
+    "n": 42,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the table below, where the ",
+      {
+        "type": "math",
+        "value": "(i, j)^{th}"
+      },
+      " element of the table is the distance between points ",
+      {
+        "type": "math",
+        "value": "x_i"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "x_j"
+      },
+      ". Single linkage clustering is performed on data points, ",
+      {
+        "type": "math",
+        "value": "x_1, x_2, x_3, x_4, x_5"
+      },
+      ".",
+      {
+        "type": "table",
+        "header": [
+          "",
+          "x₁",
+          "x₂",
+          "x₃",
+          "x₄",
+          "x₅"
+        ],
+        "rows": [
+          [
+            "x₁",
+            "0",
+            "1",
+            "4",
+            "3",
+            "6"
+          ],
+          [
+            "x₂",
+            "1",
+            "0",
+            "3",
+            "5",
+            "3"
+          ],
+          [
+            "x₃",
+            "4",
+            "3",
+            "0",
+            "2",
+            "5"
+          ],
+          [
+            "x₄",
+            "3",
+            "5",
+            "2",
+            "0",
+            "1"
+          ],
+          [
+            "x₅",
+            "6",
+            "3",
+            "5",
+            "1",
+            "0"
+          ]
+        ]
+      },
+      "Which ONE of the following is the correct representation of the clusters produced?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "da24_q42_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "da24_q42_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "da24_q42_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "da24_q42_d"
+        }
+      ]
+    },
+    "topics": [
+      "da-hierarchical-clustering-top-down-bottom-up-single-linkage-mu"
+    ],
+    "answer": "A",
+    "page": 26
+  },
+  {
+    "n": 43,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the two neural networks (NNs) shown in Figures 1 and 2, with ",
+      {
+        "type": "math",
+        "value": "ReLU"
+      },
+      " activation (",
+      {
+        "type": "math",
+        "value": "ReLU(z) = \\max\\{0, z\\}, \\forall z \\in \\mathbb{R}"
+      },
+      "). ℝ denotes the set of real numbers. The connections and their corresponding weights are shown in the Figures. The biases at every neuron are set to 0. For what values of ",
+      {
+        "type": "math",
+        "value": "p, q, r"
+      },
+      " in Figure 2 are the two NNs equivalent, when ",
+      {
+        "type": "math",
+        "value": "x_1, x_2, x_3"
+      },
+      " are positive?",
+      {
+        "type": "image",
+        "assetId": "da24_q43"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "p = 36, q = 24, r = 24"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "p = 24, q = 24, r = 36"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "p = 18, q = 36, r = 24"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "p = 36, q = 36, r = 36"
+        }
+      ]
+    },
+    "topics": [
+      "da-feed-forward-neural-network",
+      "da-multi-layer-perceptron"
+    ],
+    "answer": "A",
+    "page": 27
+  },
+  {
+    "n": 44,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Consider a state space where the start state is number 1. The successor function for the state numbered n returns two states numbered n+1 and n+2. Assume that the states in the unexpanded state list are expanded in the ascending order of numbers and the previously expanded states are not added to the unexpanded state list. Which ONE of the following statements about breadth-first search (BFS) and depth-first search (DFS) is true, when reaching the goal state number 6?",
+    "options": {
+      "A": "BFS expands more states than DFS.",
+      "B": "DFS expands more states than BFS.",
+      "C": "Both BFS and DFS expand equal number of states.",
+      "D": "Both BFS and DFS do not reach the goal state number 6."
+    },
+    "topics": [
+      "da-uninformed-search"
+    ],
+    "answer": "C",
+    "page": 28
+  },
+  {
+    "n": 45,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following sorting algorithms:",
+      "(i) Bubble sort",
+      "(ii) Insertion sort",
+      "(iii) Selection sort",
+      "Which ONE among the following choices of sorting algorithms sorts the numbers in the array [4, 3, 2, 1, 5] in increasing order after exactly two passes over the array?"
+    ],
+    "options": {
+      "A": "(i) only",
+      "B": "(iii) only",
+      "C": "(i) and (iii) only",
+      "D": "(ii) and (iii) only"
+    },
+    "topics": [
+      "da-bubble-sort",
+      "da-insertion-sort",
+      "da-selection-sort"
+    ],
+    "answer": "B",
+    "page": 28
+  },
+  {
+    "n": 46,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Given the relational schema ",
+      {
+        "type": "math",
+        "value": "R = (U, V, W, X, Y, Z)"
+      },
+      " and the set of functional dependencies:",
+      {
+        "type": "math",
+        "value": "\\{U \\to V, U \\to W, WX \\to Y, WX \\to Z, V \\to X\\}",
+        "display": true
+      },
+      "Which of the following functional dependencies can be derived from the above set?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "VW \\to YZ"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "WX \\to YZ"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "VW \\to U"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "VW \\to Y"
+        }
+      ]
+    },
+    "topics": [
+      "da-normal-form",
+      "da-integrity-constraints"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "page": 29
+  },
+  {
+    "n": 47,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Select all choices that are subspaces of ",
+      {
+        "type": "math",
+        "value": "\\mathbb{R}^3"
+      },
+      ".",
+      "Note: ℝ denotes the set of real numbers."
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\left\\{ \\mathbf{x} = \\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{bmatrix} \\in \\mathbb{R}^3 : \\mathbf{x} = \\alpha \\begin{bmatrix} 1 \\\\ 1 \\\\ 0 \\end{bmatrix} + \\beta \\begin{bmatrix} 1 \\\\ 0 \\\\ 0 \\end{bmatrix}, \\alpha, \\beta \\in \\mathbb{R} \\right\\}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\left\\{ \\mathbf{x} = \\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{bmatrix} \\in \\mathbb{R}^3 : \\mathbf{x} = \\alpha^2 \\begin{bmatrix} 1 \\\\ 2 \\\\ 0 \\end{bmatrix} + \\beta^2 \\begin{bmatrix} 1 \\\\ 0 \\\\ 1 \\end{bmatrix}, \\alpha, \\beta \\in \\mathbb{R} \\right\\}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\left\\{ \\mathbf{x} = \\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{bmatrix} \\in \\mathbb{R}^3 : 5x_1 + 2x_3 = 0, 4x_1 - 2x_2 + 3x_3 = 0 \\right\\}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\left\\{ \\mathbf{x} = \\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{bmatrix} \\in \\mathbb{R}^3 : 5x_1 + 2x_3 + 4 = 0 \\right\\}"
+        }
+      ]
+    },
+    "topics": [
+      "da-vector-space-and-subspaces"
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "page": 30
+  },
+  {
+    "n": 48,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Which of the following statements is/are TRUE?",
+      "Note: ℝ denotes the set of real numbers."
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "There exist "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{M} \\in \\mathbb{R}^{3 \\times 3}, \\boldsymbol{p} \\in \\mathbb{R}^3"
+        },
+        {
+          "type": "text",
+          "text": ", and "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{q} \\in \\mathbb{R}^3"
+        },
+        {
+          "type": "text",
+          "text": " such that "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{M}\\mathbf{x} = \\boldsymbol{p}"
+        },
+        {
+          "type": "text",
+          "text": " has a unique solution and "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{M}\\mathbf{x} = \\boldsymbol{q}"
+        },
+        {
+          "type": "text",
+          "text": " has infinite solutions."
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "There exist "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{M} \\in \\mathbb{R}^{3 \\times 3}, \\boldsymbol{p} \\in \\mathbb{R}^3"
+        },
+        {
+          "type": "text",
+          "text": ", and "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{q} \\in \\mathbb{R}^3"
+        },
+        {
+          "type": "text",
+          "text": " such that "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{M}\\mathbf{x} = \\boldsymbol{p}"
+        },
+        {
+          "type": "text",
+          "text": " has no solutions and "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{M}\\mathbf{x} = \\boldsymbol{q}"
+        },
+        {
+          "type": "text",
+          "text": " has infinite solutions."
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "There exist "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{M} \\in \\mathbb{R}^{2 \\times 3}, \\boldsymbol{p} \\in \\mathbb{R}^2"
+        },
+        {
+          "type": "text",
+          "text": ", and "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{q} \\in \\mathbb{R}^2"
+        },
+        {
+          "type": "text",
+          "text": " such that "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{M}\\mathbf{x} = \\boldsymbol{p}"
+        },
+        {
+          "type": "text",
+          "text": " has a unique solution and "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{M}\\mathbf{x} = \\boldsymbol{q}"
+        },
+        {
+          "type": "text",
+          "text": " has infinite solutions."
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "There exist "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{M} \\in \\mathbb{R}^{3 \\times 2}, \\boldsymbol{p} \\in \\mathbb{R}^3"
+        },
+        {
+          "type": "text",
+          "text": ", and "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{q} \\in \\mathbb{R}^3"
+        },
+        {
+          "type": "text",
+          "text": " such that "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{M}\\mathbf{x} = \\boldsymbol{p}"
+        },
+        {
+          "type": "text",
+          "text": " has a unique solution and "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{M}\\mathbf{x} = \\boldsymbol{q}"
+        },
+        {
+          "type": "text",
+          "text": " has no solutions."
+        }
+      ]
+    },
+    "topics": [
+      "da-systems-of-linear-equations",
+      "da-solutions-of-linear-systems"
+    ],
+    "answer": [
+      "B",
+      "D"
+    ],
+    "page": 31
+  },
+  {
+    "n": 49,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Let ℝ be the set of real numbers, ",
+      {
+        "type": "math",
+        "value": "U"
+      },
+      " be a subspace of ",
+      {
+        "type": "math",
+        "value": "\\mathbb{R}^3"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "\\boldsymbol{M} \\in \\mathbb{R}^{3 \\times 3}"
+      },
+      " be the matrix corresponding to the projection on to the subspace ",
+      {
+        "type": "math",
+        "value": "U"
+      },
+      ".",
+      "Which of the following statements is/are TRUE?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "If "
+        },
+        {
+          "type": "math",
+          "value": "U"
+        },
+        {
+          "type": "text",
+          "text": " is a 1-dimensional subspace of "
+        },
+        {
+          "type": "math",
+          "value": "\\mathbb{R}^3"
+        },
+        {
+          "type": "text",
+          "text": ", then the null space of "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{M}"
+        },
+        {
+          "type": "text",
+          "text": " is a 1-dimensional subspace."
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "If "
+        },
+        {
+          "type": "math",
+          "value": "U"
+        },
+        {
+          "type": "text",
+          "text": " is a 2-dimensional subspace of "
+        },
+        {
+          "type": "math",
+          "value": "\\mathbb{R}^3"
+        },
+        {
+          "type": "text",
+          "text": ", then the null space of "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{M}"
+        },
+        {
+          "type": "text",
+          "text": " is a 1-dimensional subspace."
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\boldsymbol{M}^2 = \\boldsymbol{M}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\boldsymbol{M}^3 = \\boldsymbol{M}"
+        }
+      ]
+    },
+    "topics": [
+      "da-projections",
+      "da-projection-matrix",
+      "da-idempotent-matrix"
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "page": 32
+  },
+  {
+    "n": 50,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Consider the function ",
+      {
+        "type": "math",
+        "value": "f: \\mathbb{R} \\to \\mathbb{R}"
+      },
+      " where ℝ is the set of all real numbers.",
+      {
+        "type": "math",
+        "value": "f(x) = \\frac{x^4}{4} - \\frac{2x^3}{3} - \\frac{3x^2}{2} + 1",
+        "display": true
+      },
+      "Which of the following statements is/are TRUE?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "x = 0"
+        },
+        {
+          "type": "text",
+          "text": " is a local maximum of "
+        },
+        {
+          "type": "math",
+          "value": "f"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "x = 3"
+        },
+        {
+          "type": "text",
+          "text": " is a local minimum of "
+        },
+        {
+          "type": "math",
+          "value": "f"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "x = -1"
+        },
+        {
+          "type": "text",
+          "text": " is a local maximum of "
+        },
+        {
+          "type": "math",
+          "value": "f"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "x = 0"
+        },
+        {
+          "type": "text",
+          "text": " is a local minimum of "
+        },
+        {
+          "type": "math",
+          "value": "f"
+        }
+      ]
+    },
+    "topics": [
+      "da-maxima-and-minima",
+      "da-optimization-involving-a-single-variable"
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "page": 32
+  },
+  {
+    "n": 51,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Consider the directed acyclic graph (DAG) below:",
+      {
+        "type": "image",
+        "assetId": "da24_q51"
+      },
+      "Which of the following is/are valid vertex orderings that can be obtained from a topological sort of the DAG?"
+    ],
+    "options": {
+      "A": "P Q R S T U V",
+      "B": "P R Q V S U T",
+      "C": "P Q R S V U T",
+      "D": "P R Q S V T U"
+    },
+    "topics": [
+      "da-introduction-to-graph-theory",
+      "da-basic-graph-algorithms"
+    ],
+    "answer": [
+      "B",
+      "D"
+    ],
+    "page": 33
+  },
+  {
+    "n": 52,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Let ",
+      {
+        "type": "math",
+        "value": "H, I, L"
+      },
+      ", and ",
+      {
+        "type": "math",
+        "value": "N"
+      },
+      " represent height, number of internal nodes, number of leaf nodes, and the total number of nodes respectively in a rooted binary tree.",
+      "Which of the following statements is/are always TRUE?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "L \\le I + 1"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "H + 1 \\le N \\le 2^{H+1} - 1"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "H \\le I \\le 2^H - 1"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "H \\le L \\le 2^{H-1}"
+        }
+      ]
+    },
+    "topics": [
+      "da-trees"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "page": 34
+  },
+  {
+    "n": 53,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Consider the following figures representing datasets consisting of two-dimensional features with two classes denoted by circles and squares.",
+      {
+        "type": "image",
+        "assetId": "da24_q53"
+      },
+      "Which of the following is/are TRUE?"
+    ],
+    "options": {
+      "A": "(i) is linearly separable.",
+      "B": "(ii) is linearly separable.",
+      "C": "(iii) is linearly separable.",
+      "D": "(iv) is linearly separable."
+    },
+    "topics": [
+      "da-support-vector-machine",
+      "da-supervised-learning"
+    ],
+    "answer": [
+      "A",
+      "D"
+    ],
+    "page": 35
+  },
+  {
+    "n": 54,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Let game(ball, rugby) be true if the ball is used in rugby and false otherwise.",
+      "Let shape(ball, round) be true if the ball is round and false otherwise.",
+      "Consider the following logical sentences:",
+      "s1: ∀ball ¬game(ball, rugby) ⇒ shape(ball, round)",
+      "s2: ∀ball ¬shape(ball, round) ⇒ game(ball, rugby)",
+      "s3: ∀ball game(ball, rugby) ⇒ ¬shape(ball, round)",
+      "s4: ∀ball shape(ball, round) ⇒ ¬game(ball, rugby)",
+      "Which of the following choices is/are logical representations of the assertion, “All balls are round except balls used in rugby”?"
+    ],
+    "options": {
+      "A": "s1 ∧ s3",
+      "B": "s1 ∧ s2",
+      "C": "s2 ∧ s3",
+      "D": "s3 ∧ s4"
+    },
+    "topics": [
+      "da-predicate-logic"
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "page": 36
+  },
+  {
+    "n": 55,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "An OTT company is maintaining a large disk-based relational database of different movies with the following schema:",
+      {
+        "type": "code",
+        "language": "text",
+        "value": "Movie(ID, CustomerRating)\nGenre(ID, Name)\nMovie_Genre(MovieID, GenreID)"
+      },
+      "Consider the following SQL query on the relation database above:",
+      {
+        "type": "code",
+        "language": "sql",
+        "value": "SELECT *\nFROM Movie, Genre, Movie_Genre\nWHERE\n     Movie.CustomerRating > 3.4 AND\n     Genre.Name = “Comedy” AND\n     Movie_Genre.MovieID = Movie.ID AND\n     Movie_Genre.GenreID = Genre.ID;"
+      },
+      "This SQL query can be sped up using which of the following indexing options?"
+    ],
+    "options": {
+      "A": "B⁺ tree on all the attributes.",
+      "B": "Hash index on Genre.Name and B⁺ tree on the remaining attributes.",
+      "C": "Hash index on Movie.CustomerRating and B⁺ tree on the remaining attributes.",
+      "D": "Hash index on all the attributes."
+    },
+    "topics": [
+      "da-indexing",
+      "da-sql"
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "page": 37
+  },
+  {
+    "n": 56,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Let ",
+      {
+        "type": "math",
+        "value": "X"
+      },
+      " be a random variable uniformly distributed in the interval [1, 3] and ",
+      {
+        "type": "math",
+        "value": "Y"
+      },
+      " be a random variable uniformly distributed in the interval [2, 4]. If ",
+      {
+        "type": "math",
+        "value": "X"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "Y"
+      },
+      " are independent of each other, the probability ",
+      {
+        "type": "math",
+        "value": "P(X \\ge Y)"
+      },
+      " is ______ (rounded off to three decimal places)."
+    ],
+    "topics": [
+      "da-uniform",
+      "da-continuous-random-variables-and-probability-distribution-fun"
+    ],
+    "answer": 0.125,
+    "page": 37
+  },
+  {
+    "n": 57,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Let ",
+      {
+        "type": "math",
+        "value": "X"
+      },
+      " be a random variable exponentially distributed with parameter ",
+      {
+        "type": "math",
+        "value": "\\lambda > 0"
+      },
+      ". The probability density function of ",
+      {
+        "type": "math",
+        "value": "X"
+      },
+      " is given by:",
+      {
+        "type": "math",
+        "value": "f_X(x) = \\begin{cases} \\lambda e^{-\\lambda x}, & x \\ge 0 \\\\ 0, & \\text{otherwise} \\end{cases}",
+        "display": true
+      },
+      "If ",
+      {
+        "type": "math",
+        "value": "5E(X) = Var(X)"
+      },
+      ", where ",
+      {
+        "type": "math",
+        "value": "E(X)"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "Var(X)"
+      },
+      " indicate the expectation and variance of ",
+      {
+        "type": "math",
+        "value": "X"
+      },
+      ", respectively, the value of ",
+      {
+        "type": "math",
+        "value": "\\lambda"
+      },
+      " is ______ (rounded off to one decimal place)."
+    ],
+    "topics": [
+      "da-exponential"
+    ],
+    "answer": 0.2,
+    "page": 38
+  },
+  {
+    "n": 58,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider two events ",
+      {
+        "type": "math",
+        "value": "T"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "S"
+      },
+      ". Let ",
+      {
+        "type": "math",
+        "value": "\\overline{T}"
+      },
+      " denote the complement of the event ",
+      {
+        "type": "math",
+        "value": "T"
+      },
+      ". The probability associated with different events are given as follows:",
+      {
+        "type": "math",
+        "value": "P(\\overline{T}) = 0.6, \\quad P(S|T) = 0.3, \\quad P(S|\\overline{T}) = 0.6",
+        "display": true
+      },
+      "Then, ",
+      {
+        "type": "math",
+        "value": "P(T|S)"
+      },
+      " is ______ (rounded off to two decimal places)."
+    ],
+    "topics": [
+      "da-bayes-theorem",
+      "da-marginal-conditional-and-joint-probability"
+    ],
+    "answer": 0.25,
+    "page": 38
+  },
+  {
+    "n": 59,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider a joint probability density function of two random variables ",
+      {
+        "type": "math",
+        "value": "X"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "Y"
+      },
+      {
+        "type": "math",
+        "value": "f_{X,Y}(x, y) = \\begin{cases} 2xy, & 0 < x < 2, \\quad 0 < y < x \\\\ 0, & \\text{otherwise} \\end{cases}",
+        "display": true
+      },
+      "Then, ",
+      {
+        "type": "math",
+        "value": "E[Y|X = 1.5]"
+      },
+      " is ______."
+    ],
+    "topics": [
+      "da-conditional-expectation-and-variance",
+      "da-conditional-pdf"
+    ],
+    "answer": 1,
+    "page": 38
+  },
+  {
+    "n": 60,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Evaluate the following limit:",
+      {
+        "type": "math",
+        "value": "\\lim_{x \\to 0} \\frac{\\ln((x^2 + 1)\\cos x)}{x^2} = \\text{______}.",
+        "display": true
+      }
+    ],
+    "topics": [
+      "da-limit-continuity-and-differentiability"
+    ],
+    "answer": 0.5,
+    "page": 38
+  },
+  {
+    "n": 61,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Let ",
+      {
+        "type": "math",
+        "value": "\\boldsymbol{u} = \\begin{bmatrix} 1 \\\\ 2 \\\\ 3 \\\\ 4 \\\\ 5 \\end{bmatrix}"
+      },
+      ", and let ",
+      {
+        "type": "math",
+        "value": "\\sigma_1, \\sigma_2, \\sigma_3, \\sigma_4, \\sigma_5"
+      },
+      " be the singular values of the matrix ",
+      {
+        "type": "math",
+        "value": "\\boldsymbol{M} = \\boldsymbol{u}\\boldsymbol{u}^T"
+      },
+      " (where ",
+      {
+        "type": "math",
+        "value": "\\boldsymbol{u}^T"
+      },
+      " is the transpose of ",
+      {
+        "type": "math",
+        "value": "\\boldsymbol{u}"
+      },
+      "). The value of ",
+      {
+        "type": "math",
+        "value": "\\sum_{i=1}^{5} \\sigma_i"
+      },
+      " is ______."
+    ],
+    "topics": [
+      "da-singular-value-decomposition"
+    ],
+    "answer": 55,
+    "page": 39
+  },
+  {
+    "n": 62,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Details of ten international cricket games between two teams “Green” and “Blue” are given in Table C. This table consists of matches played on different pitches, across formats along with their winners. The attribute Pitch can take one of two values: spin-friendly (represented as S) or pace-friendly (represented as F). The attribute Format can take one of two values: one-day match (represented as O) or test match (represented as T).",
+      "A cricket organization would like to use the information given in Table C to develop a decision-tree model to predict outcomes of future games between these two teams.",
+      "To develop such a model, the computed InformationGain(C, Pitch) with respect to the Target is ______ (rounded off to two decimal places).",
+      "Table C",
+      {
+        "type": "table",
+        "header": [
+          "Match Number",
+          "Pitch",
+          "Format",
+          "Winner (Target)"
+        ],
+        "rows": [
+          [
+            "1",
+            "S",
+            "T",
+            "Green"
+          ],
+          [
+            "2",
+            "S",
+            "T",
+            "Blue"
+          ],
+          [
+            "3",
+            "F",
+            "O",
+            "Blue"
+          ],
+          [
+            "4",
+            "S",
+            "O",
+            "Blue"
+          ],
+          [
+            "5",
+            "F",
+            "T",
+            "Green"
+          ],
+          [
+            "6",
+            "F",
+            "O",
+            "Blue"
+          ],
+          [
+            "7",
+            "S",
+            "O",
+            "Green"
+          ],
+          [
+            "8",
+            "F",
+            "T",
+            "Blue"
+          ],
+          [
+            "9",
+            "F",
+            "O",
+            "Blue"
+          ],
+          [
+            "10",
+            "S",
+            "O",
+            "Green"
+          ]
+        ]
+      }
+    ],
+    "topics": [
+      "da-decision-trees"
+    ],
+    "answer": {
+      "min": 0.12,
+      "max": 0.13
+    },
+    "page": 39
+  },
+  {
+    "n": 63,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Given the two-dimensional dataset consisting of 5 data points from two classes (circles and squares) and assume that the Euclidean distance is used to measure the distance between two points. The minimum odd value of ",
+      {
+        "type": "math",
+        "value": "k"
+      },
+      " in ",
+      {
+        "type": "math",
+        "value": "k"
+      },
+      "-nearest neighbor algorithm for which the diamond (◊) shaped data point is assigned the label square is ______.",
+      {
+        "type": "image",
+        "assetId": "da24_q63"
+      }
+    ],
+    "topics": [
+      "da-k-nearest-neighbour"
+    ],
+    "answer": 5,
+    "page": 40
+  },
+  {
+    "n": 64,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Given the following Bayesian Network consisting of four Bernoulli random variables and the associated conditional probability tables:",
+      {
+        "type": "image",
+        "assetId": "da24_q64"
+      },
+      {
+        "type": "table",
+        "header": [
+          "",
+          "P(·)"
+        ],
+        "rows": [
+          [
+            "U = 0",
+            "0.5"
+          ],
+          [
+            "U = 1",
+            "0.5"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "header": [
+          "",
+          "P(V = 0| ·)",
+          "P(V = 1| ·)"
+        ],
+        "rows": [
+          [
+            "U = 0",
+            "0.5",
+            "0.5"
+          ],
+          [
+            "U = 1",
+            "0.5",
+            "0.5"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "header": [
+          "",
+          "P(W = 0| ·)",
+          "P(W = 1| ·)"
+        ],
+        "rows": [
+          [
+            "U = 0",
+            "1",
+            "0"
+          ],
+          [
+            "U = 1",
+            "0",
+            "1"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "header": [
+          "",
+          "",
+          "P(Z = 0| ·)",
+          "P(Z = 1| ·)"
+        ],
+        "rows": [
+          [
+            "V = 0",
+            "W = 0",
+            "0.5",
+            "0.5"
+          ],
+          [
+            "V = 0",
+            "W = 1",
+            "1",
+            "0"
+          ],
+          [
+            "V = 1",
+            "W = 0",
+            "1",
+            "0"
+          ],
+          [
+            "V = 1",
+            "W = 1",
+            "0.5",
+            "0.5"
+          ]
+        ]
+      },
+      "The value of ",
+      {
+        "type": "math",
+        "value": "P(U = 1, V = 1, W = 1, Z = 1)"
+      },
+      " = ______ (rounded off to three decimal places)."
+    ],
+    "topics": [
+      "da-conditional-independence-representation",
+      "da-exact-inference-through-variable-elimination"
+    ],
+    "answer": 0.125,
+    "page": 41
+  },
+  {
+    "n": 65,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Two fair coins are tossed independently. ",
+      {
+        "type": "math",
+        "value": "X"
+      },
+      " is a random variable that takes a value of 1 if both tosses are heads and 0 otherwise. ",
+      {
+        "type": "math",
+        "value": "Y"
+      },
+      " is a random variable that takes a value of 1 if at least one of the tosses is heads and 0 otherwise.",
+      "The value of the covariance of ",
+      {
+        "type": "math",
+        "value": "X"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "Y"
+      },
+      " is ______ (rounded off to three decimal places)."
+    ],
+    "topics": [
+      "da-correlation-and-covariance"
+    ],
+    "answer": {
+      "min": 0.062,
+      "max": 0.063
+    },
+    "page": 41
+  }
+]

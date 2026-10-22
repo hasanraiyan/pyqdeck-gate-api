@@ -833,6 +833,118 @@
     "altText": "Circuit: inputs A and B go to a 2:4 decoder Q; outputs D0 and D3 go to inputs 0 and 3 of a 4-to-1 multiplexer M; inputs 1 and 2 of M are tied to 0 and 1; S1 and S0 are the select lines; output Y"
   },
   {
+    "id": "da24_q02",
+    "url": "/static/images/da24_q02.png",
+    "width": 700,
+    "height": 600,
+    "altText": "An ellipse containing a rectangle-like shape with chamfered corners, inside which is a circle divided into three sectors; the regions between give 15 parts in all"
+  },
+  {
+    "id": "da24_q05",
+    "url": "/static/images/da24_q05.png",
+    "width": 600,
+    "height": 615,
+    "altText": "Pie chart titled Share of valid votes: A 40%, B 25%, C 20%, D 15%"
+  },
+  {
+    "id": "da24_q09",
+    "url": "/static/images/da24_q09.png",
+    "width": 680,
+    "height": 200,
+    "altText": "Three views of a die: first shows 5 on top with 4 and 1 on the sides; second shows 4 on top with 6 and 3; third shows 2 on top with 6 and 5"
+  },
+  {
+    "id": "da24_q09_a",
+    "url": "/static/images/da24_q09_a.png",
+    "width": 328,
+    "height": 360,
+    "altText": "Net of a die: top row 5 and 1; then 4, 6 stacked below 1; bottom row 2 and 3"
+  },
+  {
+    "id": "da24_q09_b",
+    "url": "/static/images/da24_q09_b.png",
+    "width": 328,
+    "height": 360,
+    "altText": "Net of a die: top row 5 and 1; then 4, 2 stacked below 1; bottom row 6 and 3"
+  },
+  {
+    "id": "da24_q09_c",
+    "url": "/static/images/da24_q09_c.png",
+    "width": 328,
+    "height": 360,
+    "altText": "Net of a die: top row 5 and 1; then 3, 2 stacked below 1; bottom row 4 and 6"
+  },
+  {
+    "id": "da24_q09_d",
+    "url": "/static/images/da24_q09_d.png",
+    "width": 328,
+    "height": 332,
+    "altText": "Net of a die: top row 5 and 1; then 4, 6 stacked below 1; bottom row 3 and 2"
+  },
+  {
+    "id": "da24_q42_a",
+    "url": "/static/images/da24_q42_a.png",
+    "width": 384,
+    "height": 240,
+    "altText": "Dendrogram: x1 and x2 merge; x4 and x5 merge, then x3 joins them; the two groups merge last"
+  },
+  {
+    "id": "da24_q42_b",
+    "url": "/static/images/da24_q42_b.png",
+    "width": 384,
+    "height": 228,
+    "altText": "Dendrogram: x1 and x2 merge, then x3 joins them; x4 and x5 merge; the two groups merge last"
+  },
+  {
+    "id": "da24_q42_c",
+    "url": "/static/images/da24_q42_c.png",
+    "width": 384,
+    "height": 216,
+    "altText": "Dendrogram: x1 and x2 merge; x3 and x4 merge, then x5 joins them; the two groups merge last"
+  },
+  {
+    "id": "da24_q42_d",
+    "url": "/static/images/da24_q42_d.png",
+    "width": 384,
+    "height": 228,
+    "altText": "Dendrogram: x1 and x2 merge; x3 and x4 merge; those two groups merge, then x5 joins last"
+  },
+  {
+    "id": "da24_q43",
+    "url": "/static/images/da24_q43.png",
+    "width": 960,
+    "height": 945,
+    "altText": "Figure 1: a feed-forward network with 3 inputs, a layer of 3, a layer of 2 and one output, with the weights shown. Figure 2: a single neuron with weights p, q and r on inputs x1, x2 and x3"
+  },
+  {
+    "id": "da24_q51",
+    "url": "/static/images/da24_q51.png",
+    "width": 405,
+    "height": 630,
+    "altText": "Directed acyclic graph: P and R point to Q; Q points to S and V; S points to U; V points to T"
+  },
+  {
+    "id": "da24_q53",
+    "url": "/static/images/da24_q53.png",
+    "width": 1086,
+    "height": 876,
+    "altText": "Four two-dimensional datasets (i) to (iv), each with points of two classes shown as circles and squares"
+  },
+  {
+    "id": "da24_q63",
+    "url": "/static/images/da24_q63.png",
+    "width": 501,
+    "height": 504,
+    "altText": "Scatter plot: circles at (1,1) and (1,2), squares at (2,3), (3,3) and (3,2), and a diamond-shaped query point at (2,1)"
+  },
+  {
+    "id": "da24_q64",
+    "url": "/static/images/da24_q64.png",
+    "width": 270,
+    "height": 306,
+    "altText": "Bayesian network: U points to V and W; V and W both point to Z"
+  },
+  {
     "id": "da25_q04",
     "url": "/static/images/da25_q04.png",
     "width": 960,

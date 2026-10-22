@@ -1,0 +1,22 @@
+{
+  "paper": "DA",
+  "year": 2024,
+  "organisingInstitute": "IISc Bengaluru",
+  "durationMinutes": 180,
+  "totalQuestions": 65,
+  "totalMarks": 100,
+  "documents": [
+    {
+      "kind": "question_paper",
+      "title": "DA 2024 question paper",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/2024/DA24S1.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    },
+    {
+      "kind": "answer_key",
+      "title": "DA 2024 answer key",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/2024/DAFinalAnswerKey.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    }
+  ]
+}
