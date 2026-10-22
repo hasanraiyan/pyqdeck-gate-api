@@ -9,13 +9,14 @@ const HOUR = 60 * 60 * 1000;
 
 const unavailable = (message: string) => new AppError(503, message, 'SERVICE_UNAVAILABLE');
 
-const dot = (a: Float64Array, b: Float64Array) => {
+// Float32 halves the memory of the index; the sum is still kept in double precision.
+const dot = (a: Float32Array, b: Float32Array) => {
   let sum = 0;
   for (let i = 0, n = Math.min(a.length, b.length); i < n; i++) sum += a[i]! * b[i]!;
   return sum;
 };
 
-type Index = Map<string, Float64Array>;
+type Index = Map<string, Float32Array>;
 
 export class SearchService {
   // The same query twice costs one provider call; concurrent identical
@@ -45,7 +46,7 @@ export class SearchService {
       this.search.candidates(filter),
       this.embed(query),
     ]);
-    const q = Float64Array.from(vector);
+    const q = Float32Array.from(vector);
     const scored: { id: string; score: number }[] = [];
     for (const id of candidates) {
       const v = index.get(id);
@@ -87,7 +88,7 @@ export class SearchService {
     if (this.index?.stamp === stamp) return this.index.vectors;
     return this.loadIndex(stamp, async () => {
       const vectors: Index = new Map();
-      for (const [id, v] of await this.search.vectors()) vectors.set(id, Float64Array.from(v));
+      for (const [id, v] of await this.search.vectors()) vectors.set(id, Float32Array.from(v));
       this.index = { stamp, vectors };
       return vectors;
     });

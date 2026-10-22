@@ -81,3 +81,22 @@ describe('read endpoint caching', () => {
     expect((await get('/syllabus-versions/NOPE/documents')).status).toBe(404);
   });
 });
+
+describe('server timing and static files', () => {
+  it('sends Server-Timing on every response', async () => {
+    const res = await get('/papers');
+    expect(res.headers['server-timing']).toMatch(/^app;dur=\d/);
+  });
+
+  it('caches /static files for the configured time', async () => {
+    const custom = createApp({ db, staticMaxAgeSeconds: 3600 });
+    const res = await request(custom).get('/static/images/da26_q43.png');
+    expect(res.status).toBe(200);
+    expect(res.headers['cache-control']).toContain('max-age=3600');
+  });
+
+  it('pings the database on /health/db', async () => {
+    const res = await get('/health/db');
+    expect(res.body.data).toEqual({ status: 'ok', database: 'ok' });
+  });
+});

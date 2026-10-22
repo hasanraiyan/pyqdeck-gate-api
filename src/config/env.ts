@@ -11,6 +11,17 @@ const schema = z.object({
   CONTENT_CACHE_TTL_MS: z.coerce.number().int().min(0).default(300_000),
   /** `Cache-Control: max-age` sent on read endpoints, so apps and CDNs skip repeat requests. 0 disables. */
   HTTP_CACHE_MAX_AGE_S: z.coerce.number().int().min(0).default(60),
+  /** `Cache-Control: max-age` of images under /static. Rename a file when its picture changes. */
+  STATIC_CACHE_MAX_AGE_S: z.coerce.number().int().min(0).default(604_800),
+  /** Bearer token for POST /api/v1/admin/*. Unset keeps the admin endpoints off (404). */
+  ADMIN_TOKEN: z.string().min(16).optional(),
+  /** Bring the search index up to date when the server starts (needs EMBEDDING_API_KEY). */
+  EMBED_ON_START: z
+    .enum(['true', 'false'])
+    .default('false')
+    .transform((v) => v === 'true'),
+  /** Repeat that sync every N minutes while the server is awake. 0 = off. */
+  EMBED_INTERVAL_MINUTES: z.coerce.number().int().min(0).default(0),
   CORS_ORIGINS: z.string().default('*'),
   RATE_LIMIT_WINDOW_MS: z.coerce.number().int().positive().default(60_000),
   RATE_LIMIT_MAX: z.coerce.number().int().positive().default(120),
