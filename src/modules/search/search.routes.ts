@@ -1,9 +1,8 @@
 import { Router, type Response } from 'express';
-import { rateLimit } from 'express-rate-limit';
 import type { z } from 'zod';
 import { ok } from '@/common/http/respond';
 import { cacheControl } from '@/common/middlewares/cache-control';
-import { clientKey } from '@/common/middlewares/client-ip';
+import { limiter } from '@/common/middlewares/rate-limit';
 import { validate } from '@/common/middlewares/validate';
 import { buildPageMeta } from '@/common/utils/pagination';
 import { env } from '@/config/env';
@@ -33,16 +32,13 @@ export function createSearchRouter(
   router.use(cacheControl(httpMaxAgeSeconds));
 
   // Each search costs an embedding call, so it has its own, smaller limit.
-  const limiter = rateLimit({
+  const searchLimiter = limiter({
     windowMs: env.RATE_LIMIT_WINDOW_MS,
     limit: env.SEARCH_RATE_LIMIT_MAX,
-    keyGenerator: clientKey(env.TRUST_CLOUDFLARE_IP),
-    standardHeaders: 'draft-8',
-    legacyHeaders: false,
-    message: { error: { code: 'RATE_LIMITED', message: 'Too many searches. Slow down.' } },
+    message: 'Too many searches. Slow down.',
   });
 
-  router.get('/search', limiter, validate({ query: searchQuery }), async (_req, res) => {
+  router.get('/search', searchLimiter, validate({ query: searchQuery }), async (_req, res) => {
     const { query } = checked<unknown, z.infer<typeof searchQuery>>(res);
     const { q, page, limit, paper, topic, ...rest } = query;
     const result = await service.questions(
@@ -56,7 +52,7 @@ export function createSearchRouter(
 
   router.get(
     '/questions/:id/similar',
-    limiter,
+    searchLimiter,
     validate({ params: idParam, query: similarQuery }),
     async (_req, res) => {
       const { params, query } = checked<{ id: string }, z.infer<typeof similarQuery>>(res);
