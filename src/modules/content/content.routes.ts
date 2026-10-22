@@ -85,9 +85,15 @@ export function createContentRouter(db: Db) {
     ok(res, await service.answer(checked(res).params.id!)),
   );
 
-  router.get('/assets/:id', validate({ params: idParam }), async (_req, res) =>
-    ok(res, await service.asset(checked(res).params.id!)),
-  );
+  router.get('/assets/:id', validate({ params: idParam }), async (req, res) => {
+    const asset = await service.asset(checked(res).params.id!);
+    // A stored path like /static/x.svg is returned as a full address, built
+    // from the address the app used to reach this server.
+    const url = asset.url.startsWith('/')
+      ? `${req.protocol}://${req.get('host')}${asset.url}`
+      : asset.url;
+    ok(res, { ...asset, url });
+  });
   // Only redirects to the official site; the file is never stored or proxied.
   router.get('/documents/:id/download', validate({ params: idParam }), async (_req, res) => {
     res.redirect(302, await service.documentUrl(checked(res).params.id!));

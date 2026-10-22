@@ -281,7 +281,11 @@ describe('documents and assets', () => {
   it('resolves an asset', async () => {
     const res = await get('/assets/ast_mock_diagram');
     expect(res.body.data).toMatchObject({ id: 'ast_mock_diagram', width: 320, height: 180 });
+    expect(res.body.data.url).toMatch(/^http:\/\/127\.0\.0\.1:\d+\/static\/images\/diagram\.svg$/);
     expect((await get('/assets/nope')).status).toBe(404);
+    const file = await request(app).get('/static/images/diagram.svg');
+    expect(file.status).toBe(200);
+    expect(file.headers['content-type']).toContain('svg');
   });
 });
 

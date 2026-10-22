@@ -1,3 +1,4 @@
+import path from 'node:path';
 import compression from 'compression';
 import cors from 'cors';
 import express from 'express';
@@ -36,6 +37,9 @@ export function createApp(options: { db?: Db } = {}) {
       legacyHeaders: false,
     }),
   );
+
+  // Images and other files that questions refer to by asset id.
+  app.use('/static', express.static(path.resolve(__dirname, '../public'), { maxAge: '1d' }));
 
   app.use(
     '/api/v1',
