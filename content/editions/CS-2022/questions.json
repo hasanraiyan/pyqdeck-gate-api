@@ -1,0 +1,2771 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "The _________ is too high for it to be considered _________.",
+    "options": {
+      "A": "fair / fare",
+      "B": "faer / fair",
+      "C": "fare / fare",
+      "D": "fare / fair"
+    },
+    "topics": [
+      "ga-basic-vocabulary-words-idioms-and-phrases-in-context"
+    ],
+    "answer": "D",
+    "page": 1
+  },
+  {
+    "n": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A function",
+      {
+        "type": "math",
+        "value": "y(x)"
+      },
+      "is defined in the interval",
+      {
+        "type": "math",
+        "value": "[0, 1]"
+      },
+      "on the",
+      {
+        "type": "math",
+        "value": "x"
+      },
+      "-axis as",
+      {
+        "type": "math",
+        "value": "y(x) = \\begin{cases} 2 & \\text{if } 0 \\le x < \\frac{1}{3} \\\\ 3 & \\text{if } \\frac{1}{3} \\le x < \\frac{3}{4} \\\\ 1 & \\text{if } \\frac{3}{4} \\le x \\le 1 \\end{cases}",
+        "display": true
+      },
+      "Which one of the following is the area under the curve for the interval",
+      {
+        "type": "math",
+        "value": "[0, 1]"
+      },
+      "on the",
+      {
+        "type": "math",
+        "value": "x"
+      },
+      "-axis?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{5}{6}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{6}{5}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{13}{6}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{6}{13}"
+        }
+      ]
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "C",
+    "page": 2
+  },
+  {
+    "n": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Let",
+      {
+        "type": "math",
+        "value": "r"
+      },
+      "be a root of the equation",
+      {
+        "type": "math",
+        "value": "x^{2} + 2x + 6 = 0"
+      },
+      ".",
+      "Then the value of the expression",
+      {
+        "type": "math",
+        "value": "(r+2)(r+3)(r+4)(r+5)"
+      },
+      "is"
+    ],
+    "options": {
+      "A": "51",
+      "B": [
+        {
+          "type": "math",
+          "value": "-51"
+        }
+      ],
+      "C": "126",
+      "D": [
+        {
+          "type": "math",
+          "value": "-126"
+        }
+      ]
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "D",
+    "page": 3
+  },
+  {
+    "n": 4,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Given below are four statements.",
+      "Statement 1: All students are inquisitive.",
+      "Statement 2: Some students are inquisitive.",
+      "Statement 3: No student is inquisitive.",
+      "Statement 4: Some students are not inquisitive.",
+      "From the given four statements, find the two statements that CANNOT BE TRUE simultaneously, assuming that there is at least one student in the class."
+    ],
+    "options": {
+      "A": "Statement 1 and Statement 3",
+      "B": "Statement 1 and Statement 2",
+      "C": "Statement 2 and Statement 4",
+      "D": "Statement 3 and Statement 4"
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "A",
+    "page": 4
+  },
+  {
+    "n": 5,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A palindrome is a word that reads the same forwards and backwards. In a game of words, a player has the following two plates painted with letters.",
+      {
+        "type": "image",
+        "assetId": "cs22_q05"
+      },
+      "From the additional plates given in the options, which one of the combinations of additional plates would allow the player to construct a five-letter palindrome. The player should use all the five plates exactly once. The plates can be rotated in their plane."
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "cs22_q05_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "cs22_q05_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "cs22_q05_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "cs22_q05_d"
+        }
+      ]
+    },
+    "topics": [
+      "ga-transformation-of-shapes-translation-rotation-scaling-mirror"
+    ],
+    "answer": "B",
+    "page": 5
+  },
+  {
+    "n": 6,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Some people believe that “what gets measured, improves”. Some others believe that “what gets measured, gets gamed”. One possible reason for the difference in the beliefs is the work culture in organizations. In organizations with good work culture, metrics help improve outcomes. However, the same metrics are counterproductive in organizations with poor work culture.",
+      "Which one of the following is the CORRECT logical inference based on the information in the above passage?"
+    ],
+    "options": {
+      "A": "Metrics are useful in organizations with poor work culture",
+      "B": "Metrics are useful in organizations with good work culture",
+      "C": "Metrics are always counterproductive in organizations with good work culture",
+      "D": "Metrics are never useful in organizations with good work culture"
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "B",
+    "page": 6
+  },
+  {
+    "n": 7,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "In a recently conducted national entrance test, boys constituted 65% of those who appeared for the test. Girls constituted the remaining candidates and they accounted for 60% of the qualified candidates.",
+      "Which one of the following is the correct logical inference based on the information provided in the above passage?"
+    ],
+    "options": {
+      "A": "Equal number of boys and girls qualified",
+      "B": "Equal number of boys and girls appeared for the test",
+      "C": "The number of boys who appeared for the test is less than the number of girls who appeared",
+      "D": "The number of boys who qualified the test is less than the number of girls who qualified"
+    },
+    "topics": [
+      "ga-elementary-statistics-and-probability"
+    ],
+    "answer": "D",
+    "page": 7
+  },
+  {
+    "n": 8,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A box contains five balls of same size and shape. Three of them are green coloured balls and two of them are orange coloured balls. Balls are drawn from the box one at a time. If a green ball is drawn, it is not replaced. If an orange ball is drawn, it is replaced with another orange ball.",
+      "First ball is drawn. What is the probability of getting an orange ball in the next draw?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{2}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{8}{25}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{19}{50}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{23}{50}"
+        }
+      ]
+    },
+    "topics": [
+      "ga-elementary-statistics-and-probability"
+    ],
+    "answer": "D",
+    "page": 8
+  },
+  {
+    "n": 9,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The corners and mid-points of the sides of a triangle are named using the distinct letters P, Q, R, S, T and U, but not necessarily in the same order. Consider the following statements:",
+      "• The line joining P and R is parallel to the line joining Q and S.",
+      "• P is placed on the side opposite to the corner T.",
+      "• S and U cannot be placed on the same side.",
+      "Which one of the following statements is correct based on the above information?"
+    ],
+    "options": {
+      "A": "P cannot be placed at a corner",
+      "B": "S cannot be placed at a corner",
+      "C": "U cannot be placed at a mid-point",
+      "D": "R cannot be placed at a corner"
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "B",
+    "page": 9
+  },
+  {
+    "n": 10,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A plot of land must be divided between four families. They want their individual plots to be similar in shape, not necessarily equal in area. The land has equally spaced poles, marked as dots in the below figure. Two ropes, R1 and R2, are already present and cannot be moved.",
+      "What is the least number of additional straight ropes needed to create the desired plots? A single rope can pass through three poles that are aligned in a straight line.",
+      {
+        "type": "image",
+        "assetId": "cs22_q10"
+      }
+    ],
+    "options": {
+      "A": "2",
+      "B": "4",
+      "C": "5",
+      "D": "3"
+    },
+    "topics": [
+      "ga-spatial-aptitude",
+      "ga-transformation-of-shapes-translation-rotation-scaling-mirror"
+    ],
+    "answer": "D",
+    "page": 10
+  },
+  {
+    "n": 11,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which one of the following statements is TRUE for all positive functions",
+      {
+        "type": "math",
+        "value": "f(n)"
+      },
+      "?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "f(n^{2}) = \\theta(f(n)^{2})"
+        },
+        ", when",
+        {
+          "type": "math",
+          "value": "f(n)"
+        },
+        "is a polynomial"
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "f(n^{2}) = o(f(n)^{2})"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "f(n^{2}) = O(f(n)^{2})"
+        },
+        ", when",
+        {
+          "type": "math",
+          "value": "f(n)"
+        },
+        "is an exponential function"
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "f(n^{2}) = \\Omega(f(n)^{2})"
+        }
+      ]
+    },
+    "topics": [
+      "cs-asymptotic-worst-case-time-and-space-complexity"
+    ],
+    "answer": "A",
+    "page": 11
+  },
+  {
+    "n": 12,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which one of the following regular expressions correctly represents the language of the finite automaton given below?",
+      {
+        "type": "image",
+        "assetId": "cs22_q12"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "ab^{*}bab^{*} + ba^{*}aba^{*}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "(ab^{*}b)^{*}ab^{*} + (ba^{*}a)^{*}ba^{*}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "(ab^{*}b + ba^{*}a)^{*}(a^{*} + b^{*})"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "(ba^{*}a + ab^{*}b)^{*}(ab^{*} + ba^{*})"
+        }
+      ]
+    },
+    "topics": [
+      "cs-regular-expressions-and-finite-automata"
+    ],
+    "answer": "D",
+    "page": 11
+  },
+  {
+    "n": 13,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following statements is TRUE?",
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "LALR(1)"
+        },
+        "parser for a grammar",
+        {
+          "type": "math",
+          "value": "G"
+        },
+        "cannot have reduce-reduce conflict if the",
+        {
+          "type": "math",
+          "value": "LR(1)"
+        },
+        "parser for",
+        {
+          "type": "math",
+          "value": "G"
+        },
+        "does not have reduce-reduce conflict."
+      ],
+      "B": "Symbol table is accessed only during the lexical analysis phase.",
+      "C": "Data flow analysis is necessary for run-time memory management.",
+      "D": [
+        {
+          "type": "math",
+          "value": "LR(1)"
+        },
+        "parsing is sufficient for deterministic context-free languages."
+      ]
+    },
+    "topics": [
+      "cs-parsing"
+    ],
+    "answer": "D",
+    "page": 12
+  },
+  {
+    "n": 14,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "In a relational data model, which one of the following statements is TRUE?",
+    "options": {
+      "A": "A relation with only two attributes is always in BCNF.",
+      "B": "If all attributes of a relation are prime attributes, then the relation is in BCNF.",
+      "C": "Every relation has at least one non-prime attribute.",
+      "D": "BCNF decompositions preserve functional dependencies."
+    },
+    "topics": [
+      "cs-normal-forms"
+    ],
+    "answer": "A",
+    "page": 12
+  },
+  {
+    "n": 15,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the problem of reversing a singly linked list. To take an example, given the linked list below, the reversed linked list should look like",
+      {
+        "type": "image",
+        "assetId": "cs22_q15"
+      },
+      "Which one of the following statements is TRUE about the time complexity of algorithms that solve the above problem in",
+      {
+        "type": "math",
+        "value": "O(1)"
+      },
+      "space?"
+    ],
+    "options": {
+      "A": [
+        "The best algorithm for the problem takes",
+        {
+          "type": "math",
+          "value": "\\theta(n)"
+        },
+        "time in the worst case."
+      ],
+      "B": [
+        "The best algorithm for the problem takes",
+        {
+          "type": "math",
+          "value": "\\theta(n \\log n)"
+        },
+        "time in the worst case."
+      ],
+      "C": [
+        "The best algorithm for the problem takes",
+        {
+          "type": "math",
+          "value": "\\theta(n^{2})"
+        },
+        "time in the worst case."
+      ],
+      "D": [
+        "It is not possible to reverse a singly linked list in",
+        {
+          "type": "math",
+          "value": "O(1)"
+        },
+        "space."
+      ]
+    },
+    "topics": [
+      "cs-linked-lists"
+    ],
+    "answer": "A",
+    "page": 13
+  },
+  {
+    "n": 16,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Suppose we are given",
+      {
+        "type": "math",
+        "value": "n"
+      },
+      "keys,",
+      {
+        "type": "math",
+        "value": "m"
+      },
+      "hash table slots, and two simple uniform hash functions",
+      {
+        "type": "math",
+        "value": "h_1"
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "h_2"
+      },
+      ". Further suppose our hashing scheme uses",
+      {
+        "type": "math",
+        "value": "h_1"
+      },
+      "for the odd keys and",
+      {
+        "type": "math",
+        "value": "h_2"
+      },
+      "for the even keys. What is the expected number of keys in a slot?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{m}{n}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{n}{m}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{2n}{m}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{n}{2m}"
+        }
+      ]
+    },
+    "topics": [
+      "cs-hashing"
+    ],
+    "answer": "B",
+    "page": 13
+  },
+  {
+    "n": 17,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following facilitates transfer of bulk data from hard disk to main memory with the highest throughput?",
+    "options": {
+      "A": "DMA based I/O transfer",
+      "B": "Interrupt driven I/O transfer",
+      "C": "Polling based I/O transfer",
+      "D": "Programmed I/O transfer"
+    },
+    "topics": [
+      "cs-i-o-interface-interrupt-and-dma"
+    ],
+    "answer": "A",
+    "page": 14
+  },
+  {
+    "n": 18,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Let R1 and R2 be two 4-bit registers that store numbers in 2’s complement form. For the operation R1+R2, which one of the following values of R1 and R2 gives an arithmetic overflow?",
+    "options": {
+      "A": "R1 = 1011 and R2 = 1110",
+      "B": "R1 = 1100 and R2 = 1010",
+      "C": "R1 = 0011 and R2 = 0100",
+      "D": "R1 = 1001 and R2 = 1111"
+    },
+    "topics": [
+      "cs-number-representation-and-arithmetic-fixed-and-floating-poin"
+    ],
+    "answer": "B",
+    "page": 14
+  },
+  {
+    "n": 19,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the following threads, T1, T2, and T3 executing on a single processor, synchronized using three binary semaphore variables, S1, S2, and S3, operated upon using standard wait() and signal(). The threads can be context switched in any order and at any time.",
+      {
+        "type": "table",
+        "header": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "rows": [
+          [
+            "while(true){",
+            "while(true){",
+            "while(true){"
+          ],
+          [
+            "  wait(S3);",
+            "  wait(S1);",
+            "  wait(S2);"
+          ],
+          [
+            "  print(\"C\");",
+            "  print(\"B\");",
+            "  print(\"A\");"
+          ],
+          [
+            "  signal(S2); }",
+            "  signal(S3); }",
+            "  signal(S1); }"
+          ]
+        ]
+      },
+      "Which initialization of the semaphores would print the sequence BCABCABCA….?"
+    ],
+    "options": {
+      "A": "S1 = 1; S2 = 1; S3 = 1",
+      "B": "S1 = 1; S2 = 1; S3 = 0",
+      "C": "S1 = 1; S2 = 0; S3 = 0",
+      "D": "S1 = 0; S2 = 1; S3 = 1"
+    },
+    "topics": [
+      "cs-concurrency-and-synchronization"
+    ],
+    "answer": "C",
+    "page": 15
+  },
+  {
+    "n": 20,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the following two statements with respect to the matrices",
+      {
+        "type": "math",
+        "value": "A_{m \\times n},\\ B_{n \\times m},\\ C_{n \\times n}"
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "D_{n \\times n}"
+      },
+      ".",
+      "Statement 1: tr(AB) = tr(BA)",
+      "Statement 2: tr(CD) = tr(DC)",
+      "where tr() represents the trace of a matrix. Which one of the following holds?"
+    ],
+    "options": {
+      "A": "Statement 1 is correct and Statement 2 is wrong.",
+      "B": "Statement 1 is wrong and Statement 2 is correct.",
+      "C": "Both Statement 1 and Statement 2 are correct.",
+      "D": "Both Statement 1 and Statement 2 are wrong."
+    },
+    "topics": [
+      "cs-matrices"
+    ],
+    "answer": "C",
+    "page": 16
+  },
+  {
+    "n": 21,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "What is printed by the following ANSI C program?",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "#include<stdio.h>\n\nint main(int argc, char *argv[])\n{\n     int x = 1, z[2] = {10, 11};\n     int *p = NULL;\n     p = &x;\n     *p = 10;\n     p = &z[1];\n     *(&z[0] + 1) += 3;\n     printf(\"%d, %d, %d\\n\", x, z[0], z[1]);\n     return 0;\n}"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "code",
+          "language": "text",
+          "value": "1, 10, 11"
+        }
+      ],
+      "B": [
+        {
+          "type": "code",
+          "language": "text",
+          "value": "1, 10, 14"
+        }
+      ],
+      "C": [
+        {
+          "type": "code",
+          "language": "text",
+          "value": "10, 14, 11"
+        }
+      ],
+      "D": [
+        {
+          "type": "code",
+          "language": "text",
+          "value": "10, 10, 14"
+        }
+      ]
+    },
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": "D",
+    "page": 17
+  },
+  {
+    "n": 22,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider an enterprise network with two Ethernet segments, a web server and a firewall, connected via three routers as shown below.",
+      {
+        "type": "image",
+        "assetId": "cs22_q22"
+      },
+      "What is the number of subnets inside the enterprise network?"
+    ],
+    "options": {
+      "A": "3",
+      "B": "12",
+      "C": "6",
+      "D": "8"
+    },
+    "topics": [
+      "cs-ipv4",
+      "cs-cidr-notation"
+    ],
+    "answer": "C",
+    "page": 18
+  },
+  {
+    "n": 23,
+    "type": "MSQ",
+    "marks": 1,
+    "content": "Which of the following statements is/are TRUE?",
+    "options": {
+      "A": "Every subset of a recursively enumerable language is recursive.",
+      "B": [
+        "If a language",
+        {
+          "type": "math",
+          "value": "L"
+        },
+        "and its complement",
+        {
+          "type": "math",
+          "value": "\\overline{L}"
+        },
+        "are both recursively enumerable, then",
+        {
+          "type": "math",
+          "value": "L"
+        },
+        "must be recursive."
+      ],
+      "C": "Complement of a context-free language must be recursive.",
+      "D": [
+        "If",
+        {
+          "type": "math",
+          "value": "L_1"
+        },
+        "and",
+        {
+          "type": "math",
+          "value": "L_2"
+        },
+        "are regular, then",
+        {
+          "type": "math",
+          "value": "L_1 \\cap L_2"
+        },
+        "must be deterministic context-free."
+      ]
+    },
+    "topics": [
+      "cs-turing-machines-and-undecidability",
+      "cs-regular-and-context-free-languages-pumping-lemma"
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "page": 19
+  },
+  {
+    "n": 24,
+    "type": "MSQ",
+    "marks": 1,
+    "content": "Let WB and WT be two set associative cache organizations that use LRU algorithm for cache block replacement. WB is a write back cache and WT is a write through cache. Which of the following statements is/are FALSE?",
+    "options": {
+      "A": "Each cache block in WB and WT has a dirty bit.",
+      "B": "Every write hit in WB leads to a data transfer from cache to main memory.",
+      "C": "Eviction of a block from WT will not lead to data transfer from cache to main memory.",
+      "D": "A read miss in WB will never lead to eviction of a dirty block from WB."
+    },
+    "topics": [
+      "cs-memory-interfacing-and-hierarchy",
+      "cs-cache-memory-mapping"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "page": 19
+  },
+  {
+    "n": 25,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      "Consider the following three relations in a relational database.",
+      {
+        "type": "math",
+        "value": "Employee(\\underline{eId}, Name),\\quad Brand(\\underline{bId}, bName),\\quad Own(\\underline{eId}, \\underline{bId})",
+        "display": true
+      },
+      "Which of the following relational algebra expressions return the set of eIds who own all the brands?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\Pi_{eId}\\big(\\Pi_{eId,bId}(Own) \\,/\\, \\Pi_{bId}(Brand)\\big)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\Pi_{eId}(Own) - \\Pi_{eId}\\Big(\\big(\\Pi_{eId}(Own) \\times \\Pi_{bId}(Brand)\\big) - \\Pi_{eId,bId}(Own)\\Big)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\Pi_{eId}\\big(\\Pi_{eId,bId}(Own) \\,/\\, \\Pi_{bId}(Own)\\big)"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\Pi_{eId}\\Big(\\big(\\Pi_{eId}(Own) \\times \\Pi_{bId}(Own)\\big) \\,/\\, \\Pi_{bId}(Brand)\\Big)"
+        }
+      ]
+    },
+    "topics": [
+      "cs-relational-algebra"
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "page": 20
+  },
+  {
+    "n": 26,
+    "type": "MSQ",
+    "marks": 1,
+    "content": "Which of the following statements is/are TRUE with respect to deadlocks?",
+    "options": {
+      "A": "Circular wait is a necessary condition for the formation of deadlock.",
+      "B": "In a system where each resource has more than one instance, a cycle in its wait-for graph indicates the presence of a deadlock.",
+      "C": "If the current allocation of resources to processes leads the system to unsafe state, then deadlock will necessarily occur.",
+      "D": "In the resource-allocation graph of a system, if every edge is an assignment edge, then the system is not in deadlock state."
+    },
+    "topics": [
+      "cs-deadlock"
+    ],
+    "answer": [
+      "A",
+      "D"
+    ],
+    "page": 20
+  },
+  {
+    "n": 27,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      "Which of the following statements is/are TRUE for a group",
+      {
+        "type": "math",
+        "value": "G"
+      },
+      "?"
+    ],
+    "options": {
+      "A": [
+        "If for all",
+        {
+          "type": "math",
+          "value": "x, y \\in G,\\ (xy)^{2} = x^{2}y^{2}"
+        },
+        ", then",
+        {
+          "type": "math",
+          "value": "G"
+        },
+        "is commutative."
+      ],
+      "B": [
+        "If for all",
+        {
+          "type": "math",
+          "value": "x \\in G,\\ x^{2} = 1"
+        },
+        ", then",
+        {
+          "type": "math",
+          "value": "G"
+        },
+        "is commutative. Here, 1 is the identity element of",
+        {
+          "type": "math",
+          "value": "G"
+        },
+        "."
+      ],
+      "C": [
+        "If the order of",
+        {
+          "type": "math",
+          "value": "G"
+        },
+        "is 2, then",
+        {
+          "type": "math",
+          "value": "G"
+        },
+        "is commutative."
+      ],
+      "D": [
+        "If",
+        {
+          "type": "math",
+          "value": "G"
+        },
+        "is commutative, then a subgroup of",
+        {
+          "type": "math",
+          "value": "G"
+        },
+        "need not be commutative."
+      ]
+    },
+    "topics": [
+      "cs-monoids-groups"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "page": 21
+  },
+  {
+    "n": 28,
+    "type": "NAT",
+    "marks": 1,
+    "content": "Suppose a binary search tree with 1000 distinct elements is also a complete binary tree. The tree is stored using the array representation of binary heap trees. Assuming that the array indices start with 0, the 3rd largest element of the tree is stored at index _____________.",
+    "topics": [
+      "cs-binary-search-trees",
+      "cs-binary-heaps"
+    ],
+    "answer": 509,
+    "page": 22
+  },
+  {
+    "n": 29,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Consider the augmented grammar with",
+      {
+        "type": "math",
+        "value": "\\{+, *, (, ), id\\}"
+      },
+      "as the set of terminals.",
+      {
+        "type": "math",
+        "value": "\\begin{aligned} S' &\\to S \\\\ S &\\to S + R \\mid R \\\\ R &\\to R * P \\mid P \\\\ P &\\to (S) \\mid id \\end{aligned}",
+        "display": true
+      },
+      "If",
+      {
+        "type": "math",
+        "value": "I_0"
+      },
+      "is the set of two",
+      {
+        "type": "math",
+        "value": "LR(0)"
+      },
+      "items",
+      {
+        "type": "math",
+        "value": "\\{[S' \\to S\\bullet],\\ [S \\to S\\bullet + R]\\}"
+      },
+      ", then",
+      {
+        "type": "math",
+        "value": "goto(closure(I_0), +)"
+      },
+      "contains exactly __________ items."
+    ],
+    "topics": [
+      "cs-parsing"
+    ],
+    "answer": 5,
+    "page": 22
+  },
+  {
+    "n": 30,
+    "type": "NAT",
+    "marks": 1,
+    "content": "Consider a simple undirected graph of 10 vertices. If the graph is disconnected, then the maximum number of edges it can have is ____________.",
+    "topics": [
+      "cs-graphs-connectivity-matching-colouring"
+    ],
+    "answer": 36,
+    "page": 22
+  },
+  {
+    "n": 31,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Consider a relation",
+      {
+        "type": "math",
+        "value": "R(A, B, C, D, E)"
+      },
+      "with the following three functional dependencies.",
+      {
+        "type": "math",
+        "value": "AB \\to C;\\quad BC \\to D;\\quad C \\to E;",
+        "display": true
+      },
+      "The number of superkeys in the relation R is _____________."
+    ],
+    "topics": [
+      "cs-normal-forms"
+    ],
+    "answer": 8,
+    "page": 22
+  },
+  {
+    "n": 32,
+    "type": "NAT",
+    "marks": 1,
+    "content": "The number of arrangements of six identical balls in three identical bins is ______.",
+    "topics": [
+      "cs-combinatorics-counting-recurrence-relations-generating-funct"
+    ],
+    "answer": 7,
+    "page": 22
+  },
+  {
+    "n": 33,
+    "type": "NAT",
+    "marks": 1,
+    "content": "A cache memory that has a hit rate of 0.8 has an access latency 10 ns and miss penalty 100 ns. An optimization is done on the cache to reduce the miss rate. However, the optimization results in an increase of cache access latency to 15 ns, whereas the miss penalty is not affected. The minimum hit rate (rounded off to two decimal places) needed after the optimization such that it should not increase the average memory access time is _____________.",
+    "topics": [
+      "cs-memory-interfacing-and-hierarchy",
+      "cs-performance"
+    ],
+    "answer": 0.85,
+    "page": 23
+  },
+  {
+    "n": 34,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The value of the following limit is _____________.",
+      {
+        "type": "math",
+        "value": "\\lim_{x \\to 0+} \\frac{\\sqrt{x}}{1 - e^{2\\sqrt{x}}}",
+        "display": true
+      }
+    ],
+    "topics": [
+      "cs-limits-continuity-and-differentiability"
+    ],
+    "answer": -0.5,
+    "page": 23
+  },
+  {
+    "n": 35,
+    "type": "NAT",
+    "marks": 1,
+    "content": "Consider the resolution of the domain name www.gate.org.in by a DNS resolver. Assume that no resource records are cached anywhere across the DNS servers and that iterative query mechanism is used in the resolution. The number of DNS query-response pairs involved in completely resolving the domain name is _____________.",
+    "topics": [
+      "cs-dns-and-http"
+    ],
+    "answer": 4,
+    "page": 23
+  },
+  {
+    "n": 36,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Which one of the following is the closed form for the generating function of the sequence",
+      {
+        "type": "math",
+        "value": "\\{a_n\\}_{n \\ge 0}"
+      },
+      "defined below?",
+      {
+        "type": "math",
+        "value": "a_n = \\begin{cases} n + 1, & n \\text{ is odd} \\\\ 1, & \\text{otherwise} \\end{cases}",
+        "display": true
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{x(1+x^{2})}{(1-x^{2})^{2}} + \\frac{1}{1-x}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{x(3-x^{2})}{(1-x^{2})^{2}} + \\frac{1}{1-x}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{2x}{(1-x^{2})^{2}} + \\frac{1}{1-x}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{x}{(1-x^{2})^{2}} + \\frac{1}{1-x}"
+        }
+      ]
+    },
+    "topics": [
+      "cs-combinatorics-counting-recurrence-relations-generating-funct"
+    ],
+    "answer": "A",
+    "page": 24
+  },
+  {
+    "n": 37,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider a simple undirected unweighted graph with at least three vertices. If",
+      {
+        "type": "math",
+        "value": "A"
+      },
+      "is the adjacency matrix of the graph, then the number of 3-cycles in the graph is given by the trace of"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "A^{3}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "A^{3}"
+        },
+        "divided by 2"
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "A^{3}"
+        },
+        "divided by 3"
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "A^{3}"
+        },
+        "divided by 6"
+      ]
+    },
+    "topics": [
+      "cs-graphs-connectivity-matching-colouring",
+      "cs-matrices"
+    ],
+    "answer": "D",
+    "page": 24
+  },
+  {
+    "n": 38,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Which one of the following statements is FALSE?",
+    "options": {
+      "A": "The TLB performs an associative search in parallel on all its valid entries using page number of incoming virtual address.",
+      "B": "If the virtual address of a word given by CPU has a TLB hit, but the subsequent search for the word results in a cache miss, then the word will always be present in the main memory.",
+      "C": "The memory access time using a given inverted page table is always same for all incoming virtual addresses.",
+      "D": "In a system that uses hashed page tables, if two distinct virtual addresses V1 and V2 map to the same value while hashing, then the memory access time of these addresses will not be the same."
+    },
+    "topics": [
+      "cs-memory-management-and-virtual-memory"
+    ],
+    "answer": "C",
+    "page": 25
+  },
+  {
+    "n": 39,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Let",
+      {
+        "type": "math",
+        "value": "R_i(z)"
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "W_i(z)"
+      },
+      "denote read and write operations on a data element",
+      {
+        "type": "math",
+        "value": "z"
+      },
+      "by a transaction",
+      {
+        "type": "math",
+        "value": "T_i"
+      },
+      ", respectively. Consider the schedule",
+      {
+        "type": "math",
+        "value": "S"
+      },
+      "with four transactions.",
+      {
+        "type": "math",
+        "value": "S: R_4(x)\\,R_2(x)\\,R_3(x)\\,R_1(y)\\,W_1(y)\\,W_2(x)\\,W_3(y)\\,R_4(y)",
+        "display": true
+      },
+      "Which one of the following serial schedules is conflict equivalent to",
+      {
+        "type": "math",
+        "value": "S"
+      },
+      "?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "T_1 \\to T_3 \\to T_4 \\to T_2"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "T_1 \\to T_4 \\to T_3 \\to T_2"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "T_4 \\to T_1 \\to T_3 \\to T_2"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "T_3 \\to T_1 \\to T_4 \\to T_2"
+        }
+      ]
+    },
+    "topics": [
+      "cs-transactions-and-concurrency-control"
+    ],
+    "answer": "A",
+    "page": 25
+  },
+  {
+    "n": 40,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider a digital display system (DDS) shown in the figure that displays the contents of register X. A 16-bit code word is used to load a word in X, either from S or from R. S is a 1024-word memory segment and R is a 32-word register file. Based on the value of mode bit M, T selects an input word to load in X. P and Q interface with the corresponding bits in the code word to choose the addressed word. Which one of the following represents the functionality of P, Q, and T?",
+      {
+        "type": "image",
+        "assetId": "cs22_q40"
+      }
+    ],
+    "options": {
+      "A": "P is 10:1 multiplexer; Q is 5:1 multiplexer; T is 2:1 multiplexer",
+      "B": [
+        "P is 10:",
+        {
+          "type": "math",
+          "value": "2^{10}"
+        },
+        "decoder; Q is 5:",
+        {
+          "type": "math",
+          "value": "2^{5}"
+        },
+        "decoder; T is 2:1 encoder"
+      ],
+      "C": [
+        "P is 10:",
+        {
+          "type": "math",
+          "value": "2^{10}"
+        },
+        "decoder; Q is 5:",
+        {
+          "type": "math",
+          "value": "2^{5}"
+        },
+        "decoder; T is 2:1 multiplexer"
+      ],
+      "D": "P is 1:10 de-multiplexer; Q is 1:5 de-multiplexer; T is 2:1 multiplexer"
+    },
+    "topics": [
+      "cs-memory-interfacing-and-hierarchy",
+      "cs-design-of-combinational-and-sequential-circuits"
+    ],
+    "answer": "C",
+    "page": 26
+  },
+  {
+    "n": 41,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider three floating point numbers",
+      {
+        "type": "math",
+        "value": "A"
+      },
+      ",",
+      {
+        "type": "math",
+        "value": "B"
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "C"
+      },
+      "stored in registers R_A, R_B and R_C, respectively as per IEEE-754 single precision floating point format. The 32-bit content stored in these registers (in hexadecimal form) are as follows.",
+      {
+        "type": "table",
+        "header": [
+          "R_A = 0xC1400000",
+          "R_B = 0x42100000",
+          "R_C = 0x41400000"
+        ],
+        "rows": []
+      },
+      "Which one of the following is FALSE?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "A + C = 0"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "C = A + B"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "B = 3C"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "(B - C) > 0"
+        }
+      ]
+    },
+    "topics": [
+      "cs-number-representation-and-arithmetic-fixed-and-floating-poin"
+    ],
+    "answer": "B",
+    "page": 27
+  },
+  {
+    "n": 42,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Consider four processes P, Q, R, and S scheduled on a CPU as per round robin algorithm with a time quantum of 4 units. The processes arrive in the order P, Q, R, S, all at time t = 0. There is exactly one context switch from S to Q, exactly one context switch from R to Q, and exactly two context switches from Q to R. There is no context switch from S to P. Switching to a ready process after the termination of another process is also considered a context switch. Which one of the following is NOT possible as CPU burst time (in time units) of these processes?",
+    "options": {
+      "A": "P = 4, Q = 10, R = 6, S = 2",
+      "B": "P = 2, Q = 9, R = 5, S = 1",
+      "C": "P = 4, Q = 12, R = 5, S = 4",
+      "D": "P = 3, Q = 7, R = 7, S = 3"
+    },
+    "topics": [
+      "cs-cpu-and-i-o-scheduling"
+    ],
+    "answer": "D",
+    "page": 27
+  },
+  {
+    "n": 43,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "What is printed by the following ANSI C program?",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "#include<stdio.h>\nint main(int argc, char *argv[])\n{\n          int a[3][3][3] =\n          {{1, 2, 3, 4, 5, 6, 7, 8, 9},\n           {10, 11, 12, 13, 14, 15, 16, 17, 18},\n           {19, 20, 21, 22, 23, 24, 25, 26, 27}};\n     int i = 0, j = 0, k = 0;\n     for( i = 0; i < 3; i++ ){\n          for(k = 0; k < 3; k++ )\n               printf(\"%d \", a[i][j][k]);\n          printf(\"\\n\");\n     }\n     return 0;\n}"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "code",
+          "language": "text",
+          "value": "1 2 3\n10 11 12\n19 20 21"
+        }
+      ],
+      "B": [
+        {
+          "type": "code",
+          "language": "text",
+          "value": "1 4 7\n10 13 16\n19 22 25"
+        }
+      ],
+      "C": [
+        {
+          "type": "code",
+          "language": "text",
+          "value": "1 2 3\n4 5 6\n7 8 9"
+        }
+      ],
+      "D": [
+        {
+          "type": "code",
+          "language": "text",
+          "value": "1 2 3\n13 14 15\n25 26 27"
+        }
+      ]
+    },
+    "topics": [
+      "cs-programming-in-c",
+      "cs-arrays"
+    ],
+    "answer": "A",
+    "page": 28
+  },
+  {
+    "n": 44,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "What is printed by the following ANSI C program?",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "#include<stdio.h>\nint main(int argc, char *argv[]){\n     char a = 'P';\n     char b = 'x';\n     char c = (a & b) + '*';\n     char d = (a | b) - '-';\n     char e = (a ^ b) + '+';\n     printf(\"%c %c %c\\n\", c, d, e);\n     return 0;\n}"
+      },
+      "ASCII encoding for relevant characters is given below",
+      {
+        "type": "table",
+        "header": [
+          "A",
+          "B",
+          "C",
+          "...",
+          "Z"
+        ],
+        "rows": [
+          [
+            "65",
+            "66",
+            "67",
+            "...",
+            "90"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "header": [
+          "a",
+          "b",
+          "c",
+          "...",
+          "z"
+        ],
+        "rows": [
+          [
+            "97",
+            "98",
+            "99",
+            "...",
+            "122"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "header": [
+          "*",
+          "+",
+          "−"
+        ],
+        "rows": [
+          [
+            "42",
+            "43",
+            "45"
+          ]
+        ]
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "code",
+          "language": "text",
+          "value": "z K S"
+        }
+      ],
+      "B": [
+        {
+          "type": "code",
+          "language": "text",
+          "value": "122 75 83"
+        }
+      ],
+      "C": [
+        {
+          "type": "code",
+          "language": "text",
+          "value": "* - +"
+        }
+      ],
+      "D": [
+        {
+          "type": "code",
+          "language": "text",
+          "value": "P x +"
+        }
+      ]
+    },
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": "A",
+    "page": 29
+  },
+  {
+    "n": 45,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider solving the following system of simultaneous equations using LU decomposition.",
+      {
+        "type": "math",
+        "value": "\\begin{aligned} x_1 + x_2 - 2x_3 &= 4 \\\\ x_1 + 3x_2 - x_3 &= 7 \\\\ 2x_1 + x_2 - 5x_3 &= 7 \\end{aligned}",
+        "display": true
+      },
+      "where",
+      {
+        "type": "math",
+        "value": "L"
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "U"
+      },
+      "are denoted as",
+      {
+        "type": "math",
+        "value": "L = \\begin{pmatrix} L_{11} & 0 & 0 \\\\ L_{21} & L_{22} & 0 \\\\ L_{31} & L_{32} & L_{33} \\end{pmatrix},\\quad U = \\begin{pmatrix} U_{11} & U_{12} & U_{13} \\\\ 0 & U_{22} & U_{23} \\\\ 0 & 0 & U_{33} \\end{pmatrix}",
+        "display": true
+      },
+      "Which one of the following is the correct combination of values for",
+      {
+        "type": "math",
+        "value": "L_{32}"
+      },
+      ",",
+      {
+        "type": "math",
+        "value": "U_{33}"
+      },
+      ", and",
+      {
+        "type": "math",
+        "value": "x_1"
+      },
+      "?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "L_{32} = 2,\\ U_{33} = -\\frac{1}{2},\\ x_1 = -1"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "L_{32} = 2,\\ U_{33} = 2,\\ x_1 = -1"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "L_{32} = -\\frac{1}{2},\\ U_{33} = 2,\\ x_1 = 0"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "L_{32} = -\\frac{1}{2},\\ U_{33} = -\\frac{1}{2},\\ x_1 = 0"
+        }
+      ]
+    },
+    "topics": [
+      "cs-lu-decomposition",
+      "cs-system-of-linear-equations"
+    ],
+    "answer": "D",
+    "page": 30
+  },
+  {
+    "n": 46,
+    "type": "MSQ",
+    "marks": 2,
+    "content": "Which of the following is/are undecidable?",
+    "options": {
+      "A": [
+        "Given two Turing machines",
+        {
+          "type": "math",
+          "value": "M_1"
+        },
+        "and",
+        {
+          "type": "math",
+          "value": "M_2"
+        },
+        ", decide if",
+        {
+          "type": "math",
+          "value": "L(M_1) = L(M_2)"
+        },
+        "."
+      ],
+      "B": [
+        "Given a Turing machine",
+        {
+          "type": "math",
+          "value": "M"
+        },
+        ", decide if",
+        {
+          "type": "math",
+          "value": "L(M)"
+        },
+        "is regular."
+      ],
+      "C": [
+        "Given a Turing machine",
+        {
+          "type": "math",
+          "value": "M"
+        },
+        ", decide if",
+        {
+          "type": "math",
+          "value": "M"
+        },
+        "accepts all strings."
+      ],
+      "D": [
+        "Given a Turing machine",
+        {
+          "type": "math",
+          "value": "M"
+        },
+        ", decide if",
+        {
+          "type": "math",
+          "value": "M"
+        },
+        "takes more than 1073 steps on every string."
+      ]
+    },
+    "topics": [
+      "cs-turing-machines-and-undecidability"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "page": 31
+  },
+  {
+    "n": 47,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Consider the following languages:",
+      {
+        "type": "math",
+        "value": "\\begin{aligned} L_1 &= \\{a^{n}wa^{n} \\mid w \\in \\{a, b\\}^{*}\\} \\\\ L_2 &= \\{wxw^{R} \\mid w, x \\in \\{a, b\\}^{*},\\ |w|, |x| > 0\\} \\end{aligned}",
+        "display": true
+      },
+      "Note that",
+      {
+        "type": "math",
+        "value": "w^{R}"
+      },
+      "is the reversal of the string",
+      {
+        "type": "math",
+        "value": "w"
+      },
+      ". Which of the following is/are TRUE?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "L_1"
+        },
+        "and",
+        {
+          "type": "math",
+          "value": "L_2"
+        },
+        "are regular."
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "L_1"
+        },
+        "and",
+        {
+          "type": "math",
+          "value": "L_2"
+        },
+        "are context-free."
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "L_1"
+        },
+        "is regular and",
+        {
+          "type": "math",
+          "value": "L_2"
+        },
+        "is context-free."
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "L_1"
+        },
+        "and",
+        {
+          "type": "math",
+          "value": "L_2"
+        },
+        "are context-free but not regular."
+      ]
+    },
+    "topics": [
+      "cs-regular-and-context-free-languages-pumping-lemma"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "page": 31
+  },
+  {
+    "n": 48,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Consider the following languages:",
+      {
+        "type": "math",
+        "value": "\\begin{aligned} L_1 &= \\{ww \\mid w \\in \\{a, b\\}^{*}\\} \\\\ L_2 &= \\{a^{n}b^{n}c^{m} \\mid m, n \\ge 0\\} \\\\ L_3 &= \\{a^{m}b^{n}c^{n} \\mid m, n \\ge 0\\} \\end{aligned}",
+        "display": true
+      },
+      "Which of the following statements is/are FALSE?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "L_1"
+        },
+        "is not context-free but",
+        {
+          "type": "math",
+          "value": "L_2"
+        },
+        "and",
+        {
+          "type": "math",
+          "value": "L_3"
+        },
+        "are deterministic context-free."
+      ],
+      "B": [
+        "Neither",
+        {
+          "type": "math",
+          "value": "L_1"
+        },
+        "nor",
+        {
+          "type": "math",
+          "value": "L_2"
+        },
+        "is context-free."
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "L_2"
+        },
+        ",",
+        {
+          "type": "math",
+          "value": "L_3"
+        },
+        "and",
+        {
+          "type": "math",
+          "value": "L_2 \\cap L_3"
+        },
+        "all are context-free."
+      ],
+      "D": [
+        "Neither",
+        {
+          "type": "math",
+          "value": "L_1"
+        },
+        "nor its complement is context-free."
+      ]
+    },
+    "topics": [
+      "cs-regular-and-context-free-languages-pumping-lemma",
+      "cs-context-free-grammars-and-push-down-automata"
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "page": 32
+  },
+  {
+    "n": 49,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Consider a simple undirected weighted graph",
+      {
+        "type": "math",
+        "value": "G"
+      },
+      ", all of whose edge weights are distinct. Which of the following statements about the minimum spanning trees of",
+      {
+        "type": "math",
+        "value": "G"
+      },
+      "is/are TRUE?"
+    ],
+    "options": {
+      "A": [
+        "The edge with the second smallest weight is always part of any minimum spanning tree of",
+        {
+          "type": "math",
+          "value": "G"
+        },
+        "."
+      ],
+      "B": [
+        "One or both of the edges with the third smallest and the fourth smallest weights are part of any minimum spanning tree of",
+        {
+          "type": "math",
+          "value": "G"
+        },
+        "."
+      ],
+      "C": [
+        "Suppose",
+        {
+          "type": "math",
+          "value": "S \\subseteq V"
+        },
+        "be such that",
+        {
+          "type": "math",
+          "value": "S \\ne \\phi"
+        },
+        "and",
+        {
+          "type": "math",
+          "value": "S \\ne V"
+        },
+        ". Consider the edge with the minimum weight such that one of its vertices is in",
+        {
+          "type": "math",
+          "value": "S"
+        },
+        "and the other in",
+        {
+          "type": "math",
+          "value": "V \\setminus S"
+        },
+        ". Such an edge will always be part of any minimum spanning tree of",
+        {
+          "type": "math",
+          "value": "G"
+        },
+        "."
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "G"
+        },
+        "can have multiple minimum spanning trees."
+      ]
+    },
+    "topics": [
+      "cs-minimum-spanning-trees"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "page": 32
+  },
+  {
+    "n": 50,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "The following simple undirected graph is referred to as the Peterson graph.",
+      {
+        "type": "image",
+        "assetId": "cs22_q50"
+      },
+      "Which of the following statements is/are TRUE?"
+    ],
+    "options": {
+      "A": "The chromatic number of the graph is 3.",
+      "B": "The graph has a Hamiltonian path.",
+      "C": [
+        "The following graph is isomorphic to the Peterson graph.",
+        {
+          "type": "image",
+          "assetId": "cs22_q50_c"
+        }
+      ],
+      "D": "The size of the largest independent set of the given graph is 3. (A subset of vertices of a graph form an independent set if no two vertices of the subset are adjacent.)"
+    },
+    "topics": [
+      "cs-graphs-connectivity-matching-colouring"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "page": 33
+  },
+  {
+    "n": 51,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Consider the following recurrence:",
+      {
+        "type": "math",
+        "value": "\\begin{aligned} f(1) &= 1; \\\\ f(2n) &= 2f(n) - 1, \\quad \\text{for } n \\ge 1; \\\\ f(2n+1) &= 2f(n) + 1, \\quad \\text{for } n \\ge 1. \\end{aligned}",
+        "display": true
+      },
+      "Then, which of the following statements is/are TRUE?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "f(2^{n} - 1) = 2^{n} - 1"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "f(2^{n}) = 1"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "f(5 \\cdot 2^{n}) = 2^{n+1} + 1"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "f(2^{n} + 1) = 2^{n} + 1"
+        }
+      ]
+    },
+    "topics": [
+      "cs-combinatorics-counting-recurrence-relations-generating-funct"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "page": 34
+  },
+  {
+    "n": 52,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Which of the properties hold for the adjacency matrix",
+      {
+        "type": "math",
+        "value": "A"
+      },
+      "of a simple undirected unweighted graph having",
+      {
+        "type": "math",
+        "value": "n"
+      },
+      "vertices?"
+    ],
+    "options": {
+      "A": [
+        "The diagonal entries of",
+        {
+          "type": "math",
+          "value": "A^{2}"
+        },
+        "are the degrees of the vertices of the graph."
+      ],
+      "B": [
+        "If the graph is connected, then none of the entries of",
+        {
+          "type": "math",
+          "value": "A^{n-1} + I_n"
+        },
+        "can be zero."
+      ],
+      "C": [
+        "If the sum of all the elements of",
+        {
+          "type": "math",
+          "value": "A"
+        },
+        "is at most",
+        {
+          "type": "math",
+          "value": "2(n-1)"
+        },
+        ", then the graph must be acyclic."
+      ],
+      "D": [
+        "If there is at least a 1 in each of",
+        {
+          "type": "math",
+          "value": "A"
+        },
+        "’s rows and columns, then the graph must be connected."
+      ]
+    },
+    "topics": [
+      "cs-graphs-connectivity-matching-colouring",
+      "cs-matrices"
+    ],
+    "answer": [
+      "A"
+    ],
+    "page": 34
+  },
+  {
+    "n": 53,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Which of the following is/are the eigenvector(s) for the matrix given below?",
+      {
+        "type": "math",
+        "value": "\\begin{pmatrix} -9 & -6 & -2 & -4 \\\\ -8 & -6 & -3 & -1 \\\\ 20 & 15 & 8 & 5 \\\\ 32 & 21 & 7 & 12 \\end{pmatrix}",
+        "display": true
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\begin{pmatrix} -1 \\\\ 1 \\\\ 0 \\\\ 1 \\end{pmatrix}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\begin{pmatrix} 1 \\\\ 0 \\\\ -1 \\\\ 0 \\end{pmatrix}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\begin{pmatrix} -1 \\\\ 0 \\\\ 2 \\\\ 2 \\end{pmatrix}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\begin{pmatrix} 0 \\\\ 1 \\\\ -3 \\\\ 0 \\end{pmatrix}"
+        }
+      ]
+    },
+    "topics": [
+      "cs-eigenvalues-and-eigenvectors"
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "page": 35
+  },
+  {
+    "n": 54,
+    "type": "MSQ",
+    "marks": 2,
+    "content": "Consider a system with 2 KB direct mapped data cache with a block size of 64 bytes. The system has a physical address space of 64 KB and a word length of 16 bits. During the execution of a program, four data words P, Q, R, and S are accessed in that order 10 times (i.e., PQRSPQRS…). Hence, there are 40 accesses to data cache altogether. Assume that the data cache is initially empty and no other data words are accessed by the program. The addresses of the first bytes of P, Q, R, and S are 0xA248, 0xC28A, 0xCA8A, and 0xA262, respectively. For the execution of the above program, which of the following statements is/are TRUE with respect to the data cache?",
+    "options": {
+      "A": "Every access to S is a hit.",
+      "B": "Once P is brought to the cache it is never evicted.",
+      "C": "At the end of the execution only R and S reside in the cache.",
+      "D": "Every access to R evicts Q from the cache."
+    },
+    "topics": [
+      "cs-cache-memory-mapping"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "page": 36
+  },
+  {
+    "n": 55,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Consider routing table of an organization’s router shown below:",
+      {
+        "type": "table",
+        "header": [
+          "Subnet Number",
+          "Subnet Mask",
+          "Next Hop"
+        ],
+        "rows": [
+          [
+            "12.20.164.0",
+            "255.255.252.0",
+            "R1"
+          ],
+          [
+            "12.20.170.0",
+            "255.255.254.0",
+            "R2"
+          ],
+          [
+            "12.20.168.0",
+            "255.255.254.0",
+            "Interface 0"
+          ],
+          [
+            "12.20.166.0",
+            "255.255.254.0",
+            "Interface 1"
+          ],
+          [
+            "default",
+            "",
+            "R3"
+          ]
+        ]
+      },
+      "Which of the following prefixes in CIDR notation can be collectively used to correctly aggregate all of the subnets in the routing table?"
+    ],
+    "options": {
+      "A": "12.20.164.0/20",
+      "B": "12.20.164.0/22",
+      "C": "12.20.164.0/21",
+      "D": "12.20.168.0/22"
+    },
+    "topics": [
+      "cs-cidr-notation",
+      "cs-routing"
+    ],
+    "answer": [
+      "B",
+      "D"
+    ],
+    "page": 37
+  },
+  {
+    "n": 56,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider the relational database with the following four schemas and their respective instances.",
+      "Student(sNo, sName, dNo)   Dept(dNo, dName)",
+      "Course(cNo, cName, dNo)   Register(sNo, cNo)",
+      {
+        "type": "table",
+        "header": [
+          "Student: sNo",
+          "sName",
+          "dNo"
+        ],
+        "rows": [
+          [
+            "S01",
+            "James",
+            "D01"
+          ],
+          [
+            "S02",
+            "Rocky",
+            "D01"
+          ],
+          [
+            "S03",
+            "Jackson",
+            "D02"
+          ],
+          [
+            "S04",
+            "Jane",
+            "D01"
+          ],
+          [
+            "S05",
+            "Milli",
+            "D02"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "header": [
+          "Dept: dNo",
+          "dName"
+        ],
+        "rows": [
+          [
+            "D01",
+            "CSE"
+          ],
+          [
+            "D02",
+            "EEE"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "header": [
+          "Course: cNo",
+          "cName",
+          "dNo"
+        ],
+        "rows": [
+          [
+            "C11",
+            "DS",
+            "D01"
+          ],
+          [
+            "C12",
+            "OS",
+            "D01"
+          ],
+          [
+            "C21",
+            "DE",
+            "D02"
+          ],
+          [
+            "C22",
+            "PT",
+            "D02"
+          ],
+          [
+            "C23",
+            "CV",
+            "D03"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "header": [
+          "Register: sNo",
+          "cNo"
+        ],
+        "rows": [
+          [
+            "S01",
+            "C11"
+          ],
+          [
+            "S01",
+            "C12"
+          ],
+          [
+            "S02",
+            "C11"
+          ],
+          [
+            "S03",
+            "C21"
+          ],
+          [
+            "S03",
+            "C22"
+          ],
+          [
+            "S03",
+            "C23"
+          ],
+          [
+            "S04",
+            "C11"
+          ],
+          [
+            "S04",
+            "C12"
+          ],
+          [
+            "S05",
+            "C11"
+          ],
+          [
+            "S05",
+            "C21"
+          ]
+        ]
+      },
+      "SQL Query:",
+      {
+        "type": "code",
+        "language": "text",
+        "value": "SELECT * FROM Student AS S WHERE NOT EXIST\n (SELECT cNo FROM Course WHERE dNo = “D01”\n     EXCEPT\n  SELECT cNo FROM Register WHERE sNo = S.sNo)"
+      },
+      "The number of rows returned by the above SQL query is ___________."
+    ],
+    "topics": [
+      "cs-sql"
+    ],
+    "answer": 2,
+    "page": 38
+  },
+  {
+    "n": 57,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider a network with three routers P, Q, R shown in the figure below. All the links have cost of unity.",
+      {
+        "type": "image",
+        "assetId": "cs22_q57"
+      },
+      "The routers exchange distance vector routing information and have converged on the routing tables, after which the link Q−R fails. Assume that P and Q send out routing updates at random times, each at the same average rate. The probability of a routing loop formation (rounded off to one decimal place) between P and Q, leading to count-to-infinity problem, is ___________."
+    ],
+    "topics": [
+      "cs-distance-vector-routing"
+    ],
+    "answer": 0.5,
+    "page": 38
+  },
+  {
+    "n": 58,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Let",
+      {
+        "type": "math",
+        "value": "G(V, E)"
+      },
+      "be a directed graph, where",
+      {
+        "type": "math",
+        "value": "V = \\{1, 2, 3, 4, 5\\}"
+      },
+      "is the set of vertices and",
+      {
+        "type": "math",
+        "value": "E"
+      },
+      "is the set of directed edges, as defined by the following adjacency matrix",
+      {
+        "type": "math",
+        "value": "A"
+      },
+      ".",
+      {
+        "type": "math",
+        "value": "A[i][j] = \\begin{cases} 1, & 1 \\le j \\le i \\le 5 \\\\ 0, & \\text{otherwise} \\end{cases}",
+        "display": true
+      },
+      {
+        "type": "math",
+        "value": "A[i][j] = 1"
+      },
+      "indicates a directed edge from node",
+      {
+        "type": "math",
+        "value": "i"
+      },
+      "to node",
+      {
+        "type": "math",
+        "value": "j"
+      },
+      ". A directed spanning tree of",
+      {
+        "type": "math",
+        "value": "G"
+      },
+      ", rooted at",
+      {
+        "type": "math",
+        "value": "r \\in V"
+      },
+      ", is defined as a subgraph",
+      {
+        "type": "math",
+        "value": "T"
+      },
+      "of",
+      {
+        "type": "math",
+        "value": "G"
+      },
+      "such that the undirected version of",
+      {
+        "type": "math",
+        "value": "T"
+      },
+      "is a tree, and",
+      {
+        "type": "math",
+        "value": "T"
+      },
+      "contains a directed path from",
+      {
+        "type": "math",
+        "value": "r"
+      },
+      "to every other vertex in",
+      {
+        "type": "math",
+        "value": "V"
+      },
+      ". The number of such directed spanning trees rooted at vertex 5 is _____________."
+    ],
+    "topics": [
+      "cs-graphs-connectivity-matching-colouring",
+      "cs-combinatorics-counting-recurrence-relations-generating-funct"
+    ],
+    "answer": 24,
+    "page": 39
+  },
+  {
+    "n": 59,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider a 100 Mbps link between an earth station (sender) and a satellite (receiver) at an altitude of 2100 km. The signal propagates at a speed of",
+      {
+        "type": "math",
+        "value": "3 \\times 10^{8}"
+      },
+      "m/s. The time taken (in milliseconds, rounded off to two decimal places) for the receiver to completely receive a packet of 1000 bytes transmitted by the sender is _________."
+    ],
+    "topics": [
+      "cs-performance-metrics"
+    ],
+    "answer": {
+      "min": 7.07,
+      "max": 7.09
+    },
+    "page": 39
+  },
+  {
+    "n": 60,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Consider the data transfer using TCP over a 1 Gbps link. Assuming that the maximum segment lifetime (MSL) is set to 60 seconds, the minimum number of bits required for the sequence number field of the TCP header, to prevent the sequence number space from wrapping around during the MSL is ____________.",
+    "topics": [
+      "cs-tcp"
+    ],
+    "answer": 33,
+    "page": 39
+  },
+  {
+    "n": 61,
+    "type": "NAT",
+    "marks": 2,
+    "content": "A processor X1 operating at 2 GHz has a standard 5-stage RISC instruction pipeline having a base CPI (cycles per instruction) of one without any pipeline hazards. For a given program P that has 30% branch instructions, control hazards incur 2 cycles stall for every branch. A new version of the processor X2 operating at same clock frequency has an additional branch predictor unit (BPU) that completely eliminates stalls for correctly predicted branches. There is neither any savings nor any additional stalls for wrong predictions. There are no structural hazards and data hazards for X1 and X2. If the BPU has a prediction accuracy of 80%, the speed up (rounded off to two decimal places) obtained by X2 over X1 in executing P is ____________.",
+    "topics": [
+      "cs-instruction-pipelining-and-pipeline-hazards",
+      "cs-performance"
+    ],
+    "answer": {
+      "min": 1.42,
+      "max": 1.45
+    },
+    "page": 39
+  },
+  {
+    "n": 62,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider the queues",
+      {
+        "type": "math",
+        "value": "Q_1"
+      },
+      "containing four elements and",
+      {
+        "type": "math",
+        "value": "Q_2"
+      },
+      "containing none (shown as the Initial State in the figure). The only operations allowed on these two queues are Enqueue(Q, element) and Dequeue(Q). The minimum number of Enqueue operations on",
+      {
+        "type": "math",
+        "value": "Q_1"
+      },
+      "required to place the elements of",
+      {
+        "type": "math",
+        "value": "Q_1"
+      },
+      "in",
+      {
+        "type": "math",
+        "value": "Q_2"
+      },
+      "in reverse order (shown as the Final State in the figure) without using any additional storage is ___________.",
+      {
+        "type": "image",
+        "assetId": "cs22_q62"
+      }
+    ],
+    "topics": [
+      "cs-queues"
+    ],
+    "answer": 0,
+    "page": 40
+  },
+  {
+    "n": 63,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider two files systems",
+      {
+        "type": "math",
+        "value": "A"
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "B"
+      },
+      ", that use contiguous allocation and linked allocation, respectively. A file of size 100 blocks is already stored in A and also in B. Now, consider inserting a new block in the middle of the file (between 50th and 51st block), whose data is already available in the memory. Assume that there are enough free blocks at the end of the file and that the file control blocks are already in memory. Let the number of disk accesses required to insert a block in the middle of the file in",
+      {
+        "type": "math",
+        "value": "A"
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "B"
+      },
+      "are",
+      {
+        "type": "math",
+        "value": "n_A"
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "n_B"
+      },
+      ", respectively, then the value of",
+      {
+        "type": "math",
+        "value": "n_A + n_B"
+      },
+      "is _________."
+    ],
+    "topics": [
+      "cs-file-systems"
+    ],
+    "answer": 153,
+    "page": 40
+  },
+  {
+    "n": 64,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider a demand paging system with four page frames (initially empty) and LRU page replacement policy. For the following page reference string",
+      {
+        "type": "math",
+        "value": "7, 2, 7, 3, 2, 5, 3, 4, 6, 7, 7, 1, 5, 6, 1",
+        "display": true
+      },
+      "the page fault rate, defined as the ratio of number of page faults to the number of memory accesses (rounded off to one decimal place) is _________."
+    ],
+    "topics": [
+      "cs-memory-management-and-virtual-memory"
+    ],
+    "answer": 0.6,
+    "page": 40
+  },
+  {
+    "n": 65,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider the following grammar along with translation rules.",
+      {
+        "type": "math",
+        "value": "\\begin{aligned} S &\\to S_1\\ \\#\\ T & \\{S.val &= S_1.val * T.val\\} \\\\ S &\\to T & \\{S.val &= T.val\\} \\\\ T &\\to T_1\\ \\%\\ R & \\{T.val &= T_1.val \\div R.val\\} \\\\ T &\\to R & \\{T.val &= R.val\\} \\\\ R &\\to id & \\{R.val &= id.val\\} \\end{aligned}",
+        "display": true
+      },
+      "Here # and % are operators and id is a token that represents an integer and id.val represents the corresponding integer value. The set of non-terminals is",
+      {
+        "type": "math",
+        "value": "\\{S, T, R, P\\}"
+      },
+      "and a subscripted non-terminal indicates an instance of the non-terminal.",
+      "Using this translation scheme, the computed value of S.val for root of the parse tree for the expression 20#10%5#8%2%2 is _____________."
+    ],
+    "topics": [
+      "cs-syntax-directed-translation"
+    ],
+    "answer": 80,
+    "page": 41
+  }
+]

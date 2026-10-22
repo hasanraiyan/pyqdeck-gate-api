@@ -1,0 +1,22 @@
+{
+  "paper": "CS",
+  "year": 2023,
+  "organisingInstitute": "IIT Kanpur",
+  "durationMinutes": 180,
+  "totalQuestions": 65,
+  "totalMarks": 100,
+  "documents": [
+    {
+      "kind": "question_paper",
+      "title": "CS 2023 question paper",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/2023/cs_2023.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    },
+    {
+      "kind": "answer_key",
+      "title": "CS 2023 answer key",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/CS_ANS_GATE2023.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    }
+  ]
+}

@@ -1,5 +1,236 @@
 [
   {
+    "id": "cs22_q05",
+    "url": "/static/images/cs22_q05.png",
+    "width": 270,
+    "height": 126,
+    "altText": "Two plates painted with the letters A and D"
+  },
+  {
+    "id": "cs22_q05_a",
+    "url": "/static/images/cs22_q05_a.png",
+    "width": 432,
+    "height": 120,
+    "altText": "Three plates: D, a mirrored D, and J"
+  },
+  {
+    "id": "cs22_q05_b",
+    "url": "/static/images/cs22_q05_b.png",
+    "width": 432,
+    "height": 117,
+    "altText": "Three plates: R, an upside-down A, and a mirrored R"
+  },
+  {
+    "id": "cs22_q05_c",
+    "url": "/static/images/cs22_q05_c.png",
+    "width": 432,
+    "height": 120,
+    "altText": "Three plates: Z, a mirrored E, and D"
+  },
+  {
+    "id": "cs22_q05_d",
+    "url": "/static/images/cs22_q05_d.png",
+    "width": 432,
+    "height": 114,
+    "altText": "Three plates: I, a mirrored L, and Y"
+  },
+  {
+    "id": "cs22_q10",
+    "url": "/static/images/cs22_q10.png",
+    "width": 525,
+    "height": 525,
+    "altText": "A plot of land marked by a grid of poles with the outer boundary roped; ropes R1 (horizontal, left side) and R2 (vertical, upper right) are already present, and the four corners are cut diagonally"
+  },
+  {
+    "id": "cs22_q12",
+    "url": "/static/images/cs22_q12.png",
+    "width": 579,
+    "height": 390,
+    "altText": "Finite automaton with a start state that has two branches: on a it goes to an accepting state that loops on b and returns to the start on b; on b it goes to another accepting state that loops on a and returns to the start on a"
+  },
+  {
+    "id": "cs22_q15",
+    "url": "/static/images/cs22_q15.png",
+    "width": 990,
+    "height": 246,
+    "altText": "A singly linked list head, a, b, c, d, e, and the same list reversed: head, e, d, c, b, a"
+  },
+  {
+    "id": "cs22_q22",
+    "url": "/static/images/cs22_q22.png",
+    "width": 1080,
+    "height": 651,
+    "altText": "Network diagram: a firewall connected to the Internet and to a router; that router feeds an Ethernet segment of hosts; a middle router connects to the firewall and a web server; a third router feeds a second Ethernet segment of hosts"
+  },
+  {
+    "id": "cs22_q40",
+    "url": "/static/images/cs22_q40.png",
+    "width": 795,
+    "height": 705,
+    "altText": "Digital display system: a 16-bit code word made of a mode bit M, an S-address and an R-address; the S-address feeds block P into memory S, the R-address feeds block Q into register file R; S, R and M feed block T, whose output loads register X and the display DDS"
+  },
+  {
+    "id": "cs22_q50",
+    "url": "/static/images/cs22_q50.png",
+    "width": 420,
+    "height": 396,
+    "altText": "The Peterson graph: an outer pentagon connected by five spokes to an inner pentagram"
+  },
+  {
+    "id": "cs22_q50_c",
+    "url": "/static/images/cs22_q50_c.png",
+    "width": 420,
+    "height": 372,
+    "altText": "A graph with an outer ring of vertices, a centre vertex and chords, offered as a possible Peterson graph"
+  },
+  {
+    "id": "cs22_q57",
+    "url": "/static/images/cs22_q57.png",
+    "width": 570,
+    "height": 156,
+    "altText": "Three routers in a line: P connected to Q, and Q connected to R"
+  },
+  {
+    "id": "cs22_q62",
+    "url": "/static/images/cs22_q62.png",
+    "width": 855,
+    "height": 390,
+    "altText": "Two queues. Initial state: Q1 holds 1, 2, 3, 4 with its head at the left and Q2 is empty. Final state: Q1 is empty and Q2 holds 4, 3, 2, 1"
+  },
+  {
+    "id": "cs23_q10",
+    "url": "/static/images/cs23_q10.png",
+    "width": 1215,
+    "height": 330,
+    "altText": "A star-shaped figure P, transformed by Operation 1 into figure Q, then by Operation 2 into figure R"
+  },
+  {
+    "id": "cs23_q14",
+    "url": "/static/images/cs23_q14.png",
+    "width": 414,
+    "height": 366,
+    "altText": "DFA with states s, p, q, r; s is the start state and p the only final state. s goes to p on 1 and to r on 0; p loops on 0 and goes to q on 1; q goes back to p on 1 and to r on 0; r loops on 0 and 1"
+  },
+  {
+    "id": "cs23_q19_a",
+    "url": "/static/images/cs23_q19_a.png",
+    "width": 852,
+    "height": 204,
+    "altText": "NFA: a start state goes on letter to an accepting state, which loops on letter or digit; there is also an epsilon edge back from the accepting state to the start state"
+  },
+  {
+    "id": "cs23_q19_b",
+    "url": "/static/images/cs23_q19_b.png",
+    "width": 852,
+    "height": 279,
+    "altText": "NFA: after letter, an accepting state has epsilon edges to two accepting states, one looping on letter and one looping on digit"
+  },
+  {
+    "id": "cs23_q19_c",
+    "url": "/static/images/cs23_q19_c.png",
+    "width": 852,
+    "height": 366,
+    "altText": "NFA: after letter, an accepting state has epsilon edges into a letter branch and a digit branch that both return by epsilon to a state with an epsilon edge back to the accepting state"
+  },
+  {
+    "id": "cs23_q19_d",
+    "url": "/static/images/cs23_q19_d.png",
+    "width": 852,
+    "height": 240,
+    "altText": "NFA: after letter, an accepting state; letter then digit leads to a state with an epsilon edge back to the accepting state"
+  },
+  {
+    "id": "cs23_q21",
+    "url": "/static/images/cs23_q21.png",
+    "width": 456,
+    "height": 375,
+    "altText": "A 2-input multiplexer whose output Q is fed back to input 0, with input 1 and select S as external inputs"
+  },
+  {
+    "id": "cs23_q30",
+    "url": "/static/images/cs23_q30.png",
+    "width": 339,
+    "height": 426,
+    "altText": "A graph on vertices 1 to 5: edges 1-2, 2-3, 2-4, 3-5, 4-5, with a self-loop on vertex 3 and a self-loop on vertex 4"
+  },
+  {
+    "id": "cs23_q36_a",
+    "url": "/static/images/cs23_q36_a.png",
+    "width": 426,
+    "height": 258,
+    "altText": "Activation tree: main calls f1, f2 and f3; f2 calls f3 and f2; the inner f2 calls f3 and f1"
+  },
+  {
+    "id": "cs23_q36_b",
+    "url": "/static/images/cs23_q36_b.png",
+    "width": 426,
+    "height": 180,
+    "altText": "Activation tree: main calls f1, f2 and f3; f2 calls f3 and f1"
+  },
+  {
+    "id": "cs23_q36_c",
+    "url": "/static/images/cs23_q36_c.png",
+    "width": 426,
+    "height": 219,
+    "altText": "Activation tree: main calls f1; f1 calls f2; f2 calls f3 and f1"
+  },
+  {
+    "id": "cs23_q36_d",
+    "url": "/static/images/cs23_q36_d.png",
+    "width": 426,
+    "height": 189,
+    "altText": "Activation tree: main calls f1, f2 and f3; f2 calls f3, f2 and f1"
+  },
+  {
+    "id": "cs23_q37",
+    "url": "/static/images/cs23_q37.png",
+    "width": 600,
+    "height": 855,
+    "altText": "Control flow graph: B1 (i = m - 1; j = n; a = 10) leads to B2 (i = i + 1; j = j - 1), which goes to B3 (a = 20) or directly to B4 (i = a + 1); B3 also goes to B4; B4 goes back to B2 and to EXIT"
+  },
+  {
+    "id": "cs23_q40",
+    "url": "/static/images/cs23_q40.png",
+    "width": 408,
+    "height": 459,
+    "altText": "PDA with states s (start), p and q. s loops on a with a/⊥/A⊥ and a/A/AA, goes to p on b/A/ε, and goes to q on ε/A/ε. p loops on b/A/ε and goes to q on ε/A/ε. q loops on ε/A/ε and ε/⊥/ε"
+  },
+  {
+    "id": "cs23_q42",
+    "url": "/static/images/cs23_q42.png",
+    "width": 1272,
+    "height": 597,
+    "altText": "Four 1 KB memory blocks X1 to X4 share the lower ten address lines IA9 to IA0; a decoder with inputs IA4 and IA3 drives their chip selects through outputs Q0 to Q3"
+  },
+  {
+    "id": "cs23_q43",
+    "url": "/static/images/cs23_q43.png",
+    "width": 1017,
+    "height": 396,
+    "altText": "Sequential circuit: a T flip-flop (output Q1), a D flip-flop (output Q2) and a T flip-flop (output Q3) clocked by CLKIN; Q3 is inverted and fed back to the T input of the first flip-flop, Q1 feeds the D flip-flop and Q2 feeds the last T input"
+  },
+  {
+    "id": "cs23_q44",
+    "url": "/static/images/cs23_q44.png",
+    "width": 777,
+    "height": 759,
+    "altText": "Two 4-input multiplexers M1 (inputs X0 to X3) and M2 (inputs X4 to X7), both with select lines A and C, feed a 2-input multiplexer M3 whose select is B"
+  },
+  {
+    "id": "cs23_q47",
+    "url": "/static/images/cs23_q47.png",
+    "width": 508,
+    "height": 396,
+    "altText": "Binary tree: root 10 has left child 5 and right child 11; 5 has children 3 and 8; 11 has right child 13"
+  },
+  {
+    "id": "cs23_q62",
+    "url": "/static/images/cs23_q62.png",
+    "width": 1050,
+    "height": 975,
+    "altText": "A sparse primary index file with block anchor primary key and block pointer columns, each pointer leading to one block of the ordered data file (primary key 15 bytes plus other fields 85 bytes)"
+  },
+  {
     "id": "cs24s1_q08",
     "url": "/static/images/cs24s1_q08.png",
     "width": 1137,
