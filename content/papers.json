@@ -1,4 +1,14 @@
 [
-  { "code": "CS", "name": "Computer Science and Information Technology" },
-  { "code": "DA", "name": "Data Science and Artificial Intelligence" }
+  {
+    "code": "CS",
+    "name": "Computer Science and Information Technology"
+  },
+  {
+    "code": "DA",
+    "name": "Data Science and Artificial Intelligence"
+  },
+  {
+    "code": "BM",
+    "name": "Biomedical Engineering"
+  }
 ]

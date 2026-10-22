@@ -1,0 +1,867 @@
+{
+  "paper": "BM",
+  "id": "sv_bm_2027",
+  "label": "GATE 2027 syllabus",
+  "fromYear": 2021,
+  "toYear": 2027,
+  "documentUrl": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/BM_GATE2027_Syllabus.pdf",
+  "sections": [
+    {
+      "name": "Subjects",
+      "subjects": [
+        {
+          "id": "engineering-mathematics",
+          "name": "Engineering Mathematics",
+          "topics": [
+            {
+              "id": "bm-linear-algebra",
+              "name": "Linear Algebra",
+              "subtopics": [
+                {
+                  "id": "bm-matrix-algebra",
+                  "name": "Matrix algebra"
+                },
+                {
+                  "id": "bm-systems-of-linear-equations",
+                  "name": "Systems of linear equations"
+                },
+                {
+                  "id": "bm-eigenvalues-and-eigenvectors",
+                  "name": "Eigenvalues and eigenvectors"
+                }
+              ]
+            },
+            {
+              "id": "bm-calculus",
+              "name": "Calculus",
+              "subtopics": [
+                {
+                  "id": "bm-mean-value-theorems",
+                  "name": "Mean value theorems"
+                },
+                {
+                  "id": "bm-theorems-of-integral-calculus",
+                  "name": "Theorems of integral calculus"
+                },
+                {
+                  "id": "bm-partial-derivatives",
+                  "name": "Partial derivatives"
+                },
+                {
+                  "id": "bm-maxima-and-minima",
+                  "name": "Maxima and minima"
+                },
+                {
+                  "id": "bm-multiple-integrals",
+                  "name": "Multiple integrals"
+                },
+                {
+                  "id": "bm-fourier-series",
+                  "name": "Fourier series"
+                },
+                {
+                  "id": "bm-vector-identities",
+                  "name": "Vector identities"
+                },
+                {
+                  "id": "bm-line-surface-and-volume-integrals",
+                  "name": "Line, surface and volume integrals"
+                },
+                {
+                  "id": "bm-stokes-gauss-and-green-s-theorems",
+                  "name": "Stokes, Gauss and Green's theorems"
+                }
+              ]
+            },
+            {
+              "id": "bm-differential-equations",
+              "name": "Differential equations",
+              "subtopics": [
+                {
+                  "id": "bm-first-order-linear-and-nonlinear-differential-equations",
+                  "name": "First order linear and nonlinear differential equations"
+                },
+                {
+                  "id": "bm-higher-order-linear-differential-equations-with-constant-coe",
+                  "name": "Higher order linear differential equations with constant coefficients"
+                },
+                {
+                  "id": "bm-method-of-separation-of-variables",
+                  "name": "Method of separation of variables"
+                },
+                {
+                  "id": "bm-cauchy-s-and-euler-s-equations",
+                  "name": "Cauchy's and Euler's equations"
+                },
+                {
+                  "id": "bm-initial-and-boundary-value-problems",
+                  "name": "Initial and boundary value problems"
+                },
+                {
+                  "id": "bm-solution-of-partial-differential-equations",
+                  "name": "Solution of partial differential equations"
+                }
+              ]
+            },
+            {
+              "id": "bm-analysis-of-complex-variables",
+              "name": "Analysis of complex variables",
+              "subtopics": [
+                {
+                  "id": "bm-analytic-functions",
+                  "name": "Analytic functions"
+                },
+                {
+                  "id": "bm-cauchy-s-integral-theorem-and-integral-formula",
+                  "name": "Cauchy's integral theorem and integral formula"
+                },
+                {
+                  "id": "bm-taylor-s-and-laurent-s-series",
+                  "name": "Taylor's and Laurent's series"
+                },
+                {
+                  "id": "bm-residue-theorem",
+                  "name": "Residue theorem"
+                }
+              ]
+            },
+            {
+              "id": "bm-probability-and-statistics",
+              "name": "Probability and Statistics",
+              "subtopics": [
+                {
+                  "id": "bm-sampling-theorems",
+                  "name": "Sampling theorems"
+                },
+                {
+                  "id": "bm-conditional-probability",
+                  "name": "Conditional probability"
+                },
+                {
+                  "id": "bm-mean-median-mode-and-standard-deviation",
+                  "name": "Mean, median, mode and standard deviation"
+                },
+                {
+                  "id": "bm-random-variables",
+                  "name": "Random variables"
+                },
+                {
+                  "id": "bm-discrete-and-continuous-distributions-normal-poisson-and-bin",
+                  "name": "Discrete and continuous distributions: normal, Poisson and binomial"
+                },
+                {
+                  "id": "bm-tests-of-significance",
+                  "name": "Tests of significance"
+                },
+                {
+                  "id": "bm-statistical-power-analysis-and-sample-size-estimation",
+                  "name": "Statistical power analysis and sample size estimation"
+                },
+                {
+                  "id": "bm-linear-regression-and-correlation-analysis",
+                  "name": "Linear regression and correlation analysis"
+                }
+              ]
+            },
+            {
+              "id": "bm-numerical-methods",
+              "name": "Numerical Methods",
+              "subtopics": [
+                {
+                  "id": "bm-matrix-inversion",
+                  "name": "Matrix inversion"
+                },
+                {
+                  "id": "bm-numerical-solutions-of-nonlinear-algebraic-equations",
+                  "name": "Numerical solutions of nonlinear algebraic equations"
+                },
+                {
+                  "id": "bm-iterative-methods-for-solving-differential-equations",
+                  "name": "Iterative methods for solving differential equations"
+                },
+                {
+                  "id": "bm-numerical-integration",
+                  "name": "Numerical integration"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "electrical-circuits",
+          "name": "Electrical Circuits",
+          "topics": [
+            {
+              "id": "bm-voltage-and-current-sources-independent-dependent-ideal-and",
+              "name": "Voltage and current sources: independent, dependent, ideal and practical"
+            },
+            {
+              "id": "bm-v-i-relationships-of-resistor-inductor-and-capacitor",
+              "name": "v-i relationships of resistor, inductor and capacitor"
+            },
+            {
+              "id": "bm-transient-analysis-of-rlc-circuits-with-dc-excitation",
+              "name": "Transient analysis of RLC circuits with dc excitation"
+            },
+            {
+              "id": "bm-kirchhoff-s-laws",
+              "name": "Kirchhoff's laws"
+            },
+            {
+              "id": "bm-network-theorems-superposition-thevenin-norton-maximum-power",
+              "name": "Network theorems: superposition, Thevenin, Norton, maximum power transfer and reciprocity"
+            },
+            {
+              "id": "bm-peak-average-and-rms-values-of-ac-quantities",
+              "name": "Peak, average and rms values of ac quantities"
+            },
+            {
+              "id": "bm-apparent-active-and-reactive-powers",
+              "name": "Apparent, active and reactive powers"
+            },
+            {
+              "id": "bm-phasor-analysis-impedance-and-admittance",
+              "name": "Phasor analysis, impedance and admittance"
+            },
+            {
+              "id": "bm-series-and-parallel-resonance",
+              "name": "Series and parallel resonance"
+            },
+            {
+              "id": "bm-realization-of-basic-filters-with-r-l-and-c-elements",
+              "name": "Realization of basic filters with R, L and C elements"
+            },
+            {
+              "id": "bm-bode-plot",
+              "name": "Bode plot"
+            }
+          ]
+        },
+        {
+          "id": "signals-and-systems",
+          "name": "Signals and Systems",
+          "topics": [
+            {
+              "id": "bm-continuous-and-discrete-signals-and-systems-periodic-aperiod",
+              "name": "Continuous and discrete signals and systems: periodic, aperiodic and impulse signals"
+            },
+            {
+              "id": "bm-sampling-theorem",
+              "name": "Sampling theorem"
+            },
+            {
+              "id": "bm-laplace-and-fourier-transforms",
+              "name": "Laplace and Fourier transforms"
+            },
+            {
+              "id": "bm-impulse-response-of-systems",
+              "name": "Impulse response of systems"
+            },
+            {
+              "id": "bm-transfer-function-and-frequency-response-of-first-and-second",
+              "name": "Transfer function and frequency response of first and second order LTI systems"
+            },
+            {
+              "id": "bm-convolution-and-correlation",
+              "name": "Convolution and correlation"
+            },
+            {
+              "id": "bm-discrete-time-systems-impulse-response-and-frequency-respons",
+              "name": "Discrete time systems: impulse response and frequency response"
+            },
+            {
+              "id": "bm-dft",
+              "name": "DFT"
+            },
+            {
+              "id": "bm-z-transform",
+              "name": "Z-transform"
+            },
+            {
+              "id": "bm-basics-of-iir-and-fir-filters",
+              "name": "Basics of IIR and FIR filters"
+            }
+          ]
+        },
+        {
+          "id": "analog-and-digital-electronics",
+          "name": "Analog and Digital Electronics",
+          "topics": [
+            {
+              "id": "bm-basic-characteristics-and-applications-of-diode-bjt-and-mosf",
+              "name": "Basic characteristics and applications of diode, BJT and MOSFET"
+            },
+            {
+              "id": "bm-operational-amplifiers",
+              "name": "Operational amplifiers",
+              "subtopics": [
+                {
+                  "id": "bm-difference-amplifier",
+                  "name": "Difference amplifier"
+                },
+                {
+                  "id": "bm-adder-and-subtractor",
+                  "name": "Adder and subtractor"
+                },
+                {
+                  "id": "bm-integrator-and-differentiator",
+                  "name": "Integrator and differentiator"
+                },
+                {
+                  "id": "bm-instrumentation-amplifier",
+                  "name": "Instrumentation amplifier"
+                },
+                {
+                  "id": "bm-buffer",
+                  "name": "Buffer"
+                },
+                {
+                  "id": "bm-filters",
+                  "name": "Filters"
+                },
+                {
+                  "id": "bm-waveform-generators",
+                  "name": "Waveform generators"
+                }
+              ]
+            },
+            {
+              "id": "bm-number-systems",
+              "name": "Number systems"
+            },
+            {
+              "id": "bm-boolean-algebra",
+              "name": "Boolean algebra"
+            },
+            {
+              "id": "bm-combinational-logic-circuits",
+              "name": "Combinational logic circuits",
+              "subtopics": [
+                {
+                  "id": "bm-arithmetic-circuits",
+                  "name": "Arithmetic circuits"
+                },
+                {
+                  "id": "bm-comparators",
+                  "name": "Comparators"
+                },
+                {
+                  "id": "bm-schmitt-trigger",
+                  "name": "Schmitt trigger"
+                },
+                {
+                  "id": "bm-encoder-and-decoder",
+                  "name": "Encoder and decoder"
+                },
+                {
+                  "id": "bm-mux-and-demux",
+                  "name": "MUX and DEMUX"
+                },
+                {
+                  "id": "bm-multi-vibrators",
+                  "name": "Multi-vibrators"
+                }
+              ]
+            },
+            {
+              "id": "bm-principles-of-adc-and-dac",
+              "name": "Principles of ADC and DAC"
+            },
+            {
+              "id": "bm-microprocessor-architecture-interfacing-memory-and-input-out",
+              "name": "Microprocessor: architecture, interfacing memory and input-output devices"
+            }
+          ]
+        },
+        {
+          "id": "measurements-and-control-systems",
+          "name": "Measurements and Control Systems",
+          "topics": [
+            {
+              "id": "bm-si-units",
+              "name": "SI units"
+            },
+            {
+              "id": "bm-systematic-and-random-errors-in-measurement",
+              "name": "Systematic and random errors in measurement"
+            },
+            {
+              "id": "bm-expression-of-uncertainty-accuracy-and-precision-index-propa",
+              "name": "Expression of uncertainty: accuracy and precision index, propagation of errors"
+            },
+            {
+              "id": "bm-pmmc-mi-and-dynamometer-type-instruments",
+              "name": "PMMC, MI and dynamometer type instruments"
+            },
+            {
+              "id": "bm-dc-potentiometer",
+              "name": "DC potentiometer"
+            },
+            {
+              "id": "bm-bridges-for-measurement-of-r-l-and-c",
+              "name": "Bridges for measurement of R, L and C"
+            },
+            {
+              "id": "bm-q-meter",
+              "name": "Q-meter"
+            },
+            {
+              "id": "bm-basics-of-control-system-transfer-function",
+              "name": "Basics of control system: transfer function"
+            }
+          ]
+        },
+        {
+          "id": "sensors-and-bioinstrumentation",
+          "name": "Sensors and Bioinstrumentation",
+          "topics": [
+            {
+              "id": "bm-sensors",
+              "name": "Sensors",
+              "subtopics": [
+                {
+                  "id": "bm-resistive",
+                  "name": "Resistive"
+                },
+                {
+                  "id": "bm-capacitive",
+                  "name": "Capacitive"
+                },
+                {
+                  "id": "bm-inductive",
+                  "name": "Inductive"
+                },
+                {
+                  "id": "bm-piezoelectric",
+                  "name": "Piezoelectric"
+                },
+                {
+                  "id": "bm-hall-effect",
+                  "name": "Hall effect"
+                },
+                {
+                  "id": "bm-electro-chemical",
+                  "name": "Electro chemical"
+                },
+                {
+                  "id": "bm-optical",
+                  "name": "Optical"
+                }
+              ]
+            },
+            {
+              "id": "bm-sensor-signal-conditioning-circuits",
+              "name": "Sensor signal conditioning circuits"
+            },
+            {
+              "id": "bm-application-of-laser-in-sensing-and-therapy",
+              "name": "Application of LASER in sensing and therapy"
+            },
+            {
+              "id": "bm-origin-of-bio-potentials-and-their-measurement-techniques",
+              "name": "Origin of bio potentials and their measurement techniques",
+              "subtopics": [
+                {
+                  "id": "bm-ecg",
+                  "name": "ECG"
+                },
+                {
+                  "id": "bm-eeg",
+                  "name": "EEG"
+                },
+                {
+                  "id": "bm-emg",
+                  "name": "EMG"
+                },
+                {
+                  "id": "bm-erg",
+                  "name": "ERG"
+                },
+                {
+                  "id": "bm-eog",
+                  "name": "EOG"
+                },
+                {
+                  "id": "bm-gsr",
+                  "name": "GSR"
+                },
+                {
+                  "id": "bm-pcg",
+                  "name": "PCG"
+                }
+              ]
+            },
+            {
+              "id": "bm-principles-of-measuring-blood-pressure-body-temperature-volu",
+              "name": "Principles of measuring blood pressure, body temperature, volume and flow in arteries, veins and tissues"
+            },
+            {
+              "id": "bm-respiratory-measurements",
+              "name": "Respiratory measurements"
+            },
+            {
+              "id": "bm-cardiac-output-measurement",
+              "name": "Cardiac output measurement"
+            },
+            {
+              "id": "bm-operating-principle-of-medical-equipment",
+              "name": "Operating principle of medical equipment",
+              "subtopics": [
+                {
+                  "id": "bm-sphygmomanometer",
+                  "name": "Sphygmomanometer"
+                },
+                {
+                  "id": "bm-ventilator",
+                  "name": "Ventilator"
+                },
+                {
+                  "id": "bm-cardiac-pacemaker",
+                  "name": "Cardiac pacemaker"
+                },
+                {
+                  "id": "bm-defibrillator",
+                  "name": "Defibrillator"
+                },
+                {
+                  "id": "bm-pulse-oximeter",
+                  "name": "Pulse oximeter"
+                },
+                {
+                  "id": "bm-hemodialyzer",
+                  "name": "Hemodialyzer"
+                }
+              ]
+            },
+            {
+              "id": "bm-electrical-isolation-optical-and-electrical",
+              "name": "Electrical isolation (optical and electrical)"
+            },
+            {
+              "id": "bm-safety-and-regulatory-aspects-of-biomedical-instruments",
+              "name": "Safety and regulatory aspects of biomedical instruments"
+            }
+          ]
+        },
+        {
+          "id": "mammalian-cell-biology-human-anatomy-and-physiology",
+          "name": "Mammalian Cell Biology, Human Anatomy and Physiology",
+          "topics": [
+            {
+              "id": "bm-basics-of-cell",
+              "name": "Basics of cell"
+            },
+            {
+              "id": "bm-types-of-tissues-and-organ-systems",
+              "name": "Types of tissues and organ systems"
+            },
+            {
+              "id": "bm-homeostasis",
+              "name": "Homeostasis"
+            },
+            {
+              "id": "bm-basics-of-organ-systems-and-their-physiological-aspects",
+              "name": "Basics of organ systems and their physiological aspects",
+              "subtopics": [
+                {
+                  "id": "bm-musculoskeletal-system",
+                  "name": "Musculoskeletal system"
+                },
+                {
+                  "id": "bm-respiratory-system",
+                  "name": "Respiratory system"
+                },
+                {
+                  "id": "bm-circulatory-system",
+                  "name": "Circulatory system"
+                },
+                {
+                  "id": "bm-excretory-system",
+                  "name": "Excretory system"
+                },
+                {
+                  "id": "bm-endocrine-system",
+                  "name": "Endocrine system"
+                },
+                {
+                  "id": "bm-nervous-system",
+                  "name": "Nervous system"
+                },
+                {
+                  "id": "bm-gastro-intestinal-system",
+                  "name": "Gastro-intestinal system"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "medical-imaging-systems",
+          "name": "Medical Imaging Systems",
+          "topics": [
+            {
+              "id": "bm-x-ray",
+              "name": "X-Ray"
+            },
+            {
+              "id": "bm-computed-tomography",
+              "name": "Computed Tomography"
+            },
+            {
+              "id": "bm-single-photon-emission-computed-tomography",
+              "name": "Single Photon Emission Computed Tomography"
+            },
+            {
+              "id": "bm-positron-emission-tomography",
+              "name": "Positron Emission Tomography"
+            },
+            {
+              "id": "bm-magnetic-resonance-imaging",
+              "name": "Magnetic Resonance Imaging"
+            },
+            {
+              "id": "bm-ultrasound",
+              "name": "Ultrasound"
+            }
+          ]
+        },
+        {
+          "id": "biomechanics",
+          "name": "Biomechanics",
+          "topics": [
+            {
+              "id": "bm-kinematics-of-muscles-and-joints",
+              "name": "Kinematics of muscles and joints",
+              "subtopics": [
+                {
+                  "id": "bm-free-body-diagrams-and-equilibrium",
+                  "name": "Free-body diagrams and equilibrium"
+                },
+                {
+                  "id": "bm-forces-and-stresses-in-joints",
+                  "name": "Forces and stresses in joints"
+                },
+                {
+                  "id": "bm-biomechanical-analysis-of-joints",
+                  "name": "Biomechanical analysis of joints"
+                },
+                {
+                  "id": "bm-gait-analysis",
+                  "name": "Gait analysis"
+                }
+              ]
+            },
+            {
+              "id": "bm-hard-tissues",
+              "name": "Hard tissues",
+              "subtopics": [
+                {
+                  "id": "bm-definition-of-stress-and-strain",
+                  "name": "Definition of stress and strain"
+                },
+                {
+                  "id": "bm-structure-and-mechanical-properties-of-bone-cortical-and-can",
+                  "name": "Structure and mechanical properties of bone: cortical and cancellous"
+                }
+              ]
+            },
+            {
+              "id": "bm-soft-tissues",
+              "name": "Soft tissues",
+              "subtopics": [
+                {
+                  "id": "bm-structure-and-functions",
+                  "name": "Structure and functions"
+                },
+                {
+                  "id": "bm-material-properties",
+                  "name": "Material properties"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biomaterials-and-tissue-engineering",
+          "name": "Biomaterials and Tissue Engineering",
+          "topics": [
+            {
+              "id": "bm-basic-properties-of-biomaterials",
+              "name": "Basic properties of biomaterials",
+              "subtopics": [
+                {
+                  "id": "bm-metallic",
+                  "name": "Metallic"
+                },
+                {
+                  "id": "bm-ceramic",
+                  "name": "Ceramic"
+                },
+                {
+                  "id": "bm-polymeric",
+                  "name": "Polymeric"
+                },
+                {
+                  "id": "bm-carbon-based",
+                  "name": "Carbon-based"
+                },
+                {
+                  "id": "bm-composite",
+                  "name": "Composite"
+                }
+              ]
+            },
+            {
+              "id": "bm-fundamental-characteristics-of-implants",
+              "name": "Fundamental characteristics of implants",
+              "subtopics": [
+                {
+                  "id": "bm-biocompatibility",
+                  "name": "Biocompatibility"
+                },
+                {
+                  "id": "bm-bioactivity",
+                  "name": "Bioactivity"
+                },
+                {
+                  "id": "bm-biodegradability",
+                  "name": "Biodegradability"
+                }
+              ]
+            },
+            {
+              "id": "bm-basics-of-tissue-engineering",
+              "name": "Basics of tissue engineering"
+            },
+            {
+              "id": "bm-biomaterial-characterization-techniques",
+              "name": "Biomaterial characterization techniques",
+              "subtopics": [
+                {
+                  "id": "bm-atomic-force-microscopy",
+                  "name": "Atomic Force Microscopy"
+                },
+                {
+                  "id": "bm-electron-microscopy",
+                  "name": "Electron Microscopy"
+                },
+                {
+                  "id": "bm-fourier-transform-infrared-spectroscopy",
+                  "name": "Fourier Transform Infrared Spectroscopy"
+                }
+              ]
+            },
+            {
+              "id": "bm-scaffold-fabrication-techniques",
+              "name": "Scaffold fabrication techniques",
+              "subtopics": [
+                {
+                  "id": "bm-electrospinning",
+                  "name": "Electrospinning"
+                },
+                {
+                  "id": "bm-3d-printing-and-bioprinting",
+                  "name": "3D Printing and Bioprinting"
+                }
+              ]
+            },
+            {
+              "id": "bm-artificial-organs",
+              "name": "Artificial organs"
+            },
+            {
+              "id": "bm-organoid",
+              "name": "Organoid"
+            },
+            {
+              "id": "bm-organ-on-chip",
+              "name": "Organ-on-chip"
+            }
+          ]
+        },
+        {
+          "id": "general-aptitude",
+          "name": "General Aptitude",
+          "topics": [
+            {
+              "id": "ga-verbal-aptitude",
+              "name": "Verbal Aptitude",
+              "subtopics": [
+                {
+                  "id": "ga-basic-english-grammar-tenses-articles-adjectives-preposition",
+                  "name": "Basic English grammar (tenses, articles, adjectives, prepositions, conjunctions, verb-noun agreement)"
+                },
+                {
+                  "id": "ga-basic-vocabulary-words-idioms-and-phrases-in-context",
+                  "name": "Basic vocabulary: words, idioms and phrases in context"
+                },
+                {
+                  "id": "ga-reading-and-comprehension",
+                  "name": "Reading and comprehension"
+                },
+                {
+                  "id": "ga-narrative-sequencing",
+                  "name": "Narrative sequencing"
+                }
+              ]
+            },
+            {
+              "id": "ga-quantitative-aptitude",
+              "name": "Quantitative Aptitude",
+              "subtopics": [
+                {
+                  "id": "ga-data-interpretation-graphs-plots-maps-and-tables",
+                  "name": "Data interpretation (graphs, plots, maps and tables)"
+                },
+                {
+                  "id": "ga-numerical-computation-and-estimation",
+                  "name": "Numerical computation and estimation"
+                },
+                {
+                  "id": "ga-mensuration-and-geometry",
+                  "name": "Mensuration and geometry"
+                },
+                {
+                  "id": "ga-elementary-statistics-and-probability",
+                  "name": "Elementary statistics and probability"
+                }
+              ]
+            },
+            {
+              "id": "ga-analytical-aptitude",
+              "name": "Analytical Aptitude",
+              "subtopics": [
+                {
+                  "id": "ga-logic-deduction-and-induction",
+                  "name": "Logic: deduction and induction"
+                },
+                {
+                  "id": "ga-analogy",
+                  "name": "Analogy"
+                },
+                {
+                  "id": "ga-numerical-relations-and-reasoning",
+                  "name": "Numerical relations and reasoning"
+                }
+              ]
+            },
+            {
+              "id": "ga-spatial-aptitude",
+              "name": "Spatial Aptitude",
+              "subtopics": [
+                {
+                  "id": "ga-transformation-of-shapes-translation-rotation-scaling-mirror",
+                  "name": "Transformation of shapes (translation, rotation, scaling, mirroring, assembling, grouping)"
+                },
+                {
+                  "id": "ga-paper-folding-cutting-and-patterns-in-2-and-3-dimensions",
+                  "name": "Paper folding, cutting, and patterns in 2 and 3 dimensions"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
