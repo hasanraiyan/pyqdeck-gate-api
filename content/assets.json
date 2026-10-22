@@ -831,5 +831,47 @@
     "width": 996,
     "height": 384,
     "altText": "Circuit: inputs A and B go to a 2:4 decoder Q; outputs D0 and D3 go to inputs 0 and 3 of a 4-to-1 multiplexer M; inputs 1 and 2 of M are tied to 0 and 1; S1 and S0 are the select lines; output Y"
+  },
+  {
+    "id": "da26_q03",
+    "url": "/static/images/da26_q03.png",
+    "width": 1185,
+    "height": 306,
+    "altText": "Four black puzzle pieces side by side: a left piece with a circular notch and a stepped edge, a top piece with a semicircular notch, a pointed piece with a notch, and a flat piece with two peaks"
+  },
+  {
+    "id": "da26_q03_figs",
+    "url": "/static/images/da26_q03_figs.png",
+    "width": 930,
+    "height": 744,
+    "altText": "Four candidate figures P, Q, R and S, each a black square with a white round head and a white diamond-shaped body; P and R have a long pointed beak, Q a short beak, S a beak and a raised crest"
+  },
+  {
+    "id": "da26_q10",
+    "url": "/static/images/da26_q10.png",
+    "width": 585,
+    "height": 630,
+    "altText": "A circle with centre O and points P, Q, R on it, PQ = RQ and angle PQR = 45 degrees; the shaded region is the quadrilateral PQRO"
+  },
+  {
+    "id": "da26_q30",
+    "url": "/static/images/da26_q30.png",
+    "width": 1050,
+    "height": 435,
+    "altText": "Game tree: MAX at the root with strategies 1, 2, 3 leading to three MIN nodes. Each MIN node has strategies 1, 2, 3 leading to terminal utilities: first MIN node 8, 6, -1; second 1, 5, 7; third -4, -3, -12"
+  },
+  {
+    "id": "da26_q41",
+    "url": "/static/images/da26_q41.png",
+    "width": 1215,
+    "height": 360,
+    "altText": "A B+ tree: the root holds keys 5 and 8 and points to three leaves. Leaf 1 holds 1 and 5, leaf 2 holds 7 and 8, leaf 3 holds 9 and 12; leaves are linked left to right and each key has a dashed data record pointer"
+  },
+  {
+    "id": "da26_q43",
+    "url": "/static/images/da26_q43.png",
+    "width": 750,
+    "height": 276,
+    "altText": "Three concept hierarchies drawn as vertical chains: Year, Month, Day for time; Country, State, City for location; Item Category, Item Type, Item for product"
   }
 ]
