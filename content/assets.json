@@ -1,5 +1,152 @@
 [
   {
+    "id": "bm25_q04",
+    "url": "/static/images/bm25_q04.png",
+    "width": 1197,
+    "height": 714,
+    "altText": "Three curves: iteration 0 is a straight segment of length 1; iteration 1 replaces the middle third with a square bump of segments of length 1/3; iteration 2 repeats the bump rule on each segment with length 1/9"
+  },
+  {
+    "id": "bm25_q05_a",
+    "url": "/static/images/bm25_q05_a.png",
+    "width": 390,
+    "height": 381,
+    "altText": "Plot A: f(x) = 1 for x < 0 and f(x) = -1 for x > 0"
+  },
+  {
+    "id": "bm25_q05_b",
+    "url": "/static/images/bm25_q05_b.png",
+    "width": 390,
+    "height": 366,
+    "altText": "Plot B: f(x) = -1 for x < 0 and f(x) = 1 for x > 0"
+  },
+  {
+    "id": "bm25_q05_c",
+    "url": "/static/images/bm25_q05_c.png",
+    "width": 390,
+    "height": 357,
+    "altText": "Plot C: two vertical segments, one at x = -1 above the axis and one at x = 1 below the axis"
+  },
+  {
+    "id": "bm25_q05_d",
+    "url": "/static/images/bm25_q05_d.png",
+    "width": 390,
+    "height": 360,
+    "altText": "Plot D: hyperbola-like curves, rising to the left of the axis and falling to the right"
+  },
+  {
+    "id": "bm25_q07",
+    "url": "/static/images/bm25_q07.png",
+    "width": 936,
+    "height": 156,
+    "altText": "A line from 0 to 1 with two break points marked b1 and b2"
+  },
+  {
+    "id": "bm25_q08",
+    "url": "/static/images/bm25_q08.png",
+    "width": 531,
+    "height": 519,
+    "altText": "Eight students P, R, T, Q, S, V, U, W seated clockwise around a circle starting from P at the top"
+  },
+  {
+    "id": "bm25_q12_a",
+    "url": "/static/images/bm25_q12_a.png",
+    "width": 666,
+    "height": 375,
+    "altText": "Gain versus frequency: a rounded hump, a band-pass response"
+  },
+  {
+    "id": "bm25_q12_b",
+    "url": "/static/images/bm25_q12_b.png",
+    "width": 666,
+    "height": 372,
+    "altText": "Gain versus frequency: zero at low frequency then rising to a flat level, a high-pass response"
+  },
+  {
+    "id": "bm25_q12_c",
+    "url": "/static/images/bm25_q12_c.png",
+    "width": 666,
+    "height": 375,
+    "altText": "Gain versus frequency: flat at low frequency then falling to zero, a low-pass response"
+  },
+  {
+    "id": "bm25_q12_d",
+    "url": "/static/images/bm25_q12_d.png",
+    "width": 666,
+    "height": 381,
+    "altText": "Gain versus frequency: flat at high gain with a narrow sharp dip to zero at one frequency, a notch response"
+  },
+  {
+    "id": "bm25_q15",
+    "url": "/static/images/bm25_q15.png",
+    "width": 900,
+    "height": 492,
+    "altText": "Op-amp with output connected to the inverting input (voltage follower), input Vin = 1 V at the non-inverting input, supply +15 V and -15 V, output Vout"
+  },
+  {
+    "id": "bm25_q19",
+    "url": "/static/images/bm25_q19.png",
+    "width": 888,
+    "height": 441,
+    "altText": "Unity negative feedback loop around G(s) = 25 / (s(s+5)): the output is fed back to the summing junction"
+  },
+  {
+    "id": "bm25_q40",
+    "url": "/static/images/bm25_q40.png",
+    "width": 699,
+    "height": 603,
+    "altText": "Series 3 kilohm resistor connected to a parallel combination of a 1 kilohm resistor and a 1 microfarad capacitor, driven by the source Vin"
+  },
+  {
+    "id": "bm25_q44",
+    "url": "/static/images/bm25_q44.png",
+    "width": 813,
+    "height": 327,
+    "altText": "System U maps input x(t) to output y(t) = x(t)^2 + 1. System V maps input x(t) to output y(t) = x(t+1)"
+  },
+  {
+    "id": "bm25_q52",
+    "url": "/static/images/bm25_q52.png",
+    "width": 1170,
+    "height": 585,
+    "altText": "Inverting summing amplifier: V1 = 2 V through R1 = 5 kilohm, V2 = 2 V through R2 = 4 kilohm and V3 = 1 V through R3 = 2 kilohm into the inverting input, feedback resistor Rf = 10 kilohm, supply +15 V and -15 V, output Vout"
+  },
+  {
+    "id": "bm25_q54",
+    "url": "/static/images/bm25_q54.png",
+    "width": 1131,
+    "height": 1050,
+    "altText": "Oscillator: op-amp with R1 from the inverting input to ground, R2 feedback from output to inverting input, and a Wien bridge network on the non-inverting input made of a series R and C from the output and a parallel R and C to ground; supply +15 V and -15 V"
+  },
+  {
+    "id": "bm25_q55",
+    "url": "/static/images/bm25_q55.png",
+    "width": 519,
+    "height": 573,
+    "altText": "Series RLC circuit: 240 V rms source, 60 ohm resistor, 10 mH inductor and 8 microfarad capacitor, with current Irms"
+  },
+  {
+    "id": "bm25_q56",
+    "url": "/static/images/bm25_q56.png",
+    "width": 726,
+    "height": 453,
+    "altText": "Straight line plot of log10(BMR) versus log10(M)"
+  },
+  {
+    "id": "bm25_q59",
+    "url": "/static/images/bm25_q59.png",
+    "width": 990,
+    "height": 555,
+    "altText": "Upper panel: a spring of length L fixed to a wall and pulled on the right. Lower panel: two springs, each of length L/5, connected in parallel and pulled together"
+  },
+  {
+    "id": "bm25_q63",
+    "url": "/static/images/bm25_q63.png",
+    "width": 561,
+    "height": 654,
+    "altText": "Wheatstone bridge with three resistors R and a strain-sensitive resistor Rstrain in the arms, supply V = 1 volt, and output voltage VOUT measured across the bridge"
+  },
+  {
     "id": "bm26_q03",
     "url": "/static/images/bm26_q03.png",
     "width": 825,

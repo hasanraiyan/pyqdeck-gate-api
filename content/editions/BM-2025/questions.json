@@ -1,0 +1,2148 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Here are two analogous groups, Group-I and Group-II, that list words in their decreasing order of intensity. Identify the missing word in Group-II.",
+      "Group-I: Abuse → Insult → Ridicule",
+      "Group-II: ________ → Praise → Appreciate"
+    ],
+    "options": {
+      "A": "Extol",
+      "B": "Prize",
+      "C": "Appropriate",
+      "D": "Espouse"
+    },
+    "topics": [
+      "ga-basic-vocabulary-words-idioms-and-phrases-in-context"
+    ],
+    "answer": "A",
+    "page": 1
+  },
+  {
+    "n": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Had I learnt acting as a child, I ________ a famous film star.",
+      "Select the most appropriate option to complete the above sentence."
+    ],
+    "options": {
+      "A": "will be",
+      "B": "can be",
+      "C": "am going to be",
+      "D": "could have been"
+    },
+    "topics": [
+      "ga-basic-english-grammar-tenses-articles-adjectives-preposition"
+    ],
+    "answer": "D",
+    "page": 1
+  },
+  {
+    "n": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The 12 musical notes are given as ",
+      {
+        "type": "math",
+        "value": "C, C^{\\#}, D, D^{\\#}, E, F, F^{\\#}, G, G^{\\#}, A, A^{\\#}"
+      },
+      ", and ",
+      {
+        "type": "math",
+        "value": "B"
+      },
+      ". Frequency of each note is ",
+      {
+        "type": "math",
+        "value": "\\sqrt[12]{2}"
+      },
+      " times the frequency of the previous note. If frequency of the note C is 130.8 Hz, then the ratio of frequencies of notes ",
+      {
+        "type": "math",
+        "value": "F^{\\#}"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "C"
+      },
+      " is:"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\sqrt[6]{2}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\sqrt{2}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\sqrt[4]{2}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "2"
+        }
+      ]
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "B",
+    "page": 2
+  },
+  {
+    "n": 4,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The following figures show three curves generated using an iterative algorithm. The total length of the curve generated after ‘Iteration ",
+      {
+        "type": "math",
+        "value": "n"
+      },
+      "’ is:",
+      "Note: The figures shown are representative.",
+      {
+        "type": "image",
+        "assetId": "bm25_q04"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\left(\\frac{5}{3}\\right)^{\\frac{n}{2}}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\left(\\frac{5}{3}\\right)^{n}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\left(\\frac{5}{3}\\right)^{2n}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\left(\\frac{5}{3}\\right)^{n(2n-1)}"
+        }
+      ]
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "B",
+    "page": 3
+  },
+  {
+    "n": 5,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which one of the following plots represents ",
+      {
+        "type": "math",
+        "value": "f(x) = -\\frac{|x|}{x}"
+      },
+      ", where ",
+      {
+        "type": "math",
+        "value": "x"
+      },
+      " is a non-zero real number?",
+      "Note: The figures shown are representative."
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "bm25_q05_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "bm25_q05_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "bm25_q05_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "bm25_q05_d"
+        }
+      ]
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "A",
+    "page": 4
+  },
+  {
+    "n": 6,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Identify the option that has the most appropriate sequence such that a coherent paragraph is formed:",
+      "P. Over time, such adaptations lead to significant evolutionary changes with the potential to shape the development of new species.",
+      "Q. In natural world, organisms constantly adapt to their environments in response to challenges and opportunities.",
+      "R. This process of adaptation is driven by the principle of natural selection, where favorable traits increase an organism’s chances of survival and reproduction.",
+      "S. As environments change, organisms that can adapt their behavior, structure and physiology to such changes are more likely to survive."
+    ],
+    "options": {
+      "A": "P → Q → R → S",
+      "B": "Q → S → R → P",
+      "C": "R → S → Q → P",
+      "D": "S → P → R → Q"
+    },
+    "topics": [
+      "ga-narrative-sequencing"
+    ],
+    "answer": "B",
+    "page": 5
+  },
+  {
+    "n": 7,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A stick of length one meter is broken at two locations at distances of ",
+      {
+        "type": "math",
+        "value": "b_1"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "b_2"
+      },
+      " from the origin (0), as shown in the figure. Note that ",
+      {
+        "type": "math",
+        "value": "0 < b_1 < b_2 < 1"
+      },
+      ". Which one of the following is NOT a necessary condition for forming a triangle using the three pieces?",
+      "Note: All lengths are in meter. The figure shown is representative.",
+      {
+        "type": "image",
+        "assetId": "bm25_q07"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "b_1 < 0.5"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "b_2 > 0.5"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "b_2 < b_1 + 0.5"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "b_1 + b_2 < 1"
+        }
+      ]
+    },
+    "topics": [
+      "ga-mensuration-and-geometry"
+    ],
+    "answer": "D",
+    "page": 6
+  },
+  {
+    "n": 8,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Eight students (P, Q, R, S, T, U, V, and W) are playing musical chairs. The figure indicates their order of position at the start of the game. They play the game by moving forward in a circle in the clockwise direction.",
+      "After the 1st round, 4th student behind P leaves the game. After 2nd round, 5th student behind Q leaves the game. After 3rd round, 3rd student behind V leaves the game. After 4th round, 4th student behind U leaves the game. Who all are left in the game after the 4th round?",
+      "Note: The figure shown is representative.",
+      {
+        "type": "image",
+        "assetId": "bm25_q08"
+      }
+    ],
+    "options": {
+      "A": "P; T; Q; S",
+      "B": "V; P; T; Q",
+      "C": "W; R; Q; V",
+      "D": "Q; T; V; W"
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "A",
+    "page": 7
+  },
+  {
+    "n": 9,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The table lists the top 5 nations according to the number of gold medals won in a tournament; also included are the number of silver and the bronze medals won by them. Based only on the data provided in the table, which one of the following statements is INCORRECT?",
+      {
+        "type": "table",
+        "header": [
+          "Nation",
+          "Gold",
+          "Silver",
+          "Bronze"
+        ],
+        "rows": [
+          [
+            "USA",
+            "40",
+            "44",
+            "41"
+          ],
+          [
+            "Canada",
+            "39",
+            "27",
+            "24"
+          ],
+          [
+            "Japan",
+            "20",
+            "12",
+            "13"
+          ],
+          [
+            "Australia",
+            "17",
+            "19",
+            "16"
+          ],
+          [
+            "France",
+            "16",
+            "26",
+            "22"
+          ]
+        ]
+      }
+    ],
+    "options": {
+      "A": "France will occupy the third place if the list were made on the basis of the total number of medals won.",
+      "B": "The order of the top two nations will not change even if the list is made on the basis of the total number of medals won.",
+      "C": "USA and Canada together have less than 50% of the medals awarded to the nations in the above table.",
+      "D": "Canada has won twice as many total medals as Japan."
+    },
+    "topics": [
+      "ga-data-interpretation-graphs-plots-maps-and-tables"
+    ],
+    "answer": "C",
+    "page": 8
+  },
+  {
+    "n": 10,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "An organization allows its employees to work independently on consultancy projects but charges an overhead on the consulting fee. The overhead is 20% of the consulting fee, if the fee is up to ₹ 5,00,000. For higher fees, the overhead is ₹ 1,00,000 plus 10% of the amount by which the fee exceeds ₹ 5,00,000. The government charges a Goods and Services Tax of 18% on the total amount (the consulting fee plus the overhead). An employee of the organization charges this entire amount, i.e., the consulting fee, overhead, and tax, to the client. If the client cannot pay more than ₹ 10,00,000, what is the maximum consulting fee that the employee can charge?",
+    "options": {
+      "A": "₹ 7,01,438",
+      "B": "₹ 7,24,961",
+      "C": "₹ 7,51,232",
+      "D": "₹ 7,75,784"
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "B",
+    "page": 9
+  },
+  {
+    "n": 11,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider two cuboidal blocks of volume 1 cm³ each, one made of gold and the other of undoped silicon. What will happen to the resistivity of these blocks if the temperature is increased from 300 K to 350 K? Choose one of the following."
+    ],
+    "options": {
+      "A": "Resistivity of gold increases and undoped silicon decreases",
+      "B": "Resistivity of gold decreases and undoped silicon increases",
+      "C": "Resistivity of gold remains same and undoped silicon increases",
+      "D": "Resistivity of gold decreases and undoped silicon remains same"
+    },
+    "topics": [
+      "bm-basic-characteristics-and-applications-of-diode-bjt-and-mosf"
+    ],
+    "answer": "A",
+    "page": 10
+  },
+  {
+    "n": 12,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following represents the frequency response of a notch filter?",
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "bm25_q12_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "bm25_q12_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "bm25_q12_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "bm25_q12_d"
+        }
+      ]
+    },
+    "topics": [
+      "bm-filters"
+    ],
+    "answer": "D",
+    "page": 11
+  },
+  {
+    "n": 13,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Given the following statements, which one of the options is correct?",
+      "Statement (i): Histology is the study of histones",
+      "Statement (ii): Cytology is the study of tissues"
+    ],
+    "options": {
+      "A": "Both the statements are correct",
+      "B": "Both the statements are incorrect",
+      "C": "Statement (i) is correct; statement (ii) is incorrect",
+      "D": "Statement (i) is incorrect; statement (ii) is correct"
+    },
+    "topics": [
+      "bm-basics-of-cell"
+    ],
+    "answer": "B",
+    "page": 12
+  },
+  {
+    "n": 14,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Given the following statements, which one of the options is correct?",
+      "Statement (i): Structural Magnetic Resonance Imaging (sMRI) has better spatial resolution than Electroencephalogram (EEG)",
+      "Statement (ii): EEG has better temporal resolution than sMRI"
+    ],
+    "options": {
+      "A": "Both the statements are correct",
+      "B": "Both the statements are incorrect",
+      "C": "Statement (i) is correct; statement (ii) is incorrect",
+      "D": "Statement (i) is incorrect; statement (ii) is correct"
+    },
+    "topics": [
+      "bm-magnetic-resonance-imaging",
+      "bm-eeg"
+    ],
+    "answer": "A",
+    "page": 12
+  },
+  {
+    "n": 15,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "In the circuit shown below, assuming an ideal op-amp, for an input voltage Vin = 1V, the output voltage Vout = ______________ (in volts).",
+      {
+        "type": "image",
+        "assetId": "bm25_q15"
+      }
+    ],
+    "options": {
+      "A": "1.0",
+      "B": "2.0",
+      "C": "0.5",
+      "D": "0.1"
+    },
+    "topics": [
+      "bm-buffer"
+    ],
+    "answer": "A",
+    "page": 13
+  },
+  {
+    "n": 16,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the following statements:",
+      "Assertion: Positron Emission Tomography (PET) uses radionuclides, such as ",
+      {
+        "type": "math",
+        "value": "{}^{11}\\text{C}"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "{}^{15}\\text{N}"
+      },
+      ", to study tissue metabolism.",
+      "Reason: Positron-emitting nuclides are incorporated in molecules that are essential for metabolism."
+    ],
+    "options": {
+      "A": "Both Assertion and Reason are true; Reason is not the correct explanation for the Assertion",
+      "B": "Both Assertion and Reason are true; Reason is the correct explanation for the Assertion",
+      "C": "Assertion is true, but Reason is false",
+      "D": "Both Assertion and Reason are false"
+    },
+    "topics": [
+      "bm-positron-emission-tomography"
+    ],
+    "answer": "B",
+    "page": 14
+  },
+  {
+    "n": 17,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The determinant of a ",
+      {
+        "type": "math",
+        "value": "3 \\times 3"
+      },
+      " matrix ",
+      {
+        "type": "math",
+        "value": "M"
+      },
+      " is 8. If every element of ",
+      {
+        "type": "math",
+        "value": "M"
+      },
+      " is multiplied by ",
+      {
+        "type": "math",
+        "value": "-2"
+      },
+      ", the determinant of the modified matrix will be"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "-64"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "-16"
+        }
+      ],
+      "C": "8",
+      "D": "64"
+    },
+    "topics": [
+      "bm-matrix-algebra"
+    ],
+    "answer": "A",
+    "page": 14
+  },
+  {
+    "n": 18,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "For any continuous and differentiable function ",
+      {
+        "type": "math",
+        "value": "f(x)"
+      },
+      " with first derivative ",
+      {
+        "type": "math",
+        "value": "f'(x) \\ne 0"
+      },
+      " for all values of ",
+      {
+        "type": "math",
+        "value": "x"
+      },
+      ", which one of the following is ALWAYS TRUE for ",
+      {
+        "type": "math",
+        "value": "a \\ne b"
+      },
+      "?",
+      "Here, ",
+      {
+        "type": "math",
+        "value": "a"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "b"
+      },
+      " are finite and real."
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "f(a) > f(b)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "f(a) = f(b)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "f(a) \\ne f(b)"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "f(a) < f(b)"
+        }
+      ]
+    },
+    "topics": [
+      "bm-mean-value-theorems"
+    ],
+    "answer": "C",
+    "page": 15
+  },
+  {
+    "n": 19,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The closed loop system shown below ______________.",
+      {
+        "type": "image",
+        "assetId": "bm25_q19"
+      }
+    ],
+    "options": {
+      "A": "is overdamped",
+      "B": "is underdamped",
+      "C": "is critically damped",
+      "D": "has sustained oscillations"
+    },
+    "topics": [
+      "bm-basics-of-control-system-transfer-function"
+    ],
+    "answer": "B",
+    "page": 15
+  },
+  {
+    "n": 20,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following statements is CORRECT for any second order linear system with Proportional Integral Derivative (PID) controller?",
+    "options": {
+      "A": "Integral component decreases residual steady state error",
+      "B": "Integral component integrates the output signal only",
+      "C": "Integral component increases residual steady state error",
+      "D": "Integral component integrates the input signal only"
+    },
+    "topics": [
+      "bm-basics-of-control-system-transfer-function"
+    ],
+    "answer": "A",
+    "page": 16
+  },
+  {
+    "n": 21,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The eigenvalues of the matrix ",
+      {
+        "type": "math",
+        "value": "\\begin{pmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{pmatrix}"
+      },
+      " are ______________."
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\cos\\theta \\text{ and } \\sin\\theta"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "e^{i\\theta} \\text{ and } e^{-i\\theta}, \\text{ where } i = \\sqrt{-1}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\cos\\theta \\text{ and } -\\sin\\theta"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\cos 2\\theta \\text{ and } \\sin 2\\theta"
+        }
+      ]
+    },
+    "topics": [
+      "bm-eigenvalues-and-eigenvectors"
+    ],
+    "answer": "B",
+    "page": 16
+  },
+  {
+    "n": 22,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Let ",
+      {
+        "type": "math",
+        "value": "R_1, R_2"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "R_3"
+      },
+      " be the Reynolds numbers corresponding to the following three cases, respectively",
+      "Case 1: A 1 μm long bacterium swimming in water",
+      "Case 2: A 10 cm long fish swimming in water",
+      "Case 3: A 10 m long whale swimming in water",
+      "If each of them covers a distance equal to their respective body length in one second, which one of the following is CORRECT?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "R_1 > R_2 > R_3"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "R_1 < R_2 < R_3"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "R_3 < R_1 < R_2"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "R_2 < R_1 < R_3"
+        }
+      ]
+    },
+    "topics": [
+      "bm-kinematics-of-muscles-and-joints"
+    ],
+    "answer": "B",
+    "page": 17
+  },
+  {
+    "n": 23,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The shape of an elastic rod of length ",
+      {
+        "type": "math",
+        "value": "l"
+      },
+      " is represented by the position vector ",
+      {
+        "type": "math",
+        "value": "\\vec{r}(s)"
+      },
+      " corresponding to the arc length ",
+      {
+        "type": "math",
+        "value": "s"
+      },
+      ". If the bending energy of the rod is",
+      {
+        "type": "math",
+        "value": "E = K\\int_0^l \\left(\\frac{\\partial^2 \\vec{r}}{\\partial s^2}\\right)^2 ds,",
+        "display": true
+      },
+      "what is the dimension of ",
+      {
+        "type": "math",
+        "value": "K"
+      },
+      " in terms of mass ",
+      {
+        "type": "math",
+        "value": "M"
+      },
+      ", length ",
+      {
+        "type": "math",
+        "value": "L"
+      },
+      " and time ",
+      {
+        "type": "math",
+        "value": "T"
+      },
+      " ?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "MLT^{-2}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "ML^3T^{-2}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "ML^2T^{-2}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "ML^3T^{-1}"
+        }
+      ]
+    },
+    "topics": [
+      "bm-material-properties"
+    ],
+    "answer": "B",
+    "page": 18
+  },
+  {
+    "n": 24,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "The duration of action potential in a ventricular muscle cell of a human heart ranges from ______________ milliseconds.",
+    "options": {
+      "A": "2 to 3",
+      "B": "200 to 300",
+      "C": "2000 to 3000",
+      "D": "20 to 30"
+    },
+    "topics": [
+      "bm-circulatory-system"
+    ],
+    "answer": "B",
+    "page": 18
+  },
+  {
+    "n": 25,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "math",
+        "value": "{}^{9}_{6}\\text{C}"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "{}^{10}_{6}\\text{C}"
+      },
+      " are ______________, whereas ",
+      {
+        "type": "math",
+        "value": "{}^{9}_{6}\\text{C}"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "{}^{8}_{5}\\text{B}"
+      },
+      " are ______________."
+    ],
+    "options": {
+      "A": "isotopes; isomers",
+      "B": "isomers; isotopes",
+      "C": "isotopes; isotones",
+      "D": "isotones; isotopes"
+    },
+    "topics": [
+      "bm-positron-emission-tomography"
+    ],
+    "answer": "C",
+    "page": 19
+  },
+  {
+    "n": 26,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Cerebrospinal fluid in humans is present in the ______________ space.",
+    "options": {
+      "A": "subdural",
+      "B": "subarachnoid",
+      "C": "pericardial",
+      "D": "epidural"
+    },
+    "topics": [
+      "bm-nervous-system"
+    ],
+    "answer": "B",
+    "page": 19
+  },
+  {
+    "n": 27,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "In the context of temperature sensitive polymers, LCST stands for ______________.",
+    "options": {
+      "A": "Large Critical Solution Temperature",
+      "B": "Local Critical Solute Temperature",
+      "C": "Large Critical Solvent Temperature",
+      "D": "Lower/Lowest Critical Solution Temperature"
+    },
+    "topics": [
+      "bm-polymeric"
+    ],
+    "answer": "D",
+    "page": 20
+  },
+  {
+    "n": 28,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "In the electrocardiogram (ECG) of humans, the electrical signature of atrial repolarization is masked by the ______________.",
+    "options": {
+      "A": "P wave",
+      "B": "QRS complex",
+      "C": "T wave",
+      "D": "ST segment"
+    },
+    "topics": [
+      "bm-ecg"
+    ],
+    "answer": "B",
+    "page": 20
+  },
+  {
+    "n": 29,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following hormones is NOT secreted by the adrenal gland in humans?",
+    "options": {
+      "A": "Cortisol",
+      "B": "Epinephrine",
+      "C": "Oxytocin",
+      "D": "Aldosterone"
+    },
+    "topics": [
+      "bm-endocrine-system"
+    ],
+    "answer": "C",
+    "page": 21
+  },
+  {
+    "n": 30,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following does NOT use piezoelectric transducers?",
+    "options": {
+      "A": "Ultrasonography",
+      "B": "Phonocardiography",
+      "C": "Echocardiography",
+      "D": "Electroencephalography"
+    },
+    "topics": [
+      "bm-piezoelectric"
+    ],
+    "answer": "D",
+    "page": 21
+  },
+  {
+    "n": 31,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "A low pass filter with cutoff frequency of 250 Hz is NOT suitable for recording ______________.",
+    "options": {
+      "A": "Electrocardiogram (ECG)",
+      "B": "Electroencephalogram (EEG)",
+      "C": "Electromyogram (EMG)",
+      "D": "Electrooculogram (EOG)"
+    },
+    "topics": [
+      "bm-origin-of-bio-potentials-and-their-measurement-techniques"
+    ],
+    "answer": "C",
+    "page": 22
+  },
+  {
+    "n": 32,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "If ",
+      {
+        "type": "math",
+        "value": "f(x) = x - \\frac{1}{x}"
+      },
+      ", the value of ",
+      {
+        "type": "math",
+        "value": "\\lim_{\\Delta x \\to 0} \\frac{f(1 + \\Delta x) - f(1)}{\\Delta x}"
+      },
+      " is ______________."
+    ],
+    "options": {
+      "A": "0",
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{2}"
+        }
+      ],
+      "C": "1",
+      "D": "2"
+    },
+    "topics": [
+      "bm-calculus"
+    ],
+    "answer": "D",
+    "page": 22
+  },
+  {
+    "n": 33,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The elements of the dataset ",
+      {
+        "type": "math",
+        "value": "\\{-5, 1, a, 5, b\\}"
+      },
+      " are in ascending order. If both mean and median of the dataset are equal to 3, what is the value of ",
+      {
+        "type": "math",
+        "value": "b"
+      },
+      "?"
+    ],
+    "options": {
+      "A": "7",
+      "B": "11",
+      "C": "9",
+      "D": "12"
+    },
+    "topics": [
+      "bm-mean-median-mode-and-standard-deviation"
+    ],
+    "answer": "B",
+    "page": 23
+  },
+  {
+    "n": 34,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "For a tissue with Young’s modulus 4 kPa and shear modulus 1.5 kPa, what is the value of the Poisson’s ratio?",
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{5}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{3}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{4}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{2}"
+        }
+      ]
+    },
+    "topics": [
+      "bm-material-properties"
+    ],
+    "answer": "B",
+    "page": 23
+  },
+  {
+    "n": 35,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "The Electroencephalogram (EEG) voltage measured by a test device is 2.4 μV, while the reference device measured it to be 3.0 μV. What is the percentage error of the test device?",
+    "options": {
+      "A": "25%",
+      "B": "20%",
+      "C": "10%",
+      "D": "0.6%"
+    },
+    "topics": [
+      "bm-systematic-and-random-errors-in-measurement"
+    ],
+    "answer": "B",
+    "page": 24
+  },
+  {
+    "n": 36,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A time domain signal is given by",
+      {
+        "type": "math",
+        "value": "x(t) = 20\\sin(100\\pi t) + 36\\sin(150\\pi t) - 2\\sin(300\\pi t),",
+        "display": true
+      },
+      "where time ",
+      {
+        "type": "math",
+        "value": "t"
+      },
+      " is in seconds. Among the following options, what is the frequency (in Hz) at which ",
+      {
+        "type": "math",
+        "value": "x(t)"
+      },
+      " should be sampled for accurate signal reconstruction?"
+    ],
+    "options": {
+      "A": "500",
+      "B": "150",
+      "C": "200",
+      "D": "250"
+    },
+    "topics": [
+      "bm-sampling-theorem"
+    ],
+    "answer": "A",
+    "page": 24
+  },
+  {
+    "n": 37,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A voltage source ",
+      {
+        "type": "math",
+        "value": "V_s = 5\\sin\\left(100t + \\frac{\\pi}{2}\\right)"
+      },
+      " volts is driving a current ",
+      {
+        "type": "math",
+        "value": "I = 10\\sin\\left(100t + \\frac{\\pi}{6}\\right)"
+      },
+      " mA through a circuit.",
+      "The average power dissipated in the circuit is ______________ mW."
+    ],
+    "options": {
+      "A": "0.0",
+      "B": "12.5",
+      "C": "25.0",
+      "D": "50.0"
+    },
+    "topics": [
+      "bm-apparent-active-and-reactive-powers"
+    ],
+    "answer": "B",
+    "page": 25
+  },
+  {
+    "n": 38,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "math",
+        "value": "N"
+      },
+      " independent trials of a binomial random variable yield an expectation value of 16 and variance of 12. What is the value of ",
+      {
+        "type": "math",
+        "value": "N"
+      },
+      "?"
+    ],
+    "options": {
+      "A": "80",
+      "B": "60",
+      "C": "45",
+      "D": "64"
+    },
+    "topics": [
+      "bm-discrete-and-continuous-distributions-normal-poisson-and-bin"
+    ],
+    "answer": "D",
+    "page": 25
+  },
+  {
+    "n": 39,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Given a function ",
+      {
+        "type": "math",
+        "value": "y(x)"
+      },
+      " satisfying the differential equation",
+      {
+        "type": "math",
+        "value": "y'' - 0.25y = 0,",
+        "display": true
+      },
+      "with initial conditions ",
+      {
+        "type": "math",
+        "value": "y(0) = 1;\\ y'(0) = 1"
+      },
+      ", what is the value of ",
+      {
+        "type": "math",
+        "value": "y(\\log_e 100)"
+      },
+      "?",
+      "Here, ",
+      {
+        "type": "math",
+        "value": "y'"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "y''"
+      },
+      " are the first and second derivatives of ",
+      {
+        "type": "math",
+        "value": "y"
+      },
+      ", respectively."
+    ],
+    "options": {
+      "A": "14.05",
+      "B": "14.25",
+      "C": "14.95",
+      "D": "14.65"
+    },
+    "topics": [
+      "bm-higher-order-linear-differential-equations-with-constant-coe"
+    ],
+    "answer": "C",
+    "page": 26
+  },
+  {
+    "n": 40,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "In the circuit shown below, ",
+      {
+        "type": "math",
+        "value": "V_{in} = 10\\cos(1000t)"
+      },
+      " volts. The magnitude of the input impedance of the circuit is ____________ kΩ. (rounded off to one decimal place)",
+      {
+        "type": "image",
+        "assetId": "bm25_q40"
+      }
+    ],
+    "options": {
+      "A": "5.0",
+      "B": "3.5",
+      "C": "6.0",
+      "D": "4.5"
+    },
+    "topics": [
+      "bm-phasor-analysis-impedance-and-admittance"
+    ],
+    "answer": "B",
+    "page": 27
+  },
+  {
+    "n": 41,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Gelatin solutions P and Q of concentrations 3.5% and 0.5%, respectively, need to be mixed to obtain a 3% solution R. How much volume (in ml) of P needs to be mixed with 100 ml of Q to obtain R? (Choose the correct option)",
+      "All concentrations are in units of weight/volume."
+    ],
+    "options": {
+      "A": "100",
+      "B": "250",
+      "C": "500",
+      "D": "1000"
+    },
+    "topics": [
+      "bm-systems-of-linear-equations"
+    ],
+    "answer": "C",
+    "page": 28
+  },
+  {
+    "n": 42,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Which of the following is/are CORRECT about the value of ",
+      {
+        "type": "math",
+        "value": "y = \\log_e(-e^x)"
+      },
+      ", where ",
+      {
+        "type": "math",
+        "value": "x"
+      },
+      " is a real number."
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "y"
+        },
+        " is real valued"
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "y"
+        },
+        " is complex valued"
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "y = x \\pm in\\pi"
+        },
+        ", where ",
+        {
+          "type": "math",
+          "value": "n"
+        },
+        " is an odd integer and ",
+        {
+          "type": "math",
+          "value": "i = \\sqrt{-1}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "y = x \\pm in\\pi"
+        },
+        ", where ",
+        {
+          "type": "math",
+          "value": "n"
+        },
+        " is an even integer and ",
+        {
+          "type": "math",
+          "value": "i = \\sqrt{-1}"
+        }
+      ]
+    },
+    "topics": [
+      "bm-analytic-functions"
+    ],
+    "answer": [
+      "B",
+      "C"
+    ],
+    "page": 28
+  },
+  {
+    "n": 43,
+    "type": "MSQ",
+    "marks": 2,
+    "content": "Which of the following statement(s) about ultrasound waves is/are true?",
+    "options": {
+      "A": "Acoustic impedance of biological tissues is directly proportional to its density",
+      "B": "The reflection coefficient depends on the impedance mismatch at the interface of two biological tissues",
+      "C": "The transmission coefficient is independent of the impedance of biological tissues",
+      "D": "Biological tissues do not reflect ultrasound waves"
+    },
+    "topics": [
+      "bm-ultrasound"
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "page": 29
+  },
+  {
+    "n": 44,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Two systems ",
+      {
+        "type": "math",
+        "value": "U"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "V"
+      },
+      " are defined as shown below. Which of the following statement(s) is/are CORRECT?",
+      {
+        "type": "image",
+        "assetId": "bm25_q44"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\text{System } U \\text{ is nonlinear; System } V \\text{ is linear}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\text{System } U \\text{ is causal; System } V \\text{ is noncausal}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\text{System } U \\text{ is noncausal; System } V \\text{ is causal}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\text{System } U \\text{ is nonlinear; System } V \\text{ is nonlinear}"
+        }
+      ]
+    },
+    "topics": [
+      "bm-continuous-and-discrete-signals-and-systems-periodic-aperiod"
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "page": 29
+  },
+  {
+    "n": 45,
+    "type": "MSQ",
+    "marks": 2,
+    "content": "Which of the following statement(s) about pulse oximetry is/are TRUE?",
+    "options": {
+      "A": "Oxygenated hemoglobin absorbs less infrared light (900 nm) compared to deoxygenated hemoglobin",
+      "B": "Oxygenated hemoglobin absorbs less visible light (600 nm) compared to deoxygenated hemoglobin",
+      "C": "Oxygenated hemoglobin absorbs more visible light (600 nm) compared to deoxygenated hemoglobin",
+      "D": "Oxygenated hemoglobin absorbs more infrared light (900 nm) compared to deoxygenated hemoglobin"
+    },
+    "topics": [
+      "bm-pulse-oximeter"
+    ],
+    "answer": [
+      "B",
+      "D"
+    ],
+    "page": 30
+  },
+  {
+    "n": 46,
+    "type": "MSQ",
+    "marks": 2,
+    "content": "Which of the following statement(s) is/are CORRECT about neuronal membrane and neuronal action potential?",
+    "options": {
+      "A": "Application of an outward current depolarizes the neuronal membrane",
+      "B": "Application of an inward current depolarizes the neuronal membrane",
+      "C": "Increasing the stimulus strength increases the amplitude of neuronal action potential",
+      "D": "Increasing the stimulus strength decreases the latency of neuronal action potential"
+    },
+    "topics": [
+      "bm-nervous-system"
+    ],
+    "answer": [
+      "B",
+      "D"
+    ],
+    "page": 30
+  },
+  {
+    "n": 47,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "A discrete linear time invariant system has an impulse response function given by ",
+      {
+        "type": "math",
+        "value": "h[n] = \\delta[n] + \\frac{1}{2}\\delta[n-1] + \\frac{1}{3}\\delta[n-2]."
+      },
+      "For input signal ",
+      {
+        "type": "math",
+        "value": "x[n] = \\delta[n] + \\delta[n-1]"
+      },
+      ", which of the following option(s) is/are CORRECT for the output signal ",
+      {
+        "type": "math",
+        "value": "y[n]"
+      },
+      "?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "y[2] = 11/6"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "y[2] = 5/6"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "y[k] = 0 \\text{ for all } k \\ge 3"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "y[k] = 0 \\text{ for all } k \\ge 4"
+        }
+      ]
+    },
+    "topics": [
+      "bm-convolution-and-correlation"
+    ],
+    "answer": [
+      "B",
+      "D"
+    ],
+    "page": 31
+  },
+  {
+    "n": 48,
+    "type": "MSQ",
+    "marks": 2,
+    "content": "Which of the following statement(s) is/are CORRECT about isotonic and isometric tests?",
+    "options": {
+      "A": "In an isotonic test, muscle is subjected to a constant tension and its length is recorded.",
+      "B": "In an isotonic test, muscle is held at constant length, and the contractile force generated by the muscle is recorded.",
+      "C": "In an isometric test, muscle is held at constant length, and the contractile force generated by the muscle is recorded.",
+      "D": "In an isometric test, muscle is subjected to a constant tension and its length is recorded."
+    },
+    "topics": [
+      "bm-musculoskeletal-system"
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "page": 31
+  },
+  {
+    "n": 49,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "A Newtonian fluid of viscosity ",
+      {
+        "type": "math",
+        "value": "\\mu"
+      },
+      " is undergoing laminar flow in a tube of radius ",
+      {
+        "type": "math",
+        "value": "R"
+      },
+      ". For a constant pressure drop per unit length along the tube, which of the following statement(s) is/are CORRECT?",
+      "Note: ",
+      {
+        "type": "math",
+        "value": "r"
+      },
+      " represents the radial position; assume no slip condition at the boundaries."
+    ],
+    "options": {
+      "A": [
+        "The radial profile of the flow velocity is proportional to ",
+        {
+          "type": "math",
+          "value": "\\left(1 - \\frac{r^2}{R^2}\\right)"
+        }
+      ],
+      "B": [
+        "The radial profile of the flow velocity is proportional to ",
+        {
+          "type": "math",
+          "value": "\\left(1 - \\frac{r^3}{R^3}\\right)"
+        }
+      ],
+      "C": [
+        "Shear stress is zero at ",
+        {
+          "type": "math",
+          "value": "r = R"
+        }
+      ],
+      "D": [
+        "Shear stress is zero at ",
+        {
+          "type": "math",
+          "value": "r = 0"
+        }
+      ]
+    },
+    "topics": [
+      "bm-circulatory-system"
+    ],
+    "answer": [
+      "A",
+      "D"
+    ],
+    "page": 32
+  },
+  {
+    "n": 50,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "At a given frequency, the storage modulus (",
+      {
+        "type": "math",
+        "value": "G'"
+      },
+      ") and loss modulus (",
+      {
+        "type": "math",
+        "value": "G''"
+      },
+      ") of four biomaterials are shown in the table below. Which of the following option(s) is/are CORRECT?",
+      {
+        "type": "table",
+        "header": [
+          "Biomaterial",
+          "G′ (Pa)",
+          "G″ (Pa)"
+        ],
+        "rows": [
+          [
+            "P",
+            "1000",
+            "50"
+          ],
+          [
+            "Q",
+            "1000",
+            "80"
+          ],
+          [
+            "R",
+            "1000",
+            "100"
+          ],
+          [
+            "S",
+            "1000",
+            "0"
+          ]
+        ]
+      }
+    ],
+    "options": {
+      "A": "P, Q and R are viscoelastic solids",
+      "B": "P, Q and R are viscoelastic fluids",
+      "C": "R and S are viscoelastic solids",
+      "D": "S is an elastic solid"
+    },
+    "topics": [
+      "bm-material-properties"
+    ],
+    "answer": [
+      "A",
+      "D"
+    ],
+    "page": 33
+  },
+  {
+    "n": 51,
+    "type": "NAT",
+    "marks": 2,
+    "content": "For an 8-bit Digital to Analog Converter (DAC), the binary input 0000 0000 results in 0 V, and 1111 1111 results in 5 V. The output of the DAC for an input of 1011 0111 is ______________ (in volts, rounded off to two decimal places).",
+    "topics": [
+      "bm-principles-of-adc-and-dac"
+    ],
+    "answer": {
+      "min": 3.58,
+      "max": 3.6
+    },
+    "page": 33
+  },
+  {
+    "n": 52,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "What is the output voltage Vout for the circuit shown below? ______________ (in volts, rounded off to the nearest integer).",
+      {
+        "type": "image",
+        "assetId": "bm25_q52"
+      }
+    ],
+    "topics": [
+      "bm-adder-and-subtractor"
+    ],
+    "answer": -14,
+    "page": 34
+  },
+  {
+    "n": 53,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Resistance ",
+      {
+        "type": "math",
+        "value": "R"
+      },
+      " of a thermistor varies as a function of temperature ",
+      {
+        "type": "math",
+        "value": "T"
+      },
+      " such that",
+      {
+        "type": "math",
+        "value": "R(T) = R_0 \\exp\\left[\\beta\\left(\\frac{1}{T} - \\frac{1}{T_0}\\right)\\right],",
+        "display": true
+      },
+      "where ",
+      {
+        "type": "math",
+        "value": "\\beta = 3100"
+      },
+      " K and, ",
+      {
+        "type": "math",
+        "value": "R_0"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "T_0"
+      },
+      " are positive constants.",
+      "If the relative error in measuring ",
+      {
+        "type": "math",
+        "value": "R"
+      },
+      " is 10%, what is the relative error (in percentage) in measuring 310 K temperature? ____________ (rounded off to the nearest integer)"
+    ],
+    "topics": [
+      "bm-resistive",
+      "bm-expression-of-uncertainty-accuracy-and-precision-index-propa"
+    ],
+    "answer": 1,
+    "page": 34
+  },
+  {
+    "n": 54,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The frequency of the oscillator circuit shown in the figure below is ____________ kHz. (rounded off to two decimal places)",
+      "Given: R = 1 kΩ; R1 = 2 kΩ; R2 = 6 kΩ; C = 0.1 μF",
+      {
+        "type": "image",
+        "assetId": "bm25_q54"
+      }
+    ],
+    "topics": [
+      "bm-waveform-generators"
+    ],
+    "answer": {
+      "min": 1.5,
+      "max": 1.7
+    },
+    "page": 35
+  },
+  {
+    "n": 55,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "For the RLC circuit shown below, the root mean square current (",
+      {
+        "type": "math",
+        "value": "I_{rms}"
+      },
+      ") at the resonance frequency is ____________ amperes. (rounded off to the nearest integer)",
+      {
+        "type": "image",
+        "assetId": "bm25_q55"
+      }
+    ],
+    "topics": [
+      "bm-series-and-parallel-resonance"
+    ],
+    "answer": 4,
+    "page": 36
+  },
+  {
+    "n": 56,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The plot of ",
+      {
+        "type": "math",
+        "value": "\\log_{10}(BMR)"
+      },
+      " as a function of ",
+      {
+        "type": "math",
+        "value": "\\log_{10}(M)"
+      },
+      " is a straight line with slope 0.75, where ",
+      {
+        "type": "math",
+        "value": "M"
+      },
+      " is the mass of the person and ",
+      {
+        "type": "math",
+        "value": "BMR"
+      },
+      " is the Basal Metabolic Rate. If a child with ",
+      {
+        "type": "math",
+        "value": "M = 10"
+      },
+      " kg has a ",
+      {
+        "type": "math",
+        "value": "BMR = 600"
+      },
+      " kcal/day, the ",
+      {
+        "type": "math",
+        "value": "BMR"
+      },
+      " for an adult with ",
+      {
+        "type": "math",
+        "value": "M = 100"
+      },
+      " kg is ____________ kcal/day. (rounded off to the nearest integer)",
+      {
+        "type": "image",
+        "assetId": "bm25_q56"
+      }
+    ],
+    "topics": [
+      "bm-linear-regression-and-correlation-analysis"
+    ],
+    "answer": {
+      "min": 3368,
+      "max": 3378
+    },
+    "page": 36
+  },
+  {
+    "n": 57,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Newton Raphson method is used to solve the equation ",
+      {
+        "type": "math",
+        "value": "x^3 - 2x - 5 = 0"
+      },
+      " with an initial guess ",
+      {
+        "type": "math",
+        "value": "x_0 = 3"
+      },
+      ". What is ",
+      {
+        "type": "math",
+        "value": "x_1"
+      },
+      ", the value after ONE iteration? ____________ (rounded off to two decimal places)"
+    ],
+    "topics": [
+      "bm-numerical-solutions-of-nonlinear-algebraic-equations"
+    ],
+    "answer": {
+      "min": 2.3,
+      "max": 2.4
+    },
+    "page": 36
+  },
+  {
+    "n": 58,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "For pulsatile blood flow through an artery of internal diameter 20 mm, wall thickness 1 mm and Young’s Modulus 1 MPa, what is the wave speed in metres per second? ____________ (rounded off to one decimal place).",
+      "Assume the density of blood to be 1050 kg/m³."
+    ],
+    "topics": [
+      "bm-circulatory-system"
+    ],
+    "answer": {
+      "min": 6.8,
+      "max": 7
+    },
+    "page": 37
+  },
+  {
+    "n": 59,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "An ideal, massless spring with spring constant 1 N/m (upper panel of the given figure) is cut into 5 equal parts. If two of these parts are connected in parallel (lower panel of the given figure), what is the resultant spring constant in N/m? ____________ (rounded off to the nearest integer)",
+      "Assume linear behavior of the springs.",
+      {
+        "type": "image",
+        "assetId": "bm25_q59"
+      }
+    ],
+    "topics": [
+      "bm-material-properties"
+    ],
+    "answer": 10,
+    "page": 37
+  },
+  {
+    "n": 60,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Polylactic-co-glycolic acid (PLGA) is combined with an equal amount (by weight) of hydroxyapatite (HA) to make a bone scaffold. If the porosity of the scaffold is 80%, what is the scaffold density in g/cm³? ____________ (rounded off to two decimal places)",
+      "Assume densities of PLGA and HA to be 1 g/cm³ and 3 g/cm³, respectively."
+    ],
+    "topics": [
+      "bm-basics-of-tissue-engineering"
+    ],
+    "answer": {
+      "min": 0.28,
+      "max": 0.32
+    },
+    "page": 37
+  },
+  {
+    "n": 61,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Strength (",
+      {
+        "type": "math",
+        "value": "\\sigma"
+      },
+      ") of an implanted suture is given by the equation",
+      {
+        "type": "math",
+        "value": "\\sigma = \\sigma_0 - 2\\,\\log_e(t) \\text{ for } t \\ge 1,",
+        "display": true
+      },
+      "where ",
+      {
+        "type": "math",
+        "value": "\\sigma_0"
+      },
+      " represents the original strength and time ",
+      {
+        "type": "math",
+        "value": "t"
+      },
+      " is measured in weeks. If the strength of the suture is 2 MPa at 4 weeks, what will be its strength (in MPa) at 8 weeks? ____________ (rounded off to two decimal places)"
+    ],
+    "topics": [
+      "bm-biodegradability"
+    ],
+    "answer": {
+      "min": 0.6,
+      "max": 0.62
+    },
+    "page": 38
+  },
+  {
+    "n": 62,
+    "type": "NAT",
+    "marks": 2,
+    "content": "If the gyromagnetic ratio of proton is 42.58 MHz per Tesla, the resonance frequency for protons in a magnetic field of 1.5 Tesla is ____________ MHz. (rounded off to two decimal places)",
+    "topics": [
+      "bm-magnetic-resonance-imaging"
+    ],
+    "answer": {
+      "min": 63.8,
+      "max": 63.9
+    },
+    "page": 38
+  },
+  {
+    "n": 63,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A Wheatstone bridge is used to measure strain as shown in the figure below. Initially the bridge was balanced. When a strain is applied to the resistor ",
+      {
+        "type": "math",
+        "value": "R_{strain}"
+      },
+      ", along its length, the output voltage ",
+      {
+        "type": "math",
+        "value": "V_{OUT}"
+      },
+      " is 10 mV.",
+      "If ",
+      {
+        "type": "math",
+        "value": "R_{strain}"
+      },
+      " is a cylindrical resistor of length ",
+      {
+        "type": "math",
+        "value": "l"
+      },
+      " and cross-sectional area ",
+      {
+        "type": "math",
+        "value": "A"
+      },
+      ", the magnitude of the applied strain is ____________. (rounded off to two decimal places)",
+      {
+        "type": "image",
+        "assetId": "bm25_q63"
+      }
+    ],
+    "topics": [
+      "bm-resistive"
+    ],
+    "answer": {
+      "min": 0.01,
+      "max": 0.1
+    },
+    "page": 39
+  },
+  {
+    "n": 64,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The storage modulus (",
+      {
+        "type": "math",
+        "value": "G'"
+      },
+      ") of a collagen gel scales as ",
+      {
+        "type": "math",
+        "value": "G' \\sim [C]^3"
+      },
+      ", where ",
+      {
+        "type": "math",
+        "value": "[C]"
+      },
+      " represents the collagen concentration in mg/ml. If the storage modulus of a 1 mg/ml collagen gel is 100 Pa, then the storage modulus of a 3 mg/ml collagen gel is ____________ Pa. (rounded off to the nearest integer)"
+    ],
+    "topics": [
+      "bm-soft-tissues"
+    ],
+    "answer": 2700,
+    "page": 39
+  },
+  {
+    "n": 65,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The cardiac output of a person at rest is 5 litres per minute and the mean aortic pressure is 100 mmHg. During exercise, if the cardiac output doubles and mean aortic pressure rises to 110 mmHg, then the peripheral resistance in the systemic circulation will decrease by ______________%. (rounded off to the nearest integer)",
+      "Assume venous pressure in systemic circulation to be negligible."
+    ],
+    "topics": [
+      "bm-circulatory-system"
+    ],
+    "answer": 45,
+    "page": 39
+  }
+]
