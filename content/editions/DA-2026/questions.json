@@ -1,0 +1,3033 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Verbosity : Brevity :: Insolence : ___________",
+      "Choose the word that best fills the blank."
+    ],
+    "options": {
+      "A": "Innocence",
+      "B": "Respect",
+      "C": "Solace",
+      "D": "Wealth"
+    },
+    "topics": [
+      "ga-analogy"
+    ],
+    "answer": "B",
+    "page": 1
+  },
+  {
+    "n": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "The product of the digits of a three-digit number is 70. The sum of the digits of this three-digit number is _____",
+    "options": {
+      "A": "12",
+      "B": "14",
+      "C": "16",
+      "D": "18"
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "B",
+    "page": 1
+  },
+  {
+    "n": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The four pieces of a puzzle are shown in the figure below.",
+      {
+        "type": "image",
+        "assetId": "da26_q03"
+      },
+      "Which one of the figures labelled as P, Q, R, and S can be constructed by using each of the four pieces only once without overlaps?",
+      {
+        "type": "image",
+        "assetId": "da26_q03_figs"
+      }
+    ],
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    },
+    "topics": [
+      "ga-spatial-aptitude",
+      "ga-transformation-of-shapes-translation-rotation-scaling-mirror"
+    ],
+    "answer": "A",
+    "page": 2
+  },
+  {
+    "n": 4,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider two distinct positive real numbers",
+      {
+        "type": "math",
+        "value": "m, n"
+      },
+      ", with",
+      {
+        "type": "math",
+        "value": "m > n"
+      },
+      ". Let",
+      {
+        "type": "math",
+        "value": "x = n^{\\log_{10}(m)}"
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "y = m^{\\log_{10}(n)}"
+      },
+      ". The relation between",
+      {
+        "type": "math",
+        "value": "x"
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "y"
+      },
+      "is _______."
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "x > y"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "x < y"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "x = y"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "x = \\log_{10}(y)"
+        }
+      ]
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "C",
+    "page": 3
+  },
+  {
+    "n": 5,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "‘If his latest movie had been a commercial success, the actor would have made enough money to sponsor his next movie.’",
+      "Based only on the above sentence, which one of the following statements is true?"
+    ],
+    "options": {
+      "A": "The actor will certainly sponsor his next movie.",
+      "B": "His latest movie was a commercial success.",
+      "C": "The actor made enough money from his latest movie.",
+      "D": "His latest movie was not commercially successful."
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "D",
+    "page": 3
+  },
+  {
+    "n": 6,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "‘My friend and I parted __ the door __ the cabin that I had rented __ the night.’",
+      "Choose the option with the correct sequence of words to fill the blanks."
+    ],
+    "options": {
+      "A": "at; of; for",
+      "B": "for; at; of",
+      "C": "of; for; in",
+      "D": "in; of; for"
+    },
+    "topics": [
+      "ga-basic-english-grammar-tenses-articles-adjectives-preposition"
+    ],
+    "answer": "A",
+    "page": 4
+  },
+  {
+    "n": 7,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Five integers are picked from 0 to 20, with possible repetitions, such that their mean is 12, median is 18, and they have a single mode of 20.",
+      "Ignoring permutations, the number of ways to pick these five integers is _____"
+    ],
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "2",
+      "D": "3"
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction",
+      "ga-elementary-statistics-and-probability"
+    ],
+    "answer": "B",
+    "page": 4
+  },
+  {
+    "n": 8,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Rishi and Swathi are students of Class 5. Pavan and Tanvi are students of Class 4. Rishi and Pavan are boys. Swathi and Tanvi are girls. The four students played a total of three games of chess. The games were played one after another. A player who lost a game did not participate in any more games. It was observed that:",
+      "(i) the first game was the only game where two students of the same class played against each other,",
+      "(ii) the students of Class 5 won more games than the students of Class 4, and",
+      "(iii) the boys won two games and the girls won one game.",
+      "The student who did not lose any game is __________."
+    ],
+    "options": {
+      "A": "Pavan",
+      "B": "Rishi",
+      "C": "Swathi",
+      "D": "Tanvi"
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "D",
+    "page": 5
+  },
+  {
+    "n": 9,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "math",
+        "value": "P, Q, R, S, X"
+      },
+      ", and",
+      {
+        "type": "math",
+        "value": "Y"
+      },
+      "are distinct single-digit whole numbers taking values from 0 to 9.",
+      {
+        "type": "math",
+        "value": "PQ"
+      },
+      "is a two-digit number with",
+      {
+        "type": "math",
+        "value": "Q"
+      },
+      "being in the units place and",
+      {
+        "type": "math",
+        "value": "P"
+      },
+      "in the tens place. Similarly,",
+      {
+        "type": "math",
+        "value": "RS"
+      },
+      "is a two-digit number.",
+      "It is known that",
+      {
+        "type": "math",
+        "value": "PQ"
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "RS"
+      },
+      "are consecutive numbers and",
+      {
+        "type": "math",
+        "value": "(PQ)^{2} + (RS)^{2} = XYP"
+      },
+      ", with",
+      {
+        "type": "math",
+        "value": "XYP"
+      },
+      "being a three-digit number.",
+      "The value of",
+      {
+        "type": "math",
+        "value": "Y"
+      },
+      "is __________"
+    ],
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "7"
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "C",
+    "page": 6
+  },
+  {
+    "n": 10,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "In the given figure, P, Q, and R are three points on a circle of radius 10 cm with O as its center,",
+      {
+        "type": "math",
+        "value": "\\overline{PQ} = \\overline{RQ}"
+      },
+      ", and",
+      {
+        "type": "math",
+        "value": "\\angle PQR = 45^{\\circ}"
+      },
+      ". The figure is representative. The area of the shaded region PQRO is ______________ cm².",
+      {
+        "type": "image",
+        "assetId": "da26_q10"
+      }
+    ],
+    "options": {
+      "A": "50",
+      "B": [
+        {
+          "type": "math",
+          "value": "25\\sqrt{2}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "50\\sqrt{2}"
+        }
+      ],
+      "D": "100"
+    },
+    "topics": [
+      "ga-mensuration-and-geometry"
+    ],
+    "answer": "C",
+    "page": 7
+  },
+  {
+    "n": 11,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "For a classification problem, Principal Component Analysis (PCA) has been used to reduce the dimensionality of a feature space from 100 to 10.",
+      "Which of the following options is true about the angle",
+      {
+        "type": "math",
+        "value": "\\theta"
+      },
+      "between the first and the tenth principal components?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\theta = 0^{\\circ}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\theta = 90^{\\circ}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "90^{\\circ} < \\theta \\le 180^{\\circ}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "0 < \\theta < 90^{\\circ}"
+        }
+      ]
+    },
+    "topics": [
+      "da-principal-component-analysis"
+    ],
+    "answer": "B",
+    "page": 8
+  },
+  {
+    "n": 12,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Consider that you are training a classifier for a 10-class classification problem. Each input is represented as a 512-dimensional vector. There are 1000 samples, out of which first 100 will be used for testing. Let Leave-One-Out-Cross-Validation (LOOCV) be used for selection of the classifier model before testing.\nWhich of the following options is the correct number of validation splits that will be generated?",
+    "options": {
+      "A": "10",
+      "B": "512",
+      "C": "900",
+      "D": "1000"
+    },
+    "topics": [
+      "da-cross-validation-leave-one-out-k-fold"
+    ],
+    "answer": "C",
+    "page": 8
+  },
+  {
+    "n": 13,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which of the following algorithms is NOT an example of uninformed search?",
+    "options": {
+      "A": "Breadth First Search",
+      "B": "Depth First Search",
+      "C": "A* Search",
+      "D": "Depth-limited Search"
+    },
+    "topics": [
+      "da-uninformed-search",
+      "da-informed-search"
+    ],
+    "answer": "C",
+    "page": 9
+  },
+  {
+    "n": 14,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which of the following statements is NOT true?",
+      "(The names of the predicates are intuitive.)"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\forall x\\ \\forall y\\ Classmate(x, y) \\Rightarrow Classmate(y, x)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\forall x\\ Likes(x, Icecream) \\Rightarrow \\neg\\exists x\\ \\neg Likes(x, Icecream)"
+        }
+      ],
+      "C": [
+        "“Each king is a person” is equivalent to",
+        {
+          "type": "math",
+          "value": "\\forall x\\ IsKing(x) \\land IsPerson(x)"
+        }
+      ],
+      "D": [
+        "“All humans are mortal” is equivalent to",
+        {
+          "type": "math",
+          "value": "\\forall x\\ IsHuman(x) \\Rightarrow IsMortal(x)"
+        }
+      ]
+    },
+    "topics": [
+      "da-predicate-logic"
+    ],
+    "answer": "C",
+    "page": 9
+  },
+  {
+    "n": 15,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider that the quick sort algorithm is used to sort an array of",
+      {
+        "type": "math",
+        "value": "n"
+      },
+      "distinct randomly ordered elements. In every call, the pivot is chosen as the first element of the current subarray.",
+      "Let",
+      {
+        "type": "math",
+        "value": "T(n)"
+      },
+      "denote the expected time to sort the array. Assume that the time to partition is linear in the size of the current subarray.",
+      "Which of the following recurrence relations correctly represents",
+      {
+        "type": "math",
+        "value": "T(n)"
+      },
+      "in this scenario?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "T(n) = T(1) + T(n-1) + O(n)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "T(n) = T\\left(\\frac{n}{4}\\right) + T\\left(\\frac{3n}{4}\\right) + O(n)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "T(n) = 2T\\left(\\frac{n}{2}\\right) + O(n)"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "T(n) = \\frac{1}{n}\\sum_{k=0}^{n-1}\\left[T(k) + T(n-k-1)\\right] + O(n)"
+        }
+      ]
+    },
+    "topics": [
+      "da-quicksort"
+    ],
+    "answer": "D",
+    "page": 10
+  },
+  {
+    "n": 16,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the given Python program.",
+      {
+        "type": "code",
+        "language": "python",
+        "value": "def append_to_lst(val, lst=[]):\n      lst.append(val)\n      return lst\nprint(append_to_lst(1))\nprint(append_to_lst(2))\nprint(append_to_lst(3, []))"
+      },
+      "Which of the following is the correct output of this program?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "code",
+          "language": "text",
+          "value": "[1]\n[2]\n[3]"
+        }
+      ],
+      "B": [
+        {
+          "type": "code",
+          "language": "text",
+          "value": "[1]\n[1, 2]\n[3]"
+        }
+      ],
+      "C": [
+        {
+          "type": "code",
+          "language": "text",
+          "value": "[1]\n[2]\n[1, 2, 3]"
+        }
+      ],
+      "D": [
+        {
+          "type": "code",
+          "language": "text",
+          "value": "[1]\n[1, 2]\n[1, 3]"
+        }
+      ]
+    },
+    "topics": [
+      "da-programming-in-python"
+    ],
+    "answer": "B",
+    "page": 11
+  },
+  {
+    "n": 17,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Let R(A,B,C,D,E) be a relational schema with functional dependency set",
+      {
+        "type": "math",
+        "value": "F = \\{A \\to BC,\\ CD \\to E,\\ E \\to A\\}"
+      },
+      ".",
+      "Which of the following statements is correct?"
+    ],
+    "options": {
+      "A": "AD, ED and CD are the only candidate keys of R.",
+      "B": "AD and ED are the only candidate keys of R.",
+      "C": "A, E and CD are the only candidate keys of R.",
+      "D": "A and CD are the only candidate keys of R."
+    },
+    "topics": [
+      "da-normal-form",
+      "da-relational-model"
+    ],
+    "answer": "A",
+    "page": 12
+  },
+  {
+    "n": 18,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Consider that the visualization of a 3-dimensional data cube is showing Sales Quantity for each combination of the attributes Product Type, Month and Country.\nFrom this, if we want to further visualize the Sales Quantity for each combination of Product Type, Month and State, which of the following OLAP operations should be performed?",
+    "options": {
+      "A": "Slicing",
+      "B": "Dicing",
+      "C": "Roll-up",
+      "D": "Drill-down"
+    },
+    "topics": [
+      "da-data-warehouse-modelling",
+      "da-concept-hierarchies"
+    ],
+    "answer": "D",
+    "page": 12
+  },
+  {
+    "n": 19,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Let",
+      {
+        "type": "math",
+        "value": "M"
+      },
+      "be a randomly chosen non-empty subset of",
+      {
+        "type": "math",
+        "value": "S = \\{1, 2, 3, \\ldots, 2026\\}"
+      },
+      ".",
+      "Which of the following is the probability that the product of all the elements of",
+      {
+        "type": "math",
+        "value": "M"
+      },
+      "is even?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "2^{1013}(2^{1013} - 1)/2^{2026}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "2^{1013}/2^{2026}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "2^{1013}(2^{1013} - 1)/(2^{2026} - 1)"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "1/(2^{2026} - 1)"
+        }
+      ]
+    },
+    "topics": [
+      "da-counting-permutation-and-combinations",
+      "da-probability-axioms-sample-space-and-events"
+    ],
+    "answer": "C",
+    "page": 13
+  },
+  {
+    "n": 20,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Suppose that a computer program provides a non-negative and integer-valued random solution to the equation",
+      {
+        "type": "math",
+        "value": "n_1 + n_2 + n_3 + n_4 = 20"
+      },
+      ".",
+      "Which of the following is the probability that all of",
+      {
+        "type": "math",
+        "value": "n_1, n_2, n_3, n_4"
+      },
+      "in the provided solution are positive?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\binom{19}{3} \\Big/ \\binom{23}{3}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\binom{20}{4} \\Big/ \\binom{24}{4}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\binom{20}{3} \\Big/ \\binom{23}{3}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\binom{19}{4} \\Big/ \\binom{24}{4}"
+        }
+      ]
+    },
+    "topics": [
+      "da-counting-permutation-and-combinations",
+      "da-probability-axioms-sample-space-and-events"
+    ],
+    "answer": "A",
+    "page": 13
+  },
+  {
+    "n": 21,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Let",
+      {
+        "type": "math",
+        "value": "M = \\begin{pmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{pmatrix}"
+      },
+      "be a",
+      {
+        "type": "math",
+        "value": "2 \\times 2"
+      },
+      "matrix, where",
+      {
+        "type": "math",
+        "value": "\\theta = \\frac{2\\pi}{5}"
+      },
+      ", and",
+      {
+        "type": "math",
+        "value": "I_2 = \\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}"
+      },
+      ".",
+      "Which of the following options is equal to",
+      {
+        "type": "math",
+        "value": "M^{2026}"
+      },
+      "?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "M^{2}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "M"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "M^{-1}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "I_2"
+        }
+      ]
+    },
+    "topics": [
+      "da-matrices",
+      "da-eigenvalues-and-eigenvectors"
+    ],
+    "answer": "B",
+    "page": 14
+  },
+  {
+    "n": 22,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider a set",
+      {
+        "type": "math",
+        "value": "S_1 = \\{x = (x_1, x_2, x_3)^{T} \\in \\mathbb{R}^{3} \\mid x^{T}x \\le 16\\}"
+      },
+      ". Let",
+      {
+        "type": "math",
+        "value": "S_2"
+      },
+      "be another set which is a subspace of",
+      {
+        "type": "math",
+        "value": "\\mathbb{R}^{3}"
+      },
+      "with dimension two.",
+      "Which of the following gives the area of",
+      {
+        "type": "math",
+        "value": "S_1 \\cap S_2"
+      },
+      "?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "16\\pi"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "4\\pi"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "4\\pi^{2}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "16\\pi^{2}"
+        }
+      ]
+    },
+    "topics": [
+      "da-vector-space-and-subspaces"
+    ],
+    "answer": "A",
+    "page": 14
+  },
+  {
+    "n": 23,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      "In the following table, the Task column lists a few tasks related to machine learning. The Algorithm column lists a few algorithms.",
+      "Each entry “t” from the Task column is to be matched with an appropriate entry “a” from the Algorithm column such that the task “t” can be solved using the algorithm “a”. Denote such a match as t:a",
+      {
+        "type": "table",
+        "header": [
+          "Task",
+          "Algorithm"
+        ],
+        "rows": [
+          [
+            "T1 – Clustering",
+            "A1 – Markov Chain Monte Carlo"
+          ],
+          [
+            "T2 – Classification",
+            "A2 – K-Medoid"
+          ],
+          [
+            "T3 – Sampling",
+            "A3 – Linear Discriminant Analysis"
+          ],
+          [
+            "T4 – Feature Extraction",
+            "A4 – Naive Bayes"
+          ]
+        ]
+      },
+      "Which of the following options is/are the correct matching(s)?"
+    ],
+    "options": {
+      "A": "T1:A4, T2:A3, T3:A1, T4:A2",
+      "B": "T1:A2, T2:A4, T3:A1, T4:A3",
+      "C": "T1:A3, T2:A4, T3:A1, T4:A2",
+      "D": "T1:A4, T2:A2, T3:A1, T4:A3"
+    },
+    "topics": [
+      "da-clustering-algorithms",
+      "da-linear-discriminant-analysis",
+      "da-naive-bayes-classifier"
+    ],
+    "answer": [
+      "B"
+    ],
+    "page": 15
+  },
+  {
+    "n": 24,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      "Sentence",
+      {
+        "type": "math",
+        "value": "X"
+      },
+      "is said to entail Sentence",
+      {
+        "type": "math",
+        "value": "Y"
+      },
+      "if whenever",
+      {
+        "type": "math",
+        "value": "X"
+      },
+      "is TRUE,",
+      {
+        "type": "math",
+        "value": "Y"
+      },
+      "also must hold TRUE.",
+      "Which of the following statements is/are correct if",
+      {
+        "type": "math",
+        "value": "X"
+      },
+      "entails",
+      {
+        "type": "math",
+        "value": "Y"
+      },
+      "?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "X \\Rightarrow Y"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "X \\land \\neg Y"
+        },
+        "is FALSE"
+      ],
+      "C": [
+        "if",
+        {
+          "type": "math",
+          "value": "X"
+        },
+        "then",
+        {
+          "type": "math",
+          "value": "Y"
+        }
+      ],
+      "D": [
+        "if",
+        {
+          "type": "math",
+          "value": "Y"
+        },
+        "then",
+        {
+          "type": "math",
+          "value": "X"
+        }
+      ]
+    },
+    "topics": [
+      "da-propositional-logic"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "page": 16
+  },
+  {
+    "n": 25,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      "You are given the following Pre-order and In-order traversals of a Binary Tree T with nodes E, F, G, P, Q, R, S.",
+      {
+        "type": "table",
+        "header": [
+          "Pre-order:",
+          "P",
+          "Q",
+          "S",
+          "E",
+          "R",
+          "F",
+          "G"
+        ],
+        "rows": []
+      },
+      {
+        "type": "table",
+        "header": [
+          "In-order:",
+          "S",
+          "Q",
+          "E",
+          "P",
+          "F",
+          "R",
+          "G"
+        ],
+        "rows": []
+      },
+      "Which of the following statements is/are true about the Binary Tree T?"
+    ],
+    "options": {
+      "A": "Node P is the root of T",
+      "B": [
+        "The Post-order traversal of T is:",
+        {
+          "type": "table",
+          "header": [
+            "S",
+            "E",
+            "Q",
+            "F",
+            "G",
+            "R",
+            "P"
+          ],
+          "rows": []
+        }
+      ],
+      "C": "Node Q has only one child",
+      "D": "The left subtree of node R contains the node G"
+    },
+    "topics": [
+      "da-trees"
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "page": 17
+  },
+  {
+    "n": 26,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      "Consider two relations r and s defined on the relational schemas R(A,B) and S(E,C), respectively. A is the primary key of R and E is a foreign key of S referencing A in R.",
+      "Which of the following operations will NEVER violate the foreign key constraint?"
+    ],
+    "options": {
+      "A": "Inserting records into relation r",
+      "B": "Deleting records from relation s",
+      "C": "Deleting records from relation r",
+      "D": "Inserting records into relation s"
+    },
+    "topics": [
+      "da-integrity-constraints"
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "page": 18
+  },
+  {
+    "n": 27,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      "Let",
+      {
+        "type": "math",
+        "value": "f(x) = x^{3} - 3x^{2} + 2"
+      },
+      "be a function defined on",
+      {
+        "type": "math",
+        "value": "(-1, 3]"
+      },
+      ".",
+      "Which of the following statements is/are correct?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "f(x)"
+        },
+        "has exactly two roots in",
+        {
+          "type": "math",
+          "value": "[-0.9, 0]"
+        },
+        "."
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "f(x)"
+        },
+        "has a minimum at 2 only."
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "f(x)"
+        },
+        "has maximum at 0 only."
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "f(x)"
+        },
+        "has a root at 1."
+      ]
+    },
+    "topics": [
+      "da-maxima-and-minima",
+      "da-functions-of-a-single-variable"
+    ],
+    "answer": [
+      "B",
+      "D"
+    ],
+    "page": 18
+  },
+  {
+    "n": 28,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      "Suppose a random variable",
+      {
+        "type": "math",
+        "value": "Z"
+      },
+      "follows",
+      {
+        "type": "math",
+        "value": "Normal(\\mu = 0, \\sigma^{2} = 1)"
+      },
+      "distribution with probability density function",
+      {
+        "type": "math",
+        "value": "g(z)"
+      },
+      "and cumulative distribution function",
+      {
+        "type": "math",
+        "value": "G(z)"
+      },
+      ". Another random variable",
+      {
+        "type": "math",
+        "value": "Y"
+      },
+      "follows",
+      {
+        "type": "math",
+        "value": "t_1"
+      },
+      "distribution with probability density function",
+      {
+        "type": "math",
+        "value": "h(y)"
+      },
+      "and cumulative distribution function",
+      {
+        "type": "math",
+        "value": "H(y)"
+      },
+      ". Let",
+      {
+        "type": "math",
+        "value": "c"
+      },
+      "be the positive real number for which",
+      {
+        "type": "math",
+        "value": "g(c) = h(c)"
+      },
+      ".",
+      "Which of the following statements is/are correct?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "G(0) = H(0)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "G(c) < H(c)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "G(-c) < H(-c)"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "g(0) = h(0)"
+        }
+      ]
+    },
+    "topics": [
+      "da-normal-and-standard-normal",
+      "da-t-distribution",
+      "da-cumulative-distribution-function"
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "page": 19
+  },
+  {
+    "n": 29,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Consider that for a supervised learning task, the objective function being minimized is",
+      {
+        "type": "math",
+        "value": "f_w(x) = wx"
+      },
+      ", where",
+      {
+        "type": "math",
+        "value": "x \\in \\mathbb{R}"
+      },
+      "is the input and",
+      {
+        "type": "math",
+        "value": "w \\in \\mathbb{R}"
+      },
+      "is the parameter. Stochastic Gradient Descent with learning rate of 0.10 is used for parameter updates.",
+      "Suppose that at the end of iteration",
+      {
+        "type": "math",
+        "value": "i"
+      },
+      ", the value of",
+      {
+        "type": "math",
+        "value": "w"
+      },
+      "becomes 10.00.",
+      "Let",
+      {
+        "type": "math",
+        "value": "x = 10.00"
+      },
+      "be the input for iteration",
+      {
+        "type": "math",
+        "value": "(i + 1)"
+      },
+      ".",
+      "The value of",
+      {
+        "type": "math",
+        "value": "w"
+      },
+      "at the end of iteration",
+      {
+        "type": "math",
+        "value": "(i + 1)"
+      },
+      "is __________ . (Rounded off to two decimal places)"
+    ],
+    "topics": [
+      "da-optimization-involving-a-single-variable",
+      "da-regression-and-classification-problems"
+    ],
+    "answer": {
+      "min": 8.9,
+      "max": 9.1
+    },
+    "page": 20
+  },
+  {
+    "n": 30,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Consider the game tree for a two-player turn-taking minimax game as shown in the figure. The value of a terminal node represents the utility of the game state if the game ends there. The numbers written next to the edges denote the strategies.",
+      "There are two players MAX and MIN. At any particular state of the game, MAX prefers to move to a state of maximum value. On the other hand, MIN prefers to move to a state of minimum value.",
+      "Suppose MAX starts the game at the root and has three strategies: 1, 2 and 3. Next, MIN plays and also has three strategies: 1, 2 and 3. The game ends there. Both players always take optimal strategies throughout the game.",
+      "At the root, the best strategy for MAX is ___________ . (Answer in integer)",
+      {
+        "type": "image",
+        "assetId": "da26_q30"
+      }
+    ],
+    "topics": [
+      "da-adversarial-search"
+    ],
+    "answer": 2,
+    "page": 20
+  },
+  {
+    "n": 31,
+    "type": "NAT",
+    "marks": 1,
+    "content": "Let A be a sorted array containing 1000 distinct integers. You perform a recursive binary search on A to find an element y. Suppose each comparison checks whether the middle element computed during the current recursive step is equal to, less than, or greater than y.\nThe maximum number of comparisons that may have to be performed if y is not an element of A is _______ . (Answer in integer)",
+    "topics": [
+      "da-binary-search"
+    ],
+    "answer": 10,
+    "page": 20
+  },
+  {
+    "n": 32,
+    "type": "NAT",
+    "marks": 1,
+    "content": "In a relational database, a B+ Tree Index is to be constructed for a relation on a key field. In a B+ Tree, a Node Pointer points to a sub-tree and a Data Record Pointer points to a block of database records.\nLet, Node size = 4096 bytes, Node Pointer size = 10 bytes, Search Key Field size = 11 bytes and Data Record Pointer size = 12 bytes.\nThe maximum number of Node Pointers that can be present in a non-leaf node of the B+ Tree is ________ . (Answer in integer)",
+    "topics": [
+      "da-indexing"
+    ],
+    "answer": 195,
+    "page": 21
+  },
+  {
+    "n": 33,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The number of bijections",
+      {
+        "type": "math",
+        "value": "f(\\cdot)"
+      },
+      "from the set",
+      {
+        "type": "math",
+        "value": "S = \\{1, 2, 3, 4\\}"
+      },
+      "to itself such that",
+      {
+        "type": "math",
+        "value": "f(f(n)) = n"
+      },
+      ", for all",
+      {
+        "type": "math",
+        "value": "n \\in S"
+      },
+      ", is __________ . (Answer in integer)"
+    ],
+    "topics": [
+      "da-counting-permutation-and-combinations"
+    ],
+    "answer": 10,
+    "page": 21
+  },
+  {
+    "n": 34,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Let",
+      {
+        "type": "math",
+        "value": "X"
+      },
+      "be an exponentially distributed random variable with mean",
+      {
+        "type": "math",
+        "value": "\\lambda (> 0)"
+      },
+      ". If",
+      {
+        "type": "math",
+        "value": "P(X > 5) = 0.35"
+      },
+      ", then the conditional probability",
+      {
+        "type": "math",
+        "value": "P(X > 10 \\mid X > 5)"
+      },
+      "is ___________ . (Rounded off to two decimal places)"
+    ],
+    "topics": [
+      "da-exponential",
+      "da-marginal-conditional-and-joint-probability"
+    ],
+    "answer": {
+      "min": 0.34,
+      "max": 0.36
+    },
+    "page": 21
+  },
+  {
+    "n": 35,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The value of",
+      {
+        "type": "math",
+        "value": "\\sum_{i=0}^{\\infty} \\sum_{j=1}^{\\infty} 2^{-i} 3^{-j}"
+      },
+      "is _______________ . (Answer in integer)"
+    ],
+    "topics": [
+      "da-functions-of-a-single-variable"
+    ],
+    "answer": 1,
+    "page": 21
+  },
+  {
+    "n": 36,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Let four points in three-dimensional space be:",
+      "P1: [2, 3, −1], P2: [3, 1, 1], P3: [5, −2, 3] and P4: [3, 3, 3].",
+      "Hierarchical Agglomerative Clustering is used to cluster the above points. If Manhattan Distance is used as the distance metric during clustering, which of the following options indicates the two points that will be merged first?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "P1, P2"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "P2, P3"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "P3, P4"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "P2, P4"
+        }
+      ]
+    },
+    "topics": [
+      "da-hierarchical-clustering-top-down-bottom-up-single-linkage-mu"
+    ],
+    "answer": "D",
+    "page": 22
+  },
+  {
+    "n": 37,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Which of the following statements is true for Ridge Regression?",
+    "options": {
+      "A": "The regularizer in the objective function of Ridge Regression is used to guard against scenarios where the model works well for the test data, but poorly for the training data.",
+      "B": [
+        "The regularizer of Ridge Regression uses",
+        {
+          "type": "math",
+          "value": "L_1"
+        },
+        "norm."
+      ],
+      "C": "Ridge Regression aims to reduce the number of parameters that have negative values.",
+      "D": "The regularizer of Ridge Regression may increase the bias of the model, but it helps in reducing the variance in predictions."
+    },
+    "topics": [
+      "da-ridge-regression",
+      "da-bias-variance-trade-off"
+    ],
+    "answer": "D",
+    "page": 23
+  },
+  {
+    "n": 38,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Assume that a Creative",
+      {
+        "type": "math",
+        "value": "(C)"
+      },
+      "person will Succeed",
+      {
+        "type": "math",
+        "value": "(S)"
+      },
+      "if the person is also Disciplined",
+      {
+        "type": "math",
+        "value": "(D)"
+      },
+      ", but will not succeed otherwise. Now, consider the following statements:",
+      {
+        "type": "math",
+        "value": "(i)\\ C \\land S \\Leftrightarrow D",
+        "display": true
+      },
+      {
+        "type": "math",
+        "value": "(ii)\\ C \\Rightarrow (S \\Leftrightarrow D)",
+        "display": true
+      },
+      {
+        "type": "math",
+        "value": "(iii)\\ C \\Leftrightarrow ((D \\Rightarrow S) \\lor \\neg S)",
+        "display": true
+      },
+      "Which of the following options is correct?"
+    ],
+    "options": {
+      "A": "Both (i) and (ii) are TRUE",
+      "B": "Only (ii) is TRUE",
+      "C": "Both (ii) and (iii) are TRUE",
+      "D": "Only (iii) is TRUE"
+    },
+    "topics": [
+      "da-propositional-logic"
+    ],
+    "answer": "B",
+    "page": 23
+  },
+  {
+    "n": 39,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A recursive function in Python is given.",
+      {
+        "type": "code",
+        "language": "python",
+        "value": "def mystery(n):\n      if n <= 0:\n            return 1\n      else:\n            return mystery(n-1) + mystery(n-2)"
+      },
+      "Now, consider the following function call:",
+      {
+        "type": "code",
+        "language": "python",
+        "value": "mystery(4)"
+      },
+      "Assume that a typical runtime stack is used to manage function calls. Each function call is pushed onto the stack and removed only after it finishes execution.",
+      "Which of the following options denotes the total number of function calls (i.e., the total number of stack activations), including the initial call, to compute mystery(4)?"
+    ],
+    "options": {
+      "A": "5",
+      "B": "9",
+      "C": "15",
+      "D": "17"
+    },
+    "topics": [
+      "da-programming-in-python",
+      "da-stacks"
+    ],
+    "answer": "C",
+    "page": 24
+  },
+  {
+    "n": 40,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider a directed graph",
+      {
+        "type": "math",
+        "value": "G = (V, E)"
+      },
+      ", where",
+      {
+        "type": "math",
+        "value": "V"
+      },
+      "is the finite set of vertices and",
+      {
+        "type": "math",
+        "value": "E"
+      },
+      "is the set of directed edges between the vertices.",
+      {
+        "type": "math",
+        "value": "G"
+      },
+      "may contain cycles but there is no self-loop. Further,",
+      {
+        "type": "math",
+        "value": "G"
+      },
+      "may not be strongly connected.",
+      "Let",
+      {
+        "type": "math",
+        "value": "G^{R}"
+      },
+      "be the graph obtained by reversing the directions of all the edges in",
+      {
+        "type": "math",
+        "value": "G"
+      },
+      "without changing the set of vertices.",
+      "Assume that Breadth First Search (BFS) or Depth First Search (DFS) from any given vertex",
+      {
+        "type": "math",
+        "value": "v"
+      },
+      "of a graph visits only the reachable vertices from",
+      {
+        "type": "math",
+        "value": "v"
+      },
+      "in that graph.",
+      "Which of the following statements must always be true, regardless of the structure of",
+      {
+        "type": "math",
+        "value": "G"
+      },
+      "?"
+    ],
+    "options": {
+      "A": [
+        "If",
+        {
+          "type": "math",
+          "value": "u"
+        },
+        "is a reachable vertex in the BFS of",
+        {
+          "type": "math",
+          "value": "G^{R}"
+        },
+        "from",
+        {
+          "type": "math",
+          "value": "v"
+        },
+        ", then",
+        {
+          "type": "math",
+          "value": "u"
+        },
+        "is also a reachable vertex in the DFS of",
+        {
+          "type": "math",
+          "value": "G"
+        },
+        "from",
+        {
+          "type": "math",
+          "value": "v"
+        },
+        "."
+      ],
+      "B": [
+        "In",
+        {
+          "type": "math",
+          "value": "G^{R}"
+        },
+        ", the BFS traversal from",
+        {
+          "type": "math",
+          "value": "v"
+        },
+        "will visit exactly the same set of vertices as the DFS from",
+        {
+          "type": "math",
+          "value": "v"
+        },
+        "in",
+        {
+          "type": "math",
+          "value": "G"
+        },
+        "."
+      ],
+      "C": [
+        "The order of vertices visited in the BFS of",
+        {
+          "type": "math",
+          "value": "G^{R}"
+        },
+        "from",
+        {
+          "type": "math",
+          "value": "v"
+        },
+        "is the reverse of the order of vertices visited in the DFS of",
+        {
+          "type": "math",
+          "value": "G"
+        },
+        "from",
+        {
+          "type": "math",
+          "value": "v"
+        },
+        "."
+      ],
+      "D": [
+        "If",
+        {
+          "type": "math",
+          "value": "u"
+        },
+        "is a reachable vertex in the DFS of",
+        {
+          "type": "math",
+          "value": "G"
+        },
+        "from",
+        {
+          "type": "math",
+          "value": "v"
+        },
+        ", then",
+        {
+          "type": "math",
+          "value": "v"
+        },
+        "is also a reachable vertex in the BFS of",
+        {
+          "type": "math",
+          "value": "G^{R}"
+        },
+        "from",
+        {
+          "type": "math",
+          "value": "u"
+        },
+        "."
+      ]
+    },
+    "topics": [
+      "da-graph-traversals",
+      "da-introduction-to-graph-theory"
+    ],
+    "answer": "D",
+    "page": 25
+  },
+  {
+    "n": 41,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider a B+ Tree where the maximum number of key values in each leaf node is 2 and the maximum number of pointers in each non-leaf node is 3. Let the content of the B+ Tree be as shown in the figure.",
+      "Which of the following options denotes the key value(s) stored in the root node after inserting a key value 3 in the given B+ Tree?",
+      {
+        "type": "image",
+        "assetId": "da26_q41"
+      }
+    ],
+    "options": {
+      "A": "5",
+      "B": "8",
+      "C": "3 and 5",
+      "D": "3, 5 and 8"
+    },
+    "topics": [
+      "da-indexing"
+    ],
+    "answer": "A",
+    "page": 26
+  },
+  {
+    "n": 42,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the given relations",
+      {
+        "type": "math",
+        "value": "X, Y"
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "Z"
+      },
+      ". The relation",
+      {
+        "type": "math",
+        "value": "X"
+      },
+      "has three columns",
+      {
+        "type": "math",
+        "value": "P, Q"
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "R"
+      },
+      ". The relation",
+      {
+        "type": "math",
+        "value": "Y"
+      },
+      "has three columns",
+      {
+        "type": "math",
+        "value": "P, Q"
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "S"
+      },
+      ". The relation",
+      {
+        "type": "math",
+        "value": "Z"
+      },
+      "has two columns",
+      {
+        "type": "math",
+        "value": "P"
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "T"
+      },
+      ".",
+      {
+        "type": "table",
+        "header": [
+          "X: P",
+          "Q",
+          "R"
+        ],
+        "rows": [
+          [
+            "P1",
+            "Q1",
+            "R1"
+          ],
+          [
+            "P2",
+            "Q2",
+            "R2"
+          ],
+          [
+            "P3",
+            "Q3",
+            "R2"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "header": [
+          "Y: P",
+          "Q",
+          "S"
+        ],
+        "rows": [
+          [
+            "P1",
+            "Q1",
+            "2"
+          ],
+          [
+            "P1",
+            "Q2",
+            "5"
+          ],
+          [
+            "P2",
+            "Q1",
+            "6"
+          ],
+          [
+            "P3",
+            "Q3",
+            "1"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "header": [
+          "Z: P",
+          "T"
+        ],
+        "rows": [
+          [
+            "P1",
+            "T1"
+          ],
+          [
+            "P3",
+            "T2"
+          ],
+          [
+            "P4",
+            "T3"
+          ],
+          [
+            "P4",
+            "NULL"
+          ]
+        ]
+      },
+      "Consider the relational algebra expression",
+      {
+        "type": "math",
+        "value": "\\prod_{PRS}\\left[\\left(\\sigma_{(Q = Q3 \\lor R = R2)}[X \\bowtie Y]\\right) \\bowtie \\left(\\sigma_{(S > 1)}[Y \\bowtie Z]\\right)\\right]",
+        "display": true
+      },
+      "where ⋈ denotes natural join operation.",
+      "Which of the following options is the correct output for the given expression?"
+    ],
+    "options": {
+      "A": "Two rows (P1, R1, 2) and (P1, R1, 5)",
+      "B": "Three rows (P1, R1, 2), (P1, R1, 5) and (P2, R2, 6)",
+      "C": "One row (P1, R1, 2)",
+      "D": "Zero rows"
+    },
+    "topics": [
+      "da-relational-algebra"
+    ],
+    "answer": "D",
+    "page": 27
+  },
+  {
+    "n": 43,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the concept hierarchies as shown in the figure.",
+      {
+        "type": "image",
+        "assetId": "da26_q43"
+      },
+      "Which of the following options denotes the total number of possible data cuboids from these concept hierarchies?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "4^{3}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "2^{3}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "2!"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "4!"
+        }
+      ]
+    },
+    "topics": [
+      "da-concept-hierarchies",
+      "da-data-warehouse-modelling"
+    ],
+    "answer": "A",
+    "page": 28
+  },
+  {
+    "n": 44,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Let",
+      {
+        "type": "math",
+        "value": "X"
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "Y"
+      },
+      "be two independent random variables.",
+      {
+        "type": "math",
+        "value": "X"
+      },
+      "follows",
+      {
+        "type": "math",
+        "value": "Bernoulli(p = 0.3)"
+      },
+      "distribution and",
+      {
+        "type": "math",
+        "value": "Y"
+      },
+      "follows",
+      {
+        "type": "math",
+        "value": "Normal(\\mu = 0, \\sigma^{2} = 100)"
+      },
+      "distribution.",
+      "Which of the following options is the variance of",
+      {
+        "type": "math",
+        "value": "(2X - 1)Y"
+      },
+      "?"
+    ],
+    "options": {
+      "A": "100",
+      "B": "90",
+      "C": "49",
+      "D": "21"
+    },
+    "topics": [
+      "da-conditional-expectation-and-variance",
+      "da-bernoulli",
+      "da-normal-and-standard-normal"
+    ],
+    "answer": "A",
+    "page": 29
+  },
+  {
+    "n": 45,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Let",
+      {
+        "type": "math",
+        "value": "L = \\lim_{n \\to \\infty} \\sum_{k=0}^{n} \\frac{e^{-n} n^{k}}{k!}",
+        "display": true
+      },
+      "Which of the following is the value of",
+      {
+        "type": "math",
+        "value": "L"
+      },
+      "?"
+    ],
+    "options": {
+      "A": "0.5",
+      "B": "1.0",
+      "C": "0",
+      "D": [
+        {
+          "type": "math",
+          "value": "e^{-1}"
+        }
+      ]
+    },
+    "topics": [
+      "da-central-limit-theorem",
+      "da-poisson"
+    ],
+    "answer": "A",
+    "page": 29
+  },
+  {
+    "n": 46,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Let",
+      {
+        "type": "math",
+        "value": "\\gamma_1, \\gamma_2, \\gamma_3"
+      },
+      "be the eigenvalues of the matrix",
+      {
+        "type": "math",
+        "value": "\\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & \\cos t & \\sin t \\\\ 0 & -\\sin t & \\cos t \\end{bmatrix}"
+      },
+      ", where",
+      {
+        "type": "math",
+        "value": "t \\in [-\\pi, \\pi]"
+      },
+      "is in radians.",
+      "Which one of the following options lists all the possible values of",
+      {
+        "type": "math",
+        "value": "t"
+      },
+      "satisfying",
+      {
+        "type": "math",
+        "value": "\\gamma_1 + \\gamma_2 + \\gamma_3 = 1 + \\sqrt{2}"
+      },
+      "?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\left\\{\\frac{\\pi}{3}, -\\frac{\\pi}{4}\\right\\}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\left\\{\\frac{\\pi}{4}, -\\frac{\\pi}{3}\\right\\}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\left\\{\\frac{\\pi}{4}, -\\frac{\\pi}{4}\\right\\}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\left\\{\\frac{\\pi}{3}, -\\frac{\\pi}{3}\\right\\}"
+        }
+      ]
+    },
+    "topics": [
+      "da-eigenvalues-and-eigenvectors",
+      "da-orthogonal-matrix"
+    ],
+    "answer": "C",
+    "page": 30
+  },
+  {
+    "n": 47,
+    "type": "MSQ",
+    "marks": 2,
+    "content": "Consider that 20 stories of Author X and 10 stories of Author Y were kept together without mentioning the names of the authors. A classifier was then asked to predict the author (X or Y) of each of these stories. Let, out of X’s stories, 6 were classified as that of Y. On the other hand, out of Y’s stories, 2 were classified as that of X.\nConsidering X and Y as two classes, which of the following statements is/are true?",
+    "options": {
+      "A": "Accuracy of the classifier is 11/15.",
+      "B": "Precision of Class X is higher than the Precision of Class Y.",
+      "C": "Recall of Class X is higher than the Recall of Class Y.",
+      "D": "Accuracy of the classifier is 14/15."
+    },
+    "topics": [
+      "da-regression-and-classification-problems"
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "page": 31
+  },
+  {
+    "n": 48,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Let",
+      {
+        "type": "math",
+        "value": "P(x)"
+      },
+      "be a predicate.",
+      "Which of the following statements is/are NOT valid in first-order logic?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\forall x\\ P(x) \\Rightarrow \\exists x\\ P(x)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\exists x\\ P(x) \\Rightarrow \\forall x\\ P(x)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\exists x\\ P(x) \\Leftrightarrow \\forall x\\ P(x)"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\forall x\\ P(x) \\Rightarrow \\exists x\\ \\neg P(x)"
+        }
+      ]
+    },
+    "topics": [
+      "da-predicate-logic"
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "page": 31
+  },
+  {
+    "n": 49,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Consider the problem of sorting the given array in ascending order:",
+      {
+        "type": "code",
+        "language": "python",
+        "value": "P = [1, 2, 3, 5, 4]"
+      },
+      "Consider two sorting algorithms Bubble Sort (BS) and Insertion Sort (IS).",
+      "Let N1 be the total number of comparisons done by BS on the elements of P and N2 be the total number of comparisons done by IS on the elements of P.",
+      "Which of the following options is/are correct?"
+    ],
+    "options": {
+      "A": "N1 = 10, N2 = 4",
+      "B": "N1 > N2",
+      "C": "IS on P will perform only one swap",
+      "D": "Both BS and IS on P will make at least one unnecessary comparison (i.e., comparing elements that are already in correct order)"
+    },
+    "topics": [
+      "da-bubble-sort",
+      "da-insertion-sort",
+      "da-basic-sorting-algorithms"
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "page": 32
+  },
+  {
+    "n": 50,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Consider the given Python program.",
+      {
+        "type": "code",
+        "language": "python",
+        "value": "def outer():\n      x = []\n      def inner(val):\n            x.append(val)\n            return x\n      return inner\nf1 = outer()\nf2 = outer()\nprint(f1(10))   # Line P\nprint(f1(20))   # Line Q\nprint(f2(30))   # Line R\nprint(f1(40))   # Line S"
+      },
+      "Which of the following options is/are correct?"
+    ],
+    "options": {
+      "A": "f1 and f2 share the same list x",
+      "B": "Output of Line Q is [10, 20]",
+      "C": "Output of Line R is [10, 20, 30]",
+      "D": "Output of Line S is [10, 20, 40]"
+    },
+    "topics": [
+      "da-programming-in-python"
+    ],
+    "answer": [
+      "B",
+      "D"
+    ],
+    "page": 33
+  },
+  {
+    "n": 51,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Consider a table Employee(EmpID, TeamID), where the column EmpID (ID of an employee) is the primary key. The column TeamID denotes the team ID of the team of which the employee is a member. TeamID is a NOT NULL column.",
+      "We want to display the size of the team (denoted as TeamSize) in which each employee is a member by using SQL. As an example, the desired output for the given Employee table is also shown in tabular form.",
+      "Which of the following is/are correct?",
+      {
+        "type": "table",
+        "header": [
+          "Employee: EmpID",
+          "TeamID"
+        ],
+        "rows": [
+          [
+            "1",
+            "8"
+          ],
+          [
+            "2",
+            "8"
+          ],
+          [
+            "3",
+            "8"
+          ],
+          [
+            "4",
+            "7"
+          ],
+          [
+            "5",
+            "7"
+          ],
+          [
+            "6",
+            "9"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "header": [
+          "Output: EmpID",
+          "TeamSize"
+        ],
+        "rows": [
+          [
+            "1",
+            "3"
+          ],
+          [
+            "2",
+            "3"
+          ],
+          [
+            "3",
+            "3"
+          ],
+          [
+            "4",
+            "2"
+          ],
+          [
+            "5",
+            "2"
+          ],
+          [
+            "6",
+            "1"
+          ]
+        ]
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "code",
+          "language": "text",
+          "value": "SELECT E.EmpID, B.TeamSize\nFROM Employee AS E, (SELECT TeamID, COUNT(TeamID) AS\nTeamSize FROM Employee GROUP BY TeamID) AS B\nWHERE E.TeamID = B.TeamID"
+        }
+      ],
+      "B": [
+        {
+          "type": "code",
+          "language": "text",
+          "value": "SELECT A.EmpID, COUNT(B.TeamID) AS TeamSize\nFROM Employee AS A, Employee AS B\nWHERE A.TeamID = B.TeamID AND A.EmpID = B.EmpID\nGROUP BY A.EmpID"
+        }
+      ],
+      "C": [
+        {
+          "type": "code",
+          "language": "text",
+          "value": "SELECT B.EmpID, B.TeamSize\nFROM (SELECT EmpID, COUNT(TeamID) AS TeamSize\nFROM Employee GROUP BY EmpID) AS B"
+        }
+      ],
+      "D": [
+        {
+          "type": "code",
+          "language": "text",
+          "value": "SELECT A.EmpID, B.TeamSize\nFROM Employee AS A, (SELECT COUNT(TeamID) AS TeamSize FROM\nEmployee GROUP BY TeamID) AS B\nWHERE A.TeamID = B.TeamID"
+        }
+      ]
+    },
+    "topics": [
+      "da-sql"
+    ],
+    "answer": [
+      "A"
+    ],
+    "page": 34
+  },
+  {
+    "n": 52,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Let",
+      {
+        "type": "math",
+        "value": "M = \\left(I_n - \\frac{1}{n}\\mathbf{1}\\mathbf{1}^{T}\\right)"
+      },
+      "be a matrix, where",
+      {
+        "type": "math",
+        "value": "\\mathbf{1} = (1, 1, 1, \\ldots, 1)^{T} \\in \\mathbb{R}^{n}"
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "I_n"
+      },
+      "is the identity matrix of order",
+      {
+        "type": "math",
+        "value": "n"
+      },
+      ".",
+      "Which of the following options is/are correct?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "M^{T} = M"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "M^{2} = I_n"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "Trace(M) = n"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "M"
+        },
+        "is a projection matrix"
+      ]
+    },
+    "topics": [
+      "da-projection-matrix",
+      "da-idempotent-matrix",
+      "da-matrices"
+    ],
+    "answer": [
+      "A",
+      "D"
+    ],
+    "page": 35
+  },
+  {
+    "n": 53,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Let",
+      {
+        "type": "math",
+        "value": "X_1, X_2, \\ldots, X_n"
+      },
+      "be",
+      {
+        "type": "math",
+        "value": "n"
+      },
+      "independent random variables. Each of the random variables follows",
+      {
+        "type": "math",
+        "value": "Normal(\\mu = 0, \\sigma^{2} = 1)"
+      },
+      "distribution. Define",
+      {
+        "type": "math",
+        "value": "\\bar{X} = \\frac{1}{n}\\sum_{i=1}^{n} X_i"
+      },
+      ".",
+      "Which of the following statements is/are correct?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\sum_{i=1}^{n} X_i^{2}"
+        },
+        "follows Chi-square distribution with",
+        {
+          "type": "math",
+          "value": "n"
+        },
+        "degrees of freedom."
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\sum_{i=1}^{n} (X_i - \\bar{X})^{2}"
+        },
+        "follows Chi-square distribution with",
+        {
+          "type": "math",
+          "value": "(n-1)"
+        },
+        "degrees of freedom."
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "X_1^{2} + X_n^{2}"
+        },
+        "follows exponential distribution with mean 2."
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\left(\\sqrt{n}\\,\\bar{X}\\right)^{2}"
+        },
+        "follows Chi-square distribution with 2 degrees of freedom."
+      ]
+    },
+    "topics": [
+      "da-chi-squared",
+      "da-normal-and-standard-normal"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "page": 35
+  },
+  {
+    "n": 54,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Let",
+      {
+        "type": "math",
+        "value": "X"
+      },
+      "be a discrete valued random variable with cumulative distribution function",
+      {
+        "type": "math",
+        "value": "F(x)"
+      },
+      ".",
+      "Which of the following statements is/are correct?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "F(x)"
+        },
+        "is always a positive function."
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "F(x)"
+        },
+        "is a non-decreasing function."
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "F(x)"
+        },
+        "has jump discontinuity."
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "F(x)"
+        },
+        "is a left continuous function."
+      ]
+    },
+    "topics": [
+      "da-cumulative-distribution-function",
+      "da-discrete-random-variables-and-probability-mass-functions"
+    ],
+    "answer": [
+      "B",
+      "C"
+    ],
+    "page": 36
+  },
+  {
+    "n": 55,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider that Linear Ridge Regression is being used to learn a prediction function",
+      {
+        "type": "math",
+        "value": "y_{pred} = w^{T}x"
+      },
+      ", where",
+      {
+        "type": "math",
+        "value": "w, x \\in \\mathbb{R}^{2}"
+      },
+      "and Mean Absolute Error (MAE) is used to measure the prediction error. A weight of 0.20 is associated with the regularizer.",
+      "At an intermediate step of the training process, assume that the parameter",
+      {
+        "type": "math",
+        "value": "w = [-3.00,\\ 4.00]^{T}"
+      },
+      ". In the next step, for the input",
+      {
+        "type": "math",
+        "value": "x = [1.00,\\ 2.00]^{T}"
+      },
+      ", the predicted value of",
+      {
+        "type": "math",
+        "value": "y"
+      },
+      "is noted. Let the relation between",
+      {
+        "type": "math",
+        "value": "x = [x_1,\\ x_2]^{T}"
+      },
+      "and the true value of",
+      {
+        "type": "math",
+        "value": "y"
+      },
+      "be",
+      {
+        "type": "math",
+        "value": "y_{true} = x_1 + x_2"
+      },
+      ".",
+      "The value of the overall regularized loss function for this instance is _______ . (Rounded off to two decimal places)"
+    ],
+    "topics": [
+      "da-ridge-regression"
+    ],
+    "answer": {
+      "min": 6.9,
+      "max": 7.1
+    },
+    "page": 36
+  },
+  {
+    "n": 56,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Consider a fully-connected feed-forward multi-layer perceptron. It has 30 neurons in the input layer, followed by two hidden layers and an output layer. The first hidden layer has 4 neurons and the second hidden layer has 3 neurons. The output layer has only one neuron. Assume that no bias parameters are used.\nThe number of learnable parameters in the multi-layer perceptron is __________ . (Answer in integer)",
+    "topics": [
+      "da-multi-layer-perceptron",
+      "da-feed-forward-neural-network"
+    ],
+    "answer": 135,
+    "page": 37
+  },
+  {
+    "n": 57,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A clinic specializes in testing for a disease D. The result of the test can be either positive or negative.",
+      "A study revealed that if a person suffers from the disease D, the test result in that clinic comes out positive 80% of the time, and negative 20% of the time. If a person is not suffering from the disease D, the test comes out positive 10% of the time and negative 90% of the time. It is also known that among the general population, the disease D occurs in 30% of the individuals.",
+      "If a person tests positive for D in that clinic, the probability that he/she actually suffers from the disease D is __________ . (Rounded off to two decimal places)"
+    ],
+    "topics": [
+      "da-bayes-theorem"
+    ],
+    "answer": {
+      "min": 0.76,
+      "max": 0.78
+    },
+    "page": 37
+  },
+  {
+    "n": 58,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider the given Python program.",
+      {
+        "type": "code",
+        "language": "python",
+        "value": "def fun(L, i=0):\n      if i >= len(L)-1:\n            return 0\n      if L[i] > L[i+1]:\n            L[i+1], L[i] = L[i], L[i+1]\n            return 1+fun(L, i+1)\n      else:\n            return fun(L, i+1)\ndata = [5, 3, 4, 1, 2]\ncount = 0\nfor _ in range(len(data)):\n      count += fun(data)\nprint(count)"
+      },
+      "The output of the program is __________ . (Answer in integer)"
+    ],
+    "topics": [
+      "da-programming-in-python",
+      "da-bubble-sort"
+    ],
+    "answer": 8,
+    "page": 37
+  },
+  {
+    "n": 59,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Let there be two relations",
+      {
+        "type": "math",
+        "value": "X"
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "Y"
+      },
+      "as shown.",
+      {
+        "type": "math",
+        "value": "X"
+      },
+      "has three columns",
+      {
+        "type": "math",
+        "value": "P, Q"
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "R"
+      },
+      ".",
+      {
+        "type": "math",
+        "value": "Y"
+      },
+      "has two columns",
+      {
+        "type": "math",
+        "value": "P"
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "S"
+      },
+      ".",
+      {
+        "type": "table",
+        "header": [
+          "X: P",
+          "Q",
+          "R"
+        ],
+        "rows": [
+          [
+            "P1",
+            "Q1",
+            "R1"
+          ],
+          [
+            "P2",
+            "Q2",
+            "R2"
+          ],
+          [
+            "P3",
+            "Q3",
+            "R2"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "header": [
+          "Y: P",
+          "S"
+        ],
+        "rows": [
+          [
+            "P1",
+            "10"
+          ],
+          [
+            "P1",
+            "15"
+          ],
+          [
+            "P2",
+            "20"
+          ],
+          [
+            "P3",
+            "1"
+          ]
+        ]
+      },
+      "Consider that the following tuple relational calculus expression is evaluated.",
+      {
+        "type": "math",
+        "value": "\\{t \\mid t \\in X \\land \\exists z \\in X\\,(t[P] = z[P])\\ \\land\\ \\exists m \\in Y\\,(m[P] = t[P] \\land m[S] > 1)\\}",
+        "display": true
+      },
+      "The number of tuples that will be returned is __________ . (Answer in integer)"
+    ],
+    "topics": [
+      "da-tuple-calculus",
+      "da-relational-model"
+    ],
+    "answer": {
+      "min": 2,
+      "max": 3
+    },
+    "page": 38
+  },
+  {
+    "n": 60,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Let Account be a relation as shown.",
+      {
+        "type": "table",
+        "header": [
+          "AccNo",
+          "Balance"
+        ],
+        "rows": [
+          [
+            "A1",
+            "5000"
+          ],
+          [
+            "A2",
+            "5000"
+          ],
+          [
+            "A3",
+            "10000"
+          ],
+          [
+            "A4",
+            "15000"
+          ],
+          [
+            "A5",
+            "18000"
+          ]
+        ]
+      },
+      "Consider the given SQL query.",
+      {
+        "type": "code",
+        "language": "text",
+        "value": "SELECT AccNo FROM Account AS A\nWHERE (SELECT COUNT(*) FROM Account AS B\nWHERE A.Balance < B.Balance) >= (SELECT COUNT(*)\nFROM Account AS C WHERE A.Balance > C.Balance)"
+      },
+      "The number of rows returned by the SQL query is __________ . (Answer in integer)"
+    ],
+    "topics": [
+      "da-sql"
+    ],
+    "answer": 3,
+    "page": 38
+  },
+  {
+    "n": 61,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider an ER model with the entities E1(A11, A12, A13) and E2(A21, A22, A23), where, A11, A12, A13 are the attributes of E1, and A21, A22, A23 are the attributes of E2. Let A22 be a multi-valued attribute. A11 and A21 are the primary keys of E1 and E2, respectively.",
+      "Let R12 be a many-to-many relationship between E1 and E2. Participation of both E1 and E2 in R12 is total.",
+      "The minimum number of relations required to convert the ER model into relational model (assuming there is no other functional dependency) where each relation is in third normal form (3NF) is __________ . (Answer in integer)"
+    ],
+    "topics": [
+      "da-er-model",
+      "da-normal-form"
+    ],
+    "answer": 4,
+    "page": 39
+  },
+  {
+    "n": 62,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "For a given data set",
+      {
+        "type": "math",
+        "value": "\\{x_1, x_2, \\ldots, x_n\\}"
+      },
+      ", where",
+      {
+        "type": "math",
+        "value": "n = 100"
+      },
+      ", it is known that",
+      {
+        "type": "math",
+        "value": "\\frac{1}{2000}\\sum_{i=1}^{n}\\sum_{j=1}^{n}(x_i - x_j)^{2} = 99",
+        "display": true
+      },
+      "Let us denote",
+      {
+        "type": "math",
+        "value": "\\bar{x} = \\frac{1}{n}\\sum_{i=1}^{n} x_i"
+      },
+      ".",
+      "The value of",
+      {
+        "type": "math",
+        "value": "\\frac{1}{99}\\sum_{i=1}^{n}(x_i - \\bar{x})^{2}"
+      },
+      "is __________ . (Answer in integer)"
+    ],
+    "topics": [
+      "da-mean-median-mode-and-standard-deviation"
+    ],
+    "answer": 10,
+    "page": 39
+  },
+  {
+    "n": 63,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Let",
+      {
+        "type": "math",
+        "value": "X"
+      },
+      "be a random variable that follows",
+      {
+        "type": "math",
+        "value": "Uniform(-1, 1)"
+      },
+      "distribution. The conditional distribution of the random variable",
+      {
+        "type": "math",
+        "value": "Y"
+      },
+      "given",
+      {
+        "type": "math",
+        "value": "X = x"
+      },
+      "is the",
+      {
+        "type": "math",
+        "value": "Uniform(x^{2} - 0.1,\\ x^{2} + 0.1)"
+      },
+      "distribution.",
+      "The value of",
+      {
+        "type": "math",
+        "value": "correlation(X, Y)"
+      },
+      "is __________ . (Answer in integer)"
+    ],
+    "topics": [
+      "da-correlation-and-covariance",
+      "da-uniform"
+    ],
+    "answer": 0,
+    "page": 39
+  },
+  {
+    "n": 64,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Let",
+      {
+        "type": "math",
+        "value": "A_{5 \\times 5}"
+      },
+      "be a matrix such that each of its elements follows",
+      {
+        "type": "math",
+        "value": "Bernoulli(p = 0.50)"
+      },
+      "distribution independently.",
+      "The probability that the row-sum of the second row and the column-sum of the third column are both equal to 3 is ________ . (Rounded off to two decimal places)"
+    ],
+    "topics": [
+      "da-binomial",
+      "da-independent-events-and-mutually-exclusive-events"
+    ],
+    "answer": {
+      "min": 0.08,
+      "max": 0.12
+    },
+    "page": 39
+  },
+  {
+    "n": 65,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Let",
+      {
+        "type": "math",
+        "value": "A = \\left(I_n - \\frac{1}{n}\\mathbf{1}\\mathbf{1}^{T}\\right)"
+      },
+      "be a matrix, where",
+      {
+        "type": "math",
+        "value": "\\mathbf{1} = (1, 1, 1, \\ldots, 1)^{T} \\in \\mathbb{R}^{n}"
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "I_n"
+      },
+      "is the identity matrix of order",
+      {
+        "type": "math",
+        "value": "n"
+      },
+      ".",
+      "The value of",
+      {
+        "type": "math",
+        "value": "\\max_{S} x^{T}Ax"
+      },
+      ", where",
+      {
+        "type": "math",
+        "value": "S = \\{x \\in \\mathbb{R}^{n} \\mid x^{T}x = 1\\}"
+      },
+      ", is __________ . (Answer in integer)"
+    ],
+    "topics": [
+      "da-quadratic-forms",
+      "da-eigenvalues-and-eigenvectors"
+    ],
+    "answer": 1,
+    "page": 39
+  }
+]

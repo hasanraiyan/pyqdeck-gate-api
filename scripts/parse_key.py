@@ -18,8 +18,13 @@ lines = [l.strip() for p in pages for l in p["text"].split("\n") if l.strip()]
 lines = [
     l
     for l in lines
-    if not l.startswith(("GATE 20", "Page ", "Answer Key", "Final Answer Key", "Computer Science"))
+    if not l.startswith(
+        ("GATE 20", "Page ", "Answer Key", "Final Answer Key", "Computer Science", "Data Science")
+    )
 ]
+# The table header is repeated on every page, between two rows.
+HEADER = {"Q. No.", "Session", "Question Type", "Section", "Key/Range", "Marks"}
+lines = [l for l in lines if l not in HEADER]
 
 # The key is a table: Q.No, Session, Type, Section, Key/Range, Marks. Depending on
 # the year the cells come out one per line or several to a line, so read the text

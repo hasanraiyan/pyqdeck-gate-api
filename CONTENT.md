@@ -25,9 +25,12 @@ One command, `pnpm gate <command>`. Add `--json` to any command for machine-read
 # check and load
 pnpm gate validate                  # check the files, change nothing
 pnpm gate import                    # validate, then write to the database (new questions stay drafts)
-pnpm gate import --dry-run          # validate and stop
+pnpm gate import --dry-run          # validate, list what would be written, and stop
+pnpm gate import --edition DA-2024  # only this edition (folder name or id)
+pnpm gate import --force            # write everything again, even what did not change
 pnpm gate import --publish          # also make the questions visible in the app
 pnpm gate import --prune            # also delete questions of an edition that are no longer in its file
+# import skips editions, syllabus files and the asset list that are the same as at the last import
 pnpm gate publish ed_cs_2025        # show an edition in the app   (unpublish hides it)
 
 # prepare files

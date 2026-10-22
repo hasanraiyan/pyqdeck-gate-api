@@ -6,7 +6,13 @@ import { PGlite } from '@electric-sql/pglite';
 import request from 'supertest';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { createApp } from '@/app';
-import { contentCounts, importContent, resetContent, setEditionStatus } from '@/content/import';
+import {
+  contentCounts,
+  importContent,
+  pendingChanges,
+  resetContent,
+  setEditionStatus,
+} from '@/content/import';
 import { loadContent } from '@/content/load';
 import { migrate } from '@/db/migrate';
 import { pgliteDb } from './test-db';
@@ -166,6 +172,56 @@ describe('importing', () => {
     const before = await contentCounts(db);
     await importContent(db, await loadContent(fixture));
     expect(await contentCounts(db)).toEqual(before);
+  });
+
+  it('skips what did not change since the last import', async () => {
+    const content = await loadContent(fixture);
+    await importContent(db, content);
+    const again = await importContent(db, content);
+    expect(again).toMatchObject({ editions: 0, questions: 0, syllabusVersions: 0 });
+    expect(again.skipped).toBe(3); // the edition, the syllabus and the asset list
+
+    const version = async () =>
+      (
+        await db.query<{ version: number }>('select version from questions where id = $1', [
+          'q_cs_2025_01',
+        ])
+      ).rows[0]!.version;
+    const before = await version();
+    await importContent(db, content);
+    expect(await version()).toBe(before);
+
+    const forced = await importContent(db, content, { force: true });
+    expect(forced).toMatchObject({ editions: 1, questions: 4, skipped: 0 });
+    expect(await version()).toBe(before + 1);
+  });
+
+  it('imports an edition again after its file changes, and lists it as pending', async () => {
+    const dir = await copyFixture();
+    await importContent(db, await loadContent(dir));
+    expect((await pendingChanges(db, await loadContent(dir))).changed).toEqual([]);
+
+    await editJson(path.join(dir, 'editions/CS-2025/questions.json'), (qs) => {
+      qs[0].content = 'Which sort is stable? (edited)';
+    });
+    const content = await loadContent(dir);
+    expect((await pendingChanges(db, content)).changed).toEqual(['edition ed_cs_2025']);
+    expect(await importContent(db, content)).toMatchObject({ editions: 1, skipped: 2 });
+    const q = await request(createApp({ db })).get('/api/v1/questions/q_cs_2025_01');
+    expect(q.body.data.content[0].text).toBe('Which sort is stable? (edited)');
+
+    // Put the original text back for the tests that follow.
+    await importContent(db, await loadContent(fixture));
+    await rm(dir, { recursive: true });
+  });
+
+  it('can be limited to some editions and rejects an unknown one', async () => {
+    const content = await loadContent(fixture);
+    const s = await importContent(db, content, { editions: ['CS-2025'], force: true });
+    expect(s.editions).toBe(1);
+    await expect(importContent(db, content, { editions: ['CS-1999'] })).rejects.toThrow(
+      /No such edition/,
+    );
   });
 
   it('prunes questions that left the file, only when asked', async () => {
