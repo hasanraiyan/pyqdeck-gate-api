@@ -1,0 +1,1582 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Ravi had ______ younger brother who taught at ______ university. He was widely regarded as ______ honorable man.",
+      "Select the option with the correct sequence of articles to fill in the blanks."
+    ],
+    "options": {
+      "A": "a; a; an",
+      "B": "the; an; a",
+      "C": "a; an; a",
+      "D": "an; an; a"
+    },
+    "topics": ["ga-basic-english-grammar-tenses-articles-adjectives-preposition"],
+    "answer": "A",
+    "page": 1
+  },
+  {
+    "n": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The CEO’s decision to downsize the workforce was considered myopic because it sacrificed long-term stability to accommodate short-term gains.",
+      "Select the most appropriate option that can replace the word “myopic” without changing the meaning of the sentence."
+    ],
+    "options": {
+      "A": "visionary",
+      "B": "shortsighted",
+      "C": "progressive",
+      "D": "innovative"
+    },
+    "topics": ["ga-basic-vocabulary-words-idioms-and-phrases-in-context"],
+    "answer": "B",
+    "page": 2
+  },
+  {
+    "n": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "The average marks obtained by a class in an examination were calculated as 30.8. However, while checking the marks entered, the teacher found that the marks of one student were entered incorrectly as 24 instead of 42. After correcting the marks, the average becomes 31.4. How many students does the class have?",
+    "options": {
+      "A": "25",
+      "B": "28",
+      "C": "30",
+      "D": "32"
+    },
+    "topics": ["ga-numerical-computation-and-estimation"],
+    "answer": "C",
+    "page": 3
+  },
+  {
+    "n": 4,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the relationships among P, Q, R, S, and T:",
+      {
+        "type": "markdown",
+        "text": "- P is the brother of Q.\n- S is the daughter of Q.\n- T is the sister of S.\n- R is the mother of Q."
+      },
+      "The following statements are made based on the relationships given above.",
+      "(1) R is the grandmother of S.",
+      "(2) P is the uncle of S and T.",
+      "(3) R has only one son.",
+      "(4) Q has only one daughter.",
+      "Which one of the following options is correct?"
+    ],
+    "options": {
+      "A": "Both (1) and (2) are true.",
+      "B": "Both (1) and (3) are true.",
+      "C": "Only (3) is true.",
+      "D": "Only (4) is true."
+    },
+    "topics": ["ga-logic-deduction-and-induction"],
+    "answer": "A",
+    "page": 4
+  },
+  {
+    "n": 5,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "According to the map shown in the figure, which one of the following statements is correct?",
+      "Note: The figure shown is representative.",
+      {
+        "type": "image",
+        "assetId": "cs25s1_q05"
+      }
+    ],
+    "options": {
+      "A": "The library is located to the northwest of the canteen.",
+      "B": "The hospital is located to the east of the chemistry lab.",
+      "C": "The chemistry lab is to the southeast of physics lab.",
+      "D": "The classrooms and canteen are next to each other."
+    },
+    "topics": ["ga-data-interpretation-graphs-plots-maps-and-tables"],
+    "answer": "C",
+    "page": 5
+  },
+  {
+    "n": 6,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "“I put the brown paper in my pocket along with the chalks, and possibly other things. I suppose every one must have reflected how primeval and how poetical are the things that one carries in one’s pocket: the pocket-knife, for instance the type of all human tools, the infant of the sword. Once I planned to write a book of poems entirely about the things in my pocket. But I found it would be too long: and the age of the great epics is past.”",
+      "(From G.K. Chesterton’s “A Piece of Chalk”)",
+      "Based only on the information provided in the above passage, which one of the following statements is true?"
+    ],
+    "options": {
+      "A": "The author of the passage carries a mirror in his pocket to reflect upon things.",
+      "B": "The author of the passage had decided to write a poem on epics.",
+      "C": "The pocket-knife is described as the infant of the sword.",
+      "D": "Epics are described as too inconvenient to write."
+    },
+    "topics": ["ga-reading-and-comprehension"],
+    "answer": "C",
+    "page": 6
+  },
+  {
+    "n": 7,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "In the diagram, the lines QR and ST are parallel to each other. The shortest distance between these two lines is half the shortest distance between the point P and line QR. What is the ratio of the area of the triangle PST to the area of the trapezium SQRT?",
+      "Note: The figure shown is representative.",
+      {
+        "type": "image",
+        "assetId": "cs25s1_q07"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{3}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{4}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{2}{5}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{2}"
+        }
+      ]
+    },
+    "topics": ["ga-mensuration-and-geometry"],
+    "answer": "A",
+    "page": 7
+  },
+  {
+    "n": 8,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "A fair six-faced dice, with the faces labelled ‘1’, ‘2’, ‘3’, ‘4’, ‘5’, and ‘6’, is rolled thrice. What is the probability of rolling ‘6’ exactly once?",
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{75}{216}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{6}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{18}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{25}{216}"
+        }
+      ]
+    },
+    "topics": ["ga-elementary-statistics-and-probability"],
+    "answer": "A",
+    "page": 8
+  },
+  {
+    "n": 9,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A square paper, shown in figure (I), is folded along the dotted lines as shown in the figures (II) and (III). Then a few cuts are made as shown in figure (IV). Which one of the following patterns will be obtained when the paper is unfolded?",
+      "Note: The figures shown are representative.",
+      {
+        "type": "image",
+        "assetId": "cs25s1_q09"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "cs25s1_q09_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "cs25s1_q09_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "cs25s1_q09_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "cs25s1_q09_d"
+        }
+      ]
+    },
+    "topics": ["ga-paper-folding-cutting-and-patterns-in-2-and-3-dimensions"],
+    "answer": "A",
+    "page": 9
+  },
+  {
+    "n": 10,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A shop has 4 distinct flavors of ice-cream. One can purchase any number of scoops of any flavor. The order in which the scoops are purchased is inconsequential. If one wants to purchase 3 scoops of ice-cream, in how many ways can one make that purchase?"
+    ],
+    "options": {
+      "A": "4",
+      "B": "20",
+      "C": "24",
+      "D": "48"
+    },
+    "topics": ["ga-numerical-computation-and-estimation"],
+    "answer": "B",
+    "page": 10
+  },
+  {
+    "n": 11,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Suppose a program is running on a non-pipelined single processor computer system. The computer is connected to an external device that can interrupt the processor asynchronously. The processor needs to execute the interrupt service routine (ISR) to serve this interrupt. The following steps (not necessarily in order) are taken by the processor when the interrupt arrives:",
+      "(i) The processor saves the content of the program counter.",
+      "(ii) The program counter is loaded with the start address of the ISR.",
+      "(iii) The processor finishes the present instruction.",
+      "Which ONE of the following is the CORRECT sequence of steps?"
+    ],
+    "options": {
+      "A": "(iii), (i), (ii)",
+      "B": "(i), (iii), (ii)",
+      "C": "(i), (ii), (iii)",
+      "D": "(iii), (ii), (i)"
+    },
+    "topics": ["cs-i-o-interface-interrupt-and-dma"],
+    "answer": "A",
+    "page": 10
+  },
+  {
+    "n": 12,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "markdown",
+        "text": "Which ONE of the following statements is **FALSE** regarding the symbol table?"
+      }
+    ],
+    "options": {
+      "A": "Symbol table is responsible for keeping track of the scope of variables.",
+      "B": "Symbol table can be implemented using a binary search tree.",
+      "C": "Symbol table is not required after the parsing phase.",
+      "D": "Symbol table is created during the lexical analysis phase."
+    },
+    "topics": ["cs-lexical-analysis", "cs-runtime-environments"],
+    "answer": "C",
+    "page": 12
+  },
+  {
+    "n": 13,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which ONE of the following techniques used in compiler code optimization uses live variable analysis?",
+    "options": {
+      "A": "Run-time function call management",
+      "B": "Register assignment to variables",
+      "C": "Strength reduction",
+      "D": "Constant folding"
+    },
+    "topics": ["cs-liveness-analysis"],
+    "answer": "B",
+    "page": 13
+  },
+  {
+    "n": 14,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Consider a demand paging memory management system with 32-bit logical address, 20-bit physical address, and page size of 2048 bytes. Assuming that the memory is byte addressable, what is the maximum number of entries in the page table?",
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "2^{21}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "2^{20}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "2^{22}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "2^{24}"
+        }
+      ]
+    },
+    "topics": ["cs-memory-management-and-virtual-memory"],
+    "answer": "A",
+    "page": 14
+  },
+  {
+    "n": 15,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A schedule of three database transactions T₁, T₂, and T₃ is shown. R_i(A) and W_i(A) denote read and write of data item A by transaction T_i, i = 1,2,3. The transaction T₁ aborts at the end. Which other transaction(s) will be required to be rolled back?",
+      {
+        "type": "math",
+        "display": true,
+        "value": "R_1(X)\\ W_1(Y)\\ R_2(X)\\ R_2(Y)\\ R_3(Y)\\ ABORT(T_1)"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\text{Only } T_2"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\text{Only } T_3"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\text{Both } T_2 \\text{ and } T_3"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\text{Neither } T_2 \\text{ nor } T_3"
+        }
+      ]
+    },
+    "topics": ["cs-transactions-and-concurrency-control"],
+    "answer": "C",
+    "page": 15
+  },
+  {
+    "n": 16,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Identify the ONE CORRECT matching between the OSI layers and their corresponding functionalities as shown.",
+      {
+        "type": "table",
+        "header": ["OSI Layers", "Functionalities"],
+        "rows": [
+          ["(a) Network layer", "(I) Packet routing"],
+          ["(b) Transport layer", "(II) Framing and error handling"],
+          ["(c) Datalink layer", "(III) Host to host communication"]
+        ]
+      }
+    ],
+    "options": {
+      "A": "(a)-(I), (b)-(II), (c)-(III)",
+      "B": "(a)-(I), (b)-(III), (c)-(II)",
+      "C": "(a)-(II), (b)-(I), (c)-(III)",
+      "D": "(a)-(III), (b)-(II), (c)-(I)"
+    },
+    "topics": ["cs-principles-of-layering"],
+    "answer": "B",
+    "page": 16
+  },
+  {
+    "n": 17,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "g(.) is a function from A to B, f(.) is a function from B to C, and their composition defined as f(g(.)) is a mapping from A to C.",
+      "If f(.) and f(g(.)) are onto (surjective) functions, which ONE of the following is TRUE about the function g(.)?"
+    ],
+    "options": {
+      "A": "g(.) must be an onto (surjective) function.",
+      "B": "g(.) must be a one-to-one (injective) function.",
+      "C": "g(.) must be a bijective function, that is, both one-to-one and onto.",
+      "D": "g(.) is not required to be a one-to-one or onto function."
+    },
+    "topics": ["cs-sets-relations-functions-partial-orders-and-lattices"],
+    "answer": "D",
+    "page": 17
+  },
+  {
+    "n": 18,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Let G be any undirected graph with positive edge weights, and T be a minimum spanning tree of G. For any two vertices, u and v, let d₁(u, v) and d₂(u, v) be the shortest distances between u and v in G and T, respectively. Which ONE of the options is CORRECT for all possible G, T, u and v?",
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "d_1(u,v)=d_2(u,v)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "d_1(u,v)\\le d_2(u,v)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "d_1(u,v)\\ge d_2(u,v)"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "d_1(u,v)\\ne d_2(u,v)"
+        }
+      ]
+    },
+    "topics": ["cs-minimum-spanning-trees", "cs-shortest-paths"],
+    "answer": "B",
+    "page": 18
+  },
+  {
+    "n": 19,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the following context-free grammar G, where S, A, and B are the variables (non-terminals), a and b are the terminal symbols, S is the start variable, and the rules of G are described as:",
+      {
+        "type": "math",
+        "display": true,
+        "value": "\\begin{aligned} S &\\rightarrow aaB\\mid Abb \\\\ A &\\rightarrow a\\mid aA \\\\ B &\\rightarrow b\\mid bB \\end{aligned}"
+      },
+      "Which ONE of the languages L(G) is accepted by G?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "L(G)=\\{a^2b^n\\mid n\\ge1\\}\\cup\\{a^nb^2\\mid n\\ge1\\}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "L(G)=\\{a^nb^{2n}\\mid n\\ge1\\}\\cup\\{a^{2n}b^n\\mid n\\ge1\\}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "L(G)=\\{a^nb^n\\mid n\\ge1\\}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "L(G)=\\{a^{2n}b^{2n}\\mid n\\ge1\\}"
+        }
+      ]
+    },
+    "topics": ["cs-context-free-grammars-and-push-down-automata"],
+    "answer": "A",
+    "page": 19
+  },
+  {
+    "n": 20,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the following recurrence relation:",
+      {
+        "type": "math",
+        "display": true,
+        "value": "T(n)=2T(n-1)+n2^{n}\\ \\text{for } n>0,\\qquad T(0)=1."
+      },
+      "Which ONE of the following options is CORRECT?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "T(n)=\\Theta(n^22^n)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "T(n)=\\Theta(n2^n)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "T(n)=\\Theta((\\log n)^2\\,2^n)"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "T(n)=\\Theta(4^n)"
+        }
+      ]
+    },
+    "topics": [
+      "cs-asymptotic-worst-case-time-and-space-complexity",
+      "cs-combinatorics-counting-recurrence-relations-generating-funct"
+    ],
+    "answer": "A",
+    "page": 20
+  },
+  {
+    "n": 21,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      "Consider the following B⁺ tree with 5 nodes, in which a node can store at most 3 key values. The value 23 is now inserted in the B⁺ tree. Which of the following options(s) is/are CORRECT?",
+      {
+        "type": "image",
+        "assetId": "cs25s1_q21"
+      }
+    ],
+    "options": {
+      "A": "None of the nodes will split.",
+      "B": "At least one node will split and redistribute.",
+      "C": "The total number of nodes will remain same.",
+      "D": "The height of the tree will increase."
+    },
+    "topics": ["cs-indexing-b-and-b-trees"],
+    "answer": ["B", "D"],
+    "page": 21
+  },
+  {
+    "n": 22,
+    "type": "MSQ",
+    "marks": 1,
+    "content": "Consider the 3-way handshaking protocol for TCP connection establishment. Let the three packets exchanged during the connection establishment be denoted as P1, P2, and P3, in order. Which of the following option(s) is/are TRUE with respect to TCP header flags that are set in the packets?",
+    "options": {
+      "A": "P3: SYN = 1, ACK = 1",
+      "B": "P2: SYN = 1, ACK = 1",
+      "C": "P2: SYN = 0, ACK = 1",
+      "D": "P1: SYN = 1"
+    },
+    "topics": ["cs-tcp"],
+    "answer": ["B", "D"],
+    "page": 22
+  },
+  {
+    "n": 23,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      "Consider the given system of linear equations for variables x and y, where k is a real-valued constant. Which of the following option(s) is/are CORRECT?",
+      {
+        "type": "math",
+        "display": true,
+        "value": "\\begin{aligned} x+ky&=1 \\\\ kx+y&=-1 \\end{aligned}"
+      }
+    ],
+    "options": {
+      "A": "There is exactly one value of k for which the above system of equations has no solution.",
+      "B": "There exist an infinite number of values of k for which the system of equations has no solution.",
+      "C": "There exists exactly one value of k for which the system of equations has exactly one solution.",
+      "D": "There exists exactly one value of k for which the system of equations has an infinite number of solutions."
+    },
+    "topics": ["cs-system-of-linear-equations"],
+    "answer": ["A", "D"],
+    "page": 23
+  },
+  {
+    "n": 24,
+    "type": "MSQ",
+    "marks": 1,
+    "content": "Let X be a 3-variable Boolean function that produces output as ‘1’ when at least two of the input variables are ‘1’. Which of the following statement(s) is/are CORRECT, where a, b, c, d, e are Boolean variables?",
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "X(a,b,X(c,d,e))=X(X(a,b,c),d,e)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "X(a,b,X(a,b,c))=X(a,b,c)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "X(a,b,X(a,c,d))=(X(a,b,a)\\ \\text{AND}\\ X(c,d,c))"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "X(a,b,c)=X(a,X(a,b,c),X(a,c,c))"
+        }
+      ]
+    },
+    "topics": ["cs-algebraic-technique"],
+    "answer": ["B", "D"],
+    "page": 24
+  },
+  {
+    "n": 25,
+    "type": "MSQ",
+    "marks": 1,
+    "content": "The number −6 can be represented as 1010 in 4-bit 2’s complement representation. Which of the following is/are CORRECT 2’s complement representation(s) of −6?",
+    "options": {
+      "A": "1000 1010 in 8-bits",
+      "B": "1111 1010 in 8-bits",
+      "C": "1000 0000 0000 1010 in 16-bits",
+      "D": "1111 1111 1111 1010 in 16-bits"
+    },
+    "topics": ["cs-number-representation-and-arithmetic-fixed-and-floating-poin"],
+    "answer": ["B", "D"],
+    "page": 25
+  },
+  {
+    "n": 26,
+    "type": "MSQ",
+    "marks": 1,
+    "content": "Which of the following statement(s) is/are TRUE for any binary search tree (BST) having n distinct integers?",
+    "options": {
+      "A": "The maximum length of a path from the root node to any other node is (n − 1).",
+      "B": "An inorder traversal will always produce a sorted sequence of elements.",
+      "C": [
+        {
+          "type": "math",
+          "value": "\\text{Finding an element takes } O(\\log_2 n) \\text{ time in the worst case.}"
+        }
+      ],
+      "D": "Every BST is also a Min-Heap."
+    },
+    "topics": ["cs-binary-search-trees"],
+    "answer": ["A", "B"],
+    "page": 26
+  },
+  {
+    "n": 27,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      "A partial data path of a processor is given in the figure, where RA, RB, and RZ are 32-bit registers. Which option(s) is/are CORRECT related to arithmetic operations using the data path as shown?",
+      {
+        "type": "image",
+        "assetId": "cs25s1_q27"
+      }
+    ],
+    "options": {
+      "A": "The data path can implement arithmetic operations involving two registers.",
+      "B": "The data path can implement arithmetic operations involving one register and one immediate value.",
+      "C": "The data path can implement arithmetic operations involving two immediate values.",
+      "D": "The data path can only implement arithmetic operations involving one register and one immediate value."
+    },
+    "topics": ["cs-design-of-arithmetic-and-logic-unit-alu"],
+    "answer": ["A", "B", "C"],
+    "page": 27
+  },
+  {
+    "n": 28,
+    "type": "MSQ",
+    "marks": 1,
+    "content": "A regular language L is accepted by a non-deterministic finite automaton (NFA) with n states. Which of the following statement(s) is/are FALSE?",
+    "options": {
+      "A": "L may have an accepting NFA with < n states.",
+      "B": "L may have an accepting DFA with < n states.",
+      "C": "There exists a DFA with ≤ 2ⁿ states that accepts L.",
+      "D": "Every DFA that accepts L has > 2ⁿ states."
+    },
+    "topics": ["cs-regular-expressions-and-finite-automata"],
+    "answer": ["D"],
+    "page": 28
+  },
+  {
+    "n": 29,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Suppose in a multiprogramming environment, the following C program segment is executed. A process goes into I/O queue whenever an I/O related operation is performed. Assume that there will always be a context switch whenever a process requests for an I/O, and also whenever the process returns from an I/O. The number of times the process will enter the ready queue during its lifetime (not counting the time the process enters the ready queue when it is run initially) is _______. (Answer in integer)",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "int main()\n{\n    int x=0,i=0;\n    scanf(\"%d\",&x);\n    for(i=0; i<20; i++)\n    {\n        x = x+20;\n        printf(\"%d\\n\",x);\n    }\n    return 0;\n}"
+      }
+    ],
+    "topics": ["cs-processes", "cs-cpu-and-i-o-scheduling"],
+    "answer": 21,
+    "page": 29
+  },
+  {
+    "n": 30,
+    "type": "NAT",
+    "marks": 1,
+    "content": "Let S be the set of all ternary strings defined over the alphabet {a, b, c}. Consider all strings in S that contain at least one occurrence of two consecutive symbols, that is, “aa”, “bb” or “cc”. The number of such strings of length 5 that are possible is _______. (Answer in integer)",
+    "topics": ["cs-combinatorics-counting-recurrence-relations-generating-funct"],
+    "answer": 195,
+    "page": 30
+  },
+  {
+    "n": 31,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Consider the given function f(x).",
+      {
+        "type": "math",
+        "display": true,
+        "value": "f(x)=\\begin{cases} ax+b & \\text{for } x<1 \\\\ x^3+x^2+1 & \\text{for } x\\ge 1 \\end{cases}"
+      },
+      "If the function is differentiable everywhere, the value of b must be ________. (rounded off to one decimal place)"
+    ],
+    "topics": ["cs-limits-continuity-and-differentiability"],
+    "answer": {
+      "min": -2.1,
+      "max": -1.9
+    },
+    "page": 31
+  },
+  {
+    "n": 32,
+    "type": "NAT",
+    "marks": 1,
+    "content": "A box contains 5 coins: 4 regular coins and 1 fake coin. When a regular coin is tossed, the probability P(head) = 0.5 and for a fake coin, P(head) = 1. You pick a coin at random and toss it twice, and get two heads. The probability that the coin you have chosen is the fake coin is _______. (rounded off to two decimal places)",
+    "topics": ["cs-conditional-probability-and-bayes-theorem"],
+    "answer": {
+      "min": 0.49,
+      "max": 0.51
+    },
+    "page": 32
+  },
+  {
+    "n": 33,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The pseudocode of a function fun() is given below:",
+      {
+        "type": "pseudocode",
+        "value": "fun(int A[0,...,n-1]){\n    for i=0 to n-2\n        for j=0 to n-i-2\n            if (A[j]>A[j+1])\n                then swap A[j] and A[j+1]\n}"
+      },
+      "Let A[0, …, 29] be an array storing 30 distinct integers in descending order. The number of swap operations that will be performed, if the function fun() is called with A[0, …, 29] as argument, is __________. (Answer in integer)"
+    ],
+    "topics": ["cs-sorting"],
+    "answer": 435,
+    "page": 33
+  },
+  {
+    "n": 34,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      {
+        "type": "code",
+        "language": "c",
+        "value": "#include <stdio.h>\nvoid foo(int *p, int x){\n    *p=x;\n}\nint main(){\n    int *z;\n    int a = 20, b = 25;\n    z = &a;\n    foo(z,b);\n    printf(\"%d\",a);\n    return 0;\n}"
+      },
+      "The output of the given C program is __________. (Answer in integer)"
+    ],
+    "topics": ["cs-programming-in-c"],
+    "answer": 25,
+    "page": 34
+  },
+  {
+    "n": 35,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The height of any rooted tree is defined as the maximum number of edges in the path from the root node to any leaf node.",
+      "Suppose a Min-Heap T stores 32 keys. The height of T is _____________. (Answer in integer)"
+    ],
+    "topics": ["cs-binary-heaps"],
+    "answer": 5,
+    "page": 35
+  },
+  {
+    "n": 36,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Consider a memory system with 1M bytes of main memory and 16K bytes of cache memory. Assume that the processor generates 20-bit memory address, and the cache block size is 16 bytes. If the cache uses direct mapping, how many bits will be required to store all the tag values? [Assume memory is byte addressable, 1K = 2¹⁰, 1M = 2²⁰.]",
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "6\\times 2^{10}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "8\\times 2^{10}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "2^{12}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "2^{14}"
+        }
+      ]
+    },
+    "topics": ["cs-cache-memory-mapping"],
+    "answer": "A",
+    "page": 36
+  },
+  {
+    "n": 37,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A processor has 64 general-purpose registers and 50 distinct instruction types. An instruction is encoded in 32-bits. What is the maximum number of bits that can be used to store the immediate operand for the given instruction?",
+      {
+        "type": "code",
+        "language": "text",
+        "value": "ADD R1, #25     // R1 = R1 + 25"
+      }
+    ],
+    "options": {
+      "A": "16",
+      "B": "20",
+      "C": "22",
+      "D": "24"
+    },
+    "topics": ["cs-instruction-set-and-addressing-modes"],
+    "answer": "B",
+    "page": 37
+  },
+  {
+    "n": 38,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A computer has two processors, M₁ and M₂. Four processes P₁, P₂, P₃, P₄ with CPU bursts of 20, 16, 25, and 10 milliseconds, respectively, arrive at the same time and these are the only processes in the system. The scheduler uses non-preemptive priority scheduling, with priorities decided as follows:",
+      {
+        "type": "markdown",
+        "text": "- M₁ uses priority of execution for the processes as, P₁ > P₃ > P₂ > P₄, i.e., P₁ and P₄ have highest and lowest priorities, respectively.\n- M₂ uses priority of execution for the processes as, P₂ > P₃ > P₄ > P₁, i.e., P₂ and P₁ have highest and lowest priorities, respectively."
+      },
+      "A process Pᵢ is scheduled to a processor Mₖ, if the processor is free and no other process Pⱼ is waiting with higher priority. At any given point of time, a process can be allocated to any one of the free processors without violating the execution priority rules. Ignore the context switch time. What will be the average waiting time of the processes in milliseconds?"
+    ],
+    "options": {
+      "A": "9.00",
+      "B": "8.75",
+      "C": "6.50",
+      "D": "7.50"
+    },
+    "topics": ["cs-cpu-and-i-o-scheduling"],
+    "answer": "A",
+    "page": 38
+  },
+  {
+    "n": 39,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider two relations describing teams and players in a sports league:",
+      {
+        "type": "markdown",
+        "text": "- *teams(tid, tname)*: tid, tname are team-id and team-name, respectively\n- *players(pid, pname, tid)*: pid, pname, and tid denote player-id, player-name and the team-id of the player, respectively"
+      },
+      "Which ONE of the following tuple relational calculus queries returns the name of the players who play for the team having tname as ′MI′?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\{\\,p.pname\\mid p\\in players\\wedge\\exists t\\,(t\\in teams\\wedge p.tid=t.tid\\wedge t.tname=\\text{'MI'})\\}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\{\\,p.pname\\mid p\\in teams\\wedge\\exists t\\,(t\\in players\\wedge p.tid=t.tid\\wedge t.tname=\\text{'MI'})\\}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\{\\,p.pname\\mid p\\in players\\wedge\\exists t\\,(t\\in teams\\wedge t.tname=\\text{'MI'})\\}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\{\\,p.pname\\mid p\\in teams\\wedge\\exists t\\,(t\\in players\\wedge t.tname=\\text{'MI'})\\}"
+        }
+      ]
+    },
+    "topics": ["cs-tuple-calculus"],
+    "answer": "A",
+    "page": 39
+  },
+  {
+    "n": 40,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A packet with the destination IP address 145.36.109.70 arrives at a router whose routing table is shown. Which interface will the packet be forwarded to?",
+      {
+        "type": "table",
+        "header": ["Subnet Address", "Subnet Mask (in CIDR notation)", "Interface"],
+        "rows": [
+          ["145.36.0.0", "/16", "E1"],
+          ["145.36.128.0", "/17", "E2"],
+          ["145.36.64.0", "/18", "E3"],
+          ["145.36.255.0", "/24", "E4"],
+          ["Default", "--", "E5"]
+        ]
+      }
+    ],
+    "options": {
+      "A": "E3",
+      "B": "E1",
+      "C": "E2",
+      "D": "E5"
+    },
+    "topics": ["cs-cidr-notation"],
+    "answer": "A",
+    "page": 40
+  },
+  {
+    "n": 41,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Let A be a 2 × 2 matrix as given.",
+      {
+        "type": "math",
+        "display": true,
+        "value": "A=\\begin{bmatrix} 1 & 1 \\\\ 1 & -1 \\end{bmatrix}"
+      },
+      "What are the eigenvalues of the matrix A¹³ ?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "1,\\ -1"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "2\\sqrt{2},\\ -2\\sqrt{2}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "4\\sqrt{2},\\ -4\\sqrt{2}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "64\\sqrt{2},\\ -64\\sqrt{2}"
+        }
+      ]
+    },
+    "topics": ["cs-eigenvalues-and-eigenvectors"],
+    "answer": "D",
+    "page": 41
+  },
+  {
+    "n": 42,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following four variable Boolean function in sum-of-product form",
+      {
+        "type": "math",
+        "display": true,
+        "value": "F(b_3,b_2,b_1,b_0)=\\sum(0,2,4,8,10,11,12)."
+      },
+      "where the value of the function is computed by considering b₃b₂b₁b₀ as a 4-bit binary number, where b₃ denotes the most significant bit and b₀ denotes the least significant bit. Note that there are no don’t care terms. Which ONE of the following options is the CORRECT minimized Boolean expression for F?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\bar{b}_1\\bar{b}_0+\\bar{b}_2\\bar{b}_0+b_1\\bar{b}_2b_3"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\bar{b}_1\\bar{b}_0+\\bar{b}_2\\bar{b}_0"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\bar{b}_2\\bar{b}_0+b_1b_2b_3"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\bar{b}_0\\bar{b}_2+\\bar{b}_3"
+        }
+      ]
+    },
+    "topics": ["cs-karnaugh-map"],
+    "answer": "A",
+    "page": 42
+  },
+  {
+    "n": 43,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Let G(V, E) be an undirected and unweighted graph with 100 vertices. Let d(u, v) denote the number of edges in a shortest path between vertices u and v in V. Let the maximum value of d(u, v), u, v ∈ V such that u ≠ v, be 30. Let T be any breadth-first-search tree of G. Which ONE of the given options is CORRECT for every such graph G?",
+    "options": {
+      "A": "The height of T is exactly 15.",
+      "B": "The height of T is exactly 30.",
+      "C": "The height of T is at least 15.",
+      "D": "The height of T is at least 30."
+    },
+    "topics": ["cs-graph-traversals"],
+    "answer": "C",
+    "page": 43
+  },
+  {
+    "n": 44,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following two languages over the alphabet {a, b}:",
+      {
+        "type": "math",
+        "display": true,
+        "value": "\\begin{aligned} L_1 &= \\{\\alpha\\beta\\alpha \\mid \\alpha\\in\\{a,b\\}^{+}\\ \\text{AND}\\ \\beta\\in\\{a,b\\}^{+}\\} \\\\ L_2 &= \\{\\alpha\\beta\\alpha \\mid \\alpha\\in\\{a\\}^{+}\\ \\text{AND}\\ \\beta\\in\\{a,b\\}^{+}\\} \\end{aligned}"
+      },
+      "Which ONE of the following statements is CORRECT?"
+    ],
+    "options": {
+      "A": "Both L₁ and L₂ are regular languages.",
+      "B": "L₁ is a regular language but L₂ is not a regular language.",
+      "C": "L₁ is not a regular language but L₂ is a regular language.",
+      "D": "Neither L₁ nor L₂ is a regular language."
+    },
+    "topics": ["cs-regular-and-context-free-languages-pumping-lemma"],
+    "answer": "C",
+    "page": 44
+  },
+  {
+    "n": 45,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following two languages over the alphabet {a, b, c}, where m and n are natural numbers.",
+      {
+        "type": "math",
+        "display": true,
+        "value": "\\begin{aligned} L_1 &= \\{a^{m}b^{m}c^{m+n}\\mid m,n\\ge1\\} \\\\ L_2 &= \\{a^{m}b^{n}c^{m+n}\\mid m,n\\ge1\\} \\end{aligned}"
+      },
+      "Which ONE of the following statements is CORRECT?"
+    ],
+    "options": {
+      "A": "Both L₁ and L₂ are context-free languages.",
+      "B": "L₁ is a context-free language but L₂ is not a context-free language.",
+      "C": "L₁ is not a context-free language but L₂ is a context-free language.",
+      "D": "Neither L₁ nor L₂ are context-free languages."
+    },
+    "topics": ["cs-regular-and-context-free-languages-pumping-lemma"],
+    "answer": "C",
+    "page": 45
+  },
+  {
+    "n": 46,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "markdown",
+        "text": "Which of the following statement(s) is/are TRUE while computing *First* and *Follow* during top down parsing by a compiler?"
+      }
+    ],
+    "options": {
+      "A": "For a production A → ε, ε will be added to First(A).",
+      "B": "If there is any input right end marker, it will be added to First(S), where S is the start symbol.",
+      "C": "For a production A → ε, ε will be added to Follow(A).",
+      "D": "If there is any input right end marker, it will be added to Follow(S), where S is the start symbol."
+    },
+    "topics": ["cs-parsing"],
+    "answer": ["A", "D"],
+    "page": 46
+  },
+  {
+    "n": 47,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Consider a relational schema team(name, city, owner), with functional dependencies {name → city, name → owner}.",
+      "The relation team is decomposed into two relations, t1(name, city) and t2(name, owner). Which of the following statement(s) is/are TRUE?"
+    ],
+    "options": {
+      "A": "The relation team is NOT in BCNF.",
+      "B": "The relations t1 and t2 are in BCNF.",
+      "C": "The decomposition constitutes a lossless join.",
+      "D": "The relation team is NOT in 3NF."
+    },
+    "topics": ["cs-normal-forms"],
+    "answer": ["B", "C"],
+    "page": 47
+  },
+  {
+    "n": 48,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "markdown",
+        "text": "Which of the following predicate logic formulae/formula is/are CORRECT representation(s) of the statement: “*Everyone has exactly one mother*”?"
+      },
+      "The meanings of the predicates used are:",
+      {
+        "type": "markdown",
+        "text": "- *mother(y, x)*: y is the mother of x\n- *noteq(x, y)*: x and y are not equal"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\forall x\\,\\exists y\\,\\exists z\\left(mother(y,x)\\wedge\\neg mother(z,x)\\right)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\forall x\\,\\exists y\\left[mother(y,x)\\wedge\\forall z\\left(noteq(z,y)\\rightarrow\\neg mother(z,x)\\right)\\right]"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\forall x\\,\\forall y\\left[mother(y,x)\\rightarrow\\exists z\\left(mother(z,x)\\wedge\\neg noteq(z,y)\\right)\\right]"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\forall x\\,\\exists y\\left[mother(y,x)\\wedge\\neg\\exists z\\left(noteq(z,y)\\wedge mother(z,x)\\right)\\right]"
+        }
+      ]
+    },
+    "topics": ["cs-propositional-and-first-order-logic"],
+    "answer": ["B", "D"],
+    "page": 48
+  },
+  {
+    "n": 49,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "A = {0, 1, 2, 3, …} is the set of non-negative integers. Let F be the set of functions from A to itself. For any two functions, f₁, f₂ ∈ F, we define",
+      {
+        "type": "math",
+        "display": true,
+        "value": "(f_1\\odot f_2)(n)=f_1(n)+f_2(n)"
+      },
+      "for every number n in A. Which of the following is/are CORRECT about the mathematical structure (F, ⊙)?"
+    ],
+    "options": {
+      "A": "(F, ⊙) is an Abelian group.",
+      "B": "(F, ⊙) is an Abelian monoid.",
+      "C": "(F, ⊙) is a non-Abelian group.",
+      "D": "(F, ⊙) is a non-Abelian monoid."
+    },
+    "topics": ["cs-monoids-groups"],
+    "answer": ["B"],
+    "page": 49
+  },
+  {
+    "n": 50,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Consider the following deterministic finite automaton (DFA) defined over the alphabet, Σ = {a, b}. Identify which of the following language(s) is/are accepted by the given DFA.",
+      {
+        "type": "image",
+        "assetId": "cs25s1_q50"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\text{The set of all strings containing an even number of } b\\text{'s.}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\text{The set of all strings containing the pattern } bab."
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\text{The set of all strings ending with the pattern } bab."
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\text{The set of all strings not containing the pattern } aba."
+        }
+      ]
+    },
+    "topics": ["cs-regular-expressions-and-finite-automata"],
+    "answer": ["C"],
+    "page": 50
+  },
+  {
+    "n": 51,
+    "type": "NAT",
+    "marks": 2,
+    "content": "A disk of size 512M bytes is divided into blocks of 64K bytes. A file is stored in the disk using linked allocation. In linked allocation, each data block reserves 4 bytes to store the pointer to the next data block. The link part of the last data block contains a NULL pointer (also of 4 bytes). Suppose a file of 1M bytes needs to be stored in the disk. Assume, 1K = 2¹⁰ and 1M = 2²⁰. The amount of space in bytes that will be wasted due to internal fragmentation is ______. (Answer in integer)",
+    "topics": ["cs-file-systems"],
+    "answer": 65468,
+    "page": 51
+  },
+  {
+    "n": 52,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Refer to the given 3-address code sequence. This code sequence is split into basic blocks. The number of basic blocks is ________. (Answer in integer)",
+      {
+        "type": "code",
+        "language": "text",
+        "value": "1001: i = 1\n1002: j = 1\n1003: t1 = 10*i\n1004: t2 = t1+j\n1005: t3 = 8*t2\n1006: t4 = t3-88\n1007: a[t4] = 0.0\n1008: j = j+1\n1009: if j <= 10 goto 1003\n1010: i = i+1\n1011: if i <= 10 goto 1002\n1012: i = 1\n1013: t5 = i-1\n1014: t6 = 88*t5\n1015: a[t6] = 1.0\n1016: i = i+1\n1017: if i <= 10 goto 1013"
+      }
+    ],
+    "topics": ["cs-intermediate-code-generation"],
+    "answer": 6,
+    "page": 52
+  },
+  {
+    "n": 53,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A computer has a memory hierarchy consisting of two-level cache (L1 and L2) and a main memory. If the processor needs to access data from memory, it first looks into L1 cache. If the data is not found in L1 cache, it goes to L2 cache. If it fails to get the data from L2 cache, it goes to main memory, where the data is definitely available. Hit rates and access times of various memory units are shown in the figure. The average memory access time in nanoseconds (ns) is ________. (rounded off to two decimal places)",
+      {
+        "type": "image",
+        "assetId": "cs25s1_q53"
+      }
+    ],
+    "topics": ["cs-memory-interfacing-and-hierarchy", "cs-performance"],
+    "answer": {
+      "min": 11.83,
+      "max": 11.87
+    },
+    "page": 53
+  },
+  {
+    "n": 54,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "In optimal page replacement algorithm, information about all future page references is available to the operating system (OS). A modification of the optimal page replacement algorithm is as follows:",
+      {
+        "type": "markdown",
+        "text": "*The OS correctly predicts only up to next 4 page references (including the current page) at the time of allocating a frame to a page.*"
+      },
+      "A process accesses the pages in the following order of page numbers:",
+      {
+        "type": "math",
+        "display": true,
+        "value": "1,3,2,4,2,3,1,2,4,3,1,4."
+      },
+      "If the system has three memory frames that are initially empty, the number of page faults that will occur during execution of the process is ________. (Answer in integer)"
+    ],
+    "topics": ["cs-memory-management-and-virtual-memory"],
+    "answer": 6,
+    "page": 54
+  },
+  {
+    "n": 55,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider the following database tables of a sports league.",
+      {
+        "type": "code",
+        "language": "text",
+        "value": "player(pid,pname,age)        team(tid,tname,city,cid)\ncoach(cid,cname)             members(pid,tid)"
+      },
+      "An instance of the table and an SQL query are given.",
+      "player",
+      {
+        "type": "table",
+        "header": ["pid", "pname", "age"],
+        "rows": [
+          ["1", "Jasprit", "31"],
+          ["2", "Atharva", "24"],
+          ["3", "Ishan", "26"],
+          ["4", "Axar", "30"]
+        ]
+      },
+      "coach",
+      {
+        "type": "table",
+        "header": ["cid", "cname"],
+        "rows": [
+          ["101", "Ricky"],
+          ["102", "Mark"],
+          ["103", "Trevor"]
+        ]
+      },
+      "team",
+      {
+        "type": "table",
+        "header": ["tid", "tname", "city", "cid"],
+        "rows": [
+          ["10", "MI", "Mumbai", "102"],
+          ["20", "DC", "Delhi", "101"],
+          ["30", "PK", "Mohali", "103"]
+        ]
+      },
+      "members",
+      {
+        "type": "table",
+        "header": ["pid", "tid"],
+        "rows": [
+          ["1", "10"],
+          ["2", "30"],
+          ["3", "10"],
+          ["4", "20"]
+        ]
+      },
+      {
+        "type": "code",
+        "language": "sql",
+        "value": "SELECT MIN(P.age)\nFROM player P\nWHERE P.pid IN (\n    SELECT M.pid\n    FROM team T, coach C, members M\n    WHERE C.cname = 'Mark'\n          AND T.cid = C.cid\n          AND M.tid = T.tid\n    )"
+      },
+      "The value returned by the given SQL query is ______ . (Answer in integer)"
+    ],
+    "topics": ["cs-sql"],
+    "answer": 26,
+    "page": 55
+  },
+  {
+    "n": 56,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Suppose a 5-bit message is transmitted from a source to a destination through a noisy channel. The probability that a bit of the message gets flipped during transmission is 0.01. Flipping of each bit is independent of one another. The probability that the message is delivered error-free to the destination is ______ . (rounded off to three decimal places)",
+    "topics": ["cs-uniform-normal-exponential-poisson-and-binomial-distribution"],
+    "answer": {
+      "min": 0.949,
+      "max": 0.952
+    },
+    "page": 56
+  },
+  {
+    "n": 57,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Suppose a message of size 15000 bytes is transmitted from a source to a destination using IPv4 protocol via two routers as shown in the figure. Each router has a defined maximum transmission unit (MTU) as shown in the figure, including IP header. The number of fragments that will be delivered to the destination is ________ . (Answer in integer)",
+      {
+        "type": "image",
+        "assetId": "cs25s1_q57"
+      }
+    ],
+    "topics": ["cs-fragmentation"],
+    "answer": 7,
+    "page": 57
+  },
+  {
+    "n": 58,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider a probability distribution given by the density function P(x).",
+      {
+        "type": "math",
+        "display": true,
+        "value": "P(x)=\\begin{cases} Cx^{2}, & \\text{for } 1\\le x\\le 4 \\\\ 0, & \\text{for } x<1 \\text{ or } x>4 \\end{cases}"
+      },
+      "The probability that x lies between 2 and 3, i.e., P(2 ≤ x ≤ 3) is __________. (rounded off to three decimal places)"
+    ],
+    "topics": ["cs-random-variables"],
+    "answer": {
+      "min": 0.3,
+      "max": 0.302
+    },
+    "page": 58
+  },
+  {
+    "n": 59,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider a finite state machine (FSM) with one input X and one output f, represented by the given state transition table. The minimum number of states required to realize this FSM is ________. (Answer in integer)",
+      {
+        "type": "table",
+        "header": [
+          "Present state",
+          "Next state X=0",
+          "Next state X=1",
+          "Output f X=0",
+          "Output f X=1"
+        ],
+        "rows": [
+          ["A", "F", "B", "0", "0"],
+          ["B", "D", "C", "0", "0"],
+          ["C", "F", "E", "0", "0"],
+          ["D", "G", "A", "1", "0"],
+          ["E", "D", "C", "0", "0"],
+          ["F", "F", "B", "1", "1"],
+          ["G", "G", "H", "0", "1"],
+          ["H", "G", "A", "1", "0"]
+        ]
+      }
+    ],
+    "topics": ["cs-design-of-combinational-and-sequential-circuits"],
+    "answer": 5,
+    "page": 59
+  },
+  {
+    "n": 60,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider the given sequential circuit designed using D-Flip-flops. The circuit is initialized with some value (initial state). The number of distinct states the circuit will go through before returning back to the initial state is _________ . (Answer in integer)",
+      {
+        "type": "image",
+        "assetId": "cs25s1_q60"
+      }
+    ],
+    "topics": ["cs-design-of-combinational-and-sequential-circuits"],
+    "answer": {
+      "min": 7,
+      "max": 8
+    },
+    "page": 60
+  },
+  {
+    "n": 61,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "code",
+        "language": "c",
+        "value": "#include <stdio.h>\nint foo(int S[],int size){\n    if(size == 0) return 0;\n    if(size == 1) return 1;\n    if(S[0] != S[1]) return 1+foo(S+1,size-1);\n    return foo(S+1,size-1);\n}\nint main(){\n    int A[]={0,1,2,2,2,0,0,1,1};\n    printf(\"%d\",foo(A,9));\n    return 0;\n}"
+      },
+      "The value printed by the given C program is _______ . (Answer in integer)"
+    ],
+    "topics": ["cs-recursion", "cs-programming-in-c"],
+    "answer": 5,
+    "page": 61
+  },
+  {
+    "n": 62,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Let LIST be a datatype for an implementation of linked list defined as follows:",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "typedef struct list {\n     int data;\n     struct list *next;\n} LIST;"
+      },
+      "Suppose a program has created two linked lists, L1 and L2, whose contents are given in the figure below (code for creating L1 and L2 is not provided here). L1 contains 9 nodes, and L2 contains 7 nodes.",
+      "Consider the following C program segment that modifies the list L1. The number of nodes that will be there in L1 after the execution of the code segment is ________ . (Answer in integer)",
+      {
+        "type": "image",
+        "assetId": "cs25s1_q62"
+      },
+      {
+        "type": "code",
+        "language": "c",
+        "value": "int find (int query, LIST *list) {\n    while (list != NULL){\n        if(list->data == query) return 1;\n        list = list->next;\n    }\n    return 0;\n}\nint main () {\n    ... ... ...\n    ptr1=L1; ptr2=L2;\n    while (ptr1->next != NULL){\n        query = ptr1->next->data;\n        if (find (query, L2))\n            ptr1->next = ptr1->next->next;\n        else ptr1 = ptr1->next;\n    }\n    ... ... ...\n    return 0;\n}"
+      }
+    ],
+    "topics": ["cs-linked-lists"],
+    "answer": 5,
+    "page": 62
+  },
+  {
+    "n": 63,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider the following C program:",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "#include <stdio.h>\nint gate (int n) {\n    int d, t, newnum, turn;\n    newnum = turn = 0; t=1;\n    while (n>=t) t *= 10;\n    t /=10;\n    while (t>0) {\n        d = n/t;\n        n = n%t;\n        t /= 10;\n        if (turn) newnum = 10*newnum + d;\n        turn = (turn + 1) % 2;\n    }\n    return newnum;\n}\nint main () {\n    printf (\"%d\", gate(14362));\n    return 0;\n}"
+      },
+      "The value printed by the given C program is _______ . (Answer in integer)"
+    ],
+    "topics": ["cs-programming-in-c"],
+    "answer": 46,
+    "page": 63
+  },
+  {
+    "n": 64,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The maximum value of x such that the edge between the nodes B and C is included in every minimum spanning tree of the given graph is __________ . (answer in integer)",
+      {
+        "type": "image",
+        "assetId": "cs25s1_q64"
+      }
+    ],
+    "topics": ["cs-minimum-spanning-trees"],
+    "answer": 5,
+    "page": 64
+  },
+  {
+    "n": 65,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "In a double hashing scheme, h₁(k) = k mod 11 and h₂(k) = 1 + (k mod 7) are the auxiliary hash functions. The size m of the hash table is 11. The hash function for the i-th probe in the open address table is [h₁(k) + i h₂(k)] mod m. The following keys are inserted in the given order: 63, 50, 25, 79, 67, 24.",
+      "The slot at which key 24 gets stored is ____________. (Answer in integer)"
+    ],
+    "topics": ["cs-hashing"],
+    "answer": {
+      "min": 10,
+      "max": 11
+    },
+    "page": 64
+  }
+]
