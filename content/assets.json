@@ -105,6 +105,76 @@
     "altText": "A graph on nodes A, B, C and D. The square edges have weights A-B 7, A-D 6, D-C 8 and B-C x; the two diagonals have weights 1 and 3."
   },
   {
+    "id": "cs25s2_q04",
+    "url": "/static/images/cs25s2_q04.png",
+    "width": 441,
+    "height": 330,
+    "altText": "Net of a cube: a square with a filled circle above an empty-triangle square, an empty circle square below it, and a filled triangle to the right"
+  },
+  {
+    "id": "cs25s2_q04_a",
+    "url": "/static/images/cs25s2_q04_a.png",
+    "width": 240,
+    "height": 192,
+    "altText": "Cube with a filled circle on top and an empty triangle on the front"
+  },
+  {
+    "id": "cs25s2_q04_b",
+    "url": "/static/images/cs25s2_q04_b.png",
+    "width": 240,
+    "height": 162,
+    "altText": "Cube with an empty triangle on the front and a filled triangle on the right"
+  },
+  {
+    "id": "cs25s2_q04_c",
+    "url": "/static/images/cs25s2_q04_c.png",
+    "width": 240,
+    "height": 156,
+    "altText": "Cube with only an empty triangle on the front"
+  },
+  {
+    "id": "cs25s2_q04_d",
+    "url": "/static/images/cs25s2_q04_d.png",
+    "width": 240,
+    "height": 162,
+    "altText": "Cube with an empty triangle on the front, a filled triangle on top and a filled circle on the right"
+  },
+  {
+    "id": "cs25s2_q09",
+    "url": "/static/images/cs25s2_q09.png",
+    "width": 345,
+    "height": 369,
+    "altText": "Square PQRS of side 2 cm with rectangle PLMN: L is on side QR and side MN passes through corner S"
+  },
+  {
+    "id": "cs25s2_q10",
+    "url": "/static/images/cs25s2_q10.png",
+    "width": 783,
+    "height": 477,
+    "altText": "River system of seven segments P to V splitting the land into five zones Z1 to Z5"
+  },
+  {
+    "id": "cs25s2_q31",
+    "url": "/static/images/cs25s2_q31.png",
+    "width": 834,
+    "height": 495,
+    "altText": "Logic circuit with inputs Y and X: a NAND gate of Y and X, an inverter on X, and an AND gate of X with inverted Y, all feeding an OR gate that produces F"
+  },
+  {
+    "id": "cs25s2_q43",
+    "url": "/static/images/cs25s2_q43.png",
+    "width": 405,
+    "height": 372,
+    "altText": "Karnaugh map of F(w,x,y,z) with rows wx and columns yz. Rows from top: 1 0 0 1; 0 1 1 0; 0 1 1 0; 1 0 0 1"
+  },
+  {
+    "id": "cs25s2_q59",
+    "url": "/static/images/cs25s2_q59.png",
+    "width": 801,
+    "height": 372,
+    "altText": "A tree with several branching vertices used as the input to someAlgo"
+  },
+  {
     "id": "cs26s1_q02",
     "url": "/static/images/cs26s1_q02.png",
     "width": 336,
