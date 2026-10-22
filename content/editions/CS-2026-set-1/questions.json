@@ -60,7 +60,7 @@
     "n": 3,
     "type": "MCQ",
     "marks": 1,
-    "content": "Consider a knock-out women�s badminton singles tournament where there are no ties. The loser in each game is eliminated from the tournament. Every player plays until she is defeated or remains the last undefeated player. The last undefeated player is declared the winner of the tournament. If there are 64 players in the beginning of the tournament, how many games should be played in total to declare the winner of the tournament?",
+    "content": "Consider a knock-out women’s badminton singles tournament where there are no ties. The loser in each game is eliminated from the tournament. Every player plays until she is defeated or remains the last undefeated player. The last undefeated player is declared the winner of the tournament. If there are 64 players in the beginning of the tournament, how many games should be played in total to declare the winner of the tournament?",
     "options": {
       "A": "127",
       "B": "64",
@@ -91,7 +91,7 @@
     "type": "MCQ",
     "marks": 1,
     "content": [
-      "�When the teacher is in the room, all students stand silently.�",
+      "‘When the teacher is in the room, all students stand silently.’",
       {
         "type": "markdown",
         "text": "If the above statement is true, which one of the following statements is **not necessarily** true?"
@@ -112,7 +112,7 @@
     "type": "MCQ",
     "marks": 2,
     "content": [
-      "Combinatorics deals with problems involving counting. For example, �How many distinct arrangements of N distinct objects in M spaces on a circle are possible?� is a typical problem in combinatorics. This kind of counting is sometimes used in the modeling of several physical phenomena. Often, in such models, the different combinatorial possibilities are assigned probability values. Assigning probabilities enables the computation of the average values of physical quantities.",
+      "Combinatorics deals with problems involving counting. For example, “How many distinct arrangements of N distinct objects in M spaces on a circle are possible?” is a typical problem in combinatorics. This kind of counting is sometimes used in the modeling of several physical phenomena. Often, in such models, the different combinatorial possibilities are assigned probability values. Assigning probabilities enables the computation of the average values of physical quantities.",
       "Consider the following statements:",
       "P: Combinatorics is always invoked in the modeling of physical phenomena.",
       "Q: Modeling some physical phenomena involves assigning probabilities to combinatorial possibilities in order to compute average values of physical quantities.",

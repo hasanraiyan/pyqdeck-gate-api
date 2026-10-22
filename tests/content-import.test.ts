@@ -92,6 +92,20 @@ describe('loading', () => {
     await rm(dir, { recursive: true });
   });
 
+  it('rejects text that lost its encoding', async () => {
+    const dir = await copyFixture();
+    await editJson(path.join(dir, 'editions/CS-2025/questions.json'), (qs) => {
+      qs[0].content = `women${String.fromCharCode(0xfffd)}s badminton`;
+    });
+    const errors = (await loadContent(dir)).issues.filter((i) => i.level === 'error');
+    expect(
+      errors.some(
+        (e) => e.message.includes('broken character') && e.where.includes('questions.json line'),
+      ),
+    ).toBe(true);
+    await rm(dir, { recursive: true });
+  });
+
   it('rejects a bad JSON file', async () => {
     const dir = await copyFixture();
     await writeFile(path.join(dir, 'syllabus/CS/broken.json'), '{ nope');

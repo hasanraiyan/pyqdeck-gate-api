@@ -53,8 +53,21 @@ export const editionId = (paper: string, year: number, session?: string) =>
 
 export const questionId = (edition: string, n: number) => `q_${edition.slice(3)}_${pad(n)}`;
 
-async function readJson(file: string): Promise<unknown> {
-  return JSON.parse(await readFile(file, 'utf8'));
+/** Content that was saved with the wrong encoding shows up as the replacement character. */
+const BROKEN = String.fromCharCode(0xfffd);
+
+async function readJson(file: string, issues?: Issue[]): Promise<unknown> {
+  const text = await readFile(file, 'utf8');
+  if (issues && text.includes(BROKEN)) {
+    const line = text.slice(0, text.indexOf(BROKEN)).split(String.fromCharCode(10)).length;
+    issues.push({
+      level: 'error',
+      where: `${path.basename(path.dirname(file))}/${path.basename(file)} line ${line}`,
+      message:
+        'contains a broken character (a letter or quote lost its encoding). Retype it as UTF-8.',
+    });
+  }
+  return JSON.parse(text);
 }
 
 async function exists(file: string) {
@@ -87,7 +100,7 @@ async function readFiles(dir: string, issues: Issue[]) {
       if (entry.isDirectory()) await walk(full);
       else if (entry.name.endsWith('.json')) {
         try {
-          out.push({ file: full, data: await readJson(full) });
+          out.push({ file: full, data: await readJson(full, issues) });
         } catch (err) {
           issues.push({
             level: 'error',
@@ -109,12 +122,12 @@ export async function loadContent(root: string): Promise<Content> {
 
   const papersPath = path.join(root, 'papers.json');
   const papers = (await exists(papersPath))
-    ? (parse(papersFile, await readJson(papersPath), 'papers.json', issues) ?? [])
+    ? (parse(papersFile, await readJson(papersPath, issues), 'papers.json', issues) ?? [])
     : [];
 
   const assetsPath = path.join(root, 'assets.json');
   const assets = (await exists(assetsPath))
-    ? (parse(assetsFile, await readJson(assetsPath), 'assets.json', issues) ?? [])
+    ? (parse(assetsFile, await readJson(assetsPath, issues), 'assets.json', issues) ?? [])
     : [];
 
   const syllabi: SyllabusFile[] = [];
@@ -151,14 +164,14 @@ export async function loadContent(root: string): Promise<Content> {
     }
     const file = parse(
       editionFile,
-      await readJson(editionPath),
+      await readJson(editionPath, issues),
       `editions/${folder}/edition.json`,
       issues,
     );
     const questions = (await exists(questionsPath))
       ? parse(
           questionsFile,
-          await readJson(questionsPath),
+          await readJson(questionsPath, issues),
           `editions/${folder}/questions.json`,
           issues,
         )
