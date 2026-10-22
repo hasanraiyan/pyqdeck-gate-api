@@ -3,6 +3,7 @@ import { rateLimit } from 'express-rate-limit';
 import type { z } from 'zod';
 import { ok } from '@/common/http/respond';
 import { cacheControl } from '@/common/middlewares/cache-control';
+import { clientKey } from '@/common/middlewares/client-ip';
 import { validate } from '@/common/middlewares/validate';
 import { buildPageMeta } from '@/common/utils/pagination';
 import { env } from '@/config/env';
@@ -35,6 +36,7 @@ export function createSearchRouter(
   const limiter = rateLimit({
     windowMs: env.RATE_LIMIT_WINDOW_MS,
     limit: env.SEARCH_RATE_LIMIT_MAX,
+    keyGenerator: clientKey(env.TRUST_CLOUDFLARE_IP),
     standardHeaders: 'draft-8',
     legacyHeaders: false,
     message: { error: { code: 'RATE_LIMITED', message: 'Too many searches. Slow down.' } },

@@ -9,6 +9,7 @@ import { env } from '@/config/env';
 import { logger } from '@/config/logger';
 import { errorHandler } from '@/common/middlewares/error-handler';
 import { notFound } from '@/common/middlewares/not-found';
+import { clientKey } from '@/common/middlewares/client-ip';
 import { getDb, type Db } from '@/db/db';
 import type { Embedder } from '@/modules/search/embeddings';
 import { createApiRouter } from '@/routes';
@@ -48,6 +49,7 @@ export function createApp(
     rateLimit({
       windowMs: env.RATE_LIMIT_WINDOW_MS,
       limit: env.RATE_LIMIT_MAX,
+      keyGenerator: clientKey(env.TRUST_CLOUDFLARE_IP),
       standardHeaders: 'draft-8',
       legacyHeaders: false,
     }),
