@@ -15,7 +15,7 @@ import {
   removeQuestions,
   showQuestions,
 } from '@/cli/ops';
-import { downloadPdf, pdfImage, pdfInfo, pdfText } from '@/cli/pdf';
+import { downloadPdf, parsePages, pdfImage, pdfInfo, pdfText } from '@/cli/pdf';
 
 /**
  * `pnpm gate ...`: one tool for loading content into PYQDeck Gate. Every
@@ -297,6 +297,28 @@ pdf
         r
           .map((p) => `--- page ${p.page} ---\n${p.text || '(no text: scanned page?)'}`)
           .join('\n\n'),
+      );
+    }),
+  );
+pdf
+  .command('render <file>')
+  .option('--pages <list>', 'for example 1-5,9 (default: all)')
+  .option('--scale <n>', 'zoom, default 1.5', '1.5')
+  .option('--outdir <folder>', 'where to save page-NN.png files', 'work/pages')
+  .description('render pages to PNG files, to read them as pictures (math, figures, tables)')
+  .action(
+    run(async (file: string, o: { pages?: string; scale: string; outdir: string }) => {
+      const info = await pdfInfo(file);
+      const pages = parsePages(o.pages, info.pages);
+      const written = [];
+      for (const page of pages) {
+        const out = path.join(o.outdir, `page-${String(page).padStart(2, '0')}.png`);
+        const r = await pdfImage(file, { page, scale: Number(o.scale), out });
+        written.push({ page, file: out, width: r.width, height: r.height });
+      }
+      print(
+        written,
+        `Saved ${written.length} pages in ${o.outdir} (${written[0]?.width}x${written[0]?.height} each).`,
       );
     }),
   );

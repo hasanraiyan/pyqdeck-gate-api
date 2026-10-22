@@ -556,6 +556,88 @@
               "name": "DNS and HTTP"
             }
           ]
+        },
+        {
+          "id": "general-aptitude",
+          "name": "General Aptitude",
+          "topics": [
+            {
+              "id": "ga-verbal-aptitude",
+              "name": "Verbal Aptitude",
+              "subtopics": [
+                {
+                  "id": "ga-basic-english-grammar-tenses-articles-adjectives-preposition",
+                  "name": "Basic English grammar (tenses, articles, adjectives, prepositions, conjunctions, verb-noun agreement)"
+                },
+                {
+                  "id": "ga-basic-vocabulary-words-idioms-and-phrases-in-context",
+                  "name": "Basic vocabulary: words, idioms and phrases in context"
+                },
+                {
+                  "id": "ga-reading-and-comprehension",
+                  "name": "Reading and comprehension"
+                },
+                {
+                  "id": "ga-narrative-sequencing",
+                  "name": "Narrative sequencing"
+                }
+              ]
+            },
+            {
+              "id": "ga-quantitative-aptitude",
+              "name": "Quantitative Aptitude",
+              "subtopics": [
+                {
+                  "id": "ga-data-interpretation-graphs-plots-maps-and-tables",
+                  "name": "Data interpretation (graphs, plots, maps and tables)"
+                },
+                {
+                  "id": "ga-numerical-computation-and-estimation",
+                  "name": "Numerical computation and estimation"
+                },
+                {
+                  "id": "ga-mensuration-and-geometry",
+                  "name": "Mensuration and geometry"
+                },
+                {
+                  "id": "ga-elementary-statistics-and-probability",
+                  "name": "Elementary statistics and probability"
+                }
+              ]
+            },
+            {
+              "id": "ga-analytical-aptitude",
+              "name": "Analytical Aptitude",
+              "subtopics": [
+                {
+                  "id": "ga-logic-deduction-and-induction",
+                  "name": "Logic: deduction and induction"
+                },
+                {
+                  "id": "ga-analogy",
+                  "name": "Analogy"
+                },
+                {
+                  "id": "ga-numerical-relations-and-reasoning",
+                  "name": "Numerical relations and reasoning"
+                }
+              ]
+            },
+            {
+              "id": "ga-spatial-aptitude",
+              "name": "Spatial Aptitude",
+              "subtopics": [
+                {
+                  "id": "ga-transformation-of-shapes-translation-rotation-scaling-mirror",
+                  "name": "Transformation of shapes (translation, rotation, scaling, mirroring, assembling, grouping)"
+                },
+                {
+                  "id": "ga-paper-folding-cutting-and-patterns-in-2-and-3-dimensions",
+                  "name": "Paper folding, cutting, and patterns in 2 and 3 dimensions"
+                }
+              ]
+            }
+          ]
         }
       ]
     }

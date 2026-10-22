@@ -1,0 +1,58 @@
+[
+  {
+    "id": "cs26s1_q02",
+    "url": "/static/images/cs26s1_q02.png",
+    "width": 336,
+    "height": 198,
+    "altText": "Two 4-tile patterns: a 2 by 2 square and a vertical bar of four tiles"
+  },
+  {
+    "id": "cs26s1_q02_a",
+    "url": "/static/images/cs26s1_q02_a.png",
+    "width": 162,
+    "height": 96,
+    "altText": "Option A: a 2 by 4 block of tiles"
+  },
+  {
+    "id": "cs26s1_q02_b",
+    "url": "/static/images/cs26s1_q02_b.png",
+    "width": 162,
+    "height": 96,
+    "altText": "Option B: a 3 by 4 block of tiles"
+  },
+  {
+    "id": "cs26s1_q02_c",
+    "url": "/static/images/cs26s1_q02_c.png",
+    "width": 192,
+    "height": 126,
+    "altText": "Option C: a 3 by 5 block of tiles"
+  },
+  {
+    "id": "cs26s1_q02_d",
+    "url": "/static/images/cs26s1_q02_d.png",
+    "width": 192,
+    "height": 165,
+    "altText": "Option D: a 4 by 5 block of tiles"
+  },
+  {
+    "id": "cs26s1_q07",
+    "url": "/static/images/cs26s1_q07.png",
+    "width": 1071,
+    "height": 705,
+    "altText": "Panel I: front view and top view of a structure. Panel II: four 3D structures (i) to (iv)."
+  },
+  {
+    "id": "cs26s1_q08",
+    "url": "/static/images/cs26s1_q08.png",
+    "width": 810,
+    "height": 540,
+    "altText": "Plot of N(S) against S: zero until S = 10, rising in a straight line to 10 at S = 20, then constant at 10 up to S = 30"
+  },
+  {
+    "id": "cs26s1_q42",
+    "url": "/static/images/cs26s1_q42.png",
+    "width": 654,
+    "height": 774,
+    "altText": "Control flow graph: B1 (a = b + i) branches to B2 (a = g*k; f = d - f; a = c*4) and B3 (t = g*k; b = c + m), both leading to B4 (x = g*k; y = b + i) then B5 (z = c + m)"
+  }
+]
