@@ -23,7 +23,12 @@ export function getDb(): Db {
     if (!env.DATABASE_URL) {
       throw new Error('DATABASE_URL is not set');
     }
-    pool = new Pool({ connectionString: env.DATABASE_URL, max: env.DATABASE_POOL_MAX });
+    pool = new Pool({
+      connectionString: env.DATABASE_URL,
+      max: env.DATABASE_POOL_MAX,
+      // A sleeping database (Neon) needs a few seconds to wake up.
+      connectionTimeoutMillis: 15_000,
+    });
   }
   return wrapPool(pool);
 }

@@ -44,6 +44,21 @@ The seed files are copies of the app's mock data, so the API returns what the ap
 `/questions/:id/answer`, `/assets/:id`, `/documents/:id/download` (redirect).
 The contract is SRS Appendix B in the app repo.
 
+## Deploy (free: Render + Neon)
+
+1. **Database:** create a free Postgres project at neon.com and copy its connection string
+   (`postgresql://...?sslmode=require`).
+2. **Load the schema and placeholder content once, from your computer:**
+   `DATABASE_URL="<neon string>" pnpm db:migrate && DATABASE_URL="<neon string>" pnpm db:seed`
+3. **API:** on render.com choose New, Blueprint, pick this repo. Set `DATABASE_URL` to the Neon
+   string when asked. The `Dockerfile` runs new migrations on every start.
+4. Check `https://<service>.onrender.com/api/v1/health`, then build the app with
+   `--dart-define=API_BASE_URL=https://<service>.onrender.com/api/v1`.
+
+Free limits: Render sleeps the API after 15 minutes without traffic (the first request after
+that takes up to a minute). Neon suspends the database after 5 idle minutes (a few seconds to
+wake). Neither expires.
+
 ## Configuration
 
 All settings come from environment variables, validated with zod at startup
