@@ -35,3 +35,22 @@ export function makeDedupe<T>() {
     return promise;
   };
 }
+
+/**
+ * Memoizes an async read for `ttlMs`, and lets concurrent calls with the same key share one run.
+ * Failures are never kept, so a 404 is looked up again. A `ttlMs` of 0 turns it off.
+ */
+export function makeCached(ttlMs: number, max = 500) {
+  if (ttlMs <= 0) return <T>(_key: string, fn: () => Promise<T>) => fn();
+  const cache = makeCache<unknown>(ttlMs, max);
+  const dedupe = makeDedupe<unknown>();
+  return <T>(key: string, fn: () => Promise<T>): Promise<T> => {
+    const hit = cache.get(key);
+    if (hit !== undefined) return Promise.resolve(hit as T);
+    return dedupe(key, async () => {
+      const value = await fn();
+      cache.set(key, value);
+      return value;
+    }) as Promise<T>;
+  };
+}

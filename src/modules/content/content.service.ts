@@ -1,4 +1,5 @@
 import { AppError } from '@/common/errors/app-error';
+import { makeCached } from '@/modules/search/cache';
 import {
   ContentRepository,
   type AnswerRow,
@@ -58,48 +59,76 @@ const answerJson = (a: AnswerRow) => ({
 });
 
 export class ContentService {
-  constructor(private readonly repo: ContentRepository) {}
+  // Content changes only when someone imports it, so every read is memoized for a few minutes.
+  private readonly cached: ReturnType<typeof makeCached>;
+
+  constructor(
+    private readonly repo: ContentRepository,
+    cacheTtlMs = 0,
+  ) {
+    this.cached = makeCached(cacheTtlMs, 1000);
+  }
 
   papers() {
-    return this.repo.papers();
+    return this.cached('papers', () => this.repo.papers());
   }
 
-  async editions(paperCode: string) {
-    if (!(await this.repo.paperExists(paperCode))) throw AppError.notFound('Paper not found');
-    return (await this.repo.editions(paperCode)).map(editionJson);
+  editions(paperCode: string) {
+    return this.cached(`editions:${paperCode}`, async () => {
+      const rows = await this.repo.editions(paperCode);
+      // The common case is one query; only an empty answer needs to tell "no editions" from "no paper".
+      if (rows.length === 0 && !(await this.repo.paperExists(paperCode))) {
+        throw AppError.notFound('Paper not found');
+      }
+      return rows.map(editionJson);
+    });
   }
 
-  async edition(id: string) {
-    const edition = await this.repo.edition(id);
-    if (!edition) throw AppError.notFound('Edition not found');
-    return editionJson(edition);
+  edition(id: string) {
+    return this.cached(`edition:${id}`, async () => {
+      const edition = await this.repo.edition(id);
+      if (!edition) throw AppError.notFound('Edition not found');
+      return editionJson(edition);
+    });
   }
 
-  async syllabusVersions(paperCode: string) {
-    if (!(await this.repo.paperExists(paperCode))) throw AppError.notFound('Paper not found');
-    const versions = await this.repo.versions(paperCode);
-    const docs = await this.repo.syllabusDocuments(versions.map((v) => v.id));
-    return versions.map((v) =>
-      versionJson(
-        v,
-        docs.find((d) => d.syllabusVersionId === v.id),
-      ),
-    );
+  syllabusVersions(paperCode: string) {
+    return this.cached(`syllabus-versions:${paperCode}`, async () => {
+      const [versions, docs] = await Promise.all([
+        this.repo.versions(paperCode),
+        this.repo.syllabusDocumentsOfPaper(paperCode),
+      ]);
+      if (versions.length === 0 && !(await this.repo.paperExists(paperCode))) {
+        throw AppError.notFound('Paper not found');
+      }
+      return versions.map((v) =>
+        versionJson(
+          v,
+          docs.find((d) => d.syllabusVersionId === v.id),
+        ),
+      );
+    });
   }
 
   /** The latest version when `versionId` is missing. Counts are computed here, never stored. */
-  async syllabus(paperCode: string, versionId?: string) {
-    const paper = await this.repo.paper(paperCode);
+  syllabus(paperCode: string, versionId?: string) {
+    return this.cached(`syllabus:${paperCode}:${versionId ?? ''}`, () =>
+      this.buildSyllabus(paperCode, versionId),
+    );
+  }
+
+  private async buildSyllabus(paperCode: string, versionId?: string) {
+    const [paper, versions, shared, docs] = await Promise.all([
+      this.repo.paper(paperCode),
+      this.repo.versions(paperCode),
+      this.repo.sharedSubjectIds(),
+      this.repo.syllabusDocumentsOfPaper(paperCode),
+    ]);
     if (!paper) throw AppError.notFound('Paper not found');
-    const versions = await this.repo.versions(paperCode);
     const version = versionId ? versions.find((v) => v.id === versionId) : versions[0];
     if (!version) throw AppError.notFound('Syllabus version not found');
 
-    const [hits, shared, docs] = await Promise.all([
-      this.repo.topicHits(paperCode, version.fromYear, version.toYear),
-      this.repo.sharedSubjectIds(),
-      this.repo.syllabusDocuments([version.id]),
-    ]);
+    const hits = await this.repo.topicHits(paperCode, version.fromYear, version.toYear);
     const byTopic = new Map<string, Set<string>>();
     for (const h of hits) {
       const set = byTopic.get(h.topicId) ?? new Set<string>();
@@ -126,7 +155,10 @@ export class ContentService {
     const tree: SyllabusTree = version.tree;
     return {
       paper: { code: paper.code, name: paper.name },
-      version: versionJson(version, docs[0]),
+      version: versionJson(
+        version,
+        docs.find((d) => d.syllabusVersionId === version.id),
+      ),
       sections: tree.sections.map((section) => ({
         name: section.name,
         officialCode: section.officialCode ?? null,
@@ -141,63 +173,82 @@ export class ContentService {
     };
   }
 
-  async questions(filter: QuestionFilter, page: number, limit: number) {
-    const { rows, total } = await this.repo.questions(filter, (page - 1) * limit, limit);
-    const topics = await this.repo.topicsOf(rows.map((r) => r.id));
-    return {
-      items: rows.map((r) => questionJson(r, topics.get(r.id) ?? [])),
-      meta: { page, limit, total, totalPages: Math.max(1, Math.ceil(total / limit)) },
-    };
+  questions(filter: QuestionFilter, page: number, limit: number) {
+    return this.cached(`questions:${JSON.stringify([filter, page, limit])}`, async () => {
+      const { rows, total } = await this.repo.questions(filter, (page - 1) * limit, limit);
+      return {
+        items: rows.map(questionJson),
+        meta: { page, limit, total, totalPages: Math.max(1, Math.ceil(total / limit)) },
+      };
+    });
   }
 
-  async question(id: string) {
-    const row = await this.repo.question(id);
-    if (!row) throw AppError.notFound('Question not found');
-    const topics = await this.repo.topicsOf([id]);
-    return questionJson(row, topics.get(id) ?? []);
+  question(id: string) {
+    return this.cached(`question:${id}`, async () => {
+      const row = await this.repo.question(id);
+      if (!row) throw AppError.notFound('Question not found');
+      return questionJson(row);
+    });
   }
 
-  async answer(questionId: string) {
-    const row = await this.repo.answer(questionId);
-    if (!row) throw AppError.notFound('Answer not found');
-    return answerJson(row);
+  answer(questionId: string) {
+    return this.cached(`answer:${questionId}`, async () => {
+      const row = await this.repo.answer(questionId);
+      if (!row) throw AppError.notFound('Answer not found');
+      return answerJson(row);
+    });
   }
 
-  async answerKey(editionId: string) {
-    if (!(await this.repo.edition(editionId))) throw AppError.notFound('Edition not found');
-    return (await this.repo.answerKey(editionId)).map(answerJson);
+  answerKey(editionId: string) {
+    return this.cached(`answer-key:${editionId}`, async () => {
+      const rows = await this.repo.answerKey(editionId);
+      if (rows.length === 0 && !(await this.repo.edition(editionId))) {
+        throw AppError.notFound('Edition not found');
+      }
+      return rows.map(answerJson);
+    });
   }
 
-  async editionDocuments(editionId: string) {
-    if (!(await this.repo.edition(editionId))) throw AppError.notFound('Edition not found');
-    return (await this.repo.editionDocuments(editionId)).map(documentJson);
+  editionDocuments(editionId: string) {
+    return this.cached(`edition-documents:${editionId}`, async () => {
+      const rows = await this.repo.editionDocuments(editionId);
+      if (rows.length === 0 && !(await this.repo.edition(editionId))) {
+        throw AppError.notFound('Edition not found');
+      }
+      return rows.map(documentJson);
+    });
   }
 
-  async syllabusDocuments(versionId: string) {
-    if (!(await this.repo.version(versionId)))
-      throw AppError.notFound('Syllabus version not found');
-    return (await this.repo.syllabusDocuments([versionId])).map(documentJson);
+  syllabusDocuments(versionId: string) {
+    return this.cached(`syllabus-documents:${versionId}`, async () => {
+      const rows = await this.repo.syllabusDocuments([versionId]);
+      if (rows.length === 0 && !(await this.repo.version(versionId))) {
+        throw AppError.notFound('Syllabus version not found');
+      }
+      return rows.map(documentJson);
+    });
   }
 
   /** Where an official document lives. The API never serves the file itself. */
-  async documentUrl(id: string) {
-    const doc = await this.repo.document(id);
-    if (!doc) throw AppError.notFound('Document not found');
-    return doc.officialUrl;
+  documentUrl(id: string) {
+    return this.cached(`document-url:${id}`, async () => {
+      const doc = await this.repo.document(id);
+      if (!doc) throw AppError.notFound('Document not found');
+      return doc.officialUrl;
+    });
   }
 
-  async asset(id: string) {
-    const asset = await this.repo.asset(id);
-    if (!asset) throw AppError.notFound('Asset not found');
-    return asset;
+  asset(id: string) {
+    return this.cached(`asset:${id}`, async () => {
+      const asset = await this.repo.asset(id);
+      if (!asset) throw AppError.notFound('Asset not found');
+      return asset;
+    });
   }
 }
 
 /** A question as the app reads it. Never carries an answer (FR-API-02). */
-export function questionJson(
-  q: QuestionRow,
-  topics: { id: string; name: string; subject: string }[],
-) {
+export function questionJson(q: QuestionRow) {
   return {
     id: q.id,
     paper: { code: q.paperCode, name: q.paperName },
@@ -208,7 +259,7 @@ export function questionJson(
     negativeMarks: q.negativeMarks,
     content: q.content,
     options: q.options,
-    topics,
+    topics: q.topics,
     ...(q.sourceDocumentId
       ? { source: { documentId: q.sourceDocumentId, page: q.sourcePage } }
       : {}),

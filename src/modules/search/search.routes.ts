@@ -2,6 +2,7 @@ import { Router, type Response } from 'express';
 import { rateLimit } from 'express-rate-limit';
 import type { z } from 'zod';
 import { ok } from '@/common/http/respond';
+import { cacheControl } from '@/common/middlewares/cache-control';
 import { validate } from '@/common/middlewares/validate';
 import { buildPageMeta } from '@/common/utils/pagination';
 import { env } from '@/config/env';
@@ -16,7 +17,11 @@ import { SearchService } from '@/modules/search/search.service';
 const checked = <P, Q>(res: Response) => res.locals.validated as { params: P; query: Q };
 
 /** `GET /search` and `GET /questions/:id/similar`. Mounted at /api/v1. */
-export function createSearchRouter(db: Db, embedder: Embedder) {
+export function createSearchRouter(
+  db: Db,
+  embedder: Embedder,
+  httpMaxAgeSeconds = env.HTTP_CACHE_MAX_AGE_S,
+) {
   const service = new SearchService(
     new SearchRepository(db),
     new ContentRepository(db),
@@ -24,6 +29,7 @@ export function createSearchRouter(db: Db, embedder: Embedder) {
     env.SEARCH_SIMILARITY_FLOOR,
   );
   const router = Router();
+  router.use(cacheControl(httpMaxAgeSeconds));
 
   // Each search costs an embedding call, so it has its own, smaller limit.
   const limiter = rateLimit({

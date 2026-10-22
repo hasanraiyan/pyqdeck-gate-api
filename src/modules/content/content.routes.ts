@@ -1,6 +1,8 @@
 import { Router, type RequestHandler, type Response } from 'express';
 import { z } from 'zod';
 import { ok } from '@/common/http/respond';
+import { cacheControl } from '@/common/middlewares/cache-control';
+import { env } from '@/config/env';
 import { validate } from '@/common/middlewares/validate';
 import { buildPageMeta } from '@/common/utils/pagination';
 import type { Db } from '@/db/db';
@@ -19,9 +21,16 @@ function checked<P = Record<string, string>, Q = Record<string, never>>(res: Res
 }
 
 /** Read-only content endpoints (SRS Appendix B). Mounted at /api/v1. */
-export function createContentRouter(db: Db) {
-  const service = new ContentService(new ContentRepository(db));
+export function createContentRouter(
+  db: Db,
+  options: { cacheTtlMs?: number; httpMaxAgeSeconds?: number } = {},
+) {
+  const service = new ContentService(
+    new ContentRepository(db),
+    options.cacheTtlMs ?? env.CONTENT_CACHE_TTL_MS,
+  );
   const router = Router();
+  router.use(cacheControl(options.httpMaxAgeSeconds ?? env.HTTP_CACHE_MAX_AGE_S));
 
   const listQuestions =
     (scope: 'all' | 'edition'): RequestHandler =>

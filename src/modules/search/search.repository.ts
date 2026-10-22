@@ -11,13 +11,35 @@ export interface IndexedRow {
 export class SearchRepository {
   constructor(private readonly db: Db) {}
 
-  /** How many published questions have a vector. Zero means the index is not built yet. */
-  async indexedCount(): Promise<number> {
-    const { rows } = await this.db.query<{ n: number }>(
-      `select count(*)::int as n from question_embeddings e
+  /**
+   * A cheap fingerprint of the index: it changes whenever a vector is added, refreshed or
+   * dropped. Only published questions count, so zero means the index is not built yet.
+   */
+  async stamp(): Promise<{ count: number; latest: string }> {
+    const { rows } = await this.db.query<{ n: number; latest: string | null }>(
+      `select count(*)::int as n, max(e.synced_at)::text as latest
+       from question_embeddings e
        join questions q on q.id = e.question_id where q.status = 'published'`,
     );
-    return rows[0]?.n ?? 0;
+    return { count: rows[0]?.n ?? 0, latest: rows[0]?.latest ?? '' };
+  }
+
+  /** Every vector. Small enough to hold in memory (a few hundred questions). */
+  async vectors(): Promise<Map<string, number[]>> {
+    const { rows } = await this.db.query<{ questionId: string; embedding: number[] }>(
+      `select question_id as "questionId", embedding from question_embeddings`,
+    );
+    return new Map(rows.map((r) => [r.questionId, r.embedding]));
+  }
+
+  /** Ids of the published questions that match the filter. No ranking: that happens in memory. */
+  async candidates(filter: QuestionFilter): Promise<string[]> {
+    const { where, params } = buildWhere(filter);
+    const { rows } = await this.db.query<{ id: string }>(
+      `select q.id from questions q join editions e on e.id = q.edition_id ${where}`,
+      params,
+    );
+    return rows.map((r) => r.id);
   }
 
   async publishedContent(): Promise<{ id: string; content: unknown }[]> {
@@ -57,55 +79,5 @@ export class SearchRepository {
        returning question_id`,
     );
     return rows.length;
-  }
-
-  async vectorOf(questionId: string): Promise<number[] | undefined> {
-    const { rows } = await this.db.query<{ embedding: number[] }>(
-      `select e.embedding from question_embeddings e
-       join questions q on q.id = e.question_id
-       where e.question_id = $1 and q.status = 'published'`,
-      [questionId],
-    );
-    return rows[0]?.embedding;
-  }
-
-  /** Question ids most similar to `vector`, best first, with the total above the floor. */
-  async rank(
-    vector: number[],
-    filter: QuestionFilter,
-    floor: number,
-    offset: number,
-    limit: number,
-  ): Promise<{ ids: string[]; total: number }> {
-    const { where, params } = buildWhere(filter);
-    const v = `$${params.length + 1}`;
-    const f = `$${params.length + 2}`;
-    const scored = `select q.id, vec_dot(qe.embedding, ${v}::float8[]) as score
-      from questions q
-      join editions e on e.id = q.edition_id
-      join question_embeddings qe on qe.question_id = q.id ${where}`;
-    const base = [...params, vector, floor];
-    const total = await this.db.query<{ n: number }>(
-      `select count(*)::int as n from (${scored}) s where s.score >= ${f}`,
-      base,
-    );
-    const { rows } = await this.db.query<{ id: string }>(
-      `select id from (${scored}) s where s.score >= ${f}
-       order by s.score desc, s.id limit $${base.length + 1} offset $${base.length + 2}`,
-      [...base, limit, offset],
-    );
-    return { ids: rows.map((r) => r.id), total: total.rows[0]?.n ?? 0 };
-  }
-
-  /** The questions nearest to a stored vector, never `excludeId` itself. */
-  async nearest(vector: number[], excludeId: string, limit: number): Promise<string[]> {
-    const { rows } = await this.db.query<{ id: string }>(
-      `select q.id from question_embeddings qe
-       join questions q on q.id = qe.question_id
-       where q.status = 'published' and q.id <> $2
-       order by vec_dot(qe.embedding, $1::float8[]) desc, q.id limit $3`,
-      [vector, excludeId, limit],
-    );
-    return rows.map((r) => r.id);
   }
 }

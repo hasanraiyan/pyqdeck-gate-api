@@ -70,9 +70,11 @@ describe('renderQuestionText', () => {
 
 describe('search before the index exists', () => {
   it('answers 503, not an empty list', async () => {
+    const before = calls.query;
     const res = await get('/search?q=anything here');
     expect(res.status).toBe(503);
     expect(res.body.error.message).toMatch(/prepared/);
+    expect(calls.query).toBe(before); // no provider call is spent on a search that cannot run
   });
 });
 
@@ -155,5 +157,12 @@ describe('sync and search', () => {
     expect(res.body.data.length).toBe(3);
     expect((res.body.data as Json[]).map((q) => q.id)).not.toContain(id);
     expect((await get('/questions/nope/similar')).status).toBe(404);
+  });
+
+  it('answers 503, not an empty list, when no published question has a vector', async () => {
+    await db.query(`update questions set status = 'draft'`);
+    const res = await get('/search?q=nothing is published now');
+    await db.query(`update questions set status = 'published'`);
+    expect(res.status).toBe(503);
   });
 });
