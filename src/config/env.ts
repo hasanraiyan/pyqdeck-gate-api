@@ -25,8 +25,8 @@ const schema = z.object({
   /** While the server is awake, run `select 1` this often so Neon (suspends after ~5 min idle) stays warm. 0 = off. */
   DATABASE_KEEPALIVE_MINUTES: z.coerce.number().int().min(0).default(4),
   CORS_ORIGINS: z.string().default('*'),
-  RATE_LIMIT_WINDOW_MS: z.coerce.number().int().positive().default(60_000),
-  RATE_LIMIT_MAX: z.coerce.number().int().positive().default(120),
+  RATE_LIMIT_WINDOW_MS: z.coerce.number().int().positive().default(6000_000),
+  RATE_LIMIT_MAX: z.coerce.number().int().positive().default(120000),
   /** Search embeds the query, so it has its own, smaller limit per window. */
   SEARCH_RATE_LIMIT_MAX: z.coerce.number().int().positive().default(30),
   /** Results less similar than this are dropped. Calibrate on the real corpus. */
