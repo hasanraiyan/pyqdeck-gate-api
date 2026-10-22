@@ -17,7 +17,14 @@ const writeJson = (file: string, data: unknown) =>
   writeFile(file, `${JSON.stringify(data, null, 2)}\n`);
 
 export const editionFolderName = (paper: string, year: number, session?: string) =>
-  `${paper.toUpperCase()}-${year}${session ? `-${session}` : ''}`;
+  `${paper.toUpperCase()}-${year}${
+    session
+      ? `-${session
+          .toLowerCase()
+          .replace(/[^a-z0-9]+/g, '-')
+          .replace(/^-|-$/g, '')}`
+      : ''
+  }`;
 
 /** `CS-2025`, `cs-2025` and `ed_cs_2025` all name the same edition. */
 export async function resolveEdition(root: string, ref: string) {

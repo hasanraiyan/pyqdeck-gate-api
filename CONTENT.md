@@ -32,7 +32,7 @@ pnpm gate publish ed_cs_2025        # show an edition in the app   (unpublish hi
 
 # prepare files
 pnpm gate topics CS                 # the topic ids a CS question may use
-pnpm gate edition init CS 2025      # create content/editions/CS-2025 (--session set1 for sets)
+pnpm gate edition init CS 2025      # create content/editions/CS-2025 (--session "Set 1" for papers held in sets)
 pnpm gate edition status            # per edition: done, missing numbers, errors
 pnpm gate q add CS-2025 file.json   # add questions (a list or one object); stdin when no file
 pnpm gate q add CS-2025 --replace   # overwrite questions with the same number
@@ -107,7 +107,7 @@ pnpm gate db reset --yes            # DELETE all content; without --yes it only 
 {
   "paper": "CS",
   "year": 2025,
-  "session": "set1",
+  "session": "Set 1",
   "organisingInstitute": "IIT Roorkee",
   "durationMinutes": 180,
   "totalQuestions": 65,
@@ -119,9 +119,9 @@ pnpm gate db reset --yes            # DELETE all content; without --yes it only 
 }
 ```
 
-Only `paper` and `year` are required. Defaults: 180 minutes, 65 questions, 100 marks, and the standard GATE marking scheme (MCQ loses 1/3 or 2/3, MSQ and NAT lose nothing). Give `markingScheme: { "rules": [...] }` to change it. `session` is for papers held in several sets.
+Only `paper` and `year` are required. Defaults: 180 minutes, 65 questions, 100 marks, and the standard GATE marking scheme (MCQ loses 1/3 or 2/3, MSQ and NAT lose nothing). Give `markingScheme: { "rules": [...] }` to change it. `session` is for papers held in several sets: "Set 1", "Set 2" (shown in the app as "GATE 2026 · Set 1").
 
-The edition id is made from the paper, year and session: `ed_cs_2025`, `ed_cs_2024_set1`. Question ids: `q_cs_2025_07`.
+The edition id is made from the paper, year and session: `ed_cs_2025`, `ed_cs_2026_set_1`. Question ids: `q_cs_2025_07`.
 
 ## editions/CS-2025/questions.json
 

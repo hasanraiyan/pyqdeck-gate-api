@@ -53,6 +53,12 @@ describe('editions', () => {
     await expect(resolveEdition(root, 'CS-1999')).rejects.toThrow(/Existing: CS-2024-set1/);
   });
 
+  it('turns a session name like "Set 1" into a safe folder and id', async () => {
+    const r = await initEdition(root, 'CS', 2026, 'Set 1');
+    expect(r).toMatchObject({ folder: 'CS-2026-set-1', id: 'ed_cs_2026_set_1' });
+    expect((await resolveEdition(root, 'ed_cs_2026_set_1')).folder).toBe('CS-2026-set-1');
+  });
+
   it('lists the topic ids of a paper', async () => {
     const rows = await listTopics(root, 'cs');
     expect(rows.map((r) => r.id)).toEqual(['sorting', 'complexity', 'recurrences', 'c-pointers']);

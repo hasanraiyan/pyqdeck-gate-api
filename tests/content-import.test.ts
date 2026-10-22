@@ -194,6 +194,54 @@ describe('importing', () => {
   });
 });
 
+describe('a paper held in two sets', () => {
+  it('keeps the sets apart and lists one set after the other', async () => {
+    await resetContent(db);
+    const dir = await copyFixture();
+    await rm(path.join(dir, 'editions/CS-2025'), { recursive: true });
+    const base = path.join(fixture, 'editions/CS-2025');
+    for (const [folder, name] of [
+      ['CS-2026-set-2', 'Set 2'],
+      ['CS-2026-set-1', 'Set 1'],
+    ] as const) {
+      await cp(base, path.join(dir, 'editions', folder), { recursive: true });
+      await editJson(path.join(dir, 'editions', folder, 'edition.json'), (e) => {
+        e.year = 2026;
+        e.session = name;
+      });
+      // Only questions 1 and 2, in each set.
+      await editJson(path.join(dir, 'editions', folder, 'questions.json'), (qs) => qs.splice(2));
+      await editJson(path.join(dir, 'editions', folder, 'edition.json'), (e) => {
+        e.totalQuestions = 2;
+        e.totalMarks = 3;
+      });
+    }
+    const content = await loadContent(dir);
+    expect(content.issues.filter((i) => i.level === 'error')).toEqual([]);
+    expect(content.editions.map((e) => e.id).sort()).toEqual([
+      'ed_cs_2026_set_1',
+      'ed_cs_2026_set_2',
+    ]);
+
+    await importContent(db, content, { publish: true });
+    const app = createApp({ db });
+    const editions = await request(app).get('/api/v1/papers/CS');
+    expect(editions.body.data.map((e: { session: string }) => e.session)).toEqual([
+      'Set 1',
+      'Set 2',
+    ]);
+    const list = await request(app).get('/api/v1/questions?paper=CS&year=2026&limit=10');
+    expect(list.body.data.map((q: { id: string }) => q.id)).toEqual([
+      'q_cs_2026_set_1_01',
+      'q_cs_2026_set_1_02',
+      'q_cs_2026_set_2_01',
+      'q_cs_2026_set_2_02',
+    ]);
+    expect(list.body.data[2].edition.session).toBe('Set 2');
+    await rm(dir, { recursive: true });
+  });
+});
+
 describe('reset', () => {
   it('deletes all content and leaves the tables', async () => {
     await resetContent(db);

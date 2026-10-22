@@ -41,8 +41,15 @@ export interface Content {
 
 const pad = (n: number) => String(n).padStart(2, '0');
 
+/** "Set 1" becomes "set_1": ids stay lowercase letters, digits and _. */
+const sessionSlug = (session: string, separator: string) =>
+  session
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, separator)
+    .replace(new RegExp(`^${separator}|${separator}$`, 'g'), '');
+
 export const editionId = (paper: string, year: number, session?: string) =>
-  `ed_${paper.toLowerCase()}_${year}${session ? `_${session.toLowerCase()}` : ''}`;
+  `ed_${paper.toLowerCase()}_${year}${session ? `_${sessionSlug(session, '_')}` : ''}`;
 
 export const questionId = (edition: string, n: number) => `q_${edition.slice(3)}_${pad(n)}`;
 

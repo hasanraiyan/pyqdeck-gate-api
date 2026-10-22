@@ -257,7 +257,7 @@ export class ContentRepository {
     );
     const { rows } = await this.db.query<QuestionRow>(
       `${QUESTION_SELECT} ${where}
-       order by e.year desc, e.paper_code, q.original_number
+       order by e.year desc, e.paper_code, e.session nulls first, q.original_number
        limit $${params.length + 1} offset $${params.length + 2}`,
       [...params, limit, offset],
     );
