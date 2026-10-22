@@ -1,5 +1,166 @@
 [
   {
+    "id": "bm26_q03",
+    "url": "/static/images/bm26_q03.png",
+    "width": 825,
+    "height": 294,
+    "altText": "Sequence of three 4 by 3 grids with a circle and a triangle moving between cells, followed by a question mark"
+  },
+  {
+    "id": "bm26_q03_a",
+    "url": "/static/images/bm26_q03_a.png",
+    "width": 255,
+    "height": 246,
+    "altText": "Option A grid"
+  },
+  {
+    "id": "bm26_q03_b",
+    "url": "/static/images/bm26_q03_b.png",
+    "width": 255,
+    "height": 246,
+    "altText": "Option B grid"
+  },
+  {
+    "id": "bm26_q03_c",
+    "url": "/static/images/bm26_q03_c.png",
+    "width": 255,
+    "height": 246,
+    "altText": "Option C grid"
+  },
+  {
+    "id": "bm26_q03_d",
+    "url": "/static/images/bm26_q03_d.png",
+    "width": 255,
+    "height": 246,
+    "altText": "Option D grid"
+  },
+  {
+    "id": "bm26_q08",
+    "url": "/static/images/bm26_q08.png",
+    "width": 981,
+    "height": 492,
+    "altText": "Figure (i): string K as a semicircular arc over string P of length l. Figure (ii): shortened string K forming a full circle with shortened string P as its diameter"
+  },
+  {
+    "id": "bm26_q10",
+    "url": "/static/images/bm26_q10.png",
+    "width": 930,
+    "height": 1098,
+    "altText": "A tiled black and white pattern, and four candidate patterns labelled P, Q, R and S"
+  },
+  {
+    "id": "bm26_q23",
+    "url": "/static/images/bm26_q23.png",
+    "width": 612,
+    "height": 450,
+    "altText": "Stress versus strain curves P, Q and R: P rises steeply then peaks and fractures at high stress, Q is a nearly straight line ending in fracture, R is a lower dashed curve ending in fracture"
+  },
+  {
+    "id": "bm26_q24",
+    "url": "/static/images/bm26_q24.png",
+    "width": 1182,
+    "height": 321,
+    "altText": "Negative feedback loop: input Vin = 5 V into a summing junction, then a forward block of gain G = 100 producing Vout, which is fed back to the junction"
+  },
+  {
+    "id": "bm26_q25",
+    "url": "/static/images/bm26_q25.png",
+    "width": 1134,
+    "height": 432,
+    "altText": "Circuit with a 10 V source, a 10 microhenry inductor in series, node VA across a 100 ohm resistor to ground, and a switch S in series with another 100 ohm resistor in parallel"
+  },
+  {
+    "id": "bm26_q28",
+    "url": "/static/images/bm26_q28.png",
+    "width": 1002,
+    "height": 486,
+    "altText": "Figure 1: diode I-V characteristic with knee voltage 0.8 V. Figure 2: sinusoidal source Vin feeding a diode in series with a 10 microfarad capacitor, output Vout across the capacitor"
+  },
+  {
+    "id": "bm26_q29",
+    "url": "/static/images/bm26_q29.png",
+    "width": 891,
+    "height": 351,
+    "altText": "A 15 V source with a 100 ohm series resistor, a 100 ohm shunt resistor, another 100 ohm series resistor and the load resistor RLoad"
+  },
+  {
+    "id": "bm26_q40",
+    "url": "/static/images/bm26_q40.png",
+    "width": 546,
+    "height": 405,
+    "altText": "Path L: a quarter of the unit circle in the first quadrant from point P (1,0) on the X axis to point Q (0,1) on the Y axis"
+  },
+  {
+    "id": "bm26_q42",
+    "url": "/static/images/bm26_q42.png",
+    "width": 1086,
+    "height": 399,
+    "altText": "Cubical tissue sample of side 1 cm on a rigid surface, sheared by a 0.01 N force on its top surface; undeformed configuration (dashed) and deformed configuration (solid) with shear angle theta"
+  },
+  {
+    "id": "bm26_q44",
+    "url": "/static/images/bm26_q44.png",
+    "width": 1011,
+    "height": 516,
+    "altText": "Panel-1: three ECG traces X, Y and Z. Panel-2: cardiac conditions (i) Normal condition, (ii) Atrial flutter, (iii) Atrioventricular block"
+  },
+  {
+    "id": "bm26_q47",
+    "url": "/static/images/bm26_q47.png",
+    "width": 1239,
+    "height": 369,
+    "altText": "MRI pulse sequence timing: RF pulses 90 degrees then 180 degrees repeated with repetition time TR, echo time TE with data acquisition at TE/2 after each 180 degree pulse"
+  },
+  {
+    "id": "bm26_q48",
+    "url": "/static/images/bm26_q48.png",
+    "width": 549,
+    "height": 531,
+    "altText": "Operational amplifier: R1 from the inverting input to ground, feedback resistor RF from output to the inverting input, and Vin applied at the non-inverting input with resistor R between the non-inverting input and the output"
+  },
+  {
+    "id": "bm26_q49",
+    "url": "/static/images/bm26_q49.png",
+    "width": 639,
+    "height": 558,
+    "altText": "Karnaugh map with rows AB = 00, 01, 11, 10 and columns CD = 00, 01, 11, 10. Cells containing 1: row 01 at columns 01, 11, 10; row 11 at columns 00, 11, 10; row 10 at column 10. All other cells are 0"
+  },
+  {
+    "id": "bm26_q55",
+    "url": "/static/images/bm26_q55.png",
+    "width": 996,
+    "height": 645,
+    "altText": "Instrumentation amplifier: input stage (dashed box) with two op-amps taking v- and v+, each with a resistor R to ground and a feedback resistor, one feedback resistor mismatched as R*, followed by a difference amplifier stage with R1 and RF resistors giving Vout"
+  },
+  {
+    "id": "bm26_q59",
+    "url": "/static/images/bm26_q59.png",
+    "width": 1143,
+    "height": 264,
+    "altText": "Tapered cylindrical blood vessel with flow arrows; cross-section A has radius 0.5 cm and cross-section B, further along, has radius 0.45 cm"
+  },
+  {
+    "id": "bm26_q60",
+    "url": "/static/images/bm26_q60.png",
+    "width": 1221,
+    "height": 441,
+    "altText": "Figure 1: arm holding a ball with humerus, biceps, radius and ulna. Figure 2: free-body diagram of the lower arm with biceps force F at angle theta, reaction forces R1 and R2 at point O, and weights W2 and W1 at 12 cm and 16 cm along the arm after a 4 cm segment"
+  },
+  {
+    "id": "bm26_q63",
+    "url": "/static/images/bm26_q63.png",
+    "width": 660,
+    "height": 396,
+    "altText": "Stem plots over n = 0 to 5. h[n] = 0, 0.6, 0.8, 0.5, 0.3, 0. x[n] = 1, 0.6, 0, 0, 0, 0"
+  },
+  {
+    "id": "bm26_q64",
+    "url": "/static/images/bm26_q64.png",
+    "width": 444,
+    "height": 300,
+    "altText": "Digital circuit: the input goes directly to one NAND gate and through a NOT gate to a second NAND gate; the two NAND gates are cross-coupled, and the output is taken at the first NAND gate"
+  },
+  {
     "id": "cs20_q05",
     "url": "/static/images/cs20_q05.png",
     "width": 876,

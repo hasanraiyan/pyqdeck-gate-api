@@ -1,0 +1,2120 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "‘The team ______ more than 300 runs in 20 overs ___________ rains. However, some players needed to improve their batting skills.’",
+      "Choose the option with the correct sequence of words to fill the blanks."
+    ],
+    "options": {
+      "A": "score; despite",
+      "B": "scoring; instead of",
+      "C": "scored; despite",
+      "D": "scoring; in spite of"
+    },
+    "topics": [
+      "ga-basic-english-grammar-tenses-articles-adjectives-preposition"
+    ],
+    "answer": "C",
+    "page": 1
+  },
+  {
+    "n": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "If a positive real ",
+      {
+        "type": "math",
+        "value": "x"
+      },
+      " satisfies the following equation",
+      {
+        "type": "math",
+        "value": "\\log_2 x + \\log_{\\sqrt{2}} x = 48,",
+        "display": true
+      },
+      "then the value of ",
+      {
+        "type": "math",
+        "value": "x"
+      },
+      " is _________________"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "2^{16}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "4^{16}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "2^{14}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "4^{14}"
+        }
+      ]
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "A",
+    "page": 2
+  },
+  {
+    "n": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The next figure (indicated by ‘?’) in the sequence is",
+      {
+        "type": "image",
+        "assetId": "bm26_q03"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "bm26_q03_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "bm26_q03_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "bm26_q03_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "bm26_q03_d"
+        }
+      ]
+    },
+    "topics": [
+      "ga-transformation-of-shapes-translation-rotation-scaling-mirror"
+    ],
+    "answer": "A",
+    "page": 3
+  },
+  {
+    "n": 4,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "‘All the mangoes in the basket are good.’",
+      "If the above statement is false, then which one of the following statements is necessarily true?"
+    ],
+    "options": {
+      "A": "All the mangoes in the basket are not good.",
+      "B": "No mango in the basket is good.",
+      "C": "In the basket, some of the mangoes are good and some are not good.",
+      "D": "There exists at least one mango in the basket that is not good."
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "D",
+    "page": 4
+  },
+  {
+    "n": 5,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the following statements about four numbers:",
+      "(S1) The average of the four numbers is 25",
+      "(S2) Each number is at most 40",
+      "(S3) Each number is at least 20",
+      "Choose the option that is necessarily correct."
+    ],
+    "options": {
+      "A": "(S1) and (S2) together imply (S3)",
+      "B": "(S2) and (S3) together imply (S1)",
+      "C": "(S1) and (S3) together imply (S2)",
+      "D": "(S1) implies (S3)"
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "C",
+    "page": 5
+  },
+  {
+    "n": 6,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "‘People are crowding around ___ pit into which ___ elephant has fallen. I have never seen an elephant looking more bewildered ___ miserable. Here it is in a most undignified position, thrust into a pit and made to look up ___ a vast, curiosity-stricken crowd.’",
+      "Choose the option with the correct sequence of words to fill the blanks."
+    ],
+    "options": {
+      "A": "an; a; at; and",
+      "B": "a; an; and; at",
+      "C": "and; a; an; at",
+      "D": "at; a; an; and"
+    },
+    "topics": [
+      "ga-basic-english-grammar-tenses-articles-adjectives-preposition"
+    ],
+    "answer": "B",
+    "page": 6
+  },
+  {
+    "n": 7,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The table lists the unit selling price of five products P, Q, R, S, and T. On a particular day, 250 items were sold with the average selling price of Rs. 60. The following observations were made:",
+      "(i) The quantity of S sold was twice that of T.",
+      "(ii) The quantity of R sold was thrice that of T.",
+      "(iii) The quantity of Q sold was four times that of T.",
+      {
+        "type": "table",
+        "header": [
+          "Product",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "T"
+        ],
+        "rows": [
+          [
+            "Unit selling price (Rs.)",
+            "100",
+            "50",
+            "40",
+            "60",
+            "60"
+          ]
+        ]
+      },
+      "What is the quantity of product P sold on that day?"
+    ],
+    "options": {
+      "A": "40",
+      "B": "50",
+      "C": "60",
+      "D": "70"
+    },
+    "topics": [
+      "ga-data-interpretation-graphs-plots-maps-and-tables"
+    ],
+    "answer": "B",
+    "page": 7
+  },
+  {
+    "n": 8,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider a string P of length ",
+      {
+        "type": "math",
+        "value": "l"
+      },
+      " that is laid out as a straight-line segment. Another string K is laid out as a semicircular arc with string P as its diameter, as represented in Figure (i). When both the strings are shortened by a length ",
+      {
+        "type": "math",
+        "value": "x"
+      },
+      " they can be re-arranged such that the shortened string K forms a full circle with the shortened string P as its diameter, as represented in Figure (ii). The value of ",
+      {
+        "type": "math",
+        "value": "x/l"
+      },
+      " is __________",
+      {
+        "type": "image",
+        "assetId": "bm26_q08"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\pi"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{\\pi - 1}{2\\pi}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{\\pi}{2(\\pi - 1)}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{\\pi}{\\pi - 1}"
+        }
+      ]
+    },
+    "topics": [
+      "ga-mensuration-and-geometry"
+    ],
+    "answer": "C",
+    "page": 8
+  },
+  {
+    "n": 9,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The Roman senator Meritorius, his brother, his son, and his daughter have varying oratory skill levels. They are seated in rows and columns as shown in the figure with exactly one person sitting in each box. It is known that",
+      "(i) Meritorius’ daughter and his brother are seated in the same column.",
+      "(ii) His son is seated diagonally across the sibling of the worst orator.",
+      "(iii) The best and worst orators are seated in the same row.",
+      "Who is the best orator?",
+      "Seating Arrangement",
+      {
+        "type": "table",
+        "header": [
+          "",
+          "Column 1",
+          "Column 2"
+        ],
+        "rows": [
+          [
+            "Row 1",
+            "",
+            ""
+          ],
+          [
+            "Row 2",
+            "",
+            ""
+          ]
+        ]
+      }
+    ],
+    "options": {
+      "A": "Meritorius",
+      "B": "Meritorius’ brother",
+      "C": "Meritorius’ son",
+      "D": "Meritorius’ daughter"
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "B",
+    "page": 9
+  },
+  {
+    "n": 10,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Which one of the patterns labelled P, Q, R, and S is used to generate the following figure?",
+      {
+        "type": "image",
+        "assetId": "bm26_q10"
+      }
+    ],
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    },
+    "topics": [
+      "ga-paper-folding-cutting-and-patterns-in-2-and-3-dimensions"
+    ],
+    "answer": "B",
+    "page": 10
+  },
+  {
+    "n": 11,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following will not coagulate when placed on a glass slide that does not have any surface coatings?",
+    "options": {
+      "A": "Blood serum",
+      "B": "Fresh blood obtained from an artery",
+      "C": "Fresh blood obtained from a vein",
+      "D": "Blood depleted of neutrophils alone"
+    },
+    "topics": [
+      "bm-circulatory-system"
+    ],
+    "answer": "A",
+    "page": 11
+  },
+  {
+    "n": 12,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following options represents the tissues/organs of a healthy adult human, arranged in the correct decreasing order of their Young’s modulus?",
+    "options": {
+      "A": "Bone > Cartilage > Liver > Lung",
+      "B": "Bone > Cartilage > Lung > Liver",
+      "C": "Bone > Lung > Cartilage > Liver",
+      "D": "Bone > Lung > Liver > Cartilage"
+    },
+    "topics": [
+      "bm-material-properties"
+    ],
+    "answer": "A",
+    "page": 11
+  },
+  {
+    "n": 13,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following is not a polymer?",
+    "options": {
+      "A": "DNA",
+      "B": "Albumin",
+      "C": "Cholesterol",
+      "D": "Dextran"
+    },
+    "topics": [
+      "bm-polymeric"
+    ],
+    "answer": "C",
+    "page": 12
+  },
+  {
+    "n": 14,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Electrostatic interaction between a positively charged polymer and a negatively charged polymer in an aqueous medium most likely results in the formation of a _______________.",
+    "options": {
+      "A": "chemical-crosslinked hydrogel",
+      "B": "complex coacervate",
+      "C": "photo-crosslinked hydrogel",
+      "D": "liposome"
+    },
+    "topics": [
+      "bm-polymeric"
+    ],
+    "answer": "B",
+    "page": 12
+  },
+  {
+    "n": 15,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The eigenvalues of the matrix ",
+      {
+        "type": "math",
+        "value": "P = \\begin{pmatrix} 1 & -2 \\\\ 3 & -4 \\end{pmatrix}"
+      },
+      " are"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "-1 \\text{ and } -2"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "1 \\text{ and } 2"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "0 \\text{ and } -1"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "0 \\text{ and } 1"
+        }
+      ]
+    },
+    "topics": [
+      "bm-eigenvalues-and-eigenvectors"
+    ],
+    "answer": "A",
+    "page": 13
+  },
+  {
+    "n": 16,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "math",
+        "value": "X"
+      },
+      " is a random variable whose mean is 3 and standard deviation is 2. A new random variable ",
+      {
+        "type": "math",
+        "value": "Y"
+      },
+      " is defined as:",
+      {
+        "type": "math",
+        "value": "Y = \\frac{X - 3}{4}",
+        "display": true
+      },
+      "The standard deviation of ",
+      {
+        "type": "math",
+        "value": "Y"
+      },
+      " is ____"
+    ],
+    "options": {
+      "A": "0.5",
+      "B": "1",
+      "C": "2",
+      "D": "8"
+    },
+    "topics": [
+      "bm-mean-median-mode-and-standard-deviation"
+    ],
+    "answer": "A",
+    "page": 13
+  },
+  {
+    "n": 17,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Let ",
+      {
+        "type": "math",
+        "value": "f"
+      },
+      " be a function of real variables ",
+      {
+        "type": "math",
+        "value": "x"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "y"
+      },
+      ", defined as:",
+      {
+        "type": "math",
+        "value": "f(x, y) = x^2 y + 3y^2 x",
+        "display": true
+      },
+      "The value of ",
+      {
+        "type": "math",
+        "value": "\\frac{\\partial^2 f}{\\partial x^2}"
+      },
+      " at ",
+      {
+        "type": "math",
+        "value": "x = 1, y = 1"
+      },
+      " is __________"
+    ],
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "2",
+      "D": "3"
+    },
+    "topics": [
+      "bm-partial-derivatives"
+    ],
+    "answer": "C",
+    "page": 14
+  },
+  {
+    "n": 18,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "An invertible ",
+      {
+        "type": "math",
+        "value": "n \\times n"
+      },
+      " matrix ",
+      {
+        "type": "math",
+        "value": "P"
+      },
+      " satisfies ",
+      {
+        "type": "math",
+        "value": "P^3 = I"
+      },
+      ", where ",
+      {
+        "type": "math",
+        "value": "I"
+      },
+      " is the identity matrix of size ",
+      {
+        "type": "math",
+        "value": "n"
+      },
+      ". Which one of the following options is true?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "P^5 = P"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "P^5 = P^{-1}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "P^4 = P^{-1}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "P^4 = P^2"
+        }
+      ]
+    },
+    "topics": [
+      "bm-matrix-algebra"
+    ],
+    "answer": "B",
+    "page": 14
+  },
+  {
+    "n": 19,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following cell types is the most abundant in healthy adult human blood?",
+    "options": {
+      "A": "Erythrocytes",
+      "B": "Lymphocytes",
+      "C": "Basophils",
+      "D": "Neutrophils"
+    },
+    "topics": [
+      "bm-circulatory-system"
+    ],
+    "answer": "A",
+    "page": 15
+  },
+  {
+    "n": 20,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider an incompressible cylindrical tissue with a diameter of 2 cm and a height of 3 cm. If this tissue is stretched by 10% in the axial direction, its diameter in the stretched configuration is _________ cm.",
+      "Assume homogeneous deformation of the tissue."
+    ],
+    "options": {
+      "A": "2.4",
+      "B": "2.2",
+      "C": "1.6",
+      "D": "1.9"
+    },
+    "topics": [
+      "bm-definition-of-stress-and-strain"
+    ],
+    "answer": "D",
+    "page": 15
+  },
+  {
+    "n": 21,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A biased coin has a probability of heads equal to 1/3 and a probability of tails equal to 2/3. A binary random variable ",
+      {
+        "type": "math",
+        "value": "X"
+      },
+      " assumes a value 1 for heads and ",
+      {
+        "type": "math",
+        "value": "-1"
+      },
+      " for tails. The variance of ",
+      {
+        "type": "math",
+        "value": "X"
+      },
+      " is ______"
+    ],
+    "options": {
+      "A": "1/3",
+      "B": "5/9",
+      "C": "8/9",
+      "D": "1"
+    },
+    "topics": [
+      "bm-random-variables"
+    ],
+    "answer": "C",
+    "page": 16
+  },
+  {
+    "n": 22,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following options represents the correct order of the speed of ultrasound wave propagation in bone, air, and soft tissue?",
+    "options": {
+      "A": "bone > air > soft tissue",
+      "B": "bone > soft tissue > air",
+      "C": "air > bone > soft tissue",
+      "D": "soft tissue > bone > air"
+    },
+    "topics": [
+      "bm-ultrasound"
+    ],
+    "answer": "B",
+    "page": 16
+  },
+  {
+    "n": 23,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The three curves shown in the figure represent the trends in Stress-Strain relationship in Bone, Glass and Steel. Which one of the following options correctly matches the curve labels (P, Q, and R) with these three materials?",
+      {
+        "type": "image",
+        "assetId": "bm26_q23"
+      }
+    ],
+    "options": {
+      "A": "P-Bone; Q-Glass; R-Steel",
+      "B": "P-Steel; Q-Bone; R-Glass",
+      "C": "P-Steel; Q-Glass; R-Bone",
+      "D": "P-Glass; Q-Bone; R-Steel"
+    },
+    "topics": [
+      "bm-structure-and-mechanical-properties-of-bone-cortical-and-can"
+    ],
+    "answer": "C",
+    "page": 17
+  },
+  {
+    "n": 24,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A control system shown in the figure below has a forward gain ",
+      {
+        "type": "math",
+        "value": "G = 100"
+      },
+      ". An input ",
+      {
+        "type": "math",
+        "value": "V_{in} = 5"
+      },
+      " volts is supplied to the system. What is the absolute error between the output ",
+      {
+        "type": "math",
+        "value": "V_{out}"
+      },
+      " and input ",
+      {
+        "type": "math",
+        "value": "V_{in}"
+      },
+      " in volts?",
+      {
+        "type": "image",
+        "assetId": "bm26_q24"
+      }
+    ],
+    "options": {
+      "A": "0.00",
+      "B": "0.05",
+      "C": "0.50",
+      "D": "1.00"
+    },
+    "topics": [
+      "bm-basics-of-control-system-transfer-function"
+    ],
+    "answer": "B",
+    "page": 18
+  },
+  {
+    "n": 25,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The circuit given below is initially in steady-state with the switch S open. Immediately after the switch S is closed, the voltage ",
+      {
+        "type": "math",
+        "value": "V_A"
+      },
+      " is _______ volts.",
+      {
+        "type": "image",
+        "assetId": "bm26_q25"
+      }
+    ],
+    "options": {
+      "A": "0",
+      "B": "10",
+      "C": "5",
+      "D": "-10"
+    },
+    "topics": [
+      "bm-transient-analysis-of-rlc-circuits-with-dc-excitation"
+    ],
+    "answer": "C",
+    "page": 19
+  },
+  {
+    "n": 26,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A standard n-type MOSFET, biased in the saturation region, has the following parasitic capacitances:",
+      "1. C_GS: gate to source capacitance",
+      "2. C_GD: gate to drain capacitance",
+      "3. C_DS: drain to source capacitance",
+      "Which one of the following options is correct?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "C_{GS} > C_{GD} > C_{DS}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "C_{GD} > C_{DS} > C_{GS}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "C_{DS} > C_{GD} > C_{GS}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "C_{GD} > C_{GS} > C_{DS}"
+        }
+      ]
+    },
+    "topics": [
+      "bm-basic-characteristics-and-applications-of-diode-bjt-and-mosf"
+    ],
+    "answer": "A",
+    "page": 20
+  },
+  {
+    "n": 27,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "math",
+        "value": "x[n]"
+      },
+      " is a real and odd signal. Which one of the following statements is true about its Discrete Time Fourier Transform (DTFT) ",
+      {
+        "type": "math",
+        "value": "X(e^{j\\omega})"
+      },
+      "?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "X(e^{j\\omega}) \\text{ is real and even}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "X(e^{j\\omega}) \\text{ is imaginary and even}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "X(e^{j\\omega}) \\text{ is real and odd}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "X(e^{j\\omega}) \\text{ is imaginary and odd}"
+        }
+      ]
+    },
+    "topics": [
+      "bm-discrete-time-systems-impulse-response-and-frequency-respons"
+    ],
+    "answer": "D",
+    "page": 20
+  },
+  {
+    "n": 28,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The ",
+      {
+        "type": "math",
+        "value": "I - V"
+      },
+      " characteristics of a diode with a knee voltage ",
+      {
+        "type": "math",
+        "value": "V_{knee} = 0.8"
+      },
+      " volts is shown in Figure 1. This diode is used in the circuit shown in Figure 2, in which an input signal of ",
+      {
+        "type": "math",
+        "value": "V_{in} = 100\\sin(1000t)"
+      },
+      " volts is applied. What is the voltage ",
+      {
+        "type": "math",
+        "value": "V_{out}"
+      },
+      " (in volts) across the capacitor at steady state?",
+      "Assume that the capacitor is initially discharged and the reverse breakdown voltage of the diode is much greater than 100 volts.",
+      {
+        "type": "image",
+        "assetId": "bm26_q28"
+      }
+    ],
+    "options": {
+      "A": "99.2",
+      "B": [
+        {
+          "type": "math",
+          "value": "99.2\\cos(1000t)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "99.2\\sin(1000t)"
+        }
+      ],
+      "D": "-99.2"
+    },
+    "topics": [
+      "bm-basic-characteristics-and-applications-of-diode-bjt-and-mosf"
+    ],
+    "answer": "A",
+    "page": 21
+  },
+  {
+    "n": 29,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which one of the following options is the Thevenin voltage (in volts) across the resistor ",
+      {
+        "type": "math",
+        "value": "R_{Load}"
+      },
+      " in the circuit given below?",
+      {
+        "type": "image",
+        "assetId": "bm26_q29"
+      }
+    ],
+    "options": {
+      "A": "7.5",
+      "B": "5.0",
+      "C": "15.0",
+      "D": "10.0"
+    },
+    "topics": [
+      "bm-network-theorems-superposition-thevenin-norton-maximum-power"
+    ],
+    "answer": "A",
+    "page": 22
+  },
+  {
+    "n": 30,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "In humans, the pyloric sphincter is located between __________.",
+    "options": {
+      "A": "esophagus and stomach",
+      "B": "stomach and duodenum",
+      "C": "mouth and esophagus",
+      "D": "ileum and large intestine"
+    },
+    "topics": [
+      "bm-gastro-intestinal-system"
+    ],
+    "answer": "B",
+    "page": 23
+  },
+  {
+    "n": 31,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following epithelial cell types is primarily located in the tracheal mucosa of a healthy adult human?",
+    "options": {
+      "A": "Transitional",
+      "B": "Keratinized stratified squamous",
+      "C": "Simple squamous",
+      "D": "Ciliated pseudostratified columnar"
+    },
+    "topics": [
+      "bm-types-of-tissues-and-organ-systems"
+    ],
+    "answer": "D",
+    "page": 23
+  },
+  {
+    "n": 32,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The shell of a hollow spherical nanoparticle has a uniform thickness of 3 nanometers (nm). The outer radius of the nanoparticle is 5 nm. The ratio of the volume of the shell to the volume of the hollow core is ________",
+      "(Round off to one decimal place)"
+    ],
+    "topics": [
+      "bm-basic-properties-of-biomaterials"
+    ],
+    "answer": {
+      "min": 14,
+      "max": 15
+    },
+    "page": 23
+  },
+  {
+    "n": 33,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "An MRI signal acquired from a tissue has a transverse relaxation time (T₂) of 100 milliseconds (ms). If the signal intensity at time ",
+      {
+        "type": "math",
+        "value": "t = 0"
+      },
+      " ms is 500 a.u., the signal intensity at ",
+      {
+        "type": "math",
+        "value": "t = 50"
+      },
+      " ms is _______________ a.u.",
+      "(Round off to one decimal place)"
+    ],
+    "topics": [
+      "bm-magnetic-resonance-imaging"
+    ],
+    "answer": {
+      "min": 300,
+      "max": 305
+    },
+    "page": 24
+  },
+  {
+    "n": 34,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The gyromagnetic ratio of ",
+      {
+        "type": "math",
+        "value": "{}^{31}\\text{P}"
+      },
+      " nucleus is 17.23 MHz/Tesla. The Larmor frequency of ",
+      {
+        "type": "math",
+        "value": "{}^{31}\\text{P}"
+      },
+      " nucleus in an MRI scanner with a field strength of 3 Tesla is ______ MHz.",
+      "(Round off to one decimal place)"
+    ],
+    "topics": [
+      "bm-magnetic-resonance-imaging"
+    ],
+    "answer": {
+      "min": 51,
+      "max": 52
+    },
+    "page": 24
+  },
+  {
+    "n": 35,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The vital capacity, tidal volume, and inspiratory reserve volume of the lungs of a healthy individual are 4600 milliliters (mL), 500 mL, and 2500 mL, respectively. The expiratory reserve volume of the lungs of this individual is _______ mL.",
+      "(Round off to the nearest integer)"
+    ],
+    "topics": [
+      "bm-respiratory-system"
+    ],
+    "answer": 1600,
+    "page": 24
+  },
+  {
+    "n": 36,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "A drug is loaded in a polymeric device through a process. Which one of the following ratios defines the drug encapsulation efficiency of this process?",
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{\\text{Amount of drug successfully loaded}}{\\text{Amount of polymer in the device}}",
+          "display": true
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{\\text{Amount of drug successfully loaded}}{\\text{Amount of drug used in the process}}",
+          "display": true
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{\\text{Amount of drug used in the process}}{\\text{Amount of drug successfully loaded}}",
+          "display": true
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{\\text{Amount of polymer in the device}}{\\text{Amount of drug used in the process}}",
+          "display": true
+        }
+      ]
+    },
+    "topics": [
+      "bm-polymeric"
+    ],
+    "answer": "B",
+    "page": 25
+  },
+  {
+    "n": 37,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Which one of the following complement system pathways is most likely to be activated on biomaterials implanted in a healthy human?",
+    "options": {
+      "A": "classical pathway",
+      "B": "lectin pathway",
+      "C": "alternative pathway",
+      "D": "extrinsic pathway"
+    },
+    "topics": [
+      "bm-biocompatibility"
+    ],
+    "answer": "C",
+    "page": 25
+  },
+  {
+    "n": 38,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Choose one of the following options that correctly fills the blanks labelled as I and II in the paragraph below.",
+      "Lower critical solution temperature (LCST) polymers exhibit a decrease in their water solubility with an increase in temperature. This happens because, at low temperatures, the hydrogen bonding between the ___I___ segments of polymer chain and the water molecules dominates. At high temperatures, the interactions between the ___II___ segments dominate."
+    ],
+    "options": {
+      "A": "I-hydrophilic; II-hydrophobic",
+      "B": "I-hydrophobic; II-hydrophilic",
+      "C": "I-hydrophilic; II-polar",
+      "D": "I-hydrophobic; II-polar"
+    },
+    "topics": [
+      "bm-polymeric"
+    ],
+    "answer": "A",
+    "page": 26
+  },
+  {
+    "n": 39,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The Newton-Raphson method is used to find the roots of the equation ",
+      {
+        "type": "math",
+        "value": "x = e^{-2x}"
+      },
+      ". If the initial guess ",
+      {
+        "type": "math",
+        "value": "x_0 = 0"
+      },
+      ", the estimate of the root after the first iteration, ",
+      {
+        "type": "math",
+        "value": "x_1"
+      },
+      " = ______"
+    ],
+    "options": {
+      "A": "1",
+      "B": "1/2",
+      "C": "1/3",
+      "D": "1/4"
+    },
+    "topics": [
+      "bm-numerical-solutions-of-nonlinear-algebraic-equations"
+    ],
+    "answer": "C",
+    "page": 26
+  },
+  {
+    "n": 40,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Let ",
+      {
+        "type": "math",
+        "value": "f"
+      },
+      " be a function of two real variables ",
+      {
+        "type": "math",
+        "value": "x"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "y"
+      },
+      ", defined as:",
+      {
+        "type": "math",
+        "value": "f(x, y) = x^2 + y^2",
+        "display": true
+      },
+      "The value of the line integral ",
+      {
+        "type": "math",
+        "value": "\\int \\vec{\\nabla} f \\cdot d\\vec{l}"
+      },
+      " from point P to point Q along the path ",
+      {
+        "type": "math",
+        "value": "L"
+      },
+      " shown in the figure below is ______",
+      "Here ",
+      {
+        "type": "math",
+        "value": "\\vec{\\nabla} = \\hat{x}\\frac{\\partial}{\\partial x} + \\hat{y}\\frac{\\partial}{\\partial y}"
+      },
+      ", with ",
+      {
+        "type": "math",
+        "value": "\\hat{x}"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "\\hat{y}"
+      },
+      " as the unit vectors along X and Y axes, respectively.",
+      {
+        "type": "image",
+        "assetId": "bm26_q40"
+      }
+    ],
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "-1",
+      "D": [
+        {
+          "type": "math",
+          "value": "\\pi"
+        }
+      ]
+    },
+    "topics": [
+      "bm-line-surface-and-volume-integrals"
+    ],
+    "answer": "A",
+    "page": 27
+  },
+  {
+    "n": 41,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The output ",
+      {
+        "type": "math",
+        "value": "y[n]"
+      },
+      " of a digital moving average filter for an input ",
+      {
+        "type": "math",
+        "value": "x[n]"
+      },
+      " is given by",
+      {
+        "type": "math",
+        "value": "y[n] = \\frac{1}{4}\\left(x[n] + 2x[n-1] + x[n-2]\\right)",
+        "display": true
+      },
+      "Which one of the following options is a correct statement about the transfer function of this filter?"
+    ],
+    "options": {
+      "A": "It has two poles and two zeros",
+      "B": "It has two poles and no zeros",
+      "C": "It has no poles and two zeros",
+      "D": "It has one pole and one zero"
+    },
+    "topics": [
+      "bm-basics-of-iir-and-fir-filters"
+    ],
+    "answer": "A",
+    "page": 28
+  },
+  {
+    "n": 42,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A uniform shear force of magnitude 0.01 Newton (N) is applied to the top surface of a cubical tissue sample with side of length 1 cm (marked with dashed lines in the figure below). In the deformed configuration (marked with solid lines), the angle ",
+      {
+        "type": "math",
+        "value": "\\theta = 5"
+      },
+      " degrees.",
+      "The shear modulus of the tissue is _________ kilopascals (kPa).",
+      "Assume the tissue to be a linear, isotropic and homogenous elastic solid.",
+      {
+        "type": "image",
+        "assetId": "bm26_q42"
+      }
+    ],
+    "options": {
+      "A": "1.14",
+      "B": "10.40",
+      "C": "5.14",
+      "D": "3.14"
+    },
+    "topics": [
+      "bm-definition-of-stress-and-strain"
+    ],
+    "answer": "A",
+    "page": 29
+  },
+  {
+    "n": 43,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The table below shows the average values of the power spectral density (PSD) of an EEG signal in different frequency bands.",
+      {
+        "type": "table",
+        "header": [
+          "Frequency bands (Hertz)",
+          "Average PSD (microvolts²/Hertz)"
+        ],
+        "rows": [
+          [
+            "0.4 − 4.0",
+            "3"
+          ],
+          [
+            "4.0 − 8.0",
+            "4"
+          ],
+          [
+            "8.0 − 13.0",
+            "8"
+          ],
+          [
+            "13.0 − 30.0",
+            "5"
+          ],
+          [
+            "30.0 − 100.0",
+            "3"
+          ]
+        ]
+      },
+      "The PSD of the EEG signal has a noise floor of 2 microvolts²/Hertz. The signal to noise ratio for the alpha-band, expressed in decibels, is ________"
+    ],
+    "options": {
+      "A": "1.76",
+      "B": "3.01",
+      "C": "6.02",
+      "D": "3.98"
+    },
+    "topics": [
+      "bm-eeg"
+    ],
+    "answer": "C",
+    "page": 30
+  },
+  {
+    "n": 44,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Which one of the following options correctly matches the ECG signals in Panel-1 with the cardiac conditions in Panel-2?",
+      {
+        "type": "image",
+        "assetId": "bm26_q44"
+      }
+    ],
+    "options": {
+      "A": "X-(i); Y-(iii); Z-(ii)",
+      "B": "X-(i); Y-(ii); Z-(iii)",
+      "C": "X-(ii); Y-(i); Z-(iii)",
+      "D": "X-(ii); Y-(iii); Z-(i)"
+    },
+    "topics": [
+      "bm-ecg"
+    ],
+    "answer": "A",
+    "page": 31
+  },
+  {
+    "n": 45,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "An ultrasound wave is incident normal to the interface of muscle and bone. The acoustic impedances of muscle and bone are ",
+      {
+        "type": "math",
+        "value": "1.7 \\times 10^{-4}\\ \\text{kg m}^{-2}\\text{ sec}^{-1}"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "6.1 \\times 10^{-4}\\ \\text{kg m}^{-2}\\text{ sec}^{-1}"
+      },
+      ", respectively. The fraction of the incident energy that is reflected is _______"
+    ],
+    "options": {
+      "A": "0.98",
+      "B": "0.32",
+      "C": "0.50",
+      "D": "0.65"
+    },
+    "topics": [
+      "bm-ultrasound"
+    ],
+    "answer": "B",
+    "page": 32
+  },
+  {
+    "n": 46,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "An ultrasound beam traversing through 5 cm of a material is attenuated at a rate of 2 dB/cm. The intensity of the beam at the exit of the material is ",
+      {
+        "type": "math",
+        "value": "I_{exit}"
+      },
+      " and the intensity at the entry into the material is ",
+      {
+        "type": "math",
+        "value": "I_{entry}"
+      },
+      ". The ratio ",
+      {
+        "type": "math",
+        "value": "\\frac{I_{exit}}{I_{entry}}"
+      },
+      " = _______"
+    ],
+    "options": {
+      "A": "0.5",
+      "B": "0.9",
+      "C": "0.1",
+      "D": "0.7"
+    },
+    "topics": [
+      "bm-ultrasound"
+    ],
+    "answer": "C",
+    "page": 32
+  },
+  {
+    "n": 47,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A Magnetic Resonance Imaging (MRI) sequence is shown in the figure below, wherein ",
+      {
+        "type": "math",
+        "value": "T_R"
+      },
+      " is the repetition time and ",
+      {
+        "type": "math",
+        "value": "T_E"
+      },
+      " is the echo time. Which one of the following options is the correct name of this MRI sequence?",
+      {
+        "type": "image",
+        "assetId": "bm26_q47"
+      }
+    ],
+    "options": {
+      "A": "Spin echo sequence",
+      "B": "Echo planar imaging sequence",
+      "C": "Inversion recovery sequence",
+      "D": "Saturation recovery sequence"
+    },
+    "topics": [
+      "bm-magnetic-resonance-imaging"
+    ],
+    "answer": "A",
+    "page": 33
+  },
+  {
+    "n": 48,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "If the operational amplifier in the circuit below is ideal, the input impedance looking into terminal ",
+      {
+        "type": "math",
+        "value": "V_{in}"
+      },
+      " is ___________",
+      {
+        "type": "image",
+        "assetId": "bm26_q48"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\infty"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "-\\frac{R \\times R_1}{R_F}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{R \\times R_F}{R_1}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "R"
+        }
+      ]
+    },
+    "topics": [
+      "bm-operational-amplifiers"
+    ],
+    "answer": "B",
+    "page": 34
+  },
+  {
+    "n": 49,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The figure below shows the Karnaugh map (K-map) for a truth table with 4 variables ",
+      {
+        "type": "math",
+        "value": "A, B, C"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "D"
+      },
+      ". Which one of the following expressions represents the minimum sum of products? Note: The empty cells in the K-map are 0’s.",
+      {
+        "type": "image",
+        "assetId": "bm26_q49"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "BC + \\bar{A}BD + AC\\bar{D} + AB\\bar{D}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "AB\\bar{C}\\bar{D} + \\bar{A}B\\bar{C}D + A\\bar{B}C\\bar{D} + BC"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "BC + AC\\bar{D} + \\bar{A}BD + AB\\bar{C}\\bar{D}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "AB\\bar{D} + \\bar{A}BD + AC\\bar{D} + BCD + BC\\bar{D}"
+        }
+      ]
+    },
+    "topics": [
+      "bm-boolean-algebra"
+    ],
+    "answer": "A",
+    "page": 35
+  },
+  {
+    "n": 50,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Which one of the following options correctly matches the cell types (Panel-1) with the organs in which they are primarily located (Panel-2)?",
+      {
+        "type": "table",
+        "header": [
+          "Panel-1",
+          "Panel-2"
+        ],
+        "rows": [
+          [
+            "(p) Microglia",
+            "(i) Brain"
+          ],
+          [
+            "(q) Mesangial cells",
+            "(ii) Kidney"
+          ],
+          [
+            "(r) Microfold cells",
+            "(iii) Small intestine"
+          ]
+        ]
+      }
+    ],
+    "options": {
+      "A": "(p)-(i); (q)-(ii); (r)-(iii)",
+      "B": "(p)-(i); (q)-(iii); (r)-(ii)",
+      "C": "(p)-(ii); (q)-(i); (r)-(iii)",
+      "D": "(p)-(iii); (q)-(ii); (r)-(i)"
+    },
+    "topics": [
+      "bm-types-of-tissues-and-organ-systems"
+    ],
+    "answer": "A",
+    "page": 36
+  },
+  {
+    "n": 51,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Which one of the following options correctly matches the lobes of the cerebral cortex of a healthy human being (Panel-1) with their canonical sensory function (Panel-2)?",
+      {
+        "type": "table",
+        "header": [
+          "Panel-1",
+          "Panel-2"
+        ],
+        "rows": [
+          [
+            "(p) Parietal lobe",
+            "(i) Sight"
+          ],
+          [
+            "(q) Occipital lobe",
+            "(ii) Touch"
+          ],
+          [
+            "(r) Temporal lobe",
+            "(iii) Hearing"
+          ]
+        ]
+      }
+    ],
+    "options": {
+      "A": "(p)-(i); (q)-(ii); (r)-(iii)",
+      "B": "(p)-(ii); (q)-(i); (r)-(iii)",
+      "C": "(p)-(iii); (q)-(i); (r)-(ii)",
+      "D": "(p)-(i); (q)-(iii); (r)-(ii)"
+    },
+    "topics": [
+      "bm-nervous-system"
+    ],
+    "answer": "B",
+    "page": 37
+  },
+  {
+    "n": 52,
+    "type": "MSQ",
+    "marks": 2,
+    "content": "Which of the following cells is/are primarily located in the epidermis of healthy human skin?",
+    "options": {
+      "A": "Keratinocytes",
+      "B": "Melanocytes",
+      "C": "Oxyntic cells",
+      "D": "Goblet cells"
+    },
+    "topics": [
+      "bm-types-of-tissues-and-organ-systems"
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "page": 38
+  },
+  {
+    "n": 53,
+    "type": "MSQ",
+    "marks": 2,
+    "content": "Which of the following conditions result(s) in a higher statistical power for comparing means of two samples using t-test?",
+    "options": {
+      "A": "An increase in the sizes of both the samples from 100 to 1000",
+      "B": [
+        "An increase in the significance level from ",
+        {
+          "type": "math",
+          "value": "\\alpha = 0.01"
+        },
+        " to ",
+        {
+          "type": "math",
+          "value": "\\alpha = 0.2"
+        }
+      ],
+      "C": [
+        "A decrease in the significance level from ",
+        {
+          "type": "math",
+          "value": "\\alpha = 0.2"
+        },
+        " to ",
+        {
+          "type": "math",
+          "value": "\\alpha = 0.01"
+        }
+      ],
+      "D": "A decrease in the sizes of both the samples from 1000 to 100"
+    },
+    "topics": [
+      "bm-statistical-power-analysis-and-sample-size-estimation"
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "page": 38
+  },
+  {
+    "n": 54,
+    "type": "MSQ",
+    "marks": 2,
+    "content": "Select the peptide hormone(s) from the following options.",
+    "options": {
+      "A": "Cortisol",
+      "B": "Testosterone",
+      "C": "Oxytocin",
+      "D": "Insulin"
+    },
+    "topics": [
+      "bm-endocrine-system"
+    ],
+    "answer": [
+      "C",
+      "D"
+    ],
+    "page": 39
+  },
+  {
+    "n": 55,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "The circuit shown below is used as an instrumentation amplifier. Among the resistors used in the input stage, the value of resistance of one of the resistors (",
+      {
+        "type": "math",
+        "value": "R^*"
+      },
+      ") is slightly mismatched from that of the rest of the resistors (",
+      {
+        "type": "math",
+        "value": "R"
+      },
+      "). Assume all operational amplifiers are ideal.",
+      "Which of the following statements is/are true?",
+      {
+        "type": "image",
+        "assetId": "bm26_q55"
+      }
+    ],
+    "options": {
+      "A": "The resistance mismatch introduces a gain error",
+      "B": "The resistance mismatch degrades the common mode rejection ratio (CMRR)",
+      "C": "The resistance mismatch introduces an offset error",
+      "D": [
+        {
+          "type": "math",
+          "value": "V_{out}"
+        },
+        " is not sensitive to any resistance mismatch"
+      ]
+    },
+    "topics": [
+      "bm-instrumentation-amplifier"
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "page": 40
+  },
+  {
+    "n": 56,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A resistor with ",
+      {
+        "type": "math",
+        "value": "60 \\pm 2\\ \\Omega"
+      },
+      " resistance is part of a circuit. The voltage measured across this resistor is ",
+      {
+        "type": "math",
+        "value": "120 \\pm 10"
+      },
+      " mV (millivolts). The uncertainty in the estimation of the power dissipated by the resistor is __________________ mW (milliwatts).",
+      "(Round off to one decimal place)."
+    ],
+    "topics": [
+      "bm-expression-of-uncertainty-accuracy-and-precision-index-propa"
+    ],
+    "answer": {
+      "min": 0,
+      "max": 0.1
+    },
+    "page": 41
+  },
+  {
+    "n": 57,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A photodiode is in series with a 10 kΩ resistor. A laser beam with wavelength 532 nanometer shines on this photodiode such that the entire beam is incident on its active area. The photodiode responsivity is 0.5 ampere per watt (A/W) at this wavelength. If a voltage of 10 millivolts (mV) is developed across the 10 kΩ resistor, the laser power incident on the photodiode is ________ microwatts (μW).",
+      "(Round off to one decimal place).",
+      "Assume that the dark current of the photodiode is zero."
+    ],
+    "topics": [
+      "bm-optical"
+    ],
+    "answer": 2,
+    "page": 41
+  },
+  {
+    "n": 58,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "If ",
+      {
+        "type": "math",
+        "value": "\\begin{pmatrix} 2 \\\\ a \\end{pmatrix}"
+      },
+      " is an eigenvector corresponding to the smallest eigenvalue of the matrix ",
+      {
+        "type": "math",
+        "value": "\\begin{pmatrix} 1 & 2 \\\\ 2 & 1 \\end{pmatrix}"
+      },
+      ", the value of ",
+      {
+        "type": "math",
+        "value": "a"
+      },
+      " is ____________ (Answer in integer)"
+    ],
+    "topics": [
+      "bm-eigenvalues-and-eigenvectors"
+    ],
+    "answer": -2,
+    "page": 41
+  },
+  {
+    "n": 59,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "There is a steady laminar blood flow in a tapered cylindrical vessel of circular cross-section, as shown in the figure below. Two cross-sections, labeled A and B in the figure, have radii 0.5 centimeter (cm) and 0.45 cm, respectively. If the average flow speed of the blood at cross-section A is 1 cm/second, the average flow speed at cross-section B is _________cm/second.",
+      "(Round off to one decimal place).",
+      "Assume blood to be an incompressible fluid.",
+      {
+        "type": "image",
+        "assetId": "bm26_q59"
+      }
+    ],
+    "topics": [
+      "bm-circulatory-system"
+    ],
+    "answer": {
+      "min": 1.1,
+      "max": 1.3
+    },
+    "page": 41
+  },
+  {
+    "n": 60,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Figure 1 depicts an arm holding a ball in static equilibrium. Figure 2 shows the free-body diagram of the lower arm where ",
+      {
+        "type": "math",
+        "value": "F"
+      },
+      " is the force applied by the biceps muscle at an angle of ",
+      {
+        "type": "math",
+        "value": "\\theta = 60"
+      },
+      " degrees with respect to the lower arm, and ",
+      {
+        "type": "math",
+        "value": "R_1"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "R_2"
+      },
+      " are the reaction forces acting at point O. The weights of the ball and the lower arm are ",
+      {
+        "type": "math",
+        "value": "W_1 = 50"
+      },
+      " Newtons (N) and ",
+      {
+        "type": "math",
+        "value": "W_2 = 20"
+      },
+      " N, respectively. The force exerted by the biceps muscle is ",
+      {
+        "type": "math",
+        "value": "F"
+      },
+      " = __________ N. (Round off to the nearest integer)",
+      "Assume the lower arm to be a rigid body.",
+      {
+        "type": "image",
+        "assetId": "bm26_q60"
+      }
+    ],
+    "topics": [
+      "bm-free-body-diagrams-and-equilibrium"
+    ],
+    "answer": {
+      "min": 550,
+      "max": 560
+    },
+    "page": 42
+  },
+  {
+    "n": 61,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The concentration ",
+      {
+        "type": "math",
+        "value": "p"
+      },
+      " (in μg/dL i.e., micrograms/deciliter) of a hormone, as a function of time ",
+      {
+        "type": "math",
+        "value": "t"
+      },
+      " (in hours) is governed by the following differential equation for ",
+      {
+        "type": "math",
+        "value": "t \\ge 0"
+      },
+      {
+        "type": "math",
+        "value": "\\frac{dp}{dt} = e^{-0.1t} - 0.1\\,p",
+        "display": true
+      },
+      "If ",
+      {
+        "type": "math",
+        "value": "p(0) = 20"
+      },
+      " μg/dL, then ",
+      {
+        "type": "math",
+        "value": "p(10)"
+      },
+      " = __________ μg/dL.",
+      "(Round off to one decimal place)"
+    ],
+    "topics": [
+      "bm-first-order-linear-and-nonlinear-differential-equations"
+    ],
+    "answer": {
+      "min": 10.8,
+      "max": 11.2
+    },
+    "page": 42
+  },
+  {
+    "n": 62,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The half-life of ",
+      {
+        "type": "math",
+        "value": "{}^{113m}\\text{In}"
+      },
+      " nuclei is 1.7 hours, and the ",
+      {
+        "type": "math",
+        "value": "{}^{99m}\\text{Tc}"
+      },
+      " nuclei is 6.0 hours. If the initial activity levels of ",
+      {
+        "type": "math",
+        "value": "{}^{113m}\\text{In}"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "{}^{99m}\\text{Tc}"
+      },
+      " in their respective samples are 100 Gigabecquerels (GBq) and 20 GBq, the time at which their activity levels become equal is _______ hours.",
+      "(Round off to one decimal place)"
+    ],
+    "topics": [
+      "bm-single-photon-emission-computed-tomography"
+    ],
+    "answer": {
+      "min": 5.2,
+      "max": 5.5
+    },
+    "page": 42
+  },
+  {
+    "n": 63,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The figure below shows the impulse response of a linear time-invariant (LTI) system, ",
+      {
+        "type": "math",
+        "value": "h[n] = [0, 0.6, 0.8, 0.5, 0.3, 0]"
+      },
+      ". For an input ",
+      {
+        "type": "math",
+        "value": "x[n] = [1, 0.6, 0, 0, 0, 0]"
+      },
+      ", the maximum value of its output ",
+      {
+        "type": "math",
+        "value": "y[n]"
+      },
+      " is ____________",
+      "(Round off to one decimal place)",
+      {
+        "type": "image",
+        "assetId": "bm26_q63"
+      }
+    ],
+    "topics": [
+      "bm-convolution-and-correlation"
+    ],
+    "answer": {
+      "min": 1.1,
+      "max": 1.2
+    },
+    "page": 43
+  },
+  {
+    "n": 64,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "In the following digital circuit, the delay of both the NAND gates is 4 nanoseconds (ns) and the delay of the NOT gate is 1 ns. If a 10 MHz clock signal with 50% duty cycle is provided as the input, the duty cycle of the output is _________%",
+      "(Answer in integer)",
+      {
+        "type": "image",
+        "assetId": "bm26_q64"
+      }
+    ],
+    "topics": [
+      "bm-combinational-logic-circuits"
+    ],
+    "answer": 55,
+    "page": 43
+  },
+  {
+    "n": 65,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Solid polymeric particles of diameter 20 micrometers (µm) are suspended in water such that the concentration of polymeric particles in the solution is 1% weight/volume (w/v). If the mass density of the polymeric particle is 1 g/cm³, the number of polymeric particles present in 1 mL of this solution is ______ ×10⁶.",
+      "(Round off to one decimal place)"
+    ],
+    "topics": [
+      "bm-polymeric"
+    ],
+    "answer": {
+      "min": 2,
+      "max": 3
+    },
+    "page": 43
+  }
+]
