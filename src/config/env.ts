@@ -10,6 +10,15 @@ const schema = z.object({
   CORS_ORIGINS: z.string().default('*'),
   RATE_LIMIT_WINDOW_MS: z.coerce.number().int().positive().default(60_000),
   RATE_LIMIT_MAX: z.coerce.number().int().positive().default(120),
+  /** Search embeds the query, so it has its own, smaller limit per window. */
+  SEARCH_RATE_LIMIT_MAX: z.coerce.number().int().positive().default(30),
+  /** Results less similar than this are dropped. Calibrate on the real corpus. */
+  SEARCH_SIMILARITY_FLOOR: z.coerce.number().min(-1).max(1).default(0.2),
+  /** Embedding provider (OpenAI-compatible). Search answers 503 without a key. */
+  EMBEDDING_API_KEY: z.string().optional(),
+  EMBEDDING_BASE_URL: z.string().default('https://gen.pollinations.ai/v1'),
+  EMBEDDING_MODEL: z.string().default('openai-3-small'),
+  EMBEDDING_DIMENSIONS: z.coerce.number().int().positive().default(768),
 });
 
 const parsed = schema.safeParse(process.env);

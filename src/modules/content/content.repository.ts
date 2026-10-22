@@ -272,6 +272,16 @@ export class ContentRepository {
     return rows[0];
   }
 
+  /** Published questions by id, in no particular order. */
+  async questionsByIds(ids: string[]): Promise<QuestionRow[]> {
+    if (ids.length === 0) return [];
+    const { rows } = await this.db.query<QuestionRow>(
+      `${QUESTION_SELECT} where q.id = any($1) and q.status = 'published'`,
+      [ids],
+    );
+    return rows;
+  }
+
   async topicsOf(questionIds: string[]): Promise<Map<string, TopicRef[]>> {
     const map = new Map<string, TopicRef[]>();
     if (questionIds.length === 0) return map;
@@ -326,7 +336,7 @@ const ANSWER_SELECT = `select a.question_id as "questionId", a.type,
   from answers a`;
 
 /** WHERE clause for the question list. Filters combine with AND. */
-function buildWhere(f: QuestionFilter) {
+export function buildWhere(f: QuestionFilter) {
   const params: unknown[] = [];
   const clauses = [`q.status = 'published'`];
   const add = (sql: string, value: unknown) => {

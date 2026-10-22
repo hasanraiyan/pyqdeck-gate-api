@@ -10,11 +10,12 @@ import { logger } from '@/config/logger';
 import { errorHandler } from '@/common/middlewares/error-handler';
 import { notFound } from '@/common/middlewares/not-found';
 import { getDb, type Db } from '@/db/db';
+import type { Embedder } from '@/modules/search/embeddings';
 import { createApiRouter } from '@/routes';
 import { genRequestId } from '@/common/utils/request-id';
 
-/** `db` is injectable so tests can run on an in-process Postgres. */
-export function createApp(options: { db?: Db } = {}) {
+/** `db` and `embedder` are injectable so tests run on an in-process Postgres with no provider. */
+export function createApp(options: { db?: Db; embedder?: Embedder } = {}) {
   const app = express();
 
   app.disable('x-powered-by');
@@ -43,7 +44,7 @@ export function createApp(options: { db?: Db } = {}) {
 
   app.use(
     '/api/v1',
-    createApiRouter(() => options.db ?? getDb()),
+    createApiRouter(() => options.db ?? getDb(), options.embedder),
   );
 
   app.use(notFound);

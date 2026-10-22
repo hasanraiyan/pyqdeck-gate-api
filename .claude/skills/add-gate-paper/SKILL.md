@@ -10,7 +10,7 @@ Work in `pyqdeck-gate-api` (the backend repo). The format is in `CONTENT.md`; th
 ## 0. Find the files
 
 - Question papers: `https://gate2027.iitm.ac.in/static/doc/download/<YEAR>/QPs/<NAME>.pdf` (CS1, CS2, DA, ...).
-- Answer keys: `https://gate2027.iitm.ac.in/static/doc/download/<YEAR>/Keys/<NAME>_Keys.pdf`.
+- Answer keys: `https://gate2027.iitm.ac.in/static/doc/download/<YEAR>/Keys/<NAME>_Keys.pdf` for 2026, but `.../download/2025_Key/CS1_Keys.pdf` for 2025 (and 2025 papers are `.../download/2025/CS12025.pdf`). The folder differs by year: always list the download page first.
 - Not sure of the names? `curl -s https://gate2027.iitm.ac.in/download -A "Mozilla/5.0" | grep -o 'static/doc/download/<YEAR>[^"]*'`. Older years use another pattern (`<year>/cs_<year>.pdf`).
 - Syllabus: `https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/<CODE>_GATE2027_Syllabus.pdf`.
 

@@ -15,6 +15,8 @@ import {
   removeQuestions,
   showQuestions,
 } from '@/cli/ops';
+import { providerEmbedder } from '@/modules/search/embeddings';
+import { syncEmbeddings } from '@/modules/search/sync';
 import { downloadPdf, parsePages, pdfImage, pdfInfo, pdfText } from '@/cli/pdf';
 
 /**
@@ -57,6 +59,20 @@ function host() {
     return new URL(process.env.DATABASE_URL ?? '').host || 'unknown host';
   } catch {
     return 'unknown host';
+  }
+}
+
+/**
+ * Brings the search index up to date after content went live. A failure never
+ * blocks publishing: the content is live, and "gate embed" catches up later.
+ */
+async function embedAfterPublish() {
+  try {
+    const r = await syncEmbeddings(getDb(), providerEmbedder);
+    if (!opts().json) console.log(`Search index: ${JSON.stringify(r)}`);
+  } catch (err) {
+    const message = err instanceof Error ? err.message : String(err);
+    console.error(`warning: search index not updated (${message}). Run "gate embed" later.`);
   }
 }
 
@@ -119,6 +135,7 @@ program
         return;
       }
       const summary = await importContent(getDb(), content, { publish: o.publish, prune: o.prune });
+      if (o.publish) await embedAfterPublish();
       print(
         { database: host(), ...summary },
         `${r.text}\nWritten to ${host()}: ${JSON.stringify(summary)}${o.publish ? '' : '\nNew questions are drafts: run "gate publish <edition>" to show them.'}`,
@@ -136,6 +153,7 @@ for (const status of ['publish', 'unpublish'] as const) {
           ? edition
           : `ed_${edition.toLowerCase().replaceAll('-', '_')}`;
         const n = await setEditionStatus(getDb(), id, status === 'publish' ? 'published' : 'draft');
+        await embedAfterPublish();
         print(
           { edition: id, questions: n },
           `${n} questions of ${id} are now ${status === 'publish' ? 'published' : 'drafts'}.`,
@@ -143,6 +161,19 @@ for (const status of ['publish', 'unpublish'] as const) {
       }),
     );
 }
+
+program
+  .command('embed')
+  .description('bring the search index in step with the published questions')
+  .action(
+    run(async () => {
+      const r = await syncEmbeddings(getDb(), providerEmbedder);
+      print(
+        { database: host(), ...r },
+        `${host()}: ${r.added} added, ${r.refreshed} refreshed, ${r.dropped} dropped, ${r.total} published questions.`,
+      );
+    }),
+  );
 
 // --- files -----------------------------------------------------------------
 

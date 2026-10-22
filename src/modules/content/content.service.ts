@@ -194,7 +194,10 @@ export class ContentService {
 }
 
 /** A question as the app reads it. Never carries an answer (FR-API-02). */
-function questionJson(q: QuestionRow, topics: { id: string; name: string; subject: string }[]) {
+export function questionJson(
+  q: QuestionRow,
+  topics: { id: string; name: string; subject: string }[],
+) {
   return {
     id: q.id,
     paper: { code: q.paperCode, name: q.paperName },
