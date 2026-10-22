@@ -33,3 +33,23 @@ while the server is awake. A sleeping Render free instance does not run timers: 
 3. **More than one instance.** Each instance has its own memory cache (and its own `/admin/cache/clear`). Rely on the CDN for shared caching, or move the cache to Redis (e.g. Upstash).
 4. **Many more questions.** In-memory search is fine for tens of thousands of questions. Beyond that, move vectors to `pgvector` with an HNSW index.
 5. **Measure.** Read `Server-Timing` in the browser, and use `pg_stat_statements` / `EXPLAIN ANALYZE` on Neon for slow queries.
+
+## Load test and baseline
+
+```
+pnpm loadtest --url https://<api>.onrender.com                # 10 connections x 10 s per endpoint
+pnpm loadtest --url ... --out loadtest-results/before.json    # keep a baseline
+pnpm loadtest --url ... --compare loadtest-results/before.json
+```
+
+It finds a real paper, edition and questions through the API, then hits each endpoint plus a mixed "student
+session". Output: req/s and p50 / p97.5 / p99 latency, `SLOW` when p99 is over 500 ms, and a before/after
+change when `--compare` is given. `--search` adds `/search` (one embedding call per new query).
+
+- The API rate-limits each IP (`RATE_LIMIT_MAX`, default 120/min). Test a local server started with
+  `RATE_LIMIT_MAX=1000000 SEARCH_RATE_LIMIT_MAX=1000000`. On production, 429 answers are counted apart and flagged.
+- Answers come from the in-memory cache after the first request, so the numbers show the cache path. To
+  measure the database itself, start a test server with `CONTENT_CACHE_TTL_MS=0`.
+- A run from your laptop includes the network to Render. Run it once local and once against production: the
+  difference is network + hosting, the local number is the code + Neon.
+- The first line (cold check) times one request before the test, so a sleeping Render/Neon shows up there.
