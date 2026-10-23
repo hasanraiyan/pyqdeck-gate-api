@@ -2,14 +2,14 @@ import path from 'node:path';
 import compression from 'compression';
 import cors from 'cors';
 import express from 'express';
-import { rateLimit } from 'express-rate-limit';
 import helmet from 'helmet';
 import { pinoHttp } from 'pino-http';
 import { env } from '@/config/env';
 import { logger } from '@/config/logger';
 import { errorHandler } from '@/common/middlewares/error-handler';
 import { notFound } from '@/common/middlewares/not-found';
-import { clientKey } from '@/common/middlewares/client-ip';
+import { limiter } from '@/common/middlewares/rate-limit';
+import { closeOnShutdown } from '@/common/http/graceful-shutdown';
 import { getDb, type Db } from '@/db/db';
 import type { Embedder } from '@/modules/search/embeddings';
 import { createApiRouter } from '@/routes';
@@ -28,6 +28,8 @@ export function createApp(
     /** Shared with the scheduler in server.ts; created on demand when omitted. */
     embedJob?: EmbedJob;
     adminToken?: string;
+    /** Requests per window and visitor; defaults to RATE_LIMIT_MAX. */
+    rateLimitMax?: number;
   } = {},
 ) {
   const app = express();
@@ -35,23 +37,40 @@ export function createApp(
   app.disable('x-powered-by');
   app.set('trust proxy', 1);
 
+  app.use(closeOnShutdown);
   app.use(serverTiming);
   app.use(pinoHttp({ logger, genReqId: genRequestId }));
   app.use(helmet());
   app.use(
     cors({
       origin: env.CORS_ORIGINS === '*' ? true : env.CORS_ORIGINS.split(',').map((o) => o.trim()),
+      // The app names its build on every request (NFR-VER-06); a web build needs them allowed.
+      allowedHeaders: [
+        'Content-Type',
+        'Authorization',
+        'Accept',
+        'If-None-Match',
+        'X-App-Version',
+        'X-App-Build',
+      ],
+      // Browser apps can only read these response headers when they are listed.
+      exposedHeaders: [
+        'X-Request-Id',
+        'Retry-After',
+        'RateLimit',
+        'RateLimit-Policy',
+        'Server-Timing',
+        'X-Content-Version',
+        'ETag',
+      ],
     }),
   );
   app.use(compression());
   app.use(express.json({ limit: '1mb' }));
   app.use(
-    rateLimit({
+    limiter({
       windowMs: env.RATE_LIMIT_WINDOW_MS,
-      limit: env.RATE_LIMIT_MAX,
-      keyGenerator: clientKey(env.TRUST_CLOUDFLARE_IP),
-      standardHeaders: 'draft-8',
-      legacyHeaders: false,
+      limit: options.rateLimitMax ?? env.RATE_LIMIT_MAX,
     }),
   );
 
@@ -63,13 +82,11 @@ export function createApp(
     }),
   );
 
-  app.use(
-    '/api/v1',
-    createApiRouter(() => options.db ?? getDb(), options.embedder, options),
-  );
+  const api = createApiRouter(() => options.db ?? getDb(), options.embedder, options);
+  app.use('/api/v1', api);
 
   app.use(notFound);
   app.use(errorHandler);
 
-  return app;
+  return Object.assign(app, { warm: api.warm, flushMetrics: api.flushMetrics });
 }

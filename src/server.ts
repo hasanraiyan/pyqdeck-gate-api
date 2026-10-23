@@ -1,11 +1,14 @@
 import { createApp } from '@/app';
 import { env } from '@/config/env';
 import { logger } from '@/config/logger';
-import { getDb, warmDb } from '@/db/db';
+import { gracefulShutdown } from '@/common/http/graceful-shutdown';
+import { closeDb, getDb, warmDb } from '@/db/db';
 import { providerEmbedder } from '@/modules/search/embeddings';
 import { EmbedJob, scheduleEmbedSync } from '@/modules/search/embed-job';
 
 // Routes and the scheduler share one job, so they never run two syncs at once.
+const METRICS_FLUSH_MS = 5 * 60_000;
+
 const embedJob = new EmbedJob(
   {
     query: (text, params) => getDb().query(text, params),
@@ -17,6 +20,14 @@ const app = createApp({ embedJob });
 const server = app.listen(env.PORT, () => {
   logger.info(`API listening on port ${env.PORT} (${env.NODE_ENV})`);
   warmDb(logger, env.DATABASE_KEEPALIVE_MINUTES);
+  // Computes the syllabus counts now, so the first student does not wait for them.
+  if (env.DATABASE_URL) {
+    void app.warm().then(() => logger.info('content cache warmed'));
+    // Request counts per app version go to the database every few minutes, never per request.
+    setInterval(() => {
+      app.flushMetrics().catch((err: unknown) => logger.warn({ err }, 'metrics flush failed'));
+    }, METRICS_FLUSH_MS).unref();
+  }
   if (env.EMBED_ON_START || env.EMBED_INTERVAL_MINUTES > 0) {
     if (env.EMBEDDING_API_KEY) {
       scheduleEmbedSync(embedJob, {
@@ -29,18 +40,20 @@ const server = app.listen(env.PORT, () => {
   }
 });
 
-function shutdown(signal: string) {
-  logger.info(`${signal} received, shutting down`);
-  server.close((err) => {
-    if (err) {
-      logger.error({ err }, 'Error while closing server');
-      process.exit(1);
-    }
-    process.exit(0);
-  });
-  // Force exit if connections hang.
-  setTimeout(() => process.exit(1), 10_000).unref();
-}
+// Proxies (Render, Cloudflare) reuse connections for about a minute. Node closes idle ones after
+// 5 s by default, and a request sent on a connection that is just being closed shows up as a 502.
+server.keepAliveTimeout = 65_000;
+server.headersTimeout = 66_000;
+
+const shutdown = gracefulShutdown({
+  server,
+  logger,
+  onClose: async () => {
+    // Do not lose the last minutes of counts on a deploy.
+    if (env.DATABASE_URL) await app.flushMetrics().catch(() => undefined);
+    await closeDb();
+  },
+});
 
 process.on('SIGTERM', () => shutdown('SIGTERM'));
 process.on('SIGINT', () => shutdown('SIGINT'));

@@ -5,6 +5,8 @@ export class AppError extends Error {
     message: string,
     public readonly code: string = 'ERROR',
     public readonly details?: unknown,
+    /** Extra response headers, such as `Retry-After`. */
+    public readonly headers?: Record<string, string>,
   ) {
     super(message);
     this.name = 'AppError';
