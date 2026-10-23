@@ -52,6 +52,8 @@ export function createApp(
         'If-None-Match',
         'X-App-Version',
         'X-App-Build',
+        'Mcp-Session-Id',
+        'Mcp-Protocol-Version',
       ],
       // Browser apps can only read these response headers when they are listed.
       exposedHeaders: [
@@ -84,6 +86,8 @@ export function createApp(
 
   const api = createApiRouter(() => options.db ?? getDb(), options.embedder, options);
   app.use('/api/v1', api);
+  // Public and read-only, so it needs no token; the limiter above still applies.
+  app.all('/mcp', api.mcp);
 
   app.use(notFound);
   app.use(errorHandler);
