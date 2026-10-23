@@ -71,10 +71,10 @@ so a new endpoint must be added to `src/modules/docs/openapi.ts`.
 `POST /mcp` speaks MCP over Streamable HTTP (stateless). It has no auth: both tools only read what
 the REST API already serves to everyone, and the normal rate limit applies.
 
-| Tool | Actions (`action` + `level`) |
-| --- | --- |
-| `browse_syllabus` | `list` paper / version, `get` paper / subject / topic, `search` |
-| `browse_content` | `list` edition, `get` edition / question / answer / answer_key, `search` question, `semantic_search` question |
+| Tool              | Actions (`action` + `level`)                                                                                  |
+| ----------------- | ------------------------------------------------------------------------------------------------------------- |
+| `browse_syllabus` | `list` paper / version, `get` paper / subject / topic, `search`                                               |
+| `browse_content`  | `list` edition, `get` edition / question / answer / answer_key, `search` question, `semantic_search` question |
 
 Answers (and the answer key) are included. Write tools (`manage_*` with create / read / update /
 patch / delete / bulk_*) are not part of this server.
