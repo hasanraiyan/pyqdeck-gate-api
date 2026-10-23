@@ -199,3 +199,50 @@ describe('answers that are too long', () => {
     expect(data.has_more).toBe(false);
   });
 });
+
+describe('MCP on its own domain', () => {
+  const domain = 'gate.mcp.pyqdeck.in';
+  let own: ReturnType<typeof createApp>;
+  let closeOwn: () => Promise<void>;
+
+  beforeAll(async () => {
+    const seeded = await seededDb();
+    closeOwn = () => seeded.pg.close();
+    own = createApp({ db: seeded.db, mcpDomain: domain });
+  }, 60_000);
+  afterAll(() => closeOwn());
+
+  const list = { jsonrpc: '2.0', id: 1, method: 'tools/list', params: {} };
+  const post = (path: string, host: string) =>
+    request(own)
+      .post(path)
+      .set('Host', host)
+      .set('Accept', 'application/json, text/event-stream')
+      .set('MCP-Protocol-Version', '2025-06-18')
+      .send(list);
+
+  it('answers MCP at / and /mcp on that domain', async () => {
+    for (const path of ['/', '/mcp']) {
+      const res = await post(path, domain);
+      expect(res.status).toBe(200);
+      expect(res.text).toContain('browse_syllabus');
+    }
+  });
+
+  it('matches the domain without caring about case', async () => {
+    expect((await post('/mcp', 'GATE.MCP.pyqdeck.in')).status).toBe(200);
+  });
+
+  it('serves nothing but MCP on that domain, apart from health', async () => {
+    const api = await request(own).get('/api/v1/papers').set('Host', domain);
+    expect(api.status).toBe(404);
+    expect((await request(own).get('/api/v1/health').set('Host', domain)).status).toBe(200);
+  });
+
+  it('turns /mcp off on every other domain, and leaves the REST API there', async () => {
+    expect((await post('/mcp', 'api.pyqdeck.in')).status).toBe(404);
+    expect((await request(own).get('/api/v1/papers').set('Host', 'api.pyqdeck.in')).status).toBe(
+      200,
+    );
+  });
+});

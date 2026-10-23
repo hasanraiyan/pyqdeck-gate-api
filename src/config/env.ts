@@ -24,6 +24,21 @@ const schema = z.object({
   EMBED_INTERVAL_MINUTES: z.coerce.number().int().min(0).default(0),
   /** While the server is awake, run `select 1` this often so Neon (suspends after ~5 min idle) stays warm. 0 = off. */
   DATABASE_KEEPALIVE_MINUTES: z.coerce.number().int().min(0).default(4),
+  /**
+   * Host that serves the MCP server, e.g. gate.mcp.pyqdeck.in. Set: that host answers MCP at / and
+   * /mcp (and nothing else), and /mcp is off on every other host. Unset: /mcp works on any host.
+   */
+  MCP_DOMAIN: z
+    .string()
+    .optional()
+    .transform(
+      (v) =>
+        v
+          ?.trim()
+          .toLowerCase()
+          .replace(/^https?:\/\//, '')
+          .replace(/[/:].*$/, '') || undefined,
+    ),
   CORS_ORIGINS: z.string().default('*'),
   RATE_LIMIT_WINDOW_MS: z.coerce.number().int().positive().default(60_000),
   RATE_LIMIT_MAX: z.coerce.number().int().positive().default(300),

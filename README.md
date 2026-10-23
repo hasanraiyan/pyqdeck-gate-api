@@ -76,6 +76,11 @@ the REST API already serves to everyone, and the normal rate limit applies.
 | `browse_syllabus` | `list` paper / version, `get` paper / subject / topic, `search`                                               |
 | `browse_content`  | `list` edition, `get` edition / question / answer / answer_key, `search` question, `semantic_search` question |
 
+To give it its own domain (for example `gate.mcp.pyqdeck.in`), add that domain to the same Render
+service and set `MCP_DOMAIN=gate.mcp.pyqdeck.in`. That host then answers MCP at `/` and `/mcp` and
+nothing else, `/mcp` is off on the API domain, and the REST API stays on the API domain. Without
+`MCP_DOMAIN`, `/mcp` works on any host.
+
 Answers (and the answer key) are included. Write tools (`manage_*` with create / read / update /
 patch / delete / bulk_*) are not part of this server.
 
