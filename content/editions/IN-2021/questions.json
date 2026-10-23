@@ -1,0 +1,1104 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Getting to the top is ________ than staying on top.",
+    "options": {
+      "A": "more easy",
+      "B": "much easy",
+      "C": "easiest",
+      "D": "easier"
+    },
+    "topics": [
+      "ga-basic-english-grammar-tenses-articles-adjectives-preposition"
+    ],
+    "answer": "D",
+    "page": 1
+  },
+  {
+    "n": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "image",
+        "assetId": "in21_q02"
+      },
+      "The mirror image of the above text about the x-axis is"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "in21_q02_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "in21_q02_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "in21_q02_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "in21_q02_d"
+        }
+      ]
+    },
+    "topics": [
+      "ga-transformation-of-shapes-translation-rotation-scaling-mirror"
+    ],
+    "answer": "B",
+    "page": 2
+  },
+  {
+    "n": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "In a company, 35% of the employees drink coffee, 40% of the employees drink tea and 10% of the employees drink both tea and coffee. What % of employees drink neither tea nor coffee?",
+    "options": {
+      "A": "15",
+      "B": "25",
+      "C": "35",
+      "D": "40"
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "C",
+    "page": 2
+  },
+  {
+    "n": 4,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "$\\oplus$ and $\\odot$ are two operators on numbers $p$ and $q$ such that\n\n$$p \\oplus q = \\frac{p^2 + q^2}{pq} \\quad \\text{and} \\quad p \\odot q = \\frac{p^2}{q};$$\n\nIf $x \\oplus y = 2 \\odot 2$, then $x =$",
+    "options": {
+      "A": "$\\frac{y}{2}$",
+      "B": "$y$",
+      "C": "$\\frac{3y}{2}$",
+      "D": "$2y$"
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "B",
+    "page": 3
+  },
+  {
+    "n": 5,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Four persons P, Q, R and S are to be seated in a row, all facing the same direction, but not necessarily in the same order. P and R cannot sit adjacent to each other. S should be seated to the right of Q. The number of distinct seating arrangements possible is:",
+    "options": {
+      "A": "2",
+      "B": "4",
+      "C": "6",
+      "D": "8"
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "C",
+    "page": 3
+  },
+  {
+    "n": 6,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Statement: Either P marries Q or X marries Y\n\nAmong the options below, the logical NEGATION of the above statement is:",
+    "options": {
+      "A": "P does not marry Q and X marries Y.",
+      "B": "Neither P marries Q nor X marries Y.",
+      "C": "X does not marry Y and P marries Q.",
+      "D": "P marries Q and X marries Y."
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "B",
+    "page": 4
+  },
+  {
+    "n": 7,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Consider two rectangular sheets, Sheet M and Sheet N of dimensions 6 cm x 4 cm each.\n\nFolding operation 1: The sheet is folded into half by joining the short edges of the current shape.\n\nFolding operation 2: The sheet is folded into half by joining the long edges of the current shape.\n\nFolding operation 1 is carried out on Sheet M three times.\n\nFolding operation 2 is carried out on Sheet N three times.\n\nThe ratio of perimeters of the final folded shape of Sheet N to the final folded shape of Sheet M is _____.",
+    "options": {
+      "A": "13 : 7",
+      "B": "3 : 2",
+      "C": "7 : 5",
+      "D": "5 : 13"
+    },
+    "topics": [
+      "ga-paper-folding-cutting-and-patterns-in-2-and-3-dimensions"
+    ],
+    "answer": "A",
+    "page": 4
+  },
+  {
+    "n": 8,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "image",
+        "assetId": "in21_q08"
+      },
+      "Five line segments of equal lengths, PR, PS, QS, QT and RT are used to form a star as shown in the figure above.\n\nThe value of $\\theta$, in degrees, is _____."
+    ],
+    "options": {
+      "A": "36",
+      "B": "45",
+      "C": "72",
+      "D": "108"
+    },
+    "topics": [
+      "ga-mensuration-and-geometry"
+    ],
+    "answer": "A",
+    "page": 5
+  },
+  {
+    "n": 9,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "A function, $\\lambda$, is defined by\n\n$$\\lambda(p, q) = \\begin{cases} (p-q)^2, & \\text{if } p \\ge q, \\\\ p + q, & \\text{if } p < q. \\end{cases}$$\n\nThe value of the expression $\\frac{\\lambda(-(-3+2), (-2+3))}{(-(-2+1))}$ is:",
+    "options": {
+      "A": "$-1$",
+      "B": "$0$",
+      "C": "$\\frac{16}{3}$",
+      "D": "$16$"
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "B",
+    "page": 5
+  },
+  {
+    "n": 10,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Humans have the ability to construct worlds entirely in their minds, which don’t exist in the physical world. So far as we know, no other species possesses this ability. This skill is so important that we have different words to refer to its different flavors, such as imagination, invention and innovation.\n\nBased on the above passage, which one of the following is TRUE?",
+    "options": {
+      "A": "No species possess the ability to construct worlds in their minds.",
+      "B": "The terms imagination, invention and innovation refer to unrelated skills.",
+      "C": "We do not know of any species other than humans who possess the ability to construct mental worlds.",
+      "D": "Imagination, invention and innovation are unrelated to the ability to construct mental worlds."
+    },
+    "topics": [
+      "ga-reading-and-comprehension"
+    ],
+    "answer": "C",
+    "page": 6
+  },
+  {
+    "n": 11,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Consider the row vectors $v = (1, 0)$ and $w = (2, 0)$. The rank of the matrix $M = 2v^T v + 3w^T w$, where the superscript $T$ denotes the transpose, is",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "topics": [
+      "in-consistency-and-rank"
+    ],
+    "answer": "A",
+    "page": 7
+  },
+  {
+    "n": 12,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Consider the sequence $x_n = 0.5x_{n-1} + 1, n = 1, 2, \\dots$ with $x_0 = 0$. Then $\\lim_{n \\to \\infty} x_n$ is",
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "2",
+      "D": "$\\infty$"
+    },
+    "topics": [
+      "in-functions-limits-continuity"
+    ],
+    "answer": "C",
+    "page": 7
+  },
+  {
+    "n": 13,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "An infinitely long line, with uniform positive charge density, lies along the z-axis. In cylindrical coordinates $(r, \\phi, z)$, at any point $\\vec{P}$ not on the z-axis, the direction of the electric field is",
+    "options": {
+      "A": "$\\hat{r}$",
+      "B": "$\\hat{\\phi}$",
+      "C": "$\\hat{z}$",
+      "D": "$\\frac{(\\hat{r} + \\hat{z})}{\\sqrt{2}}$"
+    },
+    "topics": [
+      "in-electric-field-intensity-and-flux-density"
+    ],
+    "answer": "A",
+    "page": 7
+  },
+  {
+    "n": 14,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The input-output relationship of an LTI system is given below.",
+      {
+        "type": "image",
+        "assetId": "in21_q14_sys"
+      },
+      "For an input $x[n]$ shown below",
+      {
+        "type": "image",
+        "assetId": "in21_q14_inp"
+      },
+      "the peak value of the output when $x[n]$ passes through $h$ is _____."
+    ],
+    "options": {
+      "A": "2",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+    },
+    "topics": [
+      "in-continuous-and-discrete-time-systems"
+    ],
+    "answer": "C",
+    "page": 8
+  },
+  {
+    "n": 15,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "In an ac main, the rms voltage $V_{ac}$, rms current $I_{ac}$ and power $W_{ac}$ are measured as: $V_{ac} = 100\\text{ V} \\pm 1\\%$, $I_{ac} = 1\\text{ A} \\pm 1\\%$ and $W_{ac} = 50\\text{ W} \\pm 2\\%$ (errors are with respect to readings). The percentage error in calculating the power factor using these readings is",
+    "options": {
+      "A": "1%",
+      "B": "2%",
+      "C": "3%",
+      "D": "4%"
+    },
+    "topics": [
+      "in-systematic-and-random-errors-uncertainty-accuracy"
+    ],
+    "answer": "D",
+    "page": 9
+  },
+  {
+    "n": 16,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Let $u(t)$ denote the unit step function. The bilateral Laplace transform of the function $f(t) = e^t u(-t)$ is _____.",
+    "options": {
+      "A": "$\\frac{1}{s-1}$ with real part of $s < 1$",
+      "B": "$\\frac{1}{s-1}$ with real part of $s > 1$",
+      "C": "$\\frac{-1}{s-1}$ with real part of $s < 1$",
+      "D": "$\\frac{-1}{s-1}$ with real part of $s > 1$"
+    },
+    "topics": [
+      "in-laplace-fourier-and-z-transforms"
+    ],
+    "answer": "C",
+    "page": 9
+  },
+  {
+    "n": 17,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Input-output characteristic of a temperature sensor is exponential for a",
+    "options": {
+      "A": "Thermistor",
+      "B": "Thermocouple",
+      "C": "Resistive Temperature Device (RTD)",
+      "D": "Mercury thermometer"
+    },
+    "topics": [
+      "in-temperature-measurement-thermocouple-rtd-thermistor"
+    ],
+    "answer": "A",
+    "page": 9
+  },
+  {
+    "n": 18,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "The signal $\\sin(\\sqrt{2\\pi} t)$ is",
+    "options": {
+      "A": "periodic with period $T = \\sqrt{2\\pi}$",
+      "B": "not periodic",
+      "C": "periodic with period $T = 2\\pi$",
+      "D": "periodic with period $T = 4\\pi^2$"
+    },
+    "topics": [
+      "in-periodic-aperiodic-and-impulse-signals"
+    ],
+    "answer": "B",
+    "page": 10
+  },
+  {
+    "n": 19,
+    "type": "MSQ",
+    "marks": 1,
+    "content": "The step response of a circuit is seen to have an oscillatory behaviour at the output with oscillations dying down after some time. The correct inference(s) regarding the transfer function from input to output is/are",
+    "options": {
+      "A": "that it is of at least second order.",
+      "B": "that it has at least one pole-pair that is underdamped.",
+      "C": "that it does not have a real pole.",
+      "D": "that it is a first order system."
+    },
+    "topics": [
+      "in-transient-response-and-steady-state-error"
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "page": 11
+  },
+  {
+    "n": 20,
+    "type": "MSQ",
+    "marks": 1,
+    "content": "For a 4-bit Flash type Analog to Digital Convertor (ADC) with full scale input voltage range “V”, which of the following statement(s) is/are true?",
+    "options": {
+      "A": "The ADC requires 15 comparators.",
+      "B": "The ADC requires one 4 to 2 priority encoder and 4 comparators.",
+      "C": "A change in the input voltage by $\\frac{V}{16}$ will always flip MSB of the output.",
+      "D": "A change in the input voltage by $\\frac{V}{16}$ will always flip the LSB of the output."
+    },
+    "topics": [
+      "in-analog-to-digital-converters-adc"
+    ],
+    "answer": [
+      "A",
+      "D"
+    ],
+    "page": 11
+  },
+  {
+    "n": 21,
+    "type": "MSQ",
+    "marks": 1,
+    "content": "A 16-bit microprocessor has twenty address lines ($A_0$ to $A_{19}$) and 16 data lines. The higher eight significant lines of the data bus of the processor are tied to the 8-data lines of a 16 Kbyte memory that can store one byte in each of its 16K address locations. The memory chip should map onto contiguous memory locations and occupy only 16 Kbyte of memory space. Which of the following statement(s) is/are correct with respect to the above design?",
+    "options": {
+      "A": "If the 16 Kbyte of memory chip is mapped with a starting address of 80000H, then the ending address will be 83FFFH.",
+      "B": "The active high chip-select needed to map the 16 Kbyte memory with a starting address at F0000H is given by the logic expression ($A_{19} \\cdot A_{18} \\cdot A_{17} \\cdot A_{16}$).",
+      "C": "The 16 Kbyte memory cannot be mapped with contiguous address locations with a starting address as 0F000H using only $A_{19}$ to $A_{14}$ for generating chip select.",
+      "D": "The above chip cannot be interfaced as the width of the data bus of the processor and the memory chip differs."
+    },
+    "topics": [
+      "in-microprocessors-microcontrollers-interfacing"
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "page": 12
+  },
+  {
+    "n": 22,
+    "type": "NAT",
+    "marks": 1,
+    "content": "A single-phase transformer has a magnetizing inductance of $250\\text{ mH}$ and a core loss resistance of $300\\ \\Omega$, referred to primary side. When excited with a $230\\text{ V}, 50\\text{ Hz}$ sinusoidal supply at the primary, the power factor of the input current drawn, with secondary on open circuit, is _____ (rounded off to two decimal places).",
+    "topics": [
+      "in-single-phase-transformers"
+    ],
+    "answer": {
+      "min": 0.24,
+      "max": 0.26
+    },
+    "page": 13
+  },
+  {
+    "n": 23,
+    "type": "NAT",
+    "marks": 1,
+    "content": "Taking $N$ as positive for clockwise encirclement, otherwise negative, the number of encirclements $N$ of $(-1, 0)$ in the Nyquist plot of $G(s) = \\frac{3}{s-1}$ is _____.",
+    "topics": [
+      "in-routh-and-nyquist-criteria"
+    ],
+    "answer": -1,
+    "page": 13
+  },
+  {
+    "n": 24,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The diode used in the circuit has a fixed voltage drop of $0.6\\text{ V}$ when forward biased. A signal $v_s$ is given to the ideal OpAmp as shown. When $v_s$ is at its positive peak, the output ($v_{OA}$) of the OpAmp in volts is _____.",
+      {
+        "type": "image",
+        "assetId": "in21_q24"
+      }
+    ],
+    "topics": [
+      "in-characteristics-of-ideal-and-practical-opamps"
+    ],
+    "answer": 1,
+    "page": 13
+  },
+  {
+    "n": 25,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The transistor $Q_1$ has a current gain $\\beta_1 = 99$ and the transistor $Q_2$ has a current gain $\\beta_2 = 49$. The current $I_{B2}$ in microampere is _____.",
+      {
+        "type": "image",
+        "assetId": "in21_q25"
+      }
+    ],
+    "topics": [
+      "in-bjt-and-mosfet-circuits-biasing-power-dissipation-dc"
+    ],
+    "answer": 10,
+    "page": 14
+  },
+  {
+    "n": 26,
+    "type": "NAT",
+    "marks": 1,
+    "content": "A $300\\text{ V}, 5\\text{ A}$, LPF wattmeter has a full scale of $300\\text{ W}$. The wattmeter can be used for loads supplied by $300\\text{ V}$ ac mains with a maximum power factor of _____ (rounded off to one decimal place).",
+    "topics": [
+      "in-measurement-of-voltage-current-and-power-in-dc-and-ac"
+    ],
+    "answer": 0.2,
+    "page": 14
+  },
+  {
+    "n": 27,
+    "type": "NAT",
+    "marks": 1,
+    "content": "A 10-bit ADC has a full-scale of $10.230\\text{ V}$, when the digital output is $(11\\ 1111\\ 1111)_2$. The quantization error of the ADC in millivolt is _____.",
+    "topics": [
+      "in-specifications-of-adc-and-dac"
+    ],
+    "answer": {
+      "min": 4.9,
+      "max": 5.1
+    },
+    "page": 14
+  },
+  {
+    "n": 28,
+    "type": "NAT",
+    "marks": 1,
+    "content": "A strain gage having nominal resistance of $1000\\ \\Omega$ has a gage factor of 2.5. If the strain applied to the gage is $100\\ \\mu\\text{m/m}$, its resistance in ohm will change to _____ (rounded off to two decimal places).",
+    "topics": [
+      "in-resistive-capacitive-inductive-piezoelectric-sensors"
+    ],
+    "answer": 1000.25,
+    "page": 14
+  },
+  {
+    "n": 29,
+    "type": "NAT",
+    "marks": 1,
+    "content": "Given: Density of mercury is $13,600\\text{ kg/m}^3$ and acceleration due to gravity is $9.81\\text{ m/s}^2$. Atmospheric pressure is $101\\text{ kPa}$. In a mercury U-tube manometer, the difference between the heights of the liquid in the U tube is $1\\text{ cm}$. The differential pressure being measured in pascal is _____ (rounded off to the nearest integer).",
+    "topics": [
+      "in-pressure-measurement-including-low-and-high-pressure"
+    ],
+    "answer": {
+      "min": 1333,
+      "max": 1360
+    },
+    "page": 14
+  },
+  {
+    "n": 30,
+    "type": "NAT",
+    "marks": 1,
+    "content": "A piezoresistive pressure sensor has a sensitivity of $1\\text{ (mV/V)/kPa}$. The sensor is excited with a dc supply of $10\\text{ V}$ and the output is read using a $3\\frac{1}{2}$ digit $200\\text{ mV}$ full-scale digital multimeter. The resolution of the measurement set-up, in pascal is _____.",
+    "topics": [
+      "in-pressure-measurement-including-low-and-high-pressure"
+    ],
+    "answer": 10,
+    "page": 14
+  },
+  {
+    "n": 31,
+    "type": "NAT",
+    "marks": 1,
+    "content": "An amplitude modulation (AM) scheme uses tone modulation, with modulation index of 0.6. The power efficiency of the AM scheme is _____ % (rounded off to one decimal place).",
+    "topics": [
+      "in-amplitude-frequency-modulation-demodulation-pcm"
+    ],
+    "answer": {
+      "min": 15,
+      "max": 15.5
+    },
+    "page": 15
+  },
+  {
+    "n": 32,
+    "type": "NAT",
+    "marks": 1,
+    "content": "When the movable arm of a Michelson interferometer in vacuum ($n = 1$) is moved by $325\\ \\mu\\text{m}$, the number of fringe crossings is 1000. The wavelength of the laser used in nanometers is _____.",
+    "topics": [
+      "in-interferometer-applications-in-metrology"
+    ],
+    "answer": 650,
+    "page": 15
+  },
+  {
+    "n": 33,
+    "type": "NAT",
+    "marks": 1,
+    "content": "Consider the function $f(x) = -x^2 + 10x + 100$. The minimum value of the function in the interval $[5, 10]$ is _____.",
+    "topics": [
+      "in-maxima-and-minima"
+    ],
+    "answer": 100,
+    "page": 15
+  },
+  {
+    "n": 34,
+    "type": "NAT",
+    "marks": 1,
+    "content": "Let $f(z) = \\frac{1}{z^2 + 6z + 9}$ defined in the complex plane. The integral $\\oint_c f(z)dz$ over the contour of a circle $c$ with center at the origin and unit radius is _____.",
+    "topics": [
+      "in-cauchy-s-integral-theorem-and-integral-formula"
+    ],
+    "answer": 0,
+    "page": 15
+  },
+  {
+    "n": 35,
+    "type": "NAT",
+    "marks": 1,
+    "content": "The determinant of the matrix $M$ shown below is _____.\n\n$$M = \\begin{bmatrix} 1 & 2 & 0 & 0 \\\\ 3 & 4 & 0 & 0 \\\\ 0 & 0 & 4 & 3 \\\\ 0 & 0 & 2 & 1 \\end{bmatrix}$$",
+    "topics": [
+      "in-matrix-algebra"
+    ],
+    "answer": 4,
+    "page": 15
+  },
+  {
+    "n": 36,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "$$f(z) = (z-1)^{-1} - 1 + (z-1) - (z-1)^2 + \\cdots$$\nis the series expansion of",
+    "options": {
+      "A": "$\\frac{-1}{z(z-1)}$ for $|z-1| < 1$",
+      "B": "$\\frac{1}{z(z-1)}$ for $|z-1| < 1$",
+      "C": "$\\frac{1}{(z-1)^2}$ for $|z-1| < 1$",
+      "D": "$\\frac{-1}{(z-1)}$ for $|z-1| < 1$"
+    },
+    "topics": [
+      "in-taylor-s-and-laurent-s-series"
+    ],
+    "answer": "B",
+    "page": 16
+  },
+  {
+    "n": 37,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "A single-phase transformer has maximum efficiency of 98%. The core losses are $80\\text{ W}$ and the equivalent winding resistance as seen from the primary side is $0.5\\ \\Omega$. The rated current on the primary side is $25\\text{ A}$. The percentage of the rated input current at which the maximum efficiency occurs is",
+    "options": {
+      "A": "35.7%",
+      "B": "50.6%",
+      "C": "80.5%",
+      "D": "100%"
+    },
+    "topics": [
+      "in-single-phase-transformers"
+    ],
+    "answer": "B",
+    "page": 16
+  },
+  {
+    "n": 38,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "A slip-ring induction motor is expected to be started by adding extra resistance in the rotor circuit. The benefit that is derived by adding extra resistance in the rotor circuit in comparison to the rotor being shorted is",
+    "options": {
+      "A": "The starting torque would be higher.",
+      "B": "The power factor at start will be lower.",
+      "C": "The starting current is higher.",
+      "D": "The losses at starting would be lower."
+    },
+    "topics": [
+      "in-electrical-machines-and-power-converters"
+    ],
+    "answer": "A",
+    "page": 16
+  },
+  {
+    "n": 39,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider a unity feedback configuration with a plant and a PID controller as shown in the figure. $G(s) = \\frac{1}{(s+1)(s+3)}$ and $C(s) = K\\frac{(s+3-j)(s+3+j)}{s}$ with $K$ being scalar. The closed loop is",
+      {
+        "type": "image",
+        "assetId": "in21_q39"
+      }
+    ],
+    "options": {
+      "A": "only stable for $K > 0$",
+      "B": "only stable for $K$ between -1 and +1",
+      "C": "only stable for $K < 0$",
+      "D": "stable for all values of $K$"
+    },
+    "topics": [
+      "in-routh-and-nyquist-criteria"
+    ],
+    "answer": "A",
+    "page": 17
+  },
+  {
+    "n": 40,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The output $V_o$ of the ideal OpAmp used in the circuit shown below is $5\\text{ V}$. Then the value of resistor $R_L$ in kilo ohm ($\\text{k}\\Omega$) is",
+      {
+        "type": "image",
+        "assetId": "in21_q40"
+      }
+    ],
+    "options": {
+      "A": "2.5",
+      "B": "5",
+      "C": "25",
+      "D": "50"
+    },
+    "topics": [
+      "in-characteristics-of-ideal-and-practical-opamps"
+    ],
+    "answer": "C",
+    "page": 18
+  },
+  {
+    "n": 41,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "A Boolean function $F$ of three variables $X, Y$, and $Z$ is given as\n\n$$F(X, Y, Z) = (X' + Y + Z) \\cdot (X + Y' + Z') \\cdot (X' + Y + Z') \\cdot (X'Y'Z' + X'YZ' + XYZ')$$\n\nWhich one of the following is true?",
+    "options": {
+      "A": "$F(X, Y, Z) = (X + Y + Z') \\cdot (X' + Y' + Z')$",
+      "B": "$F(X, Y, Z) = (X' + Y) \\cdot (X + Y' + Z')$",
+      "C": "$F(X, Y, Z) = X'Z' + YZ'$",
+      "D": "$F(X, Y, Z) = X'Y'Z + XYZ$"
+    },
+    "topics": [
+      "in-combinational-logic-circuits-mux-demux-boolean"
+    ],
+    "answer": "C",
+    "page": 18
+  },
+  {
+    "n": 42,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "A $10\\frac{1}{2}$ digit Counter-timer is set in the ‘frequency mode’ of operation (with $T_s = 1\\text{ s}$). For a specific input, the reading obtained is 1000. Without disconnecting this input, the Counter-timer is changed to operate in the ‘Period mode’ and the range selected is microseconds ($\\mu\\text{s}$, with $f_s = 1\\text{ MHz}$). The counter will then display",
+    "options": {
+      "A": "0",
+      "B": "10",
+      "C": "100",
+      "D": "1000"
+    },
+    "topics": [
+      "in-timer-counter-time-phase-frequency-measurements"
+    ],
+    "answer": "D",
+    "page": 19
+  },
+  {
+    "n": 43,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A J-type thermocouple has an output voltage $V_\\theta = (13650 + 50\\ \\theta_x)\\ \\mu\\text{V}$, where $\\theta_x$ is the junction temperature in Celsius ($^\\circ\\text{C}$). The thermocouple is used with reference junction compensation, as shown in the figure. The Instrumentation amplifier used has a gain $G = 20$. If $\\theta_{\\text{Ref}}$ is $1\\ ^\\circ\\text{C}$, for an input $\\theta_x$ of $100\\ ^\\circ\\text{C}$, the output $V_o$ of the instrumentation amplifier in millivolt is",
+      {
+        "type": "image",
+        "assetId": "in21_q43"
+      }
+    ],
+    "options": {
+      "A": "98 mV",
+      "B": "99 mV",
+      "C": "100 mV",
+      "D": "101 mV"
+    },
+    "topics": [
+      "in-temperature-measurement-thermocouple-rtd-thermistor"
+    ],
+    "answer": "B",
+    "page": 19
+  },
+  {
+    "n": 44,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A laser pulse is sent from ground level to the bottom of a concrete water tank at normal incidence. The tank is filled with water up to $2\\text{ m}$ below the ground level. The reflected pulse from the bottom of the tank travels back and hits the detector. The round-trip time elapsed between sending the laser pulse, the pulse hitting the bottom of the tank, reflecting back and sensed by the detector is $100\\text{ ns}$. The depth of the tank from ground level marked as $x$ in metre is _____.\n\n(Refractive index of water $n_{\\text{water}} = 1.3$ and velocity of light in air $c_{\\text{air}} = 3 \\times 10^8\\text{ m/s}$)",
+      {
+        "type": "image",
+        "assetId": "in21_q44"
+      }
+    ],
+    "options": {
+      "A": "9",
+      "B": "10",
+      "C": "11",
+      "D": "12"
+    },
+    "topics": [
+      "in-liquid-level-ph-conductivity-viscosity-measurement"
+    ],
+    "answer": "D",
+    "page": 20
+  },
+  {
+    "n": 45,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A $4 \\times 1$ multiplexer with two selector lines is used to realize a Boolean function $F$ having four Boolean variables $X, Y, Z$ and $W$ as shown below. $S_0$ and $S_1$ denote the least significant bit (LSB) and most significant bit (MSB) of the selector lines of the multiplexer respectively. $I_0, I_1, I_2, I_3$ are the input lines of the multiplexer.\n\nThe canonical sum of product representation of $F$ is",
+      {
+        "type": "image",
+        "assetId": "in21_q45"
+      }
+    ],
+    "options": {
+      "A": "$F(X, Y, Z, W) = \\Sigma\\ m(0, 1, 3, 14, 15)$",
+      "B": "$F(X, Y, Z, W) = \\Sigma\\ m(0, 1, 3, 11, 14)$",
+      "C": "$F(X, Y, Z, W) = \\Sigma\\ m(2, 5, 9, 11, 14)$",
+      "D": "$F(X, Y, Z, W) = \\Sigma\\ m(1, 3, 7, 9, 15)$"
+    },
+    "topics": [
+      "in-combinational-logic-circuits-mux-demux-boolean"
+    ],
+    "answer": "B",
+    "page": 21
+  },
+  {
+    "n": 46,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Given below is the diagram of a synchronous sequential circuit with one J-K flip-flop and one T flip-flop with their outputs denoted as A and B respectively, with $J_A = (A' + B')$, $K_A = (A + B)$, and $T_B = A$.\n\nStarting from the initial state $(AB = 00)$, the sequence of states $(AB)$ visited by the circuit is",
+      {
+        "type": "image",
+        "assetId": "in21_q46"
+      }
+    ],
+    "options": {
+      "A": "$00 \\to 01 \\to 10 \\to 11 \\to 00 \\dots$",
+      "B": "$00 \\to 10 \\to 01 \\to 11 \\to 00 \\dots$",
+      "C": "$00 \\to 10 \\to 11 \\to 01 \\to 00 \\dots$",
+      "D": "$00 \\to 01 \\to 11 \\to 00 \\dots$"
+    },
+    "topics": [
+      "in-sequential-circuits-fsm-flipflops-registers-counters"
+    ],
+    "answer": "B",
+    "page": 22
+  },
+  {
+    "n": 47,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Consider that $X$ and $Y$ are independent continuous valued random variables with uniform PDF given by $X \\sim U(2, 3)$ and $Y \\sim U(1, 4)$. Then $P(Y \\le X)$ is equal to _____ (rounded off to two decimal places).",
+    "topics": [
+      "in-discrete-and-continuous-distributions"
+    ],
+    "answer": {
+      "min": 0.45,
+      "max": 0.55
+    },
+    "page": 23
+  },
+  {
+    "n": 48,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Given $A = \\begin{pmatrix} 2 & 5 \\\\ 0 & 3 \\end{pmatrix}$. The value of the determinant $|A^4 - 5A^3 + 6A^2 + 2I| = $ _____.",
+    "topics": [
+      "in-eigenvalues-and-eigenvectors"
+    ],
+    "answer": 4,
+    "page": 23
+  },
+  {
+    "n": 49,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The figure below shows an electrically conductive bar of square cross-section resting on a plane surface. The bar of mass of $1\\text{ kg}$ has a depth of $0.5\\text{ m}$ along the $y$ direction. The coefficient of friction between the bar and the surface is 0.1. Assume the acceleration due to gravity to be $10\\text{ m/s}^2$. The system faces a uniform flux density $B = -1\\ \\hat{z}\\text{ T}$. At time $t = 0$, a current of $10\\text{ A}$ is switched onto the bar and is maintained.",
+      {
+        "type": "image",
+        "assetId": "in21_q49"
+      },
+      "When the bar has moved by $1\\text{ m}$, its speed in metre per second is _____ (rounded off to one decimal place)."
+    ],
+    "topics": [
+      "in-lorentz-force"
+    ],
+    "answer": {
+      "min": 2.7,
+      "max": 2.9
+    },
+    "page": 23
+  },
+  {
+    "n": 50,
+    "type": "NAT",
+    "marks": 2,
+    "content": "A toroid made of CRGO has an inner diameter of $10\\text{ cm}$ and an outer diameter of $14\\text{ cm}$. The thickness of the toroid is $2\\text{ cm}$. 200 turns of copper wire is wound on the core. $\\mu_o = 4\\pi \\times 10^{-7}\\text{ H/m}$ and $\\mu_R$ of CRGO is 3000. When a current of $5\\text{ mA}$ flows through the winding, the flux density in the core in millitesla is _____.",
+    "topics": [
+      "in-magnetomotive-force-reluctance-magnetic-circuits"
+    ],
+    "answer": 10,
+    "page": 23
+  },
+  {
+    "n": 51,
+    "type": "NAT",
+    "marks": 2,
+    "content": "An air cored coil having a winding resistance of $10\\ \\Omega$ is connected in series with a variable capacitor $C_x$. The series circuit is excited by a $10\\text{ V}$ sinusoidal voltage source of angular frequency $1000\\text{ rad/s}$. As the value of the capacitor is varied, a maximum voltage of $30\\text{ V}$ was observed across it. Neglecting skin-effect, the value of the inductance of the coil in millihenry is _____.",
+    "topics": [
+      "in-series-and-parallel-resonance-locus-diagrams"
+    ],
+    "answer": 30,
+    "page": 24
+  },
+  {
+    "n": 52,
+    "type": "NAT",
+    "marks": 2,
+    "content": "A household fan consumes $60\\text{ W}$ and draws a current of $0.3125\\text{ A (rms)}$ when connected to a $230\\text{ V (rms)}$ ac, $50\\text{ Hz}$ single phase mains. The reactive power drawn by the fan in VAr is _____ (rounded off to the nearest integer).",
+    "topics": [
+      "in-apparent-active-and-reactive-power-power-factor"
+    ],
+    "answer": {
+      "min": 39,
+      "max": 40
+    },
+    "page": 24
+  },
+  {
+    "n": 53,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Given $y(t) = e^{-3t}u(t) * u(t + 3)$, where $*$ denotes convolution operation. The value of $y(t)$ as $t \\to \\infty$ is _____ (rounded off to two decimal places).",
+    "topics": [
+      "in-continuous-and-discrete-time-systems"
+    ],
+    "answer": {
+      "min": 0.3,
+      "max": 0.35
+    },
+    "page": 24
+  },
+  {
+    "n": 54,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The input signal shown below",
+      {
+        "type": "image",
+        "assetId": "in21_q54_sig"
+      },
+      "is passed through the filter with the following taps",
+      {
+        "type": "image",
+        "assetId": "in21_q54_tap"
+      },
+      "The number of non-zero output samples is _____."
+    ],
+    "topics": [
+      "in-continuous-and-discrete-time-systems"
+    ],
+    "answer": 10,
+    "page": 24
+  },
+  {
+    "n": 55,
+    "type": "NAT",
+    "marks": 2,
+    "content": "A sinusoid $(\\sqrt{2}\\sin t)\\,\\mu(t)$, where $\\mu(t)$ is the step input, is applied to a system with transfer-function $G(s) = \\frac{1}{s+1}$. The amplitude of the steady state output is _____.",
+    "topics": [
+      "in-stability-and-frequency-response-analysis"
+    ],
+    "answer": {
+      "min": 0.95,
+      "max": 1.05
+    },
+    "page": 25
+  },
+  {
+    "n": 56,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Consider a system with transfer-function $G(s) = \\frac{2}{s+1}$. A unit step function $\\mu(t)$ is applied to the system, which results in an output $y(t)$. If $e(t) = y(t) - \\mu(t)$, then $\\lim_{t \\to \\infty} e(t)$ is _____.",
+    "topics": [
+      "in-transient-response-and-steady-state-error"
+    ],
+    "answer": 1,
+    "page": 25
+  },
+  {
+    "n": 57,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The circuit shown below uses an ideal OpAmp. Output Vo in volt is _____ (rounded off to one decimal place).",
+      {
+        "type": "image",
+        "assetId": "in21_q57"
+      }
+    ],
+    "topics": [
+      "in-characteristics-of-ideal-and-practical-opamps"
+    ],
+    "answer": {
+      "min": 1,
+      "max": 1.1
+    },
+    "page": 25
+  },
+  {
+    "n": 58,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "All the transistors used in the circuit are matched and have a current gain $\\beta$ of 20. Neglecting the Early effect, the current $I_{O4}$ in milliampere is _____.",
+      {
+        "type": "image",
+        "assetId": "in21_q58"
+      }
+    ],
+    "topics": [
+      "in-bjt-and-mosfet-circuits-biasing-power-dissipation-dc"
+    ],
+    "answer": 1,
+    "page": 26
+  },
+  {
+    "n": 59,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The power in a $400\\text{ V}$ (rms, line-line) three-phase, three-wire RYB sequence system is measured using the two wattmeters, as shown. The R-line current is $5\\angle 60^\\circ\\text{ A}$. Wattmeter $W_1$ in the R-line will read (in watt) _____.",
+      {
+        "type": "image",
+        "assetId": "in21_q59"
+      }
+    ],
+    "topics": [
+      "in-measurement-of-voltage-current-and-power-in-dc-and-ac"
+    ],
+    "answer": 0,
+    "page": 26
+  },
+  {
+    "n": 60,
+    "type": "NAT",
+    "marks": 2,
+    "content": "A $3\\frac{1}{2}$ digit, rectifier type digital meter is set to read in its $2000\\text{ V}$ range. A symmetrical square wave of frequency $50\\text{ Hz}$ and amplitude $\\pm 100\\text{ V}$ is measured using the meter. The meter will read _____.",
+    "topics": [
+      "in-true-rms-meters-voltage-current-scaling-transformers"
+    ],
+    "answer": 111,
+    "page": 27
+  },
+  {
+    "n": 61,
+    "type": "NAT",
+    "marks": 2,
+    "content": "A bar primary current transformer of rating 1000/1 A, 5VA, UPF has 995 secondary turns. It exhibits zero ratio error and phase error of 30 minutes at 1000 A with rated burden. The watt loss component of the primary excitation current in ampere is _____ (rounded off to one decimal place).",
+    "topics": [
+      "in-true-rms-meters-voltage-current-scaling-transformers"
+    ],
+    "answer": {
+      "min": 4.9,
+      "max": 5.1
+    },
+    "page": 27
+  },
+  {
+    "n": 62,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "In the bridge circuit shown, the voltmeter V showed zero when the value of the resistors are: $R_1 = 100\\ \\Omega, R_2 = 110\\ \\Omega$, and $R_3 = 90\\ \\Omega$. If $(R_1/R_2) = (R_A/R_B)$, the value of $R_4$ in ohm is _____.",
+      {
+        "type": "image",
+        "assetId": "in21_q62"
+      }
+    ],
+    "topics": [
+      "in-bridges-wheatstone-kelvin-maxwell-schering-wien"
+    ],
+    "answer": 99,
+    "page": 27
+  },
+  {
+    "n": 63,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "For the full bridge made of linear strain gages with gage factor 2 as shown in the diagram, $R_1 = R_2 = R_3 = R_4 = 100\\ \\Omega$ at $0\\ ^\\circ\\text{C}$ and strain is 0. The temperature coefficient of resistance of the strain gages used is $0.005\\text{ per }^\\circ\\text{C}$. All strain gages are made of same material and exposed to same temperature. While measuring a strain of 0.01 at a temperature of $50\\ ^\\circ\\text{C}$, the output $V_o$ in millivolt is _____ (rounded off to two decimal places).",
+      {
+        "type": "image",
+        "assetId": "in21_q63"
+      }
+    ],
+    "topics": [
+      "in-resistive-capacitive-inductive-piezoelectric-sensors"
+    ],
+    "answer": {
+      "min": 2.45,
+      "max": 2.55
+    },
+    "page": 28
+  },
+  {
+    "n": 64,
+    "type": "NAT",
+    "marks": 2,
+    "content": "A signal having a bandwidth of $5\\text{ MHz}$ is transmitted using the Pulse code modulation (PCM) scheme as follows. The signal is sampled at a rate of 50% above the Nyquist rate and quantized into 256 levels. The binary pulse rate of the PCM signal in Mbits per second is _____.",
+    "topics": [
+      "in-amplitude-frequency-modulation-demodulation-pcm"
+    ],
+    "answer": 120,
+    "page": 28
+  },
+  {
+    "n": 65,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "In the figure shown, a large multimode fiber with $n_{\\text{core}} = 1.5$ and $n_{\\text{clad}} = 1.2$ is used for sensing. A portion with the cladding removed passes through a liquid with refractive index $n_{\\text{liquid}}$. An LED is used to illuminate the fiber from one end and a paper is placed on the other end, $1\\text{ cm}$ from the end of the fiber. The paper shows a spot with radius $1\\text{ cm}$. The refractive index $n_{\\text{liquid}}$ of the liquid (rounded off to two decimal places) is _____.",
+      {
+        "type": "image",
+        "assetId": "in21_q65"
+      }
+    ],
+    "topics": [
+      "in-basics-of-fiber-optic-sensing"
+    ],
+    "answer": {
+      "min": 1.3,
+      "max": 1.35
+    },
+    "page": 29
+  }
+]

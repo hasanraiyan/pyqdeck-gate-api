@@ -1166,7 +1166,7 @@
     "url": "/static/images/cs21s1_q61.png",
     "width": 1440,
     "height": 260,
-    "altText": "PDA with states q0 (start), q1, q2 and q3 (accepting). q0 goes to q1 on \u03b5, \u03b5 \u2192 #. q1 loops on a, \u03b5 \u2192 A and goes to q2 on \u03b5, \u03b5 \u2192 \u03b5. q2 loops on b, A \u2192 \u03b5 and goes to q3 on \u03b5, A \u2192 A"
+    "altText": "PDA with states q0 (start), q1, q2 and q3 (accepting). q0 goes to q1 on ε, ε → #. q1 loops on a, ε → A and goes to q2 on ε, ε → ε. q2 loops on b, A → ε and goes to q3 on ε, A → A"
   },
   {
     "id": "cs21s1_q64",
@@ -1474,7 +1474,7 @@
     "url": "/static/images/cs23_q40.png",
     "width": 408,
     "height": 459,
-    "altText": "PDA with states s (start), p and q. s loops on a with a/\u22a5/A\u22a5 and a/A/AA, goes to p on b/A/\u03b5, and goes to q on \u03b5/A/\u03b5. p loops on b/A/\u03b5 and goes to q on \u03b5/A/\u03b5. q loops on \u03b5/A/\u03b5 and \u03b5/\u22a5/\u03b5"
+    "altText": "PDA with states s (start), p and q. s loops on a with a/⊥/A⊥ and a/A/AA, goes to p on b/A/ε, and goes to q on ε/A/ε. p loops on b/A/ε and goes to q on ε/A/ε. q loops on ε/A/ε and ε/⊥/ε"
   },
   {
     "id": "cs23_q42",
@@ -2664,7 +2664,7 @@
     "url": "/static/images/in25_q59.png",
     "width": 945,
     "height": 492,
-    "altText": "A feedback control system: a block 1/s\u00b2 in the forward path followed by a summing junction that adds the disturbance d(t) through a block 1/s^n, then a block 1/(s+1) giving the output y(t), with unity negative feedback from y(t) to the input of the 1/s\u00b2 block"
+    "altText": "A feedback control system: a block 1/s² in the forward path followed by a summing junction that adds the disturbance d(t) through a block 1/s^n, then a block 1/(s+1) giving the output y(t), with unity negative feedback from y(t) to the input of the 1/s² block"
   },
   {
     "id": "in25_q60",
@@ -2678,28 +2678,28 @@
     "url": "/static/images/in25_q61.png",
     "width": 570,
     "height": 660,
-    "altText": "A Wheatstone bridge with a 4 V source at the top, arms of 1000 \u03a9, 1000 \u03a9, 1010 \u03a9 and 1000 \u03a9, and a galvanometer G of 100 \u03a9 in the middle branch carrying current I_G from left to right; the bottom node is grounded"
+    "altText": "A Wheatstone bridge with a 4 V source at the top, arms of 1000 Ω, 1000 Ω, 1010 Ω and 1000 Ω, and a galvanometer G of 100 Ω in the middle branch carrying current I_G from left to right; the bottom node is grounded"
   },
   {
     "id": "in25_q63",
     "url": "/static/images/in25_q63.png",
     "width": 954,
     "height": 540,
-    "altText": "A circuit with a 10 mA current source, a switch opened at t = 0 s, resistors of 50 \u03a9, 40 \u03a9, 120 \u03a9, 100 \u03a9 and 40 \u03a9, and an inductor of 0.2 H; the current i(t) flows down through the 120 \u03a9 branch"
+    "altText": "A circuit with a 10 mA current source, a switch opened at t = 0 s, resistors of 50 Ω, 40 Ω, 120 Ω, 100 Ω and 40 Ω, and an inductor of 0.2 H; the current i(t) flows down through the 120 Ω branch"
   },
   {
     "id": "in25_q64",
     "url": "/static/images/in25_q64.png",
     "width": 1167,
     "height": 282,
-    "altText": "On the left a graph of the input V_M(t) in volts against t in s: a sine wave of amplitude 5 V that starts at t = 0 and goes negative afterwards; on the right a voltage source V_M feeding, through a switch S opened at t = 0.5 s, a capacitor C = 0.1 \u03bcF whose voltage V_x goes to the ADC"
+    "altText": "On the left a graph of the input V_M(t) in volts against t in s: a sine wave of amplitude 5 V that starts at t = 0 and goes negative afterwards; on the right a voltage source V_M feeding, through a switch S opened at t = 0.5 s, a capacitor C = 0.1 μF whose voltage V_x goes to the ADC"
   },
   {
     "id": "in25_q65",
     "url": "/static/images/in25_q65.png",
     "width": 957,
     "height": 516,
-    "altText": "An AC circuit: a 100\u22200\u00b0 V source in series with a -j10 \u03a9 capacitor and a 10 \u03a9 resistor, driving a parallel combination of 5 \u03a9 in series with -j5 \u03a9, and an inductor of j5 \u03a9"
+    "altText": "An AC circuit: a 100∠0° V source in series with a -j10 Ω capacitor and a 10 Ω resistor, driving a parallel combination of 5 Ω in series with -j5 Ω, and an inductor of j5 Ω"
   },
   {
     "id": "in26_q02",
@@ -3071,5 +3071,180 @@
     "width": 842,
     "height": 793,
     "altText": "Wheatstone bridge circuit with variable resistor arm AD and switch"
+  },
+  {
+    "id": "in21_q02",
+    "url": "/static/images/in21_q02.png",
+    "width": 639,
+    "height": 525,
+    "altText": "Axes with the word TRIANGLE written in the first quadrant"
+  },
+  {
+    "id": "in21_q02_a",
+    "url": "/static/images/in21_q02_a.png",
+    "width": 600,
+    "height": 177,
+    "altText": "Option A: mirror reflection of TRIANGLE"
+  },
+  {
+    "id": "in21_q02_b",
+    "url": "/static/images/in21_q02_b.png",
+    "width": 600,
+    "height": 168,
+    "altText": "Option B: mirror reflection of TRIANGLE"
+  },
+  {
+    "id": "in21_q02_c",
+    "url": "/static/images/in21_q02_c.png",
+    "width": 600,
+    "height": 189,
+    "altText": "Option C: mirror reflection of TRIANGLE"
+  },
+  {
+    "id": "in21_q02_d",
+    "url": "/static/images/in21_q02_d.png",
+    "width": 600,
+    "height": 117,
+    "altText": "Option D: mirror reflection of TRIANGLE"
+  },
+  {
+    "id": "in21_q08",
+    "url": "/static/images/in21_q08.png",
+    "width": 690,
+    "height": 510,
+    "altText": "Five-pointed star formed by five line segments PR, PS, QS, QT, and RT with angle theta at top vertex P"
+  },
+  {
+    "id": "in21_q14_sys",
+    "url": "/static/images/in21_q14_sys.png",
+    "width": 870,
+    "height": 345,
+    "altText": "Block diagram of an LTI system h with input impulse at 0 of height 1 and output response having stems at 0, 1, 2 with heights 1, 2, 1"
+  },
+  {
+    "id": "in21_q14_inp",
+    "url": "/static/images/in21_q14_inp.png",
+    "width": 510,
+    "height": 315,
+    "altText": "Discrete-time input signal x[n] with stems at n=0 with height 1 and n=1 with height 2"
+  },
+  {
+    "id": "in21_q24",
+    "url": "/static/images/in21_q24.png",
+    "width": 999,
+    "height": 480,
+    "altText": "Ideal OpAmp circuit with diode in feedback and AC input source vs = 0.4 sin(100 pi t)"
+  },
+  {
+    "id": "in21_q25",
+    "url": "/static/images/in21_q25.png",
+    "width": 780,
+    "height": 510,
+    "altText": "Darlington transistor pair Q1 and Q2 with gains beta1 = 99, beta2 = 49 and emitter current 50 mA"
+  },
+  {
+    "id": "in21_q39",
+    "url": "/static/images/in21_q39.png",
+    "width": 675,
+    "height": 261,
+    "altText": "Unity feedback block diagram with PID controller C(s) in cascade with plant G(s)"
+  },
+  {
+    "id": "in21_q40",
+    "url": "/static/images/in21_q40.png",
+    "width": 765,
+    "height": 666,
+    "altText": "OpAmp circuit with four 10 kOhm resistors, load resistor RL to ground, and 1 V input to non-inverting terminal"
+  },
+  {
+    "id": "in21_q43",
+    "url": "/static/images/in21_q43.png",
+    "width": 795,
+    "height": 345,
+    "altText": "J-type thermocouple with junction temperature theta_x and reference theta_Ref connected to Instrumentation Amplifier with gain G=20"
+  },
+  {
+    "id": "in21_q44",
+    "url": "/static/images/in21_q44.png",
+    "width": 780,
+    "height": 531,
+    "altText": "Concrete water tank filled with water from depth 2 m to x m with laser and detector at ground level 0 m"
+  },
+  {
+    "id": "in21_q45",
+    "url": "/static/images/in21_q45.png",
+    "width": 810,
+    "height": 612,
+    "altText": "4 to 1 multiplexer with inputs I3=Z W_bar, I2=Z W, I1=0, I0=Z_bar+W and selectors S1=X, S0=Y"
+  },
+  {
+    "id": "in21_q46",
+    "url": "/static/images/in21_q46.png",
+    "width": 1086,
+    "height": 384,
+    "altText": "Synchronous sequential circuit with J-K flip-flop A and T flip-flop B driven by Clock"
+  },
+  {
+    "id": "in21_q49",
+    "url": "/static/images/in21_q49.png",
+    "width": 1005,
+    "height": 354,
+    "altText": "Electrically conductive bar of square cross-section resting on a plane surface under uniform downward magnetic field B and horizontal acceleration along x-axis"
+  },
+  {
+    "id": "in21_q54_sig",
+    "url": "/static/images/in21_q54_sig.png",
+    "width": 960,
+    "height": 351,
+    "altText": "Discrete-time input signal sequence with repeated amplitude values 0, 1, 2, 3, 1, 0"
+  },
+  {
+    "id": "in21_q54_tap",
+    "url": "/static/images/in21_q54_tap.png",
+    "width": 480,
+    "height": 375,
+    "altText": "Discrete-time FIR filter impulse response taps at -1, 0, 1 with values -1, 2, -1"
+  },
+  {
+    "id": "in21_q57",
+    "url": "/static/images/in21_q57.png",
+    "width": 900,
+    "height": 534,
+    "altText": "OpAmp circuit with T-network feedback containing two 10 kOhm resistors and one 1 kOhm resistor, 12 kOhm input resistor to ground, and 50 mV non-inverting input"
+  },
+  {
+    "id": "in21_q58",
+    "url": "/static/images/in21_q58.png",
+    "width": 840,
+    "height": 645,
+    "altText": "Multi-output BJT current mirror driven by 1.25 mA reference current source connected to four matched transistors with current gain beta = 20"
+  },
+  {
+    "id": "in21_q59",
+    "url": "/static/images/in21_q59.png",
+    "width": 840,
+    "height": 510,
+    "altText": "Two-wattmeter method W1 and W2 measuring power in a 400 V three-phase three-wire RYB sequence star-connected balanced load Z"
+  },
+  {
+    "id": "in21_q62",
+    "url": "/static/images/in21_q62.png",
+    "width": 780,
+    "height": 600,
+    "altText": "Kelvin double bridge circuit with resistors R1 = 100 Ohm, R2 = 110 Ohm, R3 = 90 Ohm, ratio arms RA and RB, yoke resistor 1 Ohm, and unknown resistor R4"
+  },
+  {
+    "id": "in21_q63",
+    "url": "/static/images/in21_q63.png",
+    "width": 480,
+    "height": 720,
+    "altText": "Full bridge strain gage circuit excited by 1 mA constant current source with four active gages R1, R2, R3, R4"
+  },
+  {
+    "id": "in21_q65",
+    "url": "/static/images/in21_q65.png",
+    "width": 1035,
+    "height": 480,
+    "altText": "Large multimode optical fiber with core and cladding, middle cladding section replaced by liquid for refractive index sensing, illuminated by LED and projecting 1 cm radius spot onto paper 1 cm away"
   }
 ]
