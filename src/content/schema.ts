@@ -50,7 +50,7 @@ function parseMarkdownTable(lines: string[]): Block {
 
 function parseInlineMath(text: string): Block[] {
   const out: Block[] = [];
-  const inlinePattern = /(?<!\\)\$([^\$\n]+?)(?<!\\)\$/g;
+  const inlinePattern = /(?<!\\)\$([^$\n]+?)(?<!\\)\$/g;
   let lastEnd = 0;
   let match: RegExpExecArray | null;
   while ((match = inlinePattern.exec(text)) !== null) {
