@@ -2086,6 +2086,237 @@
     "altText": "Three concept hierarchies drawn as vertical chains: Year, Month, Day for time; Country, State, City for location; Item Category, Item Type, Item for product"
   },
   {
+    "id": "in24_q07",
+    "url": "/static/images/in24_q07.png",
+    "width": 462,
+    "height": 463,
+    "altText": "Seven identical cylindrical chalk-sticks fitted tightly in a cylindrical container"
+  },
+  {
+    "id": "in24_q08",
+    "url": "/static/images/in24_q08.png",
+    "width": 1060,
+    "height": 616,
+    "altText": "Plot showing the relationship between mortality risk of cardiovascular disease and steps per day"
+  },
+  {
+    "id": "in24_q09",
+    "url": "/static/images/in24_q09.png",
+    "width": 780,
+    "height": 508,
+    "altText": "Five cubes of identical size and another smaller cube assembled as Figure A and viewed from direction X as Figure B"
+  },
+  {
+    "id": "in24_q09_a",
+    "url": "/static/images/in24_q09_a.png",
+    "width": 216,
+    "height": 185,
+    "altText": "Option A view of the cube assembly from direction Y"
+  },
+  {
+    "id": "in24_q09_b",
+    "url": "/static/images/in24_q09_b.png",
+    "width": 191,
+    "height": 184,
+    "altText": "Option B view of the cube assembly from direction Y"
+  },
+  {
+    "id": "in24_q09_c",
+    "url": "/static/images/in24_q09_c.png",
+    "width": 191,
+    "height": 190,
+    "altText": "Option C view of the cube assembly from direction Y"
+  },
+  {
+    "id": "in24_q09_d",
+    "url": "/static/images/in24_q09_d.png",
+    "width": 193,
+    "height": 185,
+    "altText": "Option D view of the cube assembly from direction Y"
+  },
+  {
+    "id": "in24_q15",
+    "url": "/static/images/in24_q15.png",
+    "width": 677,
+    "height": 535,
+    "altText": "Parallel plate capacitor with two dielectric materials of relative permittivities epsilon_r1 and epsilon_r2"
+  },
+  {
+    "id": "in24_q18",
+    "url": "/static/images/in24_q18.png",
+    "width": 562,
+    "height": 405,
+    "altText": "Bode magnitude plot showing a transfer function with slope -20 dB/dec and -40 dB/dec"
+  },
+  {
+    "id": "in24_q21",
+    "url": "/static/images/in24_q21.png",
+    "width": 1138,
+    "height": 273,
+    "altText": "Calibration ranges for linear transducer: 0 to 150 degrees C mapped to 4 to 20 mA"
+  },
+  {
+    "id": "in24_q23",
+    "url": "/static/images/in24_q23.png",
+    "width": 730,
+    "height": 322,
+    "altText": "Opamp circuit with 1.8 V Zener diode, resistor RZ, and CMOS digital logic circuit"
+  },
+  {
+    "id": "in24_q24",
+    "url": "/static/images/in24_q24.png",
+    "width": 595,
+    "height": 462,
+    "altText": "NMOS amplifier circuit with drain resistance RD = 2.5 kOhm and source current source"
+  },
+  {
+    "id": "in24_q29",
+    "url": "/static/images/in24_q29.png",
+    "width": 1125,
+    "height": 471,
+    "altText": "Readout circuit of a piezoelectric sensor with charge qp, capacitance Cp, and opamp stage"
+  },
+  {
+    "id": "in24_q32",
+    "url": "/static/images/in24_q32.png",
+    "width": 766,
+    "height": 592,
+    "altText": "Linear potentiometer water level measurement system with DC voltage source VS and internal resistance RS"
+  },
+  {
+    "id": "in24_q33",
+    "url": "/static/images/in24_q33.png",
+    "width": 851,
+    "height": 427,
+    "altText": "RLC circuit with switch SW opening at t = 0"
+  },
+  {
+    "id": "in24_q36",
+    "url": "/static/images/in24_q36.png",
+    "width": 686,
+    "height": 253,
+    "altText": "Cross-section of circular wire of radius a carrying volume current density J"
+  },
+  {
+    "id": "in24_q37",
+    "url": "/static/images/in24_q37.png",
+    "width": 801,
+    "height": 516,
+    "altText": "Measured values from a flow instrument vs actual values indicating zero and sensitivity drift"
+  },
+  {
+    "id": "in24_q39",
+    "url": "/static/images/in24_q39.png",
+    "width": 455,
+    "height": 586,
+    "altText": "Bridge circuit with resistors, inductor L, and capacitor C under balanced condition"
+  },
+  {
+    "id": "in24_q41",
+    "url": "/static/images/in24_q41.png",
+    "width": 1064,
+    "height": 575,
+    "altText": "Two opamp circuit with A1 and A2, resistances and output voltage v0"
+  },
+  {
+    "id": "in24_q42",
+    "url": "/static/images/in24_q42.png",
+    "width": 859,
+    "height": 461,
+    "altText": "Positive edge-triggered D flip-flop circuit with inverter in feedback"
+  },
+  {
+    "id": "in24_q43",
+    "url": "/static/images/in24_q43.png",
+    "width": 736,
+    "height": 475,
+    "altText": "RC opamp circuit with R = 1 kOhm and C = 0.1 uF"
+  },
+  {
+    "id": "in24_q44",
+    "url": "/static/images/in24_q44.png",
+    "width": 851,
+    "height": 326,
+    "altText": "Block diagram of feedback control system with controller Gc(s) and plant Gp(s)"
+  },
+  {
+    "id": "in24_q45",
+    "url": "/static/images/in24_q45.png",
+    "width": 585,
+    "height": 564,
+    "altText": "Bode magnitude plot of system transfer function G(s)"
+  },
+  {
+    "id": "in24_q47",
+    "url": "/static/images/in24_q47.png",
+    "width": 887,
+    "height": 496,
+    "altText": "Diode circuit with input voltage source vs(t) and resistor R"
+  },
+  {
+    "id": "in24_q48",
+    "url": "/static/images/in24_q48.png",
+    "width": 453,
+    "height": 491,
+    "altText": "Ultrasonic measurement system with transmitter, receiver, and pipe diameter D"
+  },
+  {
+    "id": "in24_q51",
+    "url": "/static/images/in24_q51.png",
+    "width": 940,
+    "height": 386,
+    "altText": "Instrumentation amplifier INA circuit with resistors R, Delta R, and bridge network"
+  },
+  {
+    "id": "in24_q52",
+    "url": "/static/images/in24_q52.png",
+    "width": 1191,
+    "height": 561,
+    "altText": "Capacitive sensor circuit with opamp relaxation oscillator and output square wave Vo"
+  },
+  {
+    "id": "in24_q54",
+    "url": "/static/images/in24_q54.png",
+    "width": 628,
+    "height": 568,
+    "altText": "Bridge circuit with galvanometer and unknown resistor Rx for null deflection"
+  },
+  {
+    "id": "in24_q55",
+    "url": "/static/images/in24_q55.png",
+    "width": 576,
+    "height": 324,
+    "altText": "Open-loop pole-zero map on s-plane with poles and zeros marked"
+  },
+  {
+    "id": "in24_q56",
+    "url": "/static/images/in24_q56.png",
+    "width": 1212,
+    "height": 486,
+    "altText": "Shielded cable with stray capacitance Cstray and wire resistance Rwire connecting inductive sensors"
+  },
+  {
+    "id": "in24_q57",
+    "url": "/static/images/in24_q57.png",
+    "width": 570,
+    "height": 450,
+    "altText": "Temperature sensor circuit using diode and opamp with DC current source"
+  },
+  {
+    "id": "in24_q59",
+    "url": "/static/images/in24_q59.png",
+    "width": 992,
+    "height": 379,
+    "altText": "Opamp integrator and diode circuit with pulse input"
+  },
+  {
+    "id": "in24_q60",
+    "url": "/static/images/in24_q60.png",
+    "width": 938,
+    "height": 492,
+    "altText": "Switch SW and PMMC voltmeter circuit with sinusoidal voltages Vsense and Vref"
+  },
+  {
     "id": "in25_q04",
     "url": "/static/images/in25_q04.png",
     "width": 750,
