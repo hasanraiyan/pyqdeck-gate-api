@@ -1,0 +1,22 @@
+{
+  "paper": "CS",
+  "year": 2019,
+  "totalQuestions": 65,
+  "totalMarks": 100,
+  "organisingInstitute": "IIT Madras",
+  "durationMinutes": 180,
+  "documents": [
+    {
+      "kind": "question_paper",
+      "title": "CS 2019 question paper",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/2019/cs_2019.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    },
+    {
+      "kind": "answer_key",
+      "title": "CS 2019 answer key (last pages of the same PDF)",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/2019/cs_2019.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    }
+  ]
+}

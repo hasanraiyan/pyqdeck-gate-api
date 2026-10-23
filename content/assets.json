@@ -2035,5 +2035,54 @@
     "width": 750,
     "height": 276,
     "altText": "Three concept hierarchies drawn as vertical chains: Year, Month, Day for time; Country, State, City for location; Item Category, Item Type, Item for product"
+  },
+  {
+    "id": "cs19_q07",
+    "url": "/static/images/cs19_q07.png",
+    "width": 1080,
+    "height": 585,
+    "altText": "Venn diagram: teachers (triangle) 70; administrators (rectangle) with 10, 20 and 20; researchers (circle) with 20 and 40"
+  },
+  {
+    "id": "cs19_q10_a",
+    "url": "/static/images/cs19_q10_a.png",
+    "width": 537,
+    "height": 546,
+    "altText": "Option A: floor plan with X in the south-west room, Y in the south-east room and Z on the west side"
+  },
+  {
+    "id": "cs19_q10_b",
+    "url": "/static/images/cs19_q10_b.png",
+    "width": 588,
+    "height": 546,
+    "altText": "Option B: floor plan with X in the north-east room, Y in the south-east room and Z on the west side"
+  },
+  {
+    "id": "cs19_q10_c",
+    "url": "/static/images/cs19_q10_c.png",
+    "width": 537,
+    "height": 516,
+    "altText": "Option C: floor plan with X in the south-west room, Y in the south-east room and Z in the north-east room"
+  },
+  {
+    "id": "cs19_q10_d",
+    "url": "/static/images/cs19_q10_d.png",
+    "width": 588,
+    "height": 525,
+    "altText": "Option D: floor plan with X in the south-west room, Y in the south-east room and Z in the south room"
+  },
+  {
+    "id": "cs19_q12",
+    "url": "/static/images/cs19_q12.png",
+    "width": 675,
+    "height": 261,
+    "altText": "Chip select logic: a five-input AND gate with A15, A14 (negated), A13 (negated), A12 and A11 as inputs and CS as output"
+  },
+  {
+    "id": "cs19_q40",
+    "url": "/static/images/cs19_q40.png",
+    "width": 630,
+    "height": 240,
+    "altText": "Circuit: f1 and f2 into an AND gate, its output and f3 into an XOR gate producing f"
   }
 ]
