@@ -2086,6 +2086,237 @@
     "altText": "Three concept hierarchies drawn as vertical chains: Year, Month, Day for time; Country, State, City for location; Item Category, Item Type, Item for product"
   },
   {
+    "id": "in25_q04",
+    "url": "/static/images/in25_q04.png",
+    "width": 750,
+    "height": 315,
+    "altText": "An unfolded paper net of a cube: a plus-shaped cross of squares with a black filled circle on the top square, an open triangle in the centre square, a filled triangle on the right square, open squares on the left, and an open circle on the bottom square"
+  },
+  {
+    "id": "in25_q04_a",
+    "url": "/static/images/in25_q04_a.png",
+    "width": 228,
+    "height": 198,
+    "altText": "Option A cube: black filled circle on the top face and an open triangle on the front face"
+  },
+  {
+    "id": "in25_q04_b",
+    "url": "/static/images/in25_q04_b.png",
+    "width": 228,
+    "height": 174,
+    "altText": "Option B cube: open triangle on the front face and a filled triangle on the right face"
+  },
+  {
+    "id": "in25_q04_c",
+    "url": "/static/images/in25_q04_c.png",
+    "width": 228,
+    "height": 171,
+    "altText": "Option C cube: open triangle on the front face, nothing on the visible top and right faces"
+  },
+  {
+    "id": "in25_q04_d",
+    "url": "/static/images/in25_q04_d.png",
+    "width": 228,
+    "height": 177,
+    "altText": "Option D cube: an open triangle on the front face, a black filled circle on the right face and a filled triangle on the top face"
+  },
+  {
+    "id": "in25_q09",
+    "url": "/static/images/in25_q09.png",
+    "width": 714,
+    "height": 402,
+    "altText": "Square PQRS with a rectangle PLMN drawn through it: P at the top-left and S at the top-right corner of the square, Q and R at the bottom-left and bottom-right, L on side QR, N above S, and M outside the square to the right of R"
+  },
+  {
+    "id": "in25_q10",
+    "url": "/static/images/in25_q10.png",
+    "width": 783,
+    "height": 528,
+    "altText": "A river system with the seven segments P, Q, R, S, T, U and V dividing the land into five zones labelled Z1, Z2, Z3, Z4 and Z5"
+  },
+  {
+    "id": "in25_q14",
+    "url": "/static/images/in25_q14.png",
+    "width": 945,
+    "height": 540,
+    "altText": "An LVDT circuit: a primary coil supplied from an AC source, a movable iron core with a millimetre displacement scale marked from plus 4 to minus 4 and the displacement x, two secondary coils connected in series opposition feeding a true RMS voltmeter"
+  },
+  {
+    "id": "in25_q15",
+    "url": "/static/images/in25_q15.png",
+    "width": 1161,
+    "height": 531,
+    "altText": "Figure (a) a cantilever force transducer with strain gauges S1 and S2 on the top surface and S3 and S4 on the bottom surface; Figure (b) a Wheatstone bridge with arms A, B, C and D, excitation Vs and output Vo"
+  },
+  {
+    "id": "in25_q17",
+    "url": "/static/images/in25_q17.png",
+    "width": 792,
+    "height": 450,
+    "altText": "Two multiplexer circuit: a 4-to-1 MUX with data inputs 0, 1, 1, 0 and select lines S0 = P and S1 = Q feeding the data input 0 of a 2-to-1 MUX whose other data input is 1 and whose select line is R, giving output Y"
+  },
+  {
+    "id": "in25_q20",
+    "url": "/static/images/in25_q20.png",
+    "width": 807,
+    "height": 510,
+    "altText": "An ideal opamp circuit: a voltage source V with current I flowing into R1 and R3 in parallel, R1 connected through R2 to the opamp output, R3 connected to the non-inverting input which has R4 to ground, and the inverting input taken from the junction of R1 and R2"
+  },
+  {
+    "id": "in25_q21",
+    "url": "/static/images/in25_q21.png",
+    "width": 1119,
+    "height": 453,
+    "altText": "Two wattmeter connection topologies: Topology-A has the wattmeter current coil in series with the load and its voltage coil across the load, with load voltage VL, load current IL, pressure-coil current Ip and voltage Vc across the current coil; Topology-B has the voltage coil near the supply and the current coil in the load branch, with VL, IL, Ip, Vc, Rc and Rp marked"
+  },
+  {
+    "id": "in25_q24",
+    "url": "/static/images/in25_q24.png",
+    "width": 1101,
+    "height": 480,
+    "altText": "Figure (a) a two-port network with terminals A1, A2, B1, B2 containing a 4 H series inductor between the top terminals and a 3 H and a 2 H coil connected in parallel between the top and bottom rails with dotted polarity marks; Figure (b) its equivalent T-model with series inductances L1 and L2 and shunt inductance L3"
+  },
+  {
+    "id": "in25_q28",
+    "url": "/static/images/in25_q28.png",
+    "width": 1125,
+    "height": 549,
+    "altText": "Figure (a) a feedback block diagram with G(s) in the forward path and H(s) in the feedback path and a summing junction with plus and minus inputs; Figure (b) the s-plane showing a contour of infinite radius around the origin enclosing two poles marked with crosses, with the caption that crosses are poles encircled by the contour"
+  },
+  {
+    "id": "in25_q30",
+    "url": "/static/images/in25_q30.png",
+    "width": 1143,
+    "height": 498,
+    "altText": "A 60 V DC source with internal resistance 0.5 ohm connected through a switch to two infinitely long parallel rails 1 m apart in a uniform magnetic field B = 0.5 T directed into the page, with a conducting bar across the rails that can move in the x-hat direction"
+  },
+  {
+    "id": "in25_q35",
+    "url": "/static/images/in25_q35.png",
+    "width": 555,
+    "height": 585,
+    "altText": "A transistor circuit: Vcc = 12 V at the top feeding R1 = 2.2 kilo-ohm into the base of an npn transistor and an LED in series with the collector, a Zener diode of 4.7 V connected from the base to ground, and R_E = 1 kilo-ohm from the emitter to ground"
+  },
+  {
+    "id": "in25_q40",
+    "url": "/static/images/in25_q40.png",
+    "width": 1146,
+    "height": 387,
+    "altText": "A digital circuit with two D flip-flops sharing a 12 MHz clock: the first flip-flop's Q drives an OR gate together with a Control input, the OR output goes to an AND gate whose other input is the first flip-flop's Q-bar, the AND output drives the second flip-flop's D input, and F is taken from the second flip-flop's Q-bar"
+  },
+  {
+    "id": "in25_q41",
+    "url": "/static/images/in25_q41.png",
+    "width": 1155,
+    "height": 702,
+    "altText": "A chopper amplifier: input vin(t) multiplied by a square wave s(t), summed with vos(t), amplified with A = 100, multiplied again by s(t) and passed through a low-pass filter H2(j omega) to give vout(t); the square wave s(t) swings between 1 and -1 at 50 percent duty cycle, and H2(j omega) has a cutoff frequency of pi by T"
+  },
+  {
+    "id": "in25_q42",
+    "url": "/static/images/in25_q42.png",
+    "width": 1194,
+    "height": 507,
+    "altText": "Figure (a) a pre-installed 4 KB ROM with address lines A0 to A11, chip select from an OR gate of A12 and A15; Figure (b) a newly added 16 KB RAM with address lines A0 to A13, chip select from an OR gate of the inverted A14 and A15"
+  },
+  {
+    "id": "in25_q43",
+    "url": "/static/images/in25_q43.png",
+    "width": 1176,
+    "height": 573,
+    "altText": "A 3-bit DAC using an ideal opamp: switches driven by D0 (LSB), D1 and D2 (MSB) connect 12 kilo-ohm, 6 kilo-ohm and 3 kilo-ohm resistors to a 6 V reference source, the resistors join at the inverting input with a 10 kilo-ohm feedback resistor, current I flows into the feedback resistor, and Rin is marked at the reference source output"
+  },
+  {
+    "id": "in25_q45",
+    "url": "/static/images/in25_q45.png",
+    "width": 1080,
+    "height": 516,
+    "altText": "Figure (a) a Wheatstone bridge excited by 18 V DC with 3 kilo-ohm and 6 kilo-ohm arms on the left and 6 kilo-ohm and 3 kilo-ohm arms on the right, output nodes VH and VL; Figure (b) the equivalent circuit with R1 to VH, R2 to VL, and two sources V1 = 3 V and V2 = 3 V in series with a source Vc to ground"
+  },
+  {
+    "id": "in25_q47",
+    "url": "/static/images/in25_q47.png",
+    "width": 771,
+    "height": 276,
+    "altText": "A closed-loop block diagram with a summing junction, a Compensator block C(s) in the forward path followed by a Plant block G(s), and unity negative feedback from the output to the summing junction"
+  },
+  {
+    "id": "in25_q50",
+    "url": "/static/images/in25_q50.png",
+    "width": 771,
+    "height": 240,
+    "altText": "A feedback control system block diagram with a summing junction, a Controller block C(s) in the forward path followed by a Plant block P(s), and unity negative feedback from the output to the summing junction"
+  },
+  {
+    "id": "in25_q53",
+    "url": "/static/images/in25_q53.png",
+    "width": 1086,
+    "height": 648,
+    "altText": "A strain gauge bridge: RN in series with the strain gauge RSG = RN plus delta R; three lead resistances RL1, RL2 and RL3 connect the gauge ends to terminals 1, 2 and 3; the equivalent resistance measured between terminals 1 and 2 is REQ1 and between terminals 2 and 3 is REQ2, with the lead wires inside a dotted oval labelled equivalent representation for lead wire resistance"
+  },
+  {
+    "id": "in25_q55",
+    "url": "/static/images/in25_q55.png",
+    "width": 1002,
+    "height": 591,
+    "altText": "A Michelson interferometer schematic: a laser beam entering a beamsplitter, one arm going 5 cm up to a mirror, the other arm going through a 5 cm long transparent chamber of 2 cm diameter to a second mirror, and the recombined beam falling on a screen"
+  },
+  {
+    "id": "in25_q56",
+    "url": "/static/images/in25_q56.png",
+    "width": 1092,
+    "height": 615,
+    "altText": "An AC bridge: a source Vs = A sin(2 pi f t) driving a bridge whose upper arms contain R with L in series on both sides, a detector D between the mid nodes, and resistors R1 and R2 in the lower arms"
+  },
+  {
+    "id": "in25_q57",
+    "url": "/static/images/in25_q57.png",
+    "width": 1176,
+    "height": 324,
+    "altText": "Figure (a) an air-filled parallel plate electrostatic actuator with a movable top plate suspended by a spring of constant k above a fixed bottom plate, the gap marked d0; Figure (b) the same actuator after charging, the top plate moved down with charge +Q on it and -Q on the bottom plate"
+  },
+  {
+    "id": "in25_q59",
+    "url": "/static/images/in25_q59.png",
+    "width": 945,
+    "height": 492,
+    "altText": "A feedback control system: a block 1/s² in the forward path followed by a summing junction that adds the disturbance d(t) through a block 1/s^n, then a block 1/(s+1) giving the output y(t), with unity negative feedback from y(t) to the input of the 1/s² block"
+  },
+  {
+    "id": "in25_q60",
+    "url": "/static/images/in25_q60.png",
+    "width": 1173,
+    "height": 477,
+    "altText": "A circuit driven by a voltage source Vs = 25 sqrt 2 angle 30 degrees through a 1 ohm resistor and two ideal transformers of turns ratio 1:10 in cascade with a 400 ohm resistor between them, the secondary of the second transformer feeding a 50 kilo-ohm resistor"
+  },
+  {
+    "id": "in25_q61",
+    "url": "/static/images/in25_q61.png",
+    "width": 570,
+    "height": 660,
+    "altText": "A Wheatstone bridge with a 4 V source at the top, arms of 1000 Ω, 1000 Ω, 1010 Ω and 1000 Ω, and a galvanometer G of 100 Ω in the middle branch carrying current I_G from left to right; the bottom node is grounded"
+  },
+  {
+    "id": "in25_q63",
+    "url": "/static/images/in25_q63.png",
+    "width": 954,
+    "height": 540,
+    "altText": "A circuit with a 10 mA current source, a switch opened at t = 0 s, resistors of 50 Ω, 40 Ω, 120 Ω, 100 Ω and 40 Ω, and an inductor of 0.2 H; the current i(t) flows down through the 120 Ω branch"
+  },
+  {
+    "id": "in25_q64",
+    "url": "/static/images/in25_q64.png",
+    "width": 1167,
+    "height": 282,
+    "altText": "On the left a graph of the input V_M(t) in volts against t in s: a sine wave of amplitude 5 V that starts at t = 0 and goes negative afterwards; on the right a voltage source V_M feeding, through a switch S opened at t = 0.5 s, a capacitor C = 0.1 μF whose voltage V_x goes to the ADC"
+  },
+  {
+    "id": "in25_q65",
+    "url": "/static/images/in25_q65.png",
+    "width": 957,
+    "height": 516,
+    "altText": "An AC circuit: a 100∠0° V source in series with a -j10 Ω capacitor and a 10 Ω resistor, driving a parallel combination of 5 Ω in series with -j5 Ω, and an inductor of j5 Ω"
+  },
+  {
     "id": "in26_q02",
     "url": "/static/images/in26_q02.png",
     "width": 1197,
