@@ -1,5 +1,138 @@
 [
   {
+    "id": "bm21_q02",
+    "url": "/static/images/bm21_q02.png",
+    "width": 630,
+    "height": 540,
+    "altText": "Axes with the word PHYLAXIS written above the x-axis"
+  },
+  {
+    "id": "bm21_q02_a",
+    "url": "/static/images/bm21_q02_a.png",
+    "width": 462,
+    "height": 126,
+    "altText": "Option A: a version of the word PHYLAXIS drawn with reflected letters (see the answer key)"
+  },
+  {
+    "id": "bm21_q02_b",
+    "url": "/static/images/bm21_q02_b.png",
+    "width": 462,
+    "height": 126,
+    "altText": "Option B: a version of the word PHYLAXIS drawn with reflected letters"
+  },
+  {
+    "id": "bm21_q02_c",
+    "url": "/static/images/bm21_q02_c.png",
+    "width": 462,
+    "height": 129,
+    "altText": "Option C: a version of the word PHYLAXIS drawn with reflected letters, reading in reverse order"
+  },
+  {
+    "id": "bm21_q02_d",
+    "url": "/static/images/bm21_q02_d.png",
+    "width": 462,
+    "height": 126,
+    "altText": "Option D: a version of the word PHYLAXIS drawn with reflected letters"
+  },
+  {
+    "id": "bm21_q09",
+    "url": "/static/images/bm21_q09.png",
+    "width": 525,
+    "height": 486,
+    "altText": "Square PQRS with P top left, Q top right, R bottom right, S bottom left; two quarter-circle arcs of radius equal to the side, centred at S and Q, intersect and the lens-shaped region between them is shaded"
+  },
+  {
+    "id": "bm21_q13",
+    "url": "/static/images/bm21_q13.png",
+    "width": 462,
+    "height": 327,
+    "altText": "Circuit: 1.2 A current source, a 10 ohm resistor, a 24 V source, a 20 ohm resistor at terminal A and a 30 ohm resistor with current I30 at terminal B"
+  },
+  {
+    "id": "bm21_q16",
+    "url": "/static/images/bm21_q16.png",
+    "width": 723,
+    "height": 306,
+    "altText": "Combinational logic circuit with inputs A0, A1, B0, B1 and outputs Y0, Y1 built from OR, XOR and AND gates"
+  },
+  {
+    "id": "bm21_q17",
+    "url": "/static/images/bm21_q17.png",
+    "width": 885,
+    "height": 312,
+    "altText": "Block diagram: analog input VIN into a 10-bit ADC clocked by CLK, the 6 MSBs go to a DAC producing VOUT while the 4 LSBs are dropped"
+  },
+  {
+    "id": "bm21_q26",
+    "url": "/static/images/bm21_q26.png",
+    "width": 669,
+    "height": 549,
+    "altText": "Water drops on two surfaces: on surface A the contact angle theta A is small and the drop spreads out flat; on surface B the contact angle theta B is large and the drop is nearly a sphere"
+  },
+  {
+    "id": "bm21_q39",
+    "url": "/static/images/bm21_q39.png",
+    "width": 597,
+    "height": 627,
+    "altText": "Bridge circuit: source Vs on the left, resistors R1, R2 on top, R4, R5 below, R3 across the middle between the two nodes, and an equivalent resistance RE marked at the source"
+  },
+  {
+    "id": "bm21_q40",
+    "url": "/static/images/bm21_q40.png",
+    "width": 1158,
+    "height": 282,
+    "altText": "Three stem plots: x[n] with samples at n = 0 to 3 (values 0.1, 0.4, 0.5 marked), h[n] with unknown samples, and the result y[n] over n = 0 to 4, joined by a convolution sign and an equals sign"
+  },
+  {
+    "id": "bm21_q41",
+    "url": "/static/images/bm21_q41.png",
+    "width": 744,
+    "height": 651,
+    "altText": "Infinite-tap FIR filter: input X(z) goes through a chain of z^-1 delays with gains alpha^2, alpha^4, alpha^6 and so on, each added into the sum that gives Y(z)"
+  },
+  {
+    "id": "bm21_q43",
+    "url": "/static/images/bm21_q43.png",
+    "width": 1146,
+    "height": 492,
+    "altText": "Circuit of three ideal op-amps with resistors R, 4R and 2R, input VIN and output VOUT"
+  },
+  {
+    "id": "bm21_q44",
+    "url": "/static/images/bm21_q44.png",
+    "width": 696,
+    "height": 519,
+    "altText": "NMOS circuit: 1.8 V supply feeding a 10 kilohm and 10 kilohm divider that sets the gate bias, a 1 kilohm drain resistor with output vout, and a small-signal source vin in series with a 0.25 V source connected to the bulk terminal"
+  },
+  {
+    "id": "bm21_q45",
+    "url": "/static/images/bm21_q45.png",
+    "width": 576,
+    "height": 282,
+    "altText": "A 5 V source feeding two 100 ohm resistors in series, with two voltmeters V2 and V1 connected across the second resistor"
+  },
+  {
+    "id": "bm21_q53",
+    "url": "/static/images/bm21_q53.png",
+    "width": 627,
+    "height": 258,
+    "altText": "Circuit: source Vs, series inductor L1, shunt resistor R1, series inductor L2, then shunt resistor R2 across which the output Vo is taken"
+  },
+  {
+    "id": "bm21_q60",
+    "url": "/static/images/bm21_q60.png",
+    "width": 435,
+    "height": 372,
+    "altText": "Circuit: 50 V source Vs, an SPDT switch with positions 1 and 2, a 25 ohm resistor and a second 25 ohm resistor in series with a 0.1 H inductor"
+  },
+  {
+    "id": "bm21_q61",
+    "url": "/static/images/bm21_q61.png",
+    "width": 783,
+    "height": 579,
+    "altText": "Op-amp circuit with supply +10 V and -10 V: a 2R resistor from ground and R from the output are joined at the non-inverting input; a 10 V source through R feeds the inverting input, with a 2R resistor in feedback from the output to the inverting input; output VOUT"
+  },
+  {
     "id": "bm22_q05",
     "url": "/static/images/bm22_q05.png",
     "width": 246,
