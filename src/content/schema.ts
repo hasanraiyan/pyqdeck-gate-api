@@ -24,14 +24,139 @@ const blockObject = z.discriminatedUnion('type', [
 ]);
 export type Block = z.infer<typeof blockObject>;
 
-/** A string is one plain text block. */
+function isTableSeparator(line: string): boolean {
+  return /^\|?\s*:?-+:?\s*(\|\s*:?-+:?\s*)+\|?$/.test(line.trim());
+}
+
+function isTableRow(line: string): boolean {
+  const l = line.trim();
+  return l.includes('|') && !l.startsWith('```');
+}
+
+function parseMarkdownTable(lines: string[]): Block {
+  const splitRow = (line: string): string[] => {
+    let l = line.trim();
+    if (l.startsWith('|')) l = l.slice(1);
+    if (l.endsWith('|')) l = l.slice(0, -1);
+    return l.split('|').map((c) => c.trim());
+  };
+  const header = splitRow(lines[0] ?? '');
+  const rows = lines
+    .slice(2)
+    .filter((l) => l.trim())
+    .map(splitRow);
+  return { type: 'table', header, rows };
+}
+
+function parseInlineMath(text: string): Block[] {
+  const out: Block[] = [];
+  const inlinePattern = /(?<!\\)\$([^\$\n]+?)(?<!\\)\$/g;
+  let lastEnd = 0;
+  let match: RegExpExecArray | null;
+  while ((match = inlinePattern.exec(text)) !== null) {
+    const before = text.slice(lastEnd, match.index);
+    if (before) out.push({ type: 'text', text: before });
+    const val = match[1]?.trim() ?? '';
+    out.push({ type: 'math', value: val, display: false });
+    lastEnd = inlinePattern.lastIndex;
+  }
+  const rest = text.slice(lastEnd);
+  if (rest) out.push({ type: 'text', text: rest });
+  return out;
+}
+
+function parseMathBlocks(text: string): Block[] {
+  const out: Block[] = [];
+  const dispPattern = /\$\$([\s\S]+?)\$\$/g;
+  let lastEnd = 0;
+  let match: RegExpExecArray | null;
+  while ((match = dispPattern.exec(text)) !== null) {
+    const before = text.slice(lastEnd, match.index);
+    if (before) out.push(...parseInlineMath(before));
+    const val = match[1]?.trim() ?? '';
+    out.push({ type: 'math', value: val, display: true });
+    lastEnd = dispPattern.lastIndex;
+  }
+  const rest = text.slice(lastEnd);
+  if (rest) out.push(...parseInlineMath(rest));
+  return out;
+}
+
+/** Parses plain text that may contain markdown tables or LaTeX math ($..$, $$..$$) into structured blocks. */
+export function parseTextToBlocks(rawText: string): Block[] {
+  if (!rawText) return [];
+  if (!rawText.trim()) return [{ type: 'text', text: rawText }];
+
+  const lines = rawText.split('\n');
+  const blocks: Block[] = [];
+  let currentLines: string[] = [];
+
+  const flush = () => {
+    if (currentLines.length > 0) {
+      const txt = currentLines.join('\n');
+      if (txt) blocks.push(...parseMathBlocks(txt));
+      currentLines = [];
+    }
+  };
+
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+    const nextLine = lines[i + 1];
+    if (
+      line !== undefined &&
+      nextLine !== undefined &&
+      isTableRow(line) &&
+      isTableSeparator(nextLine)
+    ) {
+      flush();
+      const tableLines: string[] = [line, nextLine];
+      i += 2;
+      while (i < lines.length) {
+        const rowLine = lines[i];
+        if (rowLine !== undefined && isTableRow(rowLine) && rowLine.trim()) {
+          tableLines.push(rowLine);
+          i++;
+        } else {
+          break;
+        }
+      }
+      i--;
+      blocks.push(parseMarkdownTable(tableLines));
+    } else if (line !== undefined) {
+      currentLines.push(line);
+    }
+  }
+  flush();
+
+  const merged: Block[] = [];
+  for (const b of blocks) {
+    const last = merged[merged.length - 1];
+    if (last && last.type === 'text' && b.type === 'text') {
+      last.text += b.text;
+    } else {
+      merged.push(b);
+    }
+  }
+  return merged.length > 0 ? merged : [{ type: 'text', text: rawText }];
+}
+
+/** A string or block, normalized into one or more structured blocks. */
 const blockOrText = z.union([
-  z.string().transform((text): Block => ({ type: 'text', text })),
-  blockObject,
+  z.string().transform(parseTextToBlocks),
+  blockObject.transform((b): Block[] => {
+    if (b.type === 'text') {
+      return parseTextToBlocks(b.text);
+    }
+    return [b];
+  }),
 ]);
+
 const blocks = z.union([
-  z.string().transform((text): Block[] => [{ type: 'text', text }]),
-  z.array(blockOrText).min(1),
+  z.string().transform(parseTextToBlocks),
+  z
+    .array(blockOrText)
+    .min(1)
+    .transform((arr): Block[] => arr.flat()),
 ]);
 
 const id = z.string().regex(/^[a-z0-9][a-z0-9_-]*$/, 'use lowercase letters, digits, - and _');

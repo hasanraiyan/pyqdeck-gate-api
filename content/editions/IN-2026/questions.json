@@ -1360,19 +1360,19 @@
         ],
         "rows": [
           [
-            "(M) $x^2(t)$",
+            "(M) x²(t)",
             "(I) Linear and Time-invariant"
           ],
           [
-            "(N) $x(-t)$",
+            "(N) x(-t)",
             "(II) Non-linear and Time-varying"
           ],
           [
-            "(O) $|x(t - 3)|$",
+            "(O) |x(t - 3)|",
             "(III) Linear and Time-varying"
           ],
           [
-            "(P) $x(t - 3)$",
+            "(P) x(t - 3)",
             "(IV) Non-linear and Time-invariant"
           ]
         ]

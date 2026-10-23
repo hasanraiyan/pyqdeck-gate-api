@@ -3,12 +3,37 @@
     "n": 1,
     "type": "MCQ",
     "marks": 1,
-    "content": "Inhaling the smoke from a burning _________ could _________ you quickly.",
+    "content": [
+      {
+        "type": "text",
+        "text": "Inhaling the smoke from a burning _________ could _________ you quickly."
+      }
+    ],
     "options": {
-      "A": "tire / tier",
-      "B": "tire / tyre",
-      "C": "tyre / tire",
-      "D": "tyre / tier"
+      "A": [
+        {
+          "type": "text",
+          "text": "tire / tier"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "tire / tyre"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "tyre / tire"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "tyre / tier"
+        }
+      ]
     },
     "topics": [
       "ga-basic-vocabulary-words-idioms-and-phrases-in-context"
@@ -20,12 +45,59 @@
     "n": 2,
     "type": "MCQ",
     "marks": 1,
-    "content": "A sphere of radius $r\\text{ cm}$ is packed in a box of cubical shape. What should be the minimum volume (in $\\text{cm}^3$) of the box that can enclose the sphere?",
+    "content": [
+      {
+        "type": "text",
+        "text": "A sphere of radius "
+      },
+      {
+        "type": "math",
+        "value": "r\\text{ cm}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is packed in a box of cubical shape. What should be the minimum volume (in "
+      },
+      {
+        "type": "math",
+        "value": "\\text{cm}^3",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ") of the box that can enclose the sphere?"
+      }
+    ],
     "options": {
-      "A": "$\\frac{r^3}{8}$",
-      "B": "$r^3$",
-      "C": "$2r^3$",
-      "D": "$8r^3$"
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{r^3}{8}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "r^3",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "2r^3",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "8r^3",
+          "display": false
+        }
+      ]
     },
     "topics": [
       "ga-mensuration-and-geometry"
@@ -37,12 +109,37 @@
     "n": 3,
     "type": "MCQ",
     "marks": 1,
-    "content": "Pipes P and Q can fill a storage tank in full with water in 10 and 6 minutes, respectively. Pipe R draws the water out from the storage tank at a rate of 34 litres per minute. P, Q and R operate at a constant rate.\n\nIf it takes one hour to completely empty a full storage tank with all the pipes operating simultaneously, what is the capacity of the storage tank (in litres)?",
+    "content": [
+      {
+        "type": "text",
+        "text": "Pipes P and Q can fill a storage tank in full with water in 10 and 6 minutes, respectively. Pipe R draws the water out from the storage tank at a rate of 34 litres per minute. P, Q and R operate at a constant rate.\n\nIf it takes one hour to completely empty a full storage tank with all the pipes operating simultaneously, what is the capacity of the storage tank (in litres)?"
+      }
+    ],
     "options": {
-      "A": "26.8",
-      "B": "60.0",
-      "C": "120.0",
-      "D": "127.5"
+      "A": [
+        {
+          "type": "text",
+          "text": "26.8"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "60.0"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "120.0"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "127.5"
+        }
+      ]
     },
     "topics": [
       "ga-numerical-computation-and-estimation"
@@ -54,12 +151,37 @@
     "n": 4,
     "type": "MCQ",
     "marks": 1,
-    "content": "Six persons P, Q, R, S, T and U are sitting around a circular table facing the center not necessarily in the same order. Consider the following statements:\n- P sits next to S and T.\n- Q sits diametrically opposite to P.\n- The shortest distance between S and R is equal to the shortest distance between T and U.\n\nBased on the above statements, Q is a neighbor of",
+    "content": [
+      {
+        "type": "text",
+        "text": "Six persons P, Q, R, S, T and U are sitting around a circular table facing the center not necessarily in the same order. Consider the following statements:\n- P sits next to S and T.\n- Q sits diametrically opposite to P.\n- The shortest distance between S and R is equal to the shortest distance between T and U.\n\nBased on the above statements, Q is a neighbor of"
+      }
+    ],
     "options": {
-      "A": "U and S",
-      "B": "R and T",
-      "C": "R and U",
-      "D": "P and S"
+      "A": [
+        {
+          "type": "text",
+          "text": "U and S"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "R and T"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "R and U"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "P and S"
+        }
+      ]
     },
     "topics": [
       "ga-numerical-relations-and-reasoning"
@@ -72,17 +194,40 @@
     "type": "MCQ",
     "marks": 1,
     "content": [
-      "A building has several rooms and doors as shown in the top view of the building given below. The doors are closed initially.\n\nWhat is the minimum number of doors that need to be opened in order to go from the point P to the point Q?\n\n",
+      {
+        "type": "text",
+        "text": "A building has several rooms and doors as shown in the top view of the building given below. The doors are closed initially.\n\nWhat is the minimum number of doors that need to be opened in order to go from the point P to the point Q?\n\n"
+      },
       {
         "type": "image",
         "assetId": "in22_q05"
       }
     ],
     "options": {
-      "A": "4",
-      "B": "3",
-      "C": "2",
-      "D": "1"
+      "A": [
+        {
+          "type": "text",
+          "text": "4"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "3"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "2"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "1"
+        }
+      ]
     },
     "topics": [
       "ga-numerical-relations-and-reasoning"
@@ -94,12 +239,37 @@
     "n": 6,
     "type": "MCQ",
     "marks": 2,
-    "content": "Rice, a versatile and inexpensive source of carbohydrate, is a critical component of diet worldwide. Climate change, causing extreme weather, poses a threat to sustained availability of rice. Scientists are working on developing Green Super Rice (GSR), which is resilient under extreme weather conditions yet gives higher yields sustainably.\n\nWhich one of the following is the CORRECT logical inference based on the information given in the above passage?",
+    "content": [
+      {
+        "type": "text",
+        "text": "Rice, a versatile and inexpensive source of carbohydrate, is a critical component of diet worldwide. Climate change, causing extreme weather, poses a threat to sustained availability of rice. Scientists are working on developing Green Super Rice (GSR), which is resilient under extreme weather conditions yet gives higher yields sustainably.\n\nWhich one of the following is the CORRECT logical inference based on the information given in the above passage?"
+      }
+    ],
     "options": {
-      "A": "GSR is an alternative to regular rice, but it grows only in an extreme weather",
-      "B": "GSR may be used in future in response to adverse effects of climate change",
-      "C": "GSR grows in an extreme weather, but the quantity of produce is lesser than regular rice",
-      "D": "Regular rice will continue to provide good yields even in extreme weather"
+      "A": [
+        {
+          "type": "text",
+          "text": "GSR is an alternative to regular rice, but it grows only in an extreme weather"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "GSR may be used in future in response to adverse effects of climate change"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "GSR grows in an extreme weather, but the quantity of produce is lesser than regular rice"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "Regular rice will continue to provide good yields even in extreme weather"
+        }
+      ]
     },
     "topics": [
       "ga-reading-and-comprehension"
@@ -112,17 +282,44 @@
     "type": "MCQ",
     "marks": 2,
     "content": [
-      "A game consists of spinning an arrow around a stationary disk as shown below. When the arrow comes to rest, there are eight equally likely outcomes. It could come to rest in any one of the sectors numbered 1, 2, 3, 4, 5, 6, 7 or 8 as shown.\n\nTwo such disks are used in a game where their arrows are independently spun. What is the probability that the sum of the numbers on the resulting sectors upon spinning the two disks is equal to 8 after the arrows come to rest?\n\n",
+      {
+        "type": "text",
+        "text": "A game consists of spinning an arrow around a stationary disk as shown below. When the arrow comes to rest, there are eight equally likely outcomes. It could come to rest in any one of the sectors numbered 1, 2, 3, 4, 5, 6, 7 or 8 as shown.\n\nTwo such disks are used in a game where their arrows are independently spun. What is the probability that the sum of the numbers on the resulting sectors upon spinning the two disks is equal to 8 after the arrows come to rest?\n\n"
+      },
       {
         "type": "image",
         "assetId": "in22_q07"
       }
     ],
     "options": {
-      "A": "$\\frac{1}{16}$",
-      "B": "$\\frac{5}{64}$",
-      "C": "$\\frac{3}{32}$",
-      "D": "$\\frac{7}{64}$"
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{16}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{5}{64}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{3}{32}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{7}{64}",
+          "display": false
+        }
+      ]
     },
     "topics": [
       "ga-elementary-statistics-and-probability"
@@ -134,12 +331,59 @@
     "n": 8,
     "type": "MCQ",
     "marks": 2,
-    "content": "Consider the following inequalities:\n(i) $3p - q < 4$\n(ii) $3q - p < 12$\n\nWhich one of the following expressions below satisfies the above two inequalities?",
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the following inequalities:\n(i) "
+      },
+      {
+        "type": "math",
+        "value": "3p - q < 4",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "\n(ii) "
+      },
+      {
+        "type": "math",
+        "value": "3q - p < 12",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "\n\nWhich one of the following expressions below satisfies the above two inequalities?"
+      }
+    ],
     "options": {
-      "A": "$p + q < 8$",
-      "B": "$p + q = 8$",
-      "C": "$8 \\le p + q < 16$",
-      "D": "$p + q \\ge 16$"
+      "A": [
+        {
+          "type": "math",
+          "value": "p + q < 8",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "p + q = 8",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "8 \\le p + q < 16",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "p + q \\ge 16",
+          "display": false
+        }
+      ]
     },
     "topics": [
       "ga-numerical-relations-and-reasoning"
@@ -151,12 +395,37 @@
     "n": 9,
     "type": "MCQ",
     "marks": 2,
-    "content": "Given below are three statements and four conclusions drawn based on the statements.\n\nStatement 1: Some engineers are writers.\nStatement 2: No writer is an actor.\nStatement 3: All actors are engineers.\n\nConclusion I: Some writers are engineers.\nConclusion II: All engineers are actors.\nConclusion III: No actor is a writer.\nConclusion IV: Some actors are writers.\n\nWhich one of the following options can be logically inferred?",
+    "content": [
+      {
+        "type": "text",
+        "text": "Given below are three statements and four conclusions drawn based on the statements.\n\nStatement 1: Some engineers are writers.\nStatement 2: No writer is an actor.\nStatement 3: All actors are engineers.\n\nConclusion I: Some writers are engineers.\nConclusion II: All engineers are actors.\nConclusion III: No actor is a writer.\nConclusion IV: Some actors are writers.\n\nWhich one of the following options can be logically inferred?"
+      }
+    ],
     "options": {
-      "A": "Only conclusion I is correct",
-      "B": "Only conclusion II and conclusion III are correct",
-      "C": "Only conclusion I and conclusion III are correct",
-      "D": "Either conclusion III or conclusion IV is correct"
+      "A": [
+        {
+          "type": "text",
+          "text": "Only conclusion I is correct"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "Only conclusion II and conclusion III are correct"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "Only conclusion I and conclusion III are correct"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "Either conclusion III or conclusion IV is correct"
+        }
+      ]
     },
     "topics": [
       "ga-logic-deduction-and-induction"
@@ -168,7 +437,12 @@
     "n": 10,
     "type": "MCQ",
     "marks": 2,
-    "content": "Which one of the following sets of pieces can be assembled to form a square with a single round hole near the center? Pieces cannot overlap.",
+    "content": [
+      {
+        "type": "text",
+        "text": "Which one of the following sets of pieces can be assembled to form a square with a single round hole near the center? Pieces cannot overlap."
+      }
+    ],
     "options": {
       "A": [
         {
@@ -205,12 +479,77 @@
     "n": 11,
     "type": "MCQ",
     "marks": 1,
-    "content": "The input $x(t)$ to a system is related to its output $y(t)$ as\n$$\\frac{dy(t)}{dt} + y(t) = 3x(t-3)u(t-3)$$\nHere $u(t)$ represents a unit-step function. The transfer function of this system is ________",
+    "content": [
+      {
+        "type": "text",
+        "text": "The input "
+      },
+      {
+        "type": "math",
+        "value": "x(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " to a system is related to its output "
+      },
+      {
+        "type": "math",
+        "value": "y(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " as\n"
+      },
+      {
+        "type": "math",
+        "value": "\\frac{dy(t)}{dt} + y(t) = 3x(t-3)u(t-3)",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "\nHere "
+      },
+      {
+        "type": "math",
+        "value": "u(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " represents a unit-step function. The transfer function of this system is ________"
+      }
+    ],
     "options": {
-      "A": "$\\frac{e^{-3s}}{s+3}$",
-      "B": "$\\frac{3e^{-3s}}{s+1}$",
-      "C": "$\\frac{3e^{-s/3}}{s+1}$",
-      "D": "$\\frac{e^{-s/3}}{s+3}$"
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{e^{-3s}}{s+3}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{3e^{-3s}}{s+1}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{3e^{-s/3}}{s+1}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{e^{-s/3}}{s+3}",
+          "display": false
+        }
+      ]
     },
     "topics": [
       "in-lti-systems-impulse-response-frequency-response"
@@ -222,12 +561,37 @@
     "n": 12,
     "type": "MCQ",
     "marks": 1,
-    "content": "A pneumatic nozzle-flapper system is conventionally used to convert ________",
+    "content": [
+      {
+        "type": "text",
+        "text": "A pneumatic nozzle-flapper system is conventionally used to convert ________"
+      }
+    ],
     "options": {
-      "A": "Small changes in flapper’s velocity to large changes in output temperature",
-      "B": "Small changes in flapper’s displacement to large changes in output temperature",
-      "C": "Small changes in flapper’s velocity to large changes in output pressure",
-      "D": "Small changes in flapper’s displacement to large changes in output pressure"
+      "A": [
+        {
+          "type": "text",
+          "text": "Small changes in flapper’s velocity to large changes in output temperature"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "Small changes in flapper’s displacement to large changes in output temperature"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "Small changes in flapper’s velocity to large changes in output pressure"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "Small changes in flapper’s displacement to large changes in output pressure"
+        }
+      ]
     },
     "topics": [
       "in-actuators-control-valves-servo-and-stepper-motors"
@@ -239,12 +603,120 @@
     "n": 13,
     "type": "MCQ",
     "marks": 1,
-    "content": "A periodic function $f(x)$, with period 2, is defined as\n$$f(x) = \\begin{cases} -1-x, & -1 \\le x < 0 \\\\ 1-x, & 0 < x \\le 1 \\end{cases}$$\nThe Fourier series of this function contains ________",
+    "content": [
+      {
+        "type": "text",
+        "text": "A periodic function "
+      },
+      {
+        "type": "math",
+        "value": "f(x)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", with period 2, is defined as\n"
+      },
+      {
+        "type": "math",
+        "value": "f(x) = \\begin{cases} -1-x, & -1 \\le x < 0 \\\\ 1-x, & 0 < x \\le 1 \\end{cases}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "\nThe Fourier series of this function contains ________"
+      }
+    ],
     "options": {
-      "A": "Both $\\cos(n\\pi x)$ and $\\sin(n\\pi x)$ where $n=1, 2, 3, \\dots$",
-      "B": "Only $\\sin(n\\pi x)$ where $n=1, 2, 3, \\dots$",
-      "C": "Only $\\cos(n\\pi x)$ where $n=1, 2, 3, \\dots$",
-      "D": "Only $\\cos(2n\\pi x)$ where $n=1, 2, 3, \\dots$"
+      "A": [
+        {
+          "type": "text",
+          "text": "Both "
+        },
+        {
+          "type": "math",
+          "value": "\\cos(n\\pi x)",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " and "
+        },
+        {
+          "type": "math",
+          "value": "\\sin(n\\pi x)",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " where "
+        },
+        {
+          "type": "math",
+          "value": "n=1, 2, 3, \\dots",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "Only "
+        },
+        {
+          "type": "math",
+          "value": "\\sin(n\\pi x)",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " where "
+        },
+        {
+          "type": "math",
+          "value": "n=1, 2, 3, \\dots",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "Only "
+        },
+        {
+          "type": "math",
+          "value": "\\cos(n\\pi x)",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " where "
+        },
+        {
+          "type": "math",
+          "value": "n=1, 2, 3, \\dots",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "Only "
+        },
+        {
+          "type": "math",
+          "value": "\\cos(2n\\pi x)",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " where "
+        },
+        {
+          "type": "math",
+          "value": "n=1, 2, 3, \\dots",
+          "display": false
+        }
+      ]
     },
     "topics": [
       "in-laplace-fourier-and-z-transforms"
@@ -256,12 +728,64 @@
     "n": 14,
     "type": "MCQ",
     "marks": 1,
-    "content": "The output of a system $y(t)$ is related to its input $x(t)$ according to the relation\n$$y(t) = x(t) \\sin(2\\pi t)$$\nThis system is ________",
+    "content": [
+      {
+        "type": "text",
+        "text": "The output of a system "
+      },
+      {
+        "type": "math",
+        "value": "y(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is related to its input "
+      },
+      {
+        "type": "math",
+        "value": "x(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " according to the relation\n"
+      },
+      {
+        "type": "math",
+        "value": "y(t) = x(t) \\sin(2\\pi t)",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "\nThis system is ________"
+      }
+    ],
     "options": {
-      "A": "Linear and time-variant",
-      "B": "Non-linear and time-invariant",
-      "C": "Linear and time-invariant",
-      "D": "Non-linear and time-variant"
+      "A": [
+        {
+          "type": "text",
+          "text": "Linear and time-variant"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "Non-linear and time-invariant"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "Linear and time-invariant"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "Non-linear and time-variant"
+        }
+      ]
     },
     "topics": [
       "in-continuous-and-discrete-time-systems"
@@ -273,12 +797,55 @@
     "n": 15,
     "type": "MCQ",
     "marks": 1,
-    "content": "A unity-gain negative-feedback control system has a loop-gain $L(s)$ given by\n$$L(s) = \\frac{6}{s(s-5)}$$\nThe closed-loop system is ________",
+    "content": [
+      {
+        "type": "text",
+        "text": "A unity-gain negative-feedback control system has a loop-gain "
+      },
+      {
+        "type": "math",
+        "value": "L(s)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " given by\n"
+      },
+      {
+        "type": "math",
+        "value": "L(s) = \\frac{6}{s(s-5)}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "\nThe closed-loop system is ________"
+      }
+    ],
     "options": {
-      "A": "Causal and stable",
-      "B": "Causal and unstable",
-      "C": "Non-causal and stable",
-      "D": "Non-causal and unstable"
+      "A": [
+        {
+          "type": "text",
+          "text": "Causal and stable"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "Causal and unstable"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "Non-causal and stable"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "Non-causal and unstable"
+        }
+      ]
     },
     "topics": [
       "in-stability-and-frequency-response-analysis"
@@ -290,12 +857,95 @@
     "n": 16,
     "type": "MCQ",
     "marks": 1,
-    "content": "A sinusoidal carrier wave with amplitude $A_c$ and frequency $f_c$ is amplitude modulated with a message signal $m(t)$ having frequency $0 < f_m \\ll f_c$ to generate the modulated wave $s(t)$ given by\n$$s(t) = A_c [1 + m(t)]\\cos(2\\pi f_c t)$$\nThe message signal that can be retrieved completely using envelope detection is ________",
+    "content": [
+      {
+        "type": "text",
+        "text": "A sinusoidal carrier wave with amplitude "
+      },
+      {
+        "type": "math",
+        "value": "A_c",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and frequency "
+      },
+      {
+        "type": "math",
+        "value": "f_c",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is amplitude modulated with a message signal "
+      },
+      {
+        "type": "math",
+        "value": "m(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " having frequency "
+      },
+      {
+        "type": "math",
+        "value": "0 < f_m \\ll f_c",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " to generate the modulated wave "
+      },
+      {
+        "type": "math",
+        "value": "s(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " given by\n"
+      },
+      {
+        "type": "math",
+        "value": "s(t) = A_c [1 + m(t)]\\cos(2\\pi f_c t)",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "\nThe message signal that can be retrieved completely using envelope detection is ________"
+      }
+    ],
     "options": {
-      "A": "$m(t) = 0.5\\cos(2\\pi f_m t)$",
-      "B": "$m(t) = 1.5\\sin(2\\pi f_m t)$",
-      "C": "$m(t) = 2\\sin(4\\pi f_m t)$",
-      "D": "$m(t) = 2\\cos(4\\pi f_m t)$"
+      "A": [
+        {
+          "type": "math",
+          "value": "m(t) = 0.5\\cos(2\\pi f_m t)",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "m(t) = 1.5\\sin(2\\pi f_m t)",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "m(t) = 2\\sin(4\\pi f_m t)",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "m(t) = 2\\cos(4\\pi f_m t)",
+          "display": false
+        }
+      ]
     },
     "topics": [
       "in-amplitude-frequency-modulation-demodulation-pcm"
@@ -307,12 +957,37 @@
     "n": 17,
     "type": "MCQ",
     "marks": 1,
-    "content": "A Hall sensor is based on the principle of ________",
+    "content": [
+      {
+        "type": "text",
+        "text": "A Hall sensor is based on the principle of ________"
+      }
+    ],
     "options": {
-      "A": "Photoelectric effect",
-      "B": "Seebeck effect",
-      "C": "Piezoelectric effect",
-      "D": "Lorentz force"
+      "A": [
+        {
+          "type": "text",
+          "text": "Photoelectric effect"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "Seebeck effect"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "Piezoelectric effect"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "Lorentz force"
+        }
+      ]
     },
     "topics": [
       "in-resistive-capacitive-inductive-piezoelectric-sensors"
@@ -324,12 +999,93 @@
     "n": 18,
     "type": "MCQ",
     "marks": 1,
-    "content": "A signal $x(t)$ is band-limited between 100 Hz and 200 Hz. A signal $y(t)$ is related to $x(t)$ as follows:\n$$y(t) = x(2t-5)$$\nThe statement that is always true is ________",
+    "content": [
+      {
+        "type": "text",
+        "text": "A signal "
+      },
+      {
+        "type": "math",
+        "value": "x(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is band-limited between 100 Hz and 200 Hz. A signal "
+      },
+      {
+        "type": "math",
+        "value": "y(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is related to "
+      },
+      {
+        "type": "math",
+        "value": "x(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " as follows:\n"
+      },
+      {
+        "type": "math",
+        "value": "y(t) = x(2t-5)",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "\nThe statement that is always true is ________"
+      }
+    ],
     "options": {
-      "A": "$y(t)$ is band-limited between 50 Hz and 100 Hz",
-      "B": "$y(t)$ is band-limited between 100 Hz and 200 Hz",
-      "C": "$y(t)$ is band-limited between 200 Hz and 400 Hz",
-      "D": "$y(t)$ is not band-limited"
+      "A": [
+        {
+          "type": "math",
+          "value": "y(t)",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " is band-limited between 50 Hz and 100 Hz"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "y(t)",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " is band-limited between 100 Hz and 200 Hz"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "y(t)",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " is band-limited between 200 Hz and 400 Hz"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "y(t)",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " is not band-limited"
+        }
+      ]
     },
     "topics": [
       "in-periodic-aperiodic-and-impulse-signals"
@@ -342,17 +1098,89 @@
     "type": "MCQ",
     "marks": 1,
     "content": [
-      "The figure shows a Chromel-Alumel thermocouple, where the junction A is held at temperature $T_A$, and a thermal emf $E_1$ is measured using an ideal voltmeter between the open ends B1 and B2, both held at temperature $T_B$. Two identical copper wires are introduced between B1-C1 and B2-C2 as shown in the figure. When C1 and C2 are held at temperature $T_C$, the voltmeter reads a thermal emf $E_2$. Then, ________\n\n",
+      {
+        "type": "text",
+        "text": "The figure shows a Chromel-Alumel thermocouple, where the junction A is held at temperature "
+      },
+      {
+        "type": "math",
+        "value": "T_A",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", and a thermal emf "
+      },
+      {
+        "type": "math",
+        "value": "E_1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is measured using an ideal voltmeter between the open ends B1 and B2, both held at temperature "
+      },
+      {
+        "type": "math",
+        "value": "T_B",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". Two identical copper wires are introduced between B1-C1 and B2-C2 as shown in the figure. When C1 and C2 are held at temperature "
+      },
+      {
+        "type": "math",
+        "value": "T_C",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", the voltmeter reads a thermal emf "
+      },
+      {
+        "type": "math",
+        "value": "E_2",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". Then, ________\n\n"
+      },
       {
         "type": "image",
         "assetId": "in22_q19"
       }
     ],
     "options": {
-      "A": "$E_1 < E_2$",
-      "B": "$E_1 > E_2$",
-      "C": "$E_1 = 2E_2$",
-      "D": "$E_1 = E_2$"
+      "A": [
+        {
+          "type": "math",
+          "value": "E_1 < E_2",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "E_1 > E_2",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "E_1 = 2E_2",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "E_1 = E_2",
+          "display": false
+        }
+      ]
     },
     "topics": [
       "in-temperature-measurement-thermocouple-rtd-thermistor"
@@ -364,12 +1192,37 @@
     "n": 20,
     "type": "MCQ",
     "marks": 1,
-    "content": "The resistance of a pure copper wire of length 10 cm and diameter 1 mm is to be measured. The most suitable method from amongst the choices given below is ________",
+    "content": [
+      {
+        "type": "text",
+        "text": "The resistance of a pure copper wire of length 10 cm and diameter 1 mm is to be measured. The most suitable method from amongst the choices given below is ________"
+      }
+    ],
     "options": {
-      "A": "Two wire method",
-      "B": "Three wire method",
-      "C": "Four wire method",
-      "D": "Ellipsometry"
+      "A": [
+        {
+          "type": "text",
+          "text": "Two wire method"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "Three wire method"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "Four wire method"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "Ellipsometry"
+        }
+      ]
     },
     "topics": [
       "in-bridges-wheatstone-kelvin-maxwell-schering-wien"
@@ -382,17 +1235,53 @@
     "type": "MCQ",
     "marks": 1,
     "content": [
-      "The logic block shown has an output $F$ given by ________\n\n",
+      {
+        "type": "text",
+        "text": "The logic block shown has an output "
+      },
+      {
+        "type": "math",
+        "value": "F",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " given by ________\n\n"
+      },
       {
         "type": "image",
         "assetId": "in22_q21"
       }
     ],
     "options": {
-      "A": "$A+B$",
-      "B": "$A\\cdot \\overline{B}$",
-      "C": "$A+\\overline{B}$",
-      "D": "$\\overline{B}$"
+      "A": [
+        {
+          "type": "math",
+          "value": "A+B",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "A\\cdot \\overline{B}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "A+\\overline{B}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\overline{B}",
+          "display": false
+        }
+      ]
     },
     "topics": [
       "in-combinational-logic-circuits-mux-demux-boolean"
@@ -404,12 +1293,37 @@
     "n": 22,
     "type": "MSQ",
     "marks": 1,
-    "content": "In which of the following bridge(s) is the balancing condition frequency-independent?",
+    "content": [
+      {
+        "type": "text",
+        "text": "In which of the following bridge(s) is the balancing condition frequency-independent?"
+      }
+    ],
     "options": {
-      "A": "Maxwell bridge",
-      "B": "Wien bridge",
-      "C": "Schering bridge",
-      "D": "Wheatstone bridge"
+      "A": [
+        {
+          "type": "text",
+          "text": "Maxwell bridge"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "Wien bridge"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "Schering bridge"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "Wheatstone bridge"
+        }
+      ]
     },
     "topics": [
       "in-bridges-wheatstone-kelvin-maxwell-schering-wien"
@@ -426,17 +1340,44 @@
     "type": "MSQ",
     "marks": 1,
     "content": [
-      "The output F of the digital circuit shown can be written in the form(s) ________\n\n",
+      {
+        "type": "text",
+        "text": "The output F of the digital circuit shown can be written in the form(s) ________\n\n"
+      },
       {
         "type": "image",
         "assetId": "in22_q23"
       }
     ],
     "options": {
-      "A": "$\\overline{A \\cdot B}$",
-      "B": "$\\overline{A} + \\overline{B}$",
-      "C": "$\\overline{A + B}$",
-      "D": "$\\overline{A} \\cdot \\overline{B}$"
+      "A": [
+        {
+          "type": "math",
+          "value": "\\overline{A \\cdot B}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\overline{A} + \\overline{B}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\overline{A + B}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\overline{A} \\cdot \\overline{B}",
+          "display": false
+        }
+      ]
     },
     "topics": [
       "in-combinational-logic-circuits-mux-demux-boolean"
@@ -451,12 +1392,46 @@
     "n": 24,
     "type": "MSQ",
     "marks": 1,
-    "content": "Given $M = \\begin{bmatrix} 2 & 3 & 7 \\\\ 6 & 4 & 7 \\\\ 4 & 6 & 14 \\end{bmatrix}$, which of the following statement(s) is/are correct?",
+    "content": [
+      {
+        "type": "text",
+        "text": "Given "
+      },
+      {
+        "type": "math",
+        "value": "M = \\begin{bmatrix} 2 & 3 & 7 \\\\ 6 & 4 & 7 \\\\ 4 & 6 & 14 \\end{bmatrix}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", which of the following statement(s) is/are correct?"
+      }
+    ],
     "options": {
-      "A": "The rank of M is 2",
-      "B": "The rank of M is 3",
-      "C": "The rows of M are linearly independent",
-      "D": "The determinant of M is 0"
+      "A": [
+        {
+          "type": "text",
+          "text": "The rank of M is 2"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "The rank of M is 3"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "The rows of M are linearly independent"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "The determinant of M is 0"
+        }
+      ]
     },
     "topics": [
       "in-consistency-and-rank"
@@ -471,7 +1446,12 @@
     "n": 25,
     "type": "NAT",
     "marks": 1,
-    "content": "An analog-to-digital converter with resolution 0.01 V converts analog signals between 0 V to +10 V to an unsigned binary output. The minimum number of bits (in integer) in the output is ________",
+    "content": [
+      {
+        "type": "text",
+        "text": "An analog-to-digital converter with resolution 0.01 V converts analog signals between 0 V to +10 V to an unsigned binary output. The minimum number of bits (in integer) in the output is ________"
+      }
+    ],
     "topics": [
       "in-analog-to-digital-converters-adc"
     ],
@@ -482,7 +1462,12 @@
     "n": 26,
     "type": "NAT",
     "marks": 1,
-    "content": "Consider 24 voice signals being transmitted without latency using time-division multiplexing. If each signal is sampled at 12 kHz and represented by an 8-bit word, the bit-duration (in microseconds) is ________ (round off to two decimal places)",
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider 24 voice signals being transmitted without latency using time-division multiplexing. If each signal is sampled at 12 kHz and represented by an 8-bit word, the bit-duration (in microseconds) is ________ (round off to two decimal places)"
+      }
+    ],
     "topics": [
       "in-amplitude-frequency-modulation-demodulation-pcm"
     ],
@@ -496,7 +1481,39 @@
     "n": 27,
     "type": "NAT",
     "marks": 1,
-    "content": "A photodiode is made of a semiconductor with a bandgap of 1.42 eV. Given that Planck’s constant is $6.626 \\times 10^{-34}\\text{ J}\\cdot\\text{s}$, the speed of light in vacuum is $3 \\times 10^8\\text{ m/s}$, and $1\\text{ eV} = 1.6 \\times 10^{-19}\\text{ J}$, the cut-off wavelength (in nanometers) of the photodiode is ________ (round off to one decimal place)",
+    "content": [
+      {
+        "type": "text",
+        "text": "A photodiode is made of a semiconductor with a bandgap of 1.42 eV. Given that Planck’s constant is "
+      },
+      {
+        "type": "math",
+        "value": "6.626 \\times 10^{-34}\\text{ J}\\cdot\\text{s}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", the speed of light in vacuum is "
+      },
+      {
+        "type": "math",
+        "value": "3 \\times 10^8\\text{ m/s}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", and "
+      },
+      {
+        "type": "math",
+        "value": "1\\text{ eV} = 1.6 \\times 10^{-19}\\text{ J}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", the cut-off wavelength (in nanometers) of the photodiode is ________ (round off to one decimal place)"
+      }
+    ],
     "topics": [
       "in-optical-sources-and-detectors"
     ],
@@ -510,7 +1527,39 @@
     "n": 28,
     "type": "NAT",
     "marks": 1,
-    "content": "The global minimum of $x^3 e^{-|x|}$ for $x \\in (-\\infty, \\infty)$ occurs at $x = $ ________ (round off to one decimal place)",
+    "content": [
+      {
+        "type": "text",
+        "text": "The global minimum of "
+      },
+      {
+        "type": "math",
+        "value": "x^3 e^{-|x|}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " for "
+      },
+      {
+        "type": "math",
+        "value": "x \\in (-\\infty, \\infty)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " occurs at "
+      },
+      {
+        "type": "math",
+        "value": "x =",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " ________ (round off to one decimal place)"
+      }
+    ],
     "topics": [
       "in-maxima-and-minima"
     ],
@@ -521,7 +1570,12 @@
     "n": 29,
     "type": "NAT",
     "marks": 1,
-    "content": "A 440 V, 8 kW, 4-pole, 50 Hz, star-connected induction motor has a full load slip of 0.04. The rotor speed (in rpm) at full load is _________ (round off to one decimal place)",
+    "content": [
+      {
+        "type": "text",
+        "text": "A 440 V, 8 kW, 4-pole, 50 Hz, star-connected induction motor has a full load slip of 0.04. The rotor speed (in rpm) at full load is _________ (round off to one decimal place)"
+      }
+    ],
     "topics": [
       "in-electrical-machines-and-power-converters"
     ],
@@ -532,7 +1586,21 @@
     "n": 30,
     "type": "NAT",
     "marks": 1,
-    "content": "The transfer function of a system is:\n$$\\frac{(s+1)(s+3)}{(s+5)(s+7)(s+9)}$$\nIn the state-space representation of the system, the minimum number of state variables (in integer) necessary is ________",
+    "content": [
+      {
+        "type": "text",
+        "text": "The transfer function of a system is:\n"
+      },
+      {
+        "type": "math",
+        "value": "\\frac{(s+1)(s+3)}{(s+5)(s+7)(s+9)}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "\nIn the state-space representation of the system, the minimum number of state variables (in integer) necessary is ________"
+      }
+    ],
     "topics": [
       "in-state-space-representation-of-systems"
     ],
@@ -544,7 +1612,19 @@
     "type": "NAT",
     "marks": 1,
     "content": [
-      "A Zener diode is used as a 4 V voltage regulator in the circuit shown. Given that the diode requires a minimum current of 4 mA for voltage regulation, the maximum current (in milliamperes) permitted to flow through the load $R_L$ is ________ (round off to one decimal place)\n\n",
+      {
+        "type": "text",
+        "text": "A Zener diode is used as a 4 V voltage regulator in the circuit shown. Given that the diode requires a minimum current of 4 mA for voltage regulation, the maximum current (in milliamperes) permitted to flow through the load "
+      },
+      {
+        "type": "math",
+        "value": "R_L",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is ________ (round off to one decimal place)\n\n"
+      },
       {
         "type": "image",
         "assetId": "in22_q31"
@@ -560,7 +1640,12 @@
     "n": 32,
     "type": "NAT",
     "marks": 1,
-    "content": "A bag contains six red balls and four blue balls. If three balls are drawn in succession without replacement, the probability that the second and third balls drawn are red is ________ (round off to two decimal places)",
+    "content": [
+      {
+        "type": "text",
+        "text": "A bag contains six red balls and four blue balls. If three balls are drawn in succession without replacement, the probability that the second and third balls drawn are red is ________ (round off to two decimal places)"
+      }
+    ],
     "topics": [
       "ga-elementary-statistics-and-probability"
     ],
@@ -575,7 +1660,37 @@
     "type": "NAT",
     "marks": 1,
     "content": [
-      "In the bandpass filter circuit shown, $R_0 = 50\\ \\Omega$, $L_0 = 1\\text{ mH}$, $C_0 = 10\\text{ nF}$. The Q factor of the filter is ________ (round off to two decimal places)\n\n",
+      {
+        "type": "text",
+        "text": "In the bandpass filter circuit shown, "
+      },
+      {
+        "type": "math",
+        "value": "R_0 = 50\\ \\Omega",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", "
+      },
+      {
+        "type": "math",
+        "value": "L_0 = 1\\text{ mH}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", "
+      },
+      {
+        "type": "math",
+        "value": "C_0 = 10\\text{ nF}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The Q factor of the filter is ________ (round off to two decimal places)\n\n"
+      },
       {
         "type": "image",
         "assetId": "in22_q33"
@@ -594,7 +1709,48 @@
     "n": 34,
     "type": "NAT",
     "marks": 1,
-    "content": "The Newton-Raphson method is applied to determine the solution of $f(x) = 0$ where $f(x) = x - \\cos(x)$. If the initial guess of the solution is $x_0 = 0$, the value of the next approximation $x_1$ is ________ (round off to two decimal places)",
+    "content": [
+      {
+        "type": "text",
+        "text": "The Newton-Raphson method is applied to determine the solution of "
+      },
+      {
+        "type": "math",
+        "value": "f(x) = 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " where "
+      },
+      {
+        "type": "math",
+        "value": "f(x) = x - \\cos(x)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". If the initial guess of the solution is "
+      },
+      {
+        "type": "math",
+        "value": "x_0 = 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", the value of the next approximation "
+      },
+      {
+        "type": "math",
+        "value": "x_1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is ________ (round off to two decimal places)"
+      }
+    ],
     "topics": [
       "in-solutions-of-non-linear-algebraic-equations"
     ],
@@ -608,7 +1764,39 @@
     "n": 35,
     "type": "NAT",
     "marks": 1,
-    "content": "An OPAMP has a gain of $10^4$, an input impedance of $10\\text{ M}\\Omega$ and an output impedance of $100\\ \\Omega$. The OPAMP is used in unity-gain feedback configuration in a voltage buffer circuit. The closed-loop output impedance of the OPAMP (in milliohms) in the circuit is ________ (round off to one decimal place)",
+    "content": [
+      {
+        "type": "text",
+        "text": "An OPAMP has a gain of "
+      },
+      {
+        "type": "math",
+        "value": "10^4",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", an input impedance of "
+      },
+      {
+        "type": "math",
+        "value": "10\\text{ M}\\Omega",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and an output impedance of "
+      },
+      {
+        "type": "math",
+        "value": "100\\ \\Omega",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The OPAMP is used in unity-gain feedback configuration in a voltage buffer circuit. The closed-loop output impedance of the OPAMP (in milliohms) in the circuit is ________ (round off to one decimal place)"
+      }
+    ],
     "topics": [
       "in-characteristics-of-ideal-and-practical-opamps"
     ],
@@ -623,17 +1811,94 @@
     "type": "MCQ",
     "marks": 2,
     "content": [
-      "A signal $V_{in}(t)$ shown is applied from $t = 0\\text{ ms}$ to $t = 6\\text{ ms}$ to the circuit shown. Given the initial voltage across the capacitor is $0.3\\text{ V}$, and that the diode is ideal, the open circuit voltage $V_{out}(t)$ at $t = 5\\text{ ms}$ is ________\n\n",
+      {
+        "type": "text",
+        "text": "A signal "
+      },
+      {
+        "type": "math",
+        "value": "V_{in}(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " shown is applied from "
+      },
+      {
+        "type": "math",
+        "value": "t = 0\\text{ ms}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " to "
+      },
+      {
+        "type": "math",
+        "value": "t = 6\\text{ ms}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " to the circuit shown. Given the initial voltage across the capacitor is "
+      },
+      {
+        "type": "math",
+        "value": "0.3\\text{ V}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", and that the diode is ideal, the open circuit voltage "
+      },
+      {
+        "type": "math",
+        "value": "V_{out}(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " at "
+      },
+      {
+        "type": "math",
+        "value": "t = 5\\text{ ms}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is ________\n\n"
+      },
       {
         "type": "image",
         "assetId": "in22_q36"
       }
     ],
     "options": {
-      "A": "0.3 V",
-      "B": "0.6 V",
-      "C": "0.7 V",
-      "D": "1.0 V"
+      "A": [
+        {
+          "type": "text",
+          "text": "0.3 V"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "0.6 V"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "0.7 V"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "1.0 V"
+        }
+      ]
     },
     "topics": [
       "in-types-of-diode-and-their-applications"
@@ -646,17 +1911,53 @@
     "type": "MCQ",
     "marks": 2,
     "content": [
-      "The signal flow graph of a system is shown. The expression for $Y(s)/X(s)$ is ________\n\n",
+      {
+        "type": "text",
+        "text": "The signal flow graph of a system is shown. The expression for "
+      },
+      {
+        "type": "math",
+        "value": "Y(s)/X(s)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is ________\n\n"
+      },
       {
         "type": "image",
         "assetId": "in22_q37"
       }
     ],
     "options": {
-      "A": "$\\frac{2G_1(s)G_2(s) + 2G_1(s)G_3(s)}{1 + G_2(s) + G_3(s)}$",
-      "B": "$\\frac{2 + G_1(s) + G_3(s) + G_2(s)}{1 + G_2(s)}$",
-      "C": "$\\frac{G_1(s) + G_3(s) - G_2(s)}{2 + G_2(s)}$",
-      "D": "$\\frac{2G_1(s)G_2(s) + 2G_1(s)G_3(s) - G_1(s)}{1 + G_2(s) + G_3(s)}$"
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{2G_1(s)G_2(s) + 2G_1(s)G_3(s)}{1 + G_2(s) + G_3(s)}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{2 + G_1(s) + G_3(s) + G_2(s)}{1 + G_2(s)}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{G_1(s) + G_3(s) - G_2(s)}{2 + G_2(s)}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{2G_1(s)G_2(s) + 2G_1(s)G_3(s) - G_1(s)}{1 + G_2(s) + G_3(s)}",
+          "display": false
+        }
+      ]
     },
     "topics": [
       "in-feedback-principles-and-system-representation"
@@ -668,12 +1969,68 @@
     "n": 38,
     "type": "MCQ",
     "marks": 2,
-    "content": "Consider the transfer function\n$$H_c(s) = \\frac{1}{(s+1)(s+3)}$$\nBilinear transformation with a sampling period of 0.1 s is employed to obtain the discrete-time transfer function $H_d(z)$. Then $H_d(z)$ is ________",
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the transfer function\n"
+      },
+      {
+        "type": "math",
+        "value": "H_c(s) = \\frac{1}{(s+1)(s+3)}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "\nBilinear transformation with a sampling period of 0.1 s is employed to obtain the discrete-time transfer function "
+      },
+      {
+        "type": "math",
+        "value": "H_d(z)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". Then "
+      },
+      {
+        "type": "math",
+        "value": "H_d(z)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is ________"
+      }
+    ],
     "options": {
-      "A": "$\\frac{(1 + z^{-1})^2}{(19 - 21z^{-1})(23 - 17z^{-1})}$",
-      "B": "$\\frac{(1 - z^{-1})^2}{(21 - 19z^{-1})(17 - 23z^{-1})}$",
-      "C": "$\\frac{(1 + z^{-1})^2}{(21 - 19z^{-1})(23 - 17z^{-1})}$",
-      "D": "$\\frac{(1 + z^{-1})^2}{(21 - 19z^{-1})(17 - 23z^{-1})}$"
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{(1 + z^{-1})^2}{(19 - 21z^{-1})(23 - 17z^{-1})}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{(1 - z^{-1})^2}{(21 - 19z^{-1})(17 - 23z^{-1})}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{(1 + z^{-1})^2}{(21 - 19z^{-1})(23 - 17z^{-1})}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{(1 + z^{-1})^2}{(21 - 19z^{-1})(17 - 23z^{-1})}",
+          "display": false
+        }
+      ]
     },
     "topics": [
       "in-basics-of-iir-and-fir-filters"
@@ -685,12 +2042,64 @@
     "n": 39,
     "type": "MCQ",
     "marks": 2,
-    "content": "A car is moving collinearly with a laser beam emitted by a transceiver. A laser pulse emitted at $t = 0\\text{ s}$ is received back by the transceiver 100 ns (nanoseconds) later after reflection from the car. A second pulse emitted at $t = 0.1\\text{ s}$ is received back 90 ns later. Given the speed of light is $3 \\times 10^8\\text{ m/s}$, the average speed of the car in this interval is ________",
+    "content": [
+      {
+        "type": "text",
+        "text": "A car is moving collinearly with a laser beam emitted by a transceiver. A laser pulse emitted at "
+      },
+      {
+        "type": "math",
+        "value": "t = 0\\text{ s}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is received back by the transceiver 100 ns (nanoseconds) later after reflection from the car. A second pulse emitted at "
+      },
+      {
+        "type": "math",
+        "value": "t = 0.1\\text{ s}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is received back 90 ns later. Given the speed of light is "
+      },
+      {
+        "type": "math",
+        "value": "3 \\times 10^8\\text{ m/s}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", the average speed of the car in this interval is ________"
+      }
+    ],
     "options": {
-      "A": "54 kmph, moving towards the transceiver",
-      "B": "108 kmph, moving towards the transceiver",
-      "C": "54 kmph, moving away from the transceiver",
-      "D": "108 kmph, moving away from the transceiver"
+      "A": [
+        {
+          "type": "text",
+          "text": "54 kmph, moving towards the transceiver"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "108 kmph, moving towards the transceiver"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "54 kmph, moving away from the transceiver"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "108 kmph, moving away from the transceiver"
+        }
+      ]
     },
     "topics": [
       "in-displacement-velocity-acceleration-transducers"
@@ -702,12 +2111,77 @@
     "n": 40,
     "type": "MCQ",
     "marks": 2,
-    "content": "The signal $x(t) = (t-1)^2 u(t-1)$, where $u(t)$ is the unit-step function, has the Laplace transform $X(s)$. The value of $X(1)$ is ________",
+    "content": [
+      {
+        "type": "text",
+        "text": "The signal "
+      },
+      {
+        "type": "math",
+        "value": "x(t) = (t-1)^2 u(t-1)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", where "
+      },
+      {
+        "type": "math",
+        "value": "u(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is the unit-step function, has the Laplace transform "
+      },
+      {
+        "type": "math",
+        "value": "X(s)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The value of "
+      },
+      {
+        "type": "math",
+        "value": "X(1)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is ________"
+      }
+    ],
     "options": {
-      "A": "$\\frac{1}{e}$",
-      "B": "$\\frac{2}{e}$",
-      "C": "$2e$",
-      "D": "$e^2$"
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{e}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{2}{e}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "2e",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "e^2",
+          "display": false
+        }
+      ]
     },
     "topics": [
       "in-laplace-fourier-and-z-transforms"
@@ -719,12 +2193,46 @@
     "n": 41,
     "type": "MCQ",
     "marks": 2,
-    "content": "A proportional-integral-derivative (PID) controller is employed to stably control a plant with transfer function\n$$P(s) = \\frac{1}{(s+1)(s+2)}$$\nNow, the proportional gain is increased by a factor of 2, the integral gain is increased by a factor of 3, and the derivative gain is left unchanged. Given that the closed-loop system continues to remain stable with the new gains, the steady-state error in tracking a ramp reference signal ________",
+    "content": [
+      {
+        "type": "text",
+        "text": "A proportional-integral-derivative (PID) controller is employed to stably control a plant with transfer function\n"
+      },
+      {
+        "type": "math",
+        "value": "P(s) = \\frac{1}{(s+1)(s+2)}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "\nNow, the proportional gain is increased by a factor of 2, the integral gain is increased by a factor of 3, and the derivative gain is left unchanged. Given that the closed-loop system continues to remain stable with the new gains, the steady-state error in tracking a ramp reference signal ________"
+      }
+    ],
     "options": {
-      "A": "Remains unchanged",
-      "B": "Decreases by a factor of 2",
-      "C": "Decreases by a factor of 3",
-      "D": "Decreases by a factor of 5"
+      "A": [
+        {
+          "type": "text",
+          "text": "Remains unchanged"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "Decreases by a factor of 2"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "Decreases by a factor of 3"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "Decreases by a factor of 5"
+        }
+      ]
     },
     "topics": [
       "in-transient-response-and-steady-state-error"
@@ -737,17 +2245,62 @@
     "type": "MCQ",
     "marks": 2,
     "content": [
-      "A resistor ladder digital-to-analog converter (DAC) receives a digital input that results in the circuit having the state as shown in the figure. For this digital input, the Thevenin voltage, $V_{th}$, and Thevenin resistance, $R_{th}$, as seen at the output node are ________\n\n",
+      {
+        "type": "text",
+        "text": "A resistor ladder digital-to-analog converter (DAC) receives a digital input that results in the circuit having the state as shown in the figure. For this digital input, the Thevenin voltage, "
+      },
+      {
+        "type": "math",
+        "value": "V_{th}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", and Thevenin resistance, "
+      },
+      {
+        "type": "math",
+        "value": "R_{th}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", as seen at the output node are ________\n\n"
+      },
       {
         "type": "image",
         "assetId": "in22_q42"
       }
     ],
     "options": {
-      "A": "$V_{th} = 0.5\\text{ V},\\ R_{th} = 1\\text{ k}\\Omega$",
-      "B": "$V_{th} = 0.5\\text{ V},\\ R_{th} = 2\\text{ k}\\Omega$",
-      "C": "$V_{th} = 1\\text{ V},\\ R_{th} = 1\\text{ k}\\Omega$",
-      "D": "$V_{th} = 1\\text{ V},\\ R_{th} = 2\\text{ k}\\Omega$"
+      "A": [
+        {
+          "type": "math",
+          "value": "V_{th} = 0.5\\text{ V},\\ R_{th} = 1\\text{ k}\\Omega",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "V_{th} = 0.5\\text{ V},\\ R_{th} = 2\\text{ k}\\Omega",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "V_{th} = 1\\text{ V},\\ R_{th} = 1\\text{ k}\\Omega",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "V_{th} = 1\\text{ V},\\ R_{th} = 2\\text{ k}\\Omega",
+          "display": false
+        }
+      ]
     },
     "topics": [
       "in-digital-to-analog-converters-dac"
@@ -760,17 +2313,112 @@
     "type": "MCQ",
     "marks": 2,
     "content": [
-      "The Nyquist plot of a stable open-loop system $G(j\\omega)$ is plotted in the frequency range $0 \\le \\omega < \\infty$ as shown. It is found to intersect a unit circle with center at the origin at the point $P = -0.77 - 0.64j$. The points $Q$ and $R$ lie on $G(j\\omega)$ and assume values $Q = 14.40 + 0.00j$ and $R = -0.21 + 0.00j$. The phase margin (PM) and the gain margin (GM) of the system are ________\n\n",
+      {
+        "type": "text",
+        "text": "The Nyquist plot of a stable open-loop system "
+      },
+      {
+        "type": "math",
+        "value": "G(j\\omega)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is plotted in the frequency range "
+      },
+      {
+        "type": "math",
+        "value": "0 \\le \\omega < \\infty",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " as shown. It is found to intersect a unit circle with center at the origin at the point "
+      },
+      {
+        "type": "math",
+        "value": "P = -0.77 - 0.64j",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The points "
+      },
+      {
+        "type": "math",
+        "value": "Q",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "R",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " lie on "
+      },
+      {
+        "type": "math",
+        "value": "G(j\\omega)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and assume values "
+      },
+      {
+        "type": "math",
+        "value": "Q = 14.40 + 0.00j",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "R = -0.21 + 0.00j",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The phase margin (PM) and the gain margin (GM) of the system are ________\n\n"
+      },
       {
         "type": "image",
         "assetId": "in22_q43"
       }
     ],
     "options": {
-      "A": "PM = 39.7° and GM = 4.76",
-      "B": "PM = 39.7° and GM = 0.07",
-      "C": "PM = ‒39.7° and GM = 4.76",
-      "D": "PM = ‒39.7° and GM = 0.07"
+      "A": [
+        {
+          "type": "text",
+          "text": "PM = 39.7° and GM = 4.76"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "PM = 39.7° and GM = 0.07"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "PM = ‒39.7° and GM = 4.76"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "PM = ‒39.7° and GM = 0.07"
+        }
+      ]
     },
     "topics": [
       "in-routh-and-nyquist-criteria"
@@ -783,17 +2431,53 @@
     "type": "MCQ",
     "marks": 2,
     "content": [
-      "In the small signal circuit shown, the enhancement mode n-channel MOSFET is biased in saturation with transconductance $g_m$. If channel length modulation is ignored, the small signal impedance looking into the node P is given by ________\n\n",
+      {
+        "type": "text",
+        "text": "In the small signal circuit shown, the enhancement mode n-channel MOSFET is biased in saturation with transconductance "
+      },
+      {
+        "type": "math",
+        "value": "g_m",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". If channel length modulation is ignored, the small signal impedance looking into the node P is given by ________\n\n"
+      },
       {
         "type": "image",
         "assetId": "in22_q44"
       }
     ],
     "options": {
-      "A": "$R_S \\parallel R_L \\parallel g_m^{-1}$",
-      "B": "$R_S \\parallel g_m^{-1}$",
-      "C": "$(R_S + R_L) \\parallel g_m^{-1}$",
-      "D": "$\\frac{R_L g_m}{1 + R_S g_m}(R_L \\parallel g_m^{-1})$"
+      "A": [
+        {
+          "type": "math",
+          "value": "R_S \\parallel R_L \\parallel g_m^{-1}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "R_S \\parallel g_m^{-1}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "(R_S + R_L) \\parallel g_m^{-1}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{R_L g_m}{1 + R_S g_m}(R_L \\parallel g_m^{-1})",
+          "display": false
+        }
+      ]
     },
     "topics": [
       "in-bjt-and-mosfet-circuits-biasing-power-dissipation-dc"
@@ -805,12 +2489,68 @@
     "n": 45,
     "type": "MCQ",
     "marks": 2,
-    "content": "Consider the differential equation\n$$\\frac{dy}{dx} + y \\ln(y) = 0$$\nIf $y(0) = e$, then $y(1)$ is ________",
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the differential equation\n"
+      },
+      {
+        "type": "math",
+        "value": "\\frac{dy}{dx} + y \\ln(y) = 0",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "\nIf "
+      },
+      {
+        "type": "math",
+        "value": "y(0) = e",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", then "
+      },
+      {
+        "type": "math",
+        "value": "y(1)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is ________"
+      }
+    ],
     "options": {
-      "A": "$e^e$",
-      "B": "$e^{-e}$",
-      "C": "$e^{1/e}$",
-      "D": "$e^{-1/e}$"
+      "A": [
+        {
+          "type": "math",
+          "value": "e^e",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "e^{-e}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "e^{1/e}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "e^{-1/e}",
+          "display": false
+        }
+      ]
     },
     "topics": [
       "in-first-order-linear-differential-equations"
@@ -823,17 +2563,40 @@
     "type": "MCQ",
     "marks": 2,
     "content": [
-      "The digital circuit shown ________\n\n",
+      {
+        "type": "text",
+        "text": "The digital circuit shown ________\n\n"
+      },
       {
         "type": "image",
         "assetId": "in22_q46"
       }
     ],
     "options": {
-      "A": "is a divide-by-5 counter",
-      "B": "is a divide-by-7 counter",
-      "C": "is a divide-by-8 counter",
-      "D": "does not function as a counter due to disjoint cycles of states"
+      "A": [
+        {
+          "type": "text",
+          "text": "is a divide-by-5 counter"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "is a divide-by-7 counter"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "is a divide-by-8 counter"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "does not function as a counter due to disjoint cycles of states"
+        }
+      ]
     },
     "topics": [
       "in-sequential-circuits-fsm-flipflops-registers-counters"
@@ -846,17 +2609,80 @@
     "type": "MCQ",
     "marks": 2,
     "content": [
-      "In the small signal circuit shown, the enhancement mode n-channel MOSFET is biased in saturation with a transconductance $g_m$. A small signal low-frequency voltage $v_d$ injected at the supply terminal results in a small signal voltage fluctuation $v_O$ at the output. If the channel length modulation of the MOSFET is ignored, the small signal gain $v_O/v_d$ is given by ________\n\n",
+      {
+        "type": "text",
+        "text": "In the small signal circuit shown, the enhancement mode n-channel MOSFET is biased in saturation with a transconductance "
+      },
+      {
+        "type": "math",
+        "value": "g_m",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". A small signal low-frequency voltage "
+      },
+      {
+        "type": "math",
+        "value": "v_d",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " injected at the supply terminal results in a small signal voltage fluctuation "
+      },
+      {
+        "type": "math",
+        "value": "v_O",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " at the output. If the channel length modulation of the MOSFET is ignored, the small signal gain "
+      },
+      {
+        "type": "math",
+        "value": "v_O/v_d",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is given by ________\n\n"
+      },
       {
         "type": "image",
         "assetId": "in22_q47"
       }
     ],
     "options": {
-      "A": "$-\\frac{g_m R_0}{1 + g_m R_0}$",
-      "B": "$(g_m R_0 + 1)^{-1}$",
-      "C": "$-\\frac{g_m R_0}{1 + 2g_m R_0}$",
-      "D": "$\\left(\\frac{g_m R_0}{2} + \\frac{3}{2}\\right)^{-1}$"
+      "A": [
+        {
+          "type": "math",
+          "value": "-\\frac{g_m R_0}{1 + g_m R_0}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "(g_m R_0 + 1)^{-1}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "-\\frac{g_m R_0}{1 + 2g_m R_0}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\left(\\frac{g_m R_0}{2} + \\frac{3}{2}\\right)^{-1}",
+          "display": false
+        }
+      ]
     },
     "topics": [
       "in-bjt-and-mosfet-circuits-biasing-power-dissipation-dc"
@@ -868,12 +2694,100 @@
     "n": 48,
     "type": "MCQ",
     "marks": 2,
-    "content": "$A = a_1 a_0$ and $B = b_1 b_0$ are two 2-bit unsigned binary numbers. If $F(a_1, a_0, b_1, b_0)$ is a Boolean function such that $F = 1$ only when $A > B$, and $F = 0$ otherwise, then $F$ can be minimized to the form ________",
+    "content": [
+      {
+        "type": "math",
+        "value": "A = a_1 a_0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "B = b_1 b_0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " are two 2-bit unsigned binary numbers. If "
+      },
+      {
+        "type": "math",
+        "value": "F(a_1, a_0, b_1, b_0)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is a Boolean function such that "
+      },
+      {
+        "type": "math",
+        "value": "F = 1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " only when "
+      },
+      {
+        "type": "math",
+        "value": "A > B",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", and "
+      },
+      {
+        "type": "math",
+        "value": "F = 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " otherwise, then "
+      },
+      {
+        "type": "math",
+        "value": "F",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " can be minimized to the form ________"
+      }
+    ],
     "options": {
-      "A": "$a_1 \\overline{b_1} + a_1 a_0 \\overline{b_0}$",
-      "B": "$a_1 \\overline{b_1} + a_1 a_0 \\overline{b_0} + a_0 \\overline{b_0} \\overline{b_1}$",
-      "C": "$a_1 a_0 \\overline{b_0} + a_0 \\overline{b_0} \\overline{b_1}$",
-      "D": "$a_1 \\overline{b_1} + a_1 a_0 \\overline{b_0} + a_0 \\overline{b_0} b_1$"
+      "A": [
+        {
+          "type": "math",
+          "value": "a_1 \\overline{b_1} + a_1 a_0 \\overline{b_0}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "a_1 \\overline{b_1} + a_1 a_0 \\overline{b_0} + a_0 \\overline{b_0} \\overline{b_1}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "a_1 a_0 \\overline{b_0} + a_0 \\overline{b_0} \\overline{b_1}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "a_1 \\overline{b_1} + a_1 a_0 \\overline{b_0} + a_0 \\overline{b_0} b_1",
+          "display": false
+        }
+      ]
     },
     "topics": [
       "in-combinational-logic-circuits-mux-demux-boolean"
@@ -885,12 +2799,59 @@
     "n": 49,
     "type": "MSQ",
     "marks": 2,
-    "content": "The matrix $A = \\begin{bmatrix} 4 & 3 \\\\ 9 & -2 \\end{bmatrix}$ has eigenvalues $-5$ and 7. The eigenvector(s) is/are ________",
+    "content": [
+      {
+        "type": "text",
+        "text": "The matrix "
+      },
+      {
+        "type": "math",
+        "value": "A = \\begin{bmatrix} 4 & 3 \\\\ 9 & -2 \\end{bmatrix}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " has eigenvalues "
+      },
+      {
+        "type": "math",
+        "value": "-5",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and 7. The eigenvector(s) is/are ________"
+      }
+    ],
     "options": {
-      "A": "$\\begin{bmatrix} 1 \\\\ 1 \\end{bmatrix}$",
-      "B": "$\\begin{bmatrix} 3 \\\\ 4 \\end{bmatrix}$",
-      "C": "$\\begin{bmatrix} 2 \\\\ -6 \\end{bmatrix}$",
-      "D": "$\\begin{bmatrix} 2 \\\\ 8 \\end{bmatrix}$"
+      "A": [
+        {
+          "type": "math",
+          "value": "\\begin{bmatrix} 1 \\\\ 1 \\end{bmatrix}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\begin{bmatrix} 3 \\\\ 4 \\end{bmatrix}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\begin{bmatrix} 2 \\\\ -6 \\end{bmatrix}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\begin{bmatrix} 2 \\\\ 8 \\end{bmatrix}",
+          "display": false
+        }
+      ]
     },
     "topics": [
       "in-eigenvalues-and-eigenvectors"
@@ -905,12 +2866,79 @@
     "n": 50,
     "type": "MSQ",
     "marks": 2,
-    "content": "For the complex number $z = \\frac{a + jb}{a - jb}$, where $a > 0$ and $b > 0$. Which of the following statement(s) is/are true?",
+    "content": [
+      {
+        "type": "text",
+        "text": "For the complex number "
+      },
+      {
+        "type": "math",
+        "value": "z = \\frac{a + jb}{a - jb}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", where "
+      },
+      {
+        "type": "math",
+        "value": "a > 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "b > 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". Which of the following statement(s) is/are true?"
+      }
+    ],
     "options": {
-      "A": "The phase is $2\\tan^{-1}\\left(\\frac{b}{a}\\right)$",
-      "B": "The phase is $\\tan^{-1}\\left(\\frac{2b}{a}\\right)$",
-      "C": "The magnitude is 1",
-      "D": "The magnitude is $\\sqrt{\\frac{a^2 + b^2}{a^2 - b^2}}$"
+      "A": [
+        {
+          "type": "text",
+          "text": "The phase is "
+        },
+        {
+          "type": "math",
+          "value": "2\\tan^{-1}\\left(\\frac{b}{a}\\right)",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "The phase is "
+        },
+        {
+          "type": "math",
+          "value": "\\tan^{-1}\\left(\\frac{2b}{a}\\right)",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "The magnitude is 1"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "The magnitude is "
+        },
+        {
+          "type": "math",
+          "value": "\\sqrt{\\frac{a^2 + b^2}{a^2 - b^2}}",
+          "display": false
+        }
+      ]
     },
     "topics": [
       "in-analytic-functions"
@@ -925,7 +2953,39 @@
     "n": 51,
     "type": "NAT",
     "marks": 2,
-    "content": "Monochromatic light of wavelength 532 nm is used to measure the absorption coefficient of a material in a UV-Visible Spectrophotometer. The measured light intensity after transmission through a 1 cm thick sample of the material is $0.414\\text{ mW/cm}^2$. For a sample of thickness 2 cm, the measured light intensity is $0.186\\text{ mW/cm}^2$. The absorption coefficient (in $\\text{cm}^{-1}$) of the material is ________ (round off to two decimal places)",
+    "content": [
+      {
+        "type": "text",
+        "text": "Monochromatic light of wavelength 532 nm is used to measure the absorption coefficient of a material in a UV-Visible Spectrophotometer. The measured light intensity after transmission through a 1 cm thick sample of the material is "
+      },
+      {
+        "type": "math",
+        "value": "0.414\\text{ mW/cm}^2",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". For a sample of thickness 2 cm, the measured light intensity is "
+      },
+      {
+        "type": "math",
+        "value": "0.186\\text{ mW/cm}^2",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The absorption coefficient (in "
+      },
+      {
+        "type": "math",
+        "value": "\\text{cm}^{-1}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ") of the material is ________ (round off to two decimal places)"
+      }
+    ],
     "topics": [
       "in-optical-sources-and-detectors"
     ],
@@ -940,7 +3000,55 @@
     "type": "NAT",
     "marks": 2,
     "content": [
-      "In the circuit shown, the load is driven by a sinusoidal ac voltage source $V_1 = 100\\angle 0^\\circ\\text{ V}$ at 50 Hz. Given $R_1 = 20\\ \\Omega$, $C_1 = \\left(\\frac{1000}{\\pi}\\right)\\ \\mu\\text{F}$, $L_1 = \\left(\\frac{20}{\\pi}\\right)\\text{ mH}$ and $R_2 = 4\\ \\Omega$, the power factor is ________ (round off to one decimal place)\n\n",
+      {
+        "type": "text",
+        "text": "In the circuit shown, the load is driven by a sinusoidal ac voltage source "
+      },
+      {
+        "type": "math",
+        "value": "V_1 = 100\\angle 0^\\circ\\text{ V}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " at 50 Hz. Given "
+      },
+      {
+        "type": "math",
+        "value": "R_1 = 20\\ \\Omega",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", "
+      },
+      {
+        "type": "math",
+        "value": "C_1 = \\left(\\frac{1000}{\\pi}\\right)\\ \\mu\\text{F}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", "
+      },
+      {
+        "type": "math",
+        "value": "L_1 = \\left(\\frac{20}{\\pi}\\right)\\text{ mH}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "R_2 = 4\\ \\Omega",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", the power factor is ________ (round off to one decimal place)\n\n"
+      },
       {
         "type": "image",
         "assetId": "in22_q52"
@@ -956,7 +3064,39 @@
     "n": 53,
     "type": "NAT",
     "marks": 2,
-    "content": "In a unity-gain feedback control system, the plant\n$$P(s) = \\frac{0.001}{s(2s+1)(0.01s+1)}$$\nis controlled by a lag compensator\n$$C(s) = \\frac{s+10}{s+0.1}$$\nThe slope (in dB/decade) of the asymptotic Bode magnitude plot of the loop gain at $\\omega = 3\\text{ rad/s}$ is ________ (in integer)",
+    "content": [
+      {
+        "type": "text",
+        "text": "In a unity-gain feedback control system, the plant\n"
+      },
+      {
+        "type": "math",
+        "value": "P(s) = \\frac{0.001}{s(2s+1)(0.01s+1)}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "\nis controlled by a lag compensator\n"
+      },
+      {
+        "type": "math",
+        "value": "C(s) = \\frac{s+10}{s+0.1}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "\nThe slope (in dB/decade) of the asymptotic Bode magnitude plot of the loop gain at "
+      },
+      {
+        "type": "math",
+        "value": "\\omega = 3\\text{ rad/s}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is ________ (in integer)"
+      }
+    ],
     "topics": [
       "in-bode-plot-phase-and-gain-margins"
     ],
@@ -968,7 +3108,37 @@
     "type": "NAT",
     "marks": 2,
     "content": [
-      "Given Circuit A with currents $I_1$ and $I_2$ as shown, the current $I_3$ in Circuit B (in amperes), is ________ (round off to one decimal place)\n\n",
+      {
+        "type": "text",
+        "text": "Given Circuit A with currents "
+      },
+      {
+        "type": "math",
+        "value": "I_1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "I_2",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " as shown, the current "
+      },
+      {
+        "type": "math",
+        "value": "I_3",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " in Circuit B (in amperes), is ________ (round off to one decimal place)\n\n"
+      },
       {
         "type": "image",
         "assetId": "in22_q54"
@@ -985,7 +3155,19 @@
     "type": "NAT",
     "marks": 2,
     "content": [
-      "In the balanced three-phase circuit shown, $C_0 = 8.2\\ \\mu\\text{F}$ and the line-to-line r.m.s. voltage is 440 V at 50 Hz. The reading on the wattmeter (in watts) is _______ (round off to two decimal places)\n\n",
+      {
+        "type": "text",
+        "text": "In the balanced three-phase circuit shown, "
+      },
+      {
+        "type": "math",
+        "value": "C_0 = 8.2\\ \\mu\\text{F}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and the line-to-line r.m.s. voltage is 440 V at 50 Hz. The reading on the wattmeter (in watts) is _______ (round off to two decimal places)\n\n"
+      },
       {
         "type": "image",
         "assetId": "in22_q55"
@@ -1005,7 +3187,28 @@
     "type": "NAT",
     "marks": 2,
     "content": [
-      "The circuit shown is driven by a sinusoidal input voltage, $V_{in}$, resulting in the output voltage, $V_{out}$. The frequency (in kilohertz) at which the voltage gain is 0 dB is ________ (round off to two decimal places)\n\n",
+      {
+        "type": "text",
+        "text": "The circuit shown is driven by a sinusoidal input voltage, "
+      },
+      {
+        "type": "math",
+        "value": "V_{in}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", resulting in the output voltage, "
+      },
+      {
+        "type": "math",
+        "value": "V_{out}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The frequency (in kilohertz) at which the voltage gain is 0 dB is ________ (round off to two decimal places)\n\n"
+      },
       {
         "type": "image",
         "assetId": "in22_q56"
@@ -1025,7 +3228,55 @@
     "type": "NAT",
     "marks": 2,
     "content": [
-      "A conducting semi-circular loop of radius $R = 0.1\\text{ m}$, with its diameter centered at the origin, rotates in the x-y plane about the origin with a constant angular velocity, $\\omega = 20\\text{ rad/s}$, as shown. A magnetic field of magnitude $B = 2\\text{ T}$ and normal to x-y plane exists in the region $x \\ge 0$ as shown. If the loop has a resistance of $2\\ \\Omega$, and negligible inductance, the peak value of the induced current (in milliamperes) is ________ (round off to one decimal place)\n\n",
+      {
+        "type": "text",
+        "text": "A conducting semi-circular loop of radius "
+      },
+      {
+        "type": "math",
+        "value": "R = 0.1\\text{ m}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", with its diameter centered at the origin, rotates in the x-y plane about the origin with a constant angular velocity, "
+      },
+      {
+        "type": "math",
+        "value": "\\omega = 20\\text{ rad/s}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", as shown. A magnetic field of magnitude "
+      },
+      {
+        "type": "math",
+        "value": "B = 2\\text{ T}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and normal to x-y plane exists in the region "
+      },
+      {
+        "type": "math",
+        "value": "x \\ge 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " as shown. If the loop has a resistance of "
+      },
+      {
+        "type": "math",
+        "value": "2\\ \\Omega",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", and negligible inductance, the peak value of the induced current (in milliamperes) is ________ (round off to one decimal place)\n\n"
+      },
       {
         "type": "image",
         "assetId": "in22_q57"
@@ -1042,7 +3293,37 @@
     "type": "NAT",
     "marks": 2,
     "content": [
-      "In the circuit shown, $R_1 = 100\\text{ k}\\Omega$ and $R_2 = 1\\text{ k}\\Omega$. If the base-to-emitter voltage of the npn BJT is 0.7 V and the collector-to-emitter voltage is 5.2 V, the $\\beta$ (current gain) of the BJT is ________ (round off to two decimal places)\n\n",
+      {
+        "type": "text",
+        "text": "In the circuit shown, "
+      },
+      {
+        "type": "math",
+        "value": "R_1 = 100\\text{ k}\\Omega",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "R_2 = 1\\text{ k}\\Omega",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". If the base-to-emitter voltage of the npn BJT is 0.7 V and the collector-to-emitter voltage is 5.2 V, the "
+      },
+      {
+        "type": "math",
+        "value": "\\beta",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " (current gain) of the BJT is ________ (round off to two decimal places)\n\n"
+      },
       {
         "type": "image",
         "assetId": "in22_q58"
@@ -1061,7 +3342,39 @@
     "n": 59,
     "type": "NAT",
     "marks": 2,
-    "content": "A capacitor is constructed using two concentric spheres and air as the dielectric medium (permittivity of air = $8.854 \\times 10^{-12}\\text{ F/m}$). The radii of the inner and outer spheres are $a = 10\\text{ cm}$ and $b = 15\\text{ cm}$, respectively. The capacitance (in picofarads) is ________ (round off to 2 decimal places)",
+    "content": [
+      {
+        "type": "text",
+        "text": "A capacitor is constructed using two concentric spheres and air as the dielectric medium (permittivity of air = "
+      },
+      {
+        "type": "math",
+        "value": "8.854 \\times 10^{-12}\\text{ F/m}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "). The radii of the inner and outer spheres are "
+      },
+      {
+        "type": "math",
+        "value": "a = 10\\text{ cm}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "b = 15\\text{ cm}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", respectively. The capacitance (in picofarads) is ________ (round off to 2 decimal places)"
+      }
+    ],
     "topics": [
       "in-capacitance"
     ],
@@ -1075,7 +3388,39 @@
     "n": 60,
     "type": "NAT",
     "marks": 2,
-    "content": "A 1 kHz sine-wave generator having an internal resistance of $50\\ \\Omega$ generates an open-circuit voltage of $10\\text{ V}_{\\text{p-p}}$. When a capacitor is connected across the output terminals, the voltage drops to $8\\text{ V}_{\\text{p-p}}$. The capacitance of the capacitor (in microfarads) is _______ (round off to two decimal places)",
+    "content": [
+      {
+        "type": "text",
+        "text": "A 1 kHz sine-wave generator having an internal resistance of "
+      },
+      {
+        "type": "math",
+        "value": "50\\ \\Omega",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " generates an open-circuit voltage of "
+      },
+      {
+        "type": "math",
+        "value": "10\\text{ V}_{\\text{p-p}}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". When a capacitor is connected across the output terminals, the voltage drops to "
+      },
+      {
+        "type": "math",
+        "value": "8\\text{ V}_{\\text{p-p}}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The capacitance of the capacitor (in microfarads) is _______ (round off to two decimal places)"
+      }
+    ],
     "topics": [
       "in-ac-circuit-analysis"
     ],
@@ -1089,7 +3434,39 @@
     "n": 61,
     "type": "NAT",
     "marks": 2,
-    "content": "Consider the function $f(z) = \\frac{1}{(z+1)(z+2)(z+3)}$. The residue of $f(z)$ at $z = -1$, is ________ (round off to two decimal places)",
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the function "
+      },
+      {
+        "type": "math",
+        "value": "f(z) = \\frac{1}{(z+1)(z+2)(z+3)}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The residue of "
+      },
+      {
+        "type": "math",
+        "value": "f(z)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " at "
+      },
+      {
+        "type": "math",
+        "value": "z = -1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", is ________ (round off to two decimal places)"
+      }
+    ],
     "topics": [
       "in-residue-theorem"
     ],
@@ -1104,7 +3481,55 @@
     "type": "NAT",
     "marks": 2,
     "content": [
-      "In the circuit shown, the capacitance $C_0 = 10\\ \\mu\\text{F}$ and inductance $L_0 = 1\\text{ mH}$ and the diode is ideal. The capacitor is initially charged to 10 V and the current in the inductor is initially zero. If the switch is closed at $t = 0\\text{ s}$, the voltage $V_C(t)$ (in volts) across the capacitor at $t = 0.5\\text{ s}$ is ______ (round off to one decimal place)\n\n",
+      {
+        "type": "text",
+        "text": "In the circuit shown, the capacitance "
+      },
+      {
+        "type": "math",
+        "value": "C_0 = 10\\ \\mu\\text{F}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and inductance "
+      },
+      {
+        "type": "math",
+        "value": "L_0 = 1\\text{ mH}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and the diode is ideal. The capacitor is initially charged to 10 V and the current in the inductor is initially zero. If the switch is closed at "
+      },
+      {
+        "type": "math",
+        "value": "t = 0\\text{ s}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", the voltage "
+      },
+      {
+        "type": "math",
+        "value": "V_C(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " (in volts) across the capacitor at "
+      },
+      {
+        "type": "math",
+        "value": "t = 0.5\\text{ s}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is ______ (round off to one decimal place)\n\n"
+      },
       {
         "type": "image",
         "assetId": "in22_q62"
@@ -1124,7 +3549,64 @@
     "type": "NAT",
     "marks": 2,
     "content": [
-      "The bridge shown is balanced when $R_1 = 100\\ \\Omega$, $R_2 = 210\\ \\Omega$, $C_2 = 2.9\\ \\mu\\text{F}$, and $R_4 = 50\\ \\Omega$. The 2 kHz sine-wave generator supplies a voltage of $10\\text{ V}_{\\text{p-p}}$. The value of $L_3$ (in millihenry) is _______ (round off to two decimal places)\n\n",
+      {
+        "type": "text",
+        "text": "The bridge shown is balanced when "
+      },
+      {
+        "type": "math",
+        "value": "R_1 = 100\\ \\Omega",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", "
+      },
+      {
+        "type": "math",
+        "value": "R_2 = 210\\ \\Omega",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", "
+      },
+      {
+        "type": "math",
+        "value": "C_2 = 2.9\\ \\mu\\text{F}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", and "
+      },
+      {
+        "type": "math",
+        "value": "R_4 = 50\\ \\Omega",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The 2 kHz sine-wave generator supplies a voltage of "
+      },
+      {
+        "type": "math",
+        "value": "10\\text{ V}_{\\text{p-p}}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The value of "
+      },
+      {
+        "type": "math",
+        "value": "L_3",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " (in millihenry) is _______ (round off to two decimal places)\n\n"
+      },
       {
         "type": "image",
         "assetId": "in22_q63"
@@ -1144,7 +3626,28 @@
     "type": "NAT",
     "marks": 2,
     "content": [
-      "In the circuit shown, the switch is initially closed. It is opened at $t = 0\\text{ s}$ and remains open thereafter. The time (in milliseconds) at which the output voltage $V_{out}$ becomes LOW is ________ (round off to three decimal places)\n\n",
+      {
+        "type": "text",
+        "text": "In the circuit shown, the switch is initially closed. It is opened at "
+      },
+      {
+        "type": "math",
+        "value": "t = 0\\text{ s}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and remains open thereafter. The time (in milliseconds) at which the output voltage "
+      },
+      {
+        "type": "math",
+        "value": "V_{out}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " becomes LOW is ________ (round off to three decimal places)\n\n"
+      },
       {
         "type": "image",
         "assetId": "in22_q64"
@@ -1164,7 +3667,73 @@
     "type": "NAT",
     "marks": 2,
     "content": [
-      "In the Wheatstone bridge circuit shown, $R_1 = 1.5\\text{ k}\\Omega$ and $R_2 = R_3 = R_4 = 1\\text{ k}\\Omega$. The switch is initially open and the voltage between the points C and D is $V_{CD}$. Upon closing the switch at $t = 0$, the resistance in the arm AD changes by an amount $\\delta R_1$, and the voltage between C and D changes by $\\delta V_{CD}$. The sensitivity of the bridge (in volt/kiloohm), defined as $\\left|\\frac{\\delta V_{CD}}{\\delta R_1}\\right|$, is ________ (round off to two decimal places)\n\n",
+      {
+        "type": "text",
+        "text": "In the Wheatstone bridge circuit shown, "
+      },
+      {
+        "type": "math",
+        "value": "R_1 = 1.5\\text{ k}\\Omega",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "R_2 = R_3 = R_4 = 1\\text{ k}\\Omega",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The switch is initially open and the voltage between the points C and D is "
+      },
+      {
+        "type": "math",
+        "value": "V_{CD}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". Upon closing the switch at "
+      },
+      {
+        "type": "math",
+        "value": "t = 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", the resistance in the arm AD changes by an amount "
+      },
+      {
+        "type": "math",
+        "value": "\\delta R_1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", and the voltage between C and D changes by "
+      },
+      {
+        "type": "math",
+        "value": "\\delta V_{CD}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The sensitivity of the bridge (in volt/kiloohm), defined as "
+      },
+      {
+        "type": "math",
+        "value": "\\left|\\frac{\\delta V_{CD}}{\\delta R_1}\\right|",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", is ________ (round off to two decimal places)\n\n"
+      },
       {
         "type": "image",
         "assetId": "in22_q65"
