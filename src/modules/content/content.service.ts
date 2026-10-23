@@ -1,8 +1,10 @@
+import { createHash } from 'node:crypto';
 import { AppError } from '@/common/errors/app-error';
 import { makeCached } from '@/modules/search/cache';
 import {
   ContentRepository,
   type AnswerRow,
+  type AssetRow,
   type DocumentRow,
   type EditionRow,
   type QuestionFilter,
@@ -58,15 +60,129 @@ const answerJson = (a: AnswerRow) => ({
   ...(a.type === 'NAT' ? { unit: a.unit, precision: a.precision } : {}),
 });
 
+/** Every `assetId` mentioned anywhere inside question content or options. */
+export function assetIdsIn(value: unknown, found = new Set<string>()): Set<string> {
+  if (Array.isArray(value)) {
+    for (const item of value) assetIdsIn(item, found);
+  } else if (value && typeof value === 'object') {
+    for (const [key, v] of Object.entries(value)) {
+      if (key === 'assetId' && typeof v === 'string' && v) found.add(v);
+      else assetIdsIn(v, found);
+    }
+  }
+  return found;
+}
+
 export class ContentService {
   // Content changes only when someone imports it, so every read is memoized for a few minutes.
   private readonly cached: ReturnType<typeof makeCached>;
+  // The fingerprint is what apps poll, so it is kept for a short time only.
+  private readonly versionCached: ReturnType<typeof makeCached>;
 
   constructor(
     private readonly repo: ContentRepository,
     cacheTtlMs = 0,
   ) {
     this.cached = makeCached(cacheTtlMs, 1000);
+    this.versionCached = makeCached(Math.min(cacheTtlMs, 30_000), 1);
+  }
+
+  /** Changes whenever content is imported, added or removed. Apps use it to check their stored copy. */
+  contentVersion() {
+    return this.versionCached('content-version', async () =>
+      createHash('sha1')
+        .update(await this.repo.contentStamp())
+        .digest('hex')
+        .slice(0, 12),
+    );
+  }
+
+  /**
+   * What the app needs to draw its first screens, in one answer: the papers and, for each wanted
+   * paper, its editions, syllabus versions and latest syllabus. Replaces 3 to 5 separate requests.
+   */
+  async bootstrap(codes?: string[]) {
+    const papers = await this.papers();
+    const wanted = codes?.length ? [...new Set(codes)] : papers.map((p) => p.code);
+    for (const code of wanted) {
+      if (!papers.some((p) => p.code === code)) throw AppError.notFound('Paper not found');
+    }
+    const [contentVersion, perPaper] = await Promise.all([
+      this.contentVersion(),
+      Promise.all(
+        wanted.map(async (code) => {
+          const [editions, syllabusVersions, syllabus] = await Promise.all([
+            this.editions(code),
+            this.syllabusVersions(code),
+            this.syllabus(code),
+          ]);
+          return [code, { editions, syllabusVersions, syllabus }] as const;
+        }),
+      ),
+    ]);
+    return { contentVersion, papers, byPaper: Object.fromEntries(perPaper) };
+  }
+
+  /**
+   * An edition, its documents and all its questions with their images, in one answer. Never
+   * carries answers: an exam must not see them before it is submitted.
+   */
+  editionBundle(id: string) {
+    return this.cached(`bundle:${id}`, async () => {
+      const [edition, documents, rows] = await Promise.all([
+        this.repo.edition(id),
+        this.repo.editionDocuments(id),
+        this.repo.editionQuestions(id),
+      ]);
+      if (!edition) throw AppError.notFound('Edition not found');
+      const questions = rows.map(questionJson);
+      return {
+        edition: editionJson(edition),
+        documents: documents.map(documentJson),
+        questions,
+        assets: await this.assetsOf(questions),
+      };
+    });
+  }
+
+  /** The images used by `items` (questions), keyed by asset id. Unknown ids are left out. */
+  async assetsOf(items: unknown): Promise<Record<string, AssetRow>> {
+    const ids = [...assetIdsIn(items)].sort();
+    if (ids.length === 0) return {};
+    const rows = await this.cached(`assets-of:${ids.join(',')}`, () => this.repo.assetsByIds(ids));
+    return Object.fromEntries(rows.map((a) => [a.id, a]));
+  }
+
+  /** Published questions in the order of `ids`; ids the server does not have are left out. */
+  async questionsByIds(ids: string[]) {
+    const rows = new Map((await this.repo.questionsByIds(ids)).map((r) => [r.id, r]));
+    return ids.flatMap((id) => {
+      const row = rows.get(id);
+      return row ? [questionJson(row)] : [];
+    });
+  }
+
+  /** Answers in the order of `ids`; ids without an answer are left out. */
+  async answersByIds(ids: string[]) {
+    const rows = new Map((await this.repo.answersByIds(ids)).map((r) => [r.questionId, r]));
+    return ids.flatMap((id) => {
+      const row = rows.get(id);
+      return row ? [answerJson(row)] : [];
+    });
+  }
+
+  /**
+   * Fills the caches before the first student asks, so nobody waits for the syllabus counts.
+   * Safe to repeat; a failure is returned to the caller to log, never thrown into a request.
+   */
+  async warm() {
+    const papers = await this.papers();
+    await Promise.all(
+      papers.map((p) =>
+        Promise.all([this.editions(p.code), this.syllabusVersions(p.code), this.syllabus(p.code)]),
+      ),
+    );
+    await this.contentVersion();
   }
 
   papers() {

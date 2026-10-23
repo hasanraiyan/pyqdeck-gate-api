@@ -7,9 +7,12 @@ export interface PageMeta {
   totalPages: number;
 }
 
-/** 200 with the standard `{ data, meta? }` envelope. */
-export function ok<T>(res: Response, data: T, meta?: PageMeta) {
-  return res.status(200).json(meta ? { data, meta } : { data });
+/**
+ * 200 with the standard `{ data, meta? }` envelope. `extra` adds sibling keys (for example
+ * `assets`), which only opt-in requests ask for, so existing responses keep their exact shape.
+ */
+export function ok<T>(res: Response, data: T, meta?: PageMeta, extra?: Record<string, unknown>) {
+  return res.status(200).json({ data, ...(meta ? { meta } : {}), ...extra });
 }
 
 /** 201 with the standard envelope. */

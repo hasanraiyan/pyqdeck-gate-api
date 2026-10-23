@@ -44,6 +44,15 @@ export function createApp(
   app.use(
     cors({
       origin: env.CORS_ORIGINS === '*' ? true : env.CORS_ORIGINS.split(',').map((o) => o.trim()),
+      // The app names its build on every request (NFR-VER-06); a web build needs them allowed.
+      allowedHeaders: [
+        'Content-Type',
+        'Authorization',
+        'Accept',
+        'If-None-Match',
+        'X-App-Version',
+        'X-App-Build',
+      ],
       // Browser apps can only read these response headers when they are listed.
       exposedHeaders: [
         'X-Request-Id',
@@ -51,6 +60,8 @@ export function createApp(
         'RateLimit',
         'RateLimit-Policy',
         'Server-Timing',
+        'X-Content-Version',
+        'ETag',
       ],
     }),
   );
@@ -71,13 +82,11 @@ export function createApp(
     }),
   );
 
-  app.use(
-    '/api/v1',
-    createApiRouter(() => options.db ?? getDb(), options.embedder, options),
-  );
+  const api = createApiRouter(() => options.db ?? getDb(), options.embedder, options);
+  app.use('/api/v1', api);
 
   app.use(notFound);
   app.use(errorHandler);
 
-  return app;
+  return Object.assign(app, { warm: api.warm, flushMetrics: api.flushMetrics });
 }

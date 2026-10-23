@@ -1,15 +1,28 @@
 import { Router } from 'express';
 import type { Db } from '@/db/db';
 import { createContentRouter } from '@/modules/content/content.routes';
+import { ContentRepository } from '@/modules/content/content.repository';
+import { ContentService } from '@/modules/content/content.service';
 import { providerEmbedder, type Embedder } from '@/modules/search/embeddings';
 import { createSearchRouter } from '@/modules/search/search.routes';
 import { env } from '@/config/env';
+import { logger } from '@/config/logger';
 import { createAdminRouter } from '@/modules/admin/admin.routes';
 import { EmbedJob } from '@/modules/search/embed-job';
+import { createAppConfigRouter } from '@/modules/app-config/app-config.routes';
+import { ClientVersionStore } from '@/common/metrics/client-version-store';
+import { clientVersion } from '@/common/middlewares/client-version';
 import { createDocsRouter } from '@/modules/docs/docs.routes';
 import { healthRouter } from '@/modules/health/health.routes';
 
 /** Mounts every module under /api/v1. Add new module routers here. */
+export type ApiRouter = Router & {
+  /** Fills the read caches before the first student asks. Resolves even when it fails. */
+  warm(): Promise<void>;
+  /** Writes the counted requests per app version to the database (FR-VER-05). */
+  flushMetrics(): Promise<number>;
+};
+
 export function createApiRouter(
   getDb: () => Db,
   embedder: Embedder = providerEmbedder,
@@ -18,9 +31,13 @@ export function createApiRouter(
     httpMaxAgeSeconds?: number;
     embedJob?: EmbedJob;
     adminToken?: string;
+    metrics?: ClientVersionStore;
   } = {},
-) {
+): ApiRouter {
   const apiRouter = Router();
+  // Before the routes, so every app request is counted under the version it announced.
+  const metrics = options.metrics ?? new ClientVersionStore();
+  apiRouter.use(clientVersion(metrics));
   apiRouter.use('/health', healthRouter);
   apiRouter.use(createDocsRouter());
   // The database is only opened by the first query, so the app starts without one.
@@ -33,13 +50,27 @@ export function createApiRouter(
     await lazyDb.query('select 1');
     res.json({ data: { status: 'ok', database: 'ok' } });
   });
+  // One content service for the whole API, so search, admin and the read routes share its caches.
+  const contentService = new ContentService(
+    new ContentRepository(lazyDb),
+    options.cacheTtlMs ?? env.CONTENT_CACHE_TTL_MS,
+  );
+  const warm = async () => {
+    try {
+      await contentService.warm();
+    } catch (err) {
+      logger.warn({ err }, 'warming the content cache failed');
+    }
+  };
   const adminToken = options.adminToken ?? env.ADMIN_TOKEN;
   if (adminToken) {
     apiRouter.use(
-      createAdminRouter(adminToken, options.embedJob ?? new EmbedJob(lazyDb, embedder)),
+      createAdminRouter(adminToken, options.embedJob ?? new EmbedJob(lazyDb, embedder), warm),
     );
   }
-  apiRouter.use(createSearchRouter(lazyDb, embedder, options.httpMaxAgeSeconds));
-  apiRouter.use(createContentRouter(lazyDb, options));
-  return apiRouter;
+  apiRouter.use(createSearchRouter(lazyDb, embedder, options.httpMaxAgeSeconds, contentService));
+  apiRouter.use(createContentRouter(lazyDb, { ...options, service: contentService }));
+  apiRouter.use(createAppConfigRouter(lazyDb));
+  const flushMetrics = () => metrics.flush(lazyDb);
+  return Object.assign(apiRouter, { warm, flushMetrics });
 }

@@ -8,9 +8,9 @@ const schema = z.object({
   DATABASE_URL: z.string().optional(),
   DATABASE_POOL_MAX: z.coerce.number().int().positive().default(10),
   /** How long read endpoints keep an answer in memory. Content only changes on import; 0 disables. */
-  CONTENT_CACHE_TTL_MS: z.coerce.number().int().min(0).default(300_000),
+  CONTENT_CACHE_TTL_MS: z.coerce.number().int().min(0).default(1_800_000),
   /** `Cache-Control: max-age` sent on read endpoints, so apps and CDNs skip repeat requests. 0 disables. */
-  HTTP_CACHE_MAX_AGE_S: z.coerce.number().int().min(0).default(60),
+  HTTP_CACHE_MAX_AGE_S: z.coerce.number().int().min(0).default(300),
   /** `Cache-Control: max-age` of images under /static. Rename a file when its picture changes. */
   STATIC_CACHE_MAX_AGE_S: z.coerce.number().int().min(0).default(604_800),
   /** Bearer token for POST /api/v1/admin/*. Unset keeps the admin endpoints off (404). */
@@ -26,7 +26,7 @@ const schema = z.object({
   DATABASE_KEEPALIVE_MINUTES: z.coerce.number().int().min(0).default(4),
   CORS_ORIGINS: z.string().default('*'),
   RATE_LIMIT_WINDOW_MS: z.coerce.number().int().positive().default(60_000),
-  RATE_LIMIT_MAX: z.coerce.number().int().positive().default(120),
+  RATE_LIMIT_MAX: z.coerce.number().int().positive().default(300),
   /** Behind Cloudflare: count rate limits per `CF-Connecting-IP` (the real visitor) instead of the edge IP. */
   TRUST_CLOUDFLARE_IP: z
     .enum(['true', 'false'])

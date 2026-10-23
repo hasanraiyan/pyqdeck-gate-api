@@ -36,13 +36,33 @@ describe('GET /api/v1/openapi.json', () => {
     const res = await request(app).get('/api/v1/openapi.json');
     const search = res.body.paths['/search'].get.parameters as Json[];
     const questions = res.body.paths['/questions'].get.parameters as Json[];
-    const byId = res.body.paths['/questions/{id}'].get.parameters as Json[];
+    const byId = (res.body.paths['/questions/{id}'].get.parameters as Json[]).filter(
+      (p) => p.in === 'path',
+    );
 
     expect(search.find((p) => p.name === 'q')).toMatchObject({ in: 'query', required: true });
     expect(questions.map((p) => p.name)).toEqual(
       expect.arrayContaining(['paper', 'year', 'type', 'page', 'limit']),
     );
     expect(byId).toEqual([expect.objectContaining({ name: 'id', in: 'path', required: true })]);
+  });
+
+  it('describes the assets object of every endpoint that accepts expand=assets', async () => {
+    const res = await request(app).get('/api/v1/openapi.json');
+    for (const path of [
+      '/questions',
+      '/questions/{id}',
+      '/editions/{id}/questions',
+      '/search',
+      '/batch/questions',
+    ]) {
+      const body = res.body.paths[path].get.responses['200'].content['application/json'].schema;
+      expect(body.properties.assets, path).toMatchObject({
+        type: 'object',
+        additionalProperties: { $ref: '#/components/schemas/Asset' },
+      });
+      expect(body.required, path).toEqual(['data']);
+    }
   });
 
   it('gives every operation a unique operationId and an error response', async () => {

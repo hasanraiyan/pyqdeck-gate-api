@@ -12,6 +12,26 @@ What the code does, and what must be set up outside it.
 - `sslmode=require` in `DATABASE_URL` is read as `verify-full` (what `pg` already does), which removes the SSL warning.
 - `GET /api/v1/health` is instant; `GET /api/v1/health/db` also queries the database (wakes Neon).
 
+## Fewer requests per screen
+
+The app used to make 3 to 5 calls to open Home, one call per question's answer, and two calls per image.
+Added endpoints replace those (they are new; the old ones still answer exactly as before, see `API-COMPAT.md`):
+
+| Screen | Before | Now |
+| --- | --- | --- |
+| Start / Home | `/papers` + `/papers/:c` + `/papers/:c/syllabus` (+ versions) per paper | `/bootstrap` |
+| Open an edition (practice or exam) | edition + documents + question pages + one `/assets/:id` per image | `/editions/:id/bundle` |
+| Practice answers | `/questions/:id/answer` per question | `/editions/:id/answer-key` or `/batch/answers` |
+| Bookmarks | `/questions/:id` per bookmark | `/batch/questions` |
+| Images in a list | one `/assets/:id` per image | `?expand=assets` |
+| Is my stored copy current | refetch everything | `/content/version` |
+
+- On start the server also computes the syllabus counts (`ContentService.warm`), and again after
+  `POST /admin/cache/clear`, so no student waits for them. Read answers are kept for `CONTENT_CACHE_TTL_MS` (30 min
+  by default; an import should be followed by the cache clear above).
+- Defaults: `HTTP_CACHE_MAX_AGE_S` 300, `RATE_LIMIT_MAX` 300 per minute and visitor. Behind Cloudflare set
+  `TRUST_CLOUDFLARE_IP=true`, otherwise every student shares the edge IP and one limit.
+
 ## After importing content
 
 Set `ADMIN_TOKEN` (16+ characters) on the server, then:
