@@ -1,5 +1,145 @@
 [
   {
+    "id": "bm23_q05",
+    "url": "/static/images/bm23_q05.png",
+    "width": 630,
+    "height": 618,
+    "altText": "A square containing a diamond whose corners touch the midpoints of the square sides, crossed by diagonal lines forming a grid of small squares and triangles"
+  },
+  {
+    "id": "bm23_q07",
+    "url": "/static/images/bm23_q07.png",
+    "width": 1125,
+    "height": 525,
+    "altText": "Graph of f(x): an even function, zero at x = 0, rising to a peak on each side near x = 1, then decaying toward zero for large |x|"
+  },
+  {
+    "id": "bm23_q16",
+    "url": "/static/images/bm23_q16.png",
+    "width": 1203,
+    "height": 294,
+    "altText": "Series circuit: source 100 cos(w0 t) volts, a 1 kilohm resistor and a 100 microfarad capacitor"
+  },
+  {
+    "id": "bm23_q19",
+    "url": "/static/images/bm23_q19.png",
+    "width": 600,
+    "height": 378,
+    "altText": "Op-amp circuit: input voltage vi through a capacitor C into the inverting input, feedback resistor R from output to inverting input, non-inverting input grounded, output v0"
+  },
+  {
+    "id": "bm23_q23",
+    "url": "/static/images/bm23_q23.png",
+    "width": 465,
+    "height": 312,
+    "altText": "Figure P: X-ray energy spectrum with a broad continuous hump, decaying beyond about 100 keV, and sharp characteristic peaks near 80 keV; axes marked at 50 and 200 keV"
+  },
+  {
+    "id": "bm23_q23_a",
+    "url": "/static/images/bm23_q23_a.png",
+    "width": 450,
+    "height": 327,
+    "altText": "Spectrum A: broad continuous hump with sharp peaks, starting from low energy, decaying toward 200 keV"
+  },
+  {
+    "id": "bm23_q23_b",
+    "url": "/static/images/bm23_q23_b.png",
+    "width": 450,
+    "height": 327,
+    "altText": "Spectrum B: low-energy photons removed so the hump starts near 50 keV, with sharp peaks, decaying toward 200 keV"
+  },
+  {
+    "id": "bm23_q23_c",
+    "url": "/static/images/bm23_q23_c.png",
+    "width": 450,
+    "height": 333,
+    "altText": "Spectrum C: only a small low-energy semicircular hump below about 75 keV with sharp peaks; nothing at high energy"
+  },
+  {
+    "id": "bm23_q23_d",
+    "url": "/static/images/bm23_q23_d.png",
+    "width": 450,
+    "height": 327,
+    "altText": "Spectrum D: only a small low-energy semicircular hump below about 50 keV, with no peaks"
+  },
+  {
+    "id": "bm23_q30",
+    "url": "/static/images/bm23_q30.png",
+    "width": 720,
+    "height": 366,
+    "altText": "Circuit: 10 V source, 3 kilohm series resistor, 7 kilohm resistor across the source, then a switch S in series with a 10 kilohm resistor and a 10 microfarad capacitor"
+  },
+  {
+    "id": "bm23_q32",
+    "url": "/static/images/bm23_q32.png",
+    "width": 900,
+    "height": 300,
+    "altText": "Series circuit: source 100 cos(w0 t) volts, a 1 kilohm resistor and a 100 microfarad capacitor"
+  },
+  {
+    "id": "bm23_q38",
+    "url": "/static/images/bm23_q38.png",
+    "width": 714,
+    "height": 357,
+    "altText": "Circuit: source V1, a 10 kilohm resistor, a 60 kilohm resistor to ground, a 20 kilohm resistor, and source V2"
+  },
+  {
+    "id": "bm23_q42",
+    "url": "/static/images/bm23_q42.png",
+    "width": 807,
+    "height": 297,
+    "altText": "Series circuit: source 100 cos(w0 t) volts, a 10 kilohm resistor, a 10 mH inductor and a 1 microfarad capacitor"
+  },
+  {
+    "id": "bm23_q44",
+    "url": "/static/images/bm23_q44.png",
+    "width": 744,
+    "height": 435,
+    "altText": "Voltage doubler: sinusoidal source, capacitor C1, diode D1 to ground, diode D2 in series, capacitor C2 and load resistor RL across the output"
+  },
+  {
+    "id": "bm23_q46",
+    "url": "/static/images/bm23_q46.png",
+    "width": 690,
+    "height": 339,
+    "altText": "Circuit: 10 V source, 2 kilohm series resistor, 3 kilohm resistor across the source, 1 kilohm series resistor, then the load resistor R"
+  },
+  {
+    "id": "bm23_q51",
+    "url": "/static/images/bm23_q51.png",
+    "width": 630,
+    "height": 435,
+    "altText": "Operational amplifier with its output connected directly to the non-inverting input, and the inverting input connected to ground"
+  },
+  {
+    "id": "bm23_q56",
+    "url": "/static/images/bm23_q56.png",
+    "width": 699,
+    "height": 234,
+    "altText": "X-rays incident normally on tissue P (1 cm thick) followed by tissue Q (2 cm thick), with a detector at the far end"
+  },
+  {
+    "id": "bm23_q63",
+    "url": "/static/images/bm23_q63.png",
+    "width": 567,
+    "height": 570,
+    "altText": "Hip prosthesis: a joint reaction force acts vertically down at point A on the femoral head; segment L1 runs from B to A at angle theta1 = 45 degrees above horizontal, and segment L2 runs vertically down from B to C at theta2 = 90 degrees"
+  },
+  {
+    "id": "bm23_q64",
+    "url": "/static/images/bm23_q64.png",
+    "width": 534,
+    "height": 600,
+    "altText": "Wheatstone bridge with resistors R1 and R4 in compression and R2 and R3 in tension, excitation Ein across one diagonal and output Vout across the other"
+  },
+  {
+    "id": "bm23_q65",
+    "url": "/static/images/bm23_q65.png",
+    "width": 729,
+    "height": 387,
+    "altText": "A stone is thrown from a height of 2 m at 30 degrees above the horizontal and lands 6 m away horizontally on the ground"
+  },
+  {
     "id": "bm24_q08",
     "url": "/static/images/bm24_q08.png",
     "width": 1101,

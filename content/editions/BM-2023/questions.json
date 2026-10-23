@@ -1,0 +1,2219 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "“I cannot support this proposal. My ________ will not permit it.”",
+    "options": {
+      "A": "conscious",
+      "B": "consensus",
+      "C": "conscience",
+      "D": "consent"
+    },
+    "topics": [
+      "ga-basic-vocabulary-words-idioms-and-phrases-in-context"
+    ],
+    "answer": "C",
+    "page": 1
+  },
+  {
+    "n": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Courts : _______ : : Parliament : Legislature",
+      "(By word meaning)"
+    ],
+    "options": {
+      "A": "Judiciary",
+      "B": "Executive",
+      "C": "Governmental",
+      "D": "Legal"
+    },
+    "topics": [
+      "ga-analogy"
+    ],
+    "answer": "A",
+    "page": 1
+  },
+  {
+    "n": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "What is the smallest number with distinct digits whose digits add up to 45?",
+    "options": {
+      "A": "123555789",
+      "B": "123457869",
+      "C": "123456789",
+      "D": "99999"
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "C",
+    "page": 2
+  },
+  {
+    "n": 4,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "In a class of 100 students,",
+      "(i) there are 30 students who neither like romantic movies nor comedy movies,",
+      "(ii) the number of students who like romantic movies is twice the number of students who like comedy movies, and",
+      "(iii) the number of students who like both romantic movies and comedy movies is 20.",
+      "How many students in the class like romantic movies?"
+    ],
+    "options": {
+      "A": "40",
+      "B": "20",
+      "C": "60",
+      "D": "30"
+    },
+    "topics": [
+      "ga-elementary-statistics-and-probability"
+    ],
+    "answer": "C",
+    "page": 2
+  },
+  {
+    "n": 5,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "How many rectangles are present in the given figure?",
+      {
+        "type": "image",
+        "assetId": "bm23_q05"
+      }
+    ],
+    "options": {
+      "A": "8",
+      "B": "9",
+      "C": "10",
+      "D": "12"
+    },
+    "topics": [
+      "ga-paper-folding-cutting-and-patterns-in-2-and-3-dimensions"
+    ],
+    "answer": "C",
+    "page": 3
+  },
+  {
+    "n": 6,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Forestland is a planet inhabited by different kinds of creatures. Among other creatures, it is populated by animals all of whom are ferocious. There are also creatures that have claws, and some that do not. All creatures that have claws are ferocious.",
+      "Based only on the information provided above, which one of the following options can be logically inferred with certainty?"
+    ],
+    "options": {
+      "A": "All creatures with claws are animals.",
+      "B": "Some creatures with claws are non-ferocious.",
+      "C": "Some non-ferocious creatures have claws.",
+      "D": "Some ferocious creatures are creatures with claws."
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "D",
+    "page": 4
+  },
+  {
+    "n": 7,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Which one of the following options represents the given graph?",
+      {
+        "type": "image",
+        "assetId": "bm23_q07"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "f(x) = x^2\\, 2^{-|x|}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "f(x) = x\\, 2^{-|x|}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "f(x) = |x|\\, 2^{-x}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "f(x) = x\\, 2^{-x}"
+        }
+      ]
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "A",
+    "page": 5
+  },
+  {
+    "n": 8,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Which one of the following options can be inferred from the given passage alone?",
+      "When I was a kid, I was partial to stories about other worlds and interplanetary travel. I used to imagine that I could just gaze off into space and be whisked to another planet.",
+      "[Excerpt from The Truth about Stories by T. King]"
+    ],
+    "options": {
+      "A": "It is a child’s description of what he or she likes.",
+      "B": "It is an adult’s memory of what he or she liked as a child.",
+      "C": "The child in the passage read stories about interplanetary travel only in parts.",
+      "D": "It teaches us that stories are good for children."
+    },
+    "topics": [
+      "ga-reading-and-comprehension"
+    ],
+    "answer": "B",
+    "page": 6
+  },
+  {
+    "n": 9,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Out of 1000 individuals in a town, 100 unidentified individuals are covid positive. Due to lack of adequate covid-testing kits, the health authorities of the town devised a strategy to identify these covid-positive individuals. The strategy is to:",
+      "(i) Collect saliva samples from all 1000 individuals and randomly group them into sets of 5.",
+      "(ii) Mix the samples within each set and test the mixed sample for covid.",
+      "(iii) If the test done in (ii) gives a negative result, then declare all the 5 individuals to be covid negative.",
+      "(iv) If the test done in (ii) gives a positive result, then all the 5 individuals are separately tested for covid.",
+      "Given this strategy, no more than _______ testing kits will be required to identify all the 100 covid positive individuals irrespective of how they are grouped."
+    ],
+    "options": {
+      "A": "700",
+      "B": "600",
+      "C": "800",
+      "D": "1000"
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "A",
+    "page": 7
+  },
+  {
+    "n": 10,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A 100 cm × 32 cm rectangular sheet is folded 5 times. Each time the sheet is folded, the long edge aligns with its opposite side. Eventually, the folded sheet is a rectangle of dimensions 100 cm × 1 cm.",
+      "The total number of creases visible when the sheet is unfolded is _______."
+    ],
+    "options": {
+      "A": "32",
+      "B": "5",
+      "C": "31",
+      "D": "63"
+    },
+    "topics": [
+      "ga-paper-folding-cutting-and-patterns-in-2-and-3-dimensions"
+    ],
+    "answer": "C",
+    "page": 8
+  },
+  {
+    "n": 11,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "What is the magnitude of the difference between the mean and the median of the dataset ",
+      {
+        "type": "math",
+        "value": "\\{1, 2, 3, 4, 6, 8\\}"
+      },
+      "?"
+    ],
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "0.5",
+      "D": "0.25"
+    },
+    "topics": [
+      "bm-mean-median-mode-and-standard-deviation"
+    ],
+    "answer": "C",
+    "page": 9
+  },
+  {
+    "n": 12,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "For a Binomial random variable X, E(X) and Var(X) are the expectation and variance, respectively. Which one of the following statements CANNOT be true?",
+    "options": {
+      "A": "E(X) = 20 and Var(X) = 16",
+      "B": "E(X) = 6 and Var(X) = 5.4",
+      "C": "E(X) = 10 and Var(X) = 15",
+      "D": "E(X) = 64 and Var(X) = 12.8"
+    },
+    "topics": [
+      "bm-discrete-and-continuous-distributions-normal-poisson-and-bin"
+    ],
+    "answer": "C",
+    "page": 9
+  },
+  {
+    "n": 13,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "math",
+        "value": "Q = \\begin{bmatrix} 1 & -2 \\\\ 2 & 1 \\end{bmatrix}"
+      },
+      " is a ",
+      {
+        "type": "math",
+        "value": "2 \\times 2"
+      },
+      " matrix. Which one of the following statements is TRUE?"
+    ],
+    "options": {
+      "A": "Q is equal to its transpose.",
+      "B": "Q is equal to its inverse.",
+      "C": "Q is of full rank.",
+      "D": "Q has linearly dependent columns."
+    },
+    "topics": [
+      "bm-matrix-algebra"
+    ],
+    "answer": "C",
+    "page": 10
+  },
+  {
+    "n": 14,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which one of the following vectors is an eigenvector corresponding to the eigenvalue = 1 for the matrix A?",
+      {
+        "type": "math",
+        "value": "A = \\begin{bmatrix} 1 & 1 & 0 \\\\ 1 & -1 & 0 \\\\ 1 & -1 & 1 \\end{bmatrix}",
+        "display": true
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "[1\\ \\ 0\\ \\ 1]^T"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "[1\\ \\ 1\\ \\ 0]^T"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "[0\\ \\ 1\\ \\ 0]^T"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "[0\\ \\ 0\\ \\ 1]^T"
+        }
+      ]
+    },
+    "topics": [
+      "bm-eigenvalues-and-eigenvectors"
+    ],
+    "answer": "D",
+    "page": 10
+  },
+  {
+    "n": 15,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "For the function ",
+      {
+        "type": "math",
+        "value": "f(x, y) = e^x \\cos(y)"
+      },
+      ", what is the value of ",
+      {
+        "type": "math",
+        "value": "\\frac{\\partial^2 f}{\\partial x \\partial y}"
+      },
+      " at ",
+      {
+        "type": "math",
+        "value": "(x = 0, y = \\pi/2)"
+      },
+      " ?"
+    ],
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": [
+        {
+          "type": "math",
+          "value": "-1"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "e^{\\pi/2}"
+        }
+      ]
+    },
+    "topics": [
+      "bm-partial-derivatives"
+    ],
+    "answer": "C",
+    "page": 11
+  },
+  {
+    "n": 16,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "For the circuit given below, choose the angular frequency ",
+      {
+        "type": "math",
+        "value": "\\omega_0"
+      },
+      " (in rad/s) at which the voltage across the capacitor has maximum amplitude?",
+      {
+        "type": "image",
+        "assetId": "bm23_q16"
+      }
+    ],
+    "options": {
+      "A": "1000",
+      "B": "100",
+      "C": "1",
+      "D": "0"
+    },
+    "topics": [
+      "bm-series-and-parallel-resonance"
+    ],
+    "answer": "D",
+    "page": 11
+  },
+  {
+    "n": 17,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A finite impulse response (FIR) filter has only two non-zero samples in its impulse response ",
+      {
+        "type": "math",
+        "value": "h[n]"
+      },
+      ", namely ",
+      {
+        "type": "math",
+        "value": "h[0] = h[1] = 1"
+      },
+      ". The Discrete Time Fourier Transform (DTFT) of ",
+      {
+        "type": "math",
+        "value": "h[n]"
+      },
+      " equals ",
+      {
+        "type": "math",
+        "value": "H(e^{j\\omega})"
+      },
+      ", as a function of the normalized angular frequency ",
+      {
+        "type": "math",
+        "value": "\\omega"
+      },
+      ". For the range ",
+      {
+        "type": "math",
+        "value": "|\\omega| \\le \\pi"
+      },
+      ", ",
+      {
+        "type": "math",
+        "value": "|H(e^{j\\omega})|"
+      },
+      " is equal to ____________."
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "2\\,|\\cos(\\omega)|"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "2\\,|\\sin(\\omega)|"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "2\\,|\\cos(\\omega/2)|"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "2\\,|\\sin(\\omega/2)|"
+        }
+      ]
+    },
+    "topics": [
+      "bm-basics-of-iir-and-fir-filters"
+    ],
+    "answer": "C",
+    "page": 12
+  },
+  {
+    "n": 18,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "An 8 bit successive approximation Analog to Digital Converter (ADC) has a clock frequency of 1 MHz. Assume that the start conversion and end conversion signals occupy one clock cycle each. Among the following options, what is the maximum frequency that this ADC can sample without aliasing?",
+    "options": {
+      "A": "0.9 kHz",
+      "B": "9.9 kHz",
+      "C": "49.9 kHz",
+      "D": "99.9 kHz"
+    },
+    "topics": [
+      "bm-principles-of-adc-and-dac"
+    ],
+    "answer": "C",
+    "page": 12
+  },
+  {
+    "n": 19,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "In the following circuit with an ideal operational amplifier, the capacitance of the parallel plate capacitor ",
+      {
+        "type": "math",
+        "value": "C"
+      },
+      " is given by the expression ",
+      {
+        "type": "math",
+        "value": "C = \\left(\\frac{\\epsilon A}{x}\\right)"
+      },
+      ", where ",
+      {
+        "type": "math",
+        "value": "\\epsilon"
+      },
+      " is the dielectric constant of the medium between the capacitor plates, and ",
+      {
+        "type": "math",
+        "value": "A"
+      },
+      " is the cross-sectional area. In the above relation, ",
+      {
+        "type": "math",
+        "value": "x"
+      },
+      " is the separation between the two parallel plates, given by ",
+      {
+        "type": "math",
+        "value": "x = x_0 + kt"
+      },
+      ", where ",
+      {
+        "type": "math",
+        "value": "t"
+      },
+      " is time; ",
+      {
+        "type": "math",
+        "value": "x_0"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "k"
+      },
+      " are positive non-zero constants. If the input voltage ",
+      {
+        "type": "math",
+        "value": "v_i"
+      },
+      " is constant, then the output voltage ",
+      {
+        "type": "math",
+        "value": "v_0"
+      },
+      " is given by ____________.",
+      {
+        "type": "image",
+        "assetId": "bm23_q19"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{R v_i C k}{x}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{R v_i C}{kx}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{v_i k}{RCx}"
+        }
+      ],
+      "D": "0"
+    },
+    "topics": [
+      "bm-operational-amplifiers",
+      "bm-integrator-and-differentiator"
+    ],
+    "answer": "A",
+    "page": 13
+  },
+  {
+    "n": 20,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following techniques makes use of Korotkoff sounds?",
+    "options": {
+      "A": "Sphygmomanometry",
+      "B": "Audiometry",
+      "C": "Spirometry",
+      "D": "Tonometry"
+    },
+    "topics": [
+      "bm-sphygmomanometer"
+    ],
+    "answer": "A",
+    "page": 14
+  },
+  {
+    "n": 21,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "The pulmonary artery and pulmonary vein ________________.",
+    "options": {
+      "A": "carry deoxygenated blood and oxygenated blood, respectively",
+      "B": "carry oxygenated blood and deoxygenated blood, respectively",
+      "C": "both carry oxygenated blood",
+      "D": "both carry deoxygenated blood"
+    },
+    "topics": [
+      "bm-circulatory-system"
+    ],
+    "answer": "A",
+    "page": 14
+  },
+  {
+    "n": 22,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following bridges CANNOT be used for measuring inductance?",
+    "options": {
+      "A": "Schering Bridge",
+      "B": "Maxwell Wien Bridge",
+      "C": "Hay Bridge",
+      "D": "Series Owen Bridge"
+    },
+    "topics": [
+      "bm-bridges-for-measurement-of-r-l-and-c"
+    ],
+    "answer": "A",
+    "page": 15
+  },
+  {
+    "n": 23,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A polychromatic beam of X-Rays has an energy spectrum as shown in Figure P below. Which of the following graphs (in the options A to D) depicts the energy spectrum after passing through a human body? In each figure, the horizontal axis represents Energy in keV and the vertical axis represents Relative X-ray Intensity.",
+      {
+        "type": "image",
+        "assetId": "bm23_q23"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "bm23_q23_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "bm23_q23_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "bm23_q23_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "bm23_q23_d"
+        }
+      ]
+    },
+    "topics": [
+      "bm-x-ray"
+    ],
+    "answer": "B",
+    "page": 16
+  },
+  {
+    "n": 24,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "math",
+        "value": "M, L"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "T"
+      },
+      " correspond to dimensions representing mass, length and time, respectively. What is the dimension of viscosity?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "M^1 L^{-2} T^{-1}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "M^1 L^{-1} T^{-1}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "M^1 L^{-1} T^{1}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "M^1 L^{-2} T^{-2}"
+        }
+      ]
+    },
+    "topics": [
+      "bm-circulatory-system"
+    ],
+    "answer": "B",
+    "page": 17
+  },
+  {
+    "n": 25,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Choose the option that has the biomaterials arranged in order of decreasing tensile strength.",
+      "(PMMA : poly-methyl-methacrylate)"
+    ],
+    "options": {
+      "A": "Human compact bone > PMMA bone cement > Polymer foams > Graphite-epoxy",
+      "B": "Human compact bone > Graphite-epoxy > PMMA bone cement > Polymer foams",
+      "C": "Graphite-epoxy > Human compact bone > PMMA bone cement > Polymer foams",
+      "D": "PMMA bone cement > Human compact bone > Polymer foams > Graphite-epoxy"
+    },
+    "topics": [
+      "bm-basic-properties-of-biomaterials"
+    ],
+    "answer": "C",
+    "page": 17
+  },
+  {
+    "n": 26,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      "A causal, discrete time system is described by the difference equation",
+      {
+        "type": "math",
+        "value": "y[n] = 0.5\\,y[n-1] + x[n], \\text{ for all } n,",
+        "display": true
+      },
+      "where ",
+      {
+        "type": "math",
+        "value": "y[n]"
+      },
+      " denotes the output sequence and ",
+      {
+        "type": "math",
+        "value": "x[n]"
+      },
+      " denotes the input sequence. Which of the following statements is/are TRUE?"
+    ],
+    "options": {
+      "A": [
+        "The system has an impulse response described by ",
+        {
+          "type": "math",
+          "value": "0.5^n\\, u[-n]"
+        },
+        " where ",
+        {
+          "type": "math",
+          "value": "u[n]"
+        },
+        " is the unit step sequence."
+      ],
+      "B": "The system is stable in the bounded input, bounded output sense.",
+      "C": "The system has an infinite number of non-zero samples in its impulse response.",
+      "D": "The system has a finite number of non-zero samples in its impulse response."
+    },
+    "topics": [
+      "bm-impulse-response-of-systems"
+    ],
+    "answer": [
+      "B",
+      "C"
+    ],
+    "page": 18
+  },
+  {
+    "n": 27,
+    "type": "MSQ",
+    "marks": 1,
+    "content": "Which of the following constituents is/are NOT normally found in serum obtained from human blood?",
+    "options": {
+      "A": "Platelets",
+      "B": "Albumin",
+      "C": "Glucose",
+      "D": "Fibrinogen"
+    },
+    "topics": [
+      "bm-circulatory-system"
+    ],
+    "answer": [
+      "A",
+      "D"
+    ],
+    "page": 18
+  },
+  {
+    "n": 28,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "math",
+        "value": "Q, R, S"
+      },
+      " are Boolean variables and ",
+      {
+        "type": "math",
+        "value": "\\oplus"
+      },
+      " is the XOR operator. Select the CORRECT option(s)."
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "(Q \\oplus R) \\oplus S = Q \\oplus (R \\oplus S)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "(Q \\oplus R) \\oplus S = 0"
+        },
+        " when any two of the Boolean variables ",
+        {
+          "type": "math",
+          "value": "(Q, R, S)"
+        },
+        " are 0 and the third variable is 1"
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "(Q \\oplus R) \\oplus S = 1"
+        },
+        " when ",
+        {
+          "type": "math",
+          "value": "Q = R = S = 1"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "((Q \\oplus R) \\oplus (R \\oplus S)) \\oplus (Q \\oplus S) = 1"
+        }
+      ]
+    },
+    "topics": [
+      "bm-boolean-algebra"
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "page": 19
+  },
+  {
+    "n": 29,
+    "type": "MSQ",
+    "marks": 1,
+    "content": "In the human pancreas, which cell types secrete insulin and glucagon?",
+    "options": {
+      "A": "Alpha cells and delta cells, respectively",
+      "B": "Beta cells and delta cells, respectively",
+      "C": "Alpha cells and beta cells, respectively",
+      "D": "Beta cells and alpha cells, respectively"
+    },
+    "topics": [
+      "bm-endocrine-system"
+    ],
+    "answer": [
+      "D"
+    ],
+    "page": 19
+  },
+  {
+    "n": 30,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "In the following circuit, the switch S is open for ",
+      {
+        "type": "math",
+        "value": "t < 0"
+      },
+      " and closed for ",
+      {
+        "type": "math",
+        "value": "t \\ge 0"
+      },
+      ". What is the steady state voltage (in Volts) across the capacitor when the switch is closed? (Round off the answer to one decimal place.)",
+      {
+        "type": "image",
+        "assetId": "bm23_q30"
+      }
+    ],
+    "topics": [
+      "bm-transient-analysis-of-rlc-circuits-with-dc-excitation"
+    ],
+    "answer": {
+      "min": 6.9,
+      "max": 7.1
+    },
+    "page": 20
+  },
+  {
+    "n": 31,
+    "type": "NAT",
+    "marks": 1,
+    "content": "For a tissue with Young’s modulus of 3.6 kPa and Poisson’s ratio of 0.2, what is the value of its shear modulus (in kPa)? (Round off the answer to one decimal place.)",
+    "topics": [
+      "bm-material-properties"
+    ],
+    "answer": 1.5,
+    "page": 20
+  },
+  {
+    "n": 32,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "In the circuit shown below, the amplitudes of the voltage across the resistor and the capacitor are equal. What is the value of the angular frequency ",
+      {
+        "type": "math",
+        "value": "\\omega_0"
+      },
+      " (in rad/s)? (Round off the answer to one decimal place.)",
+      {
+        "type": "image",
+        "assetId": "bm23_q32"
+      }
+    ],
+    "topics": [
+      "bm-phasor-analysis-impedance-and-admittance"
+    ],
+    "answer": {
+      "min": 9.9,
+      "max": 10.1
+    },
+    "page": 20
+  },
+  {
+    "n": 33,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "A continuous time, band limited signal ",
+      {
+        "type": "math",
+        "value": "x(t)"
+      },
+      " has its Fourier transform described by:",
+      {
+        "type": "math",
+        "value": "X(f) = \\begin{cases} 1 - \\dfrac{|f|}{200}, & |f| \\le 200\\text{ Hz} \\\\ 0, & |f| > 200\\text{ Hz} \\end{cases}",
+        "display": true
+      },
+      "The signal is uniformly sampled at a sampling rate of 600 Hz. The Fourier transform of the sampled signal is ",
+      {
+        "type": "math",
+        "value": "X_s(f)"
+      },
+      ". What is the value of ",
+      {
+        "type": "math",
+        "value": "\\frac{X_s(600)}{X_s(500)}"
+      },
+      " ? (Round off the answer to one decimal place.)"
+    ],
+    "topics": [
+      "bm-sampling-theorem"
+    ],
+    "answer": {
+      "min": 1.9,
+      "max": 2.1
+    },
+    "page": 21
+  },
+  {
+    "n": 34,
+    "type": "NAT",
+    "marks": 1,
+    "content": "At time t, the cardiac dipole is oriented at – 45° (minus forty five degrees) to the horizontal axis. The magnitude of the dipole is 3 mV. Assuming Einthoven frontal plane configuration, what is the magnitude (in mV) of the electrical signal in lead II? (Round off the answer to two decimal places.)",
+    "topics": [
+      "bm-ecg"
+    ],
+    "answer": {
+      "min": 2.8,
+      "max": 3
+    },
+    "page": 21
+  },
+  {
+    "n": 35,
+    "type": "NAT",
+    "marks": 1,
+    "content": "A 5 MHz ultrasound transducer is being used to measure the velocity of blood. When the transducer is placed at an angle of 45° to the direction of blood flow, a frequency shift of 200 Hz is observed in the echo. Assume that the velocity of sound is 1500 m/s. What is the velocity (in cm/s) of the blood flow? (Round off the answer to one decimal place.)",
+    "topics": [
+      "bm-ultrasound"
+    ],
+    "answer": {
+      "min": 4.1,
+      "max": 4.3
+    },
+    "page": 21
+  },
+  {
+    "n": 36,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The time-dependent growth of a bacterial population is governed by the equation",
+      {
+        "type": "math",
+        "value": "\\frac{dx}{dt} = x\\left(1 - \\frac{x}{200}\\right),",
+        "display": true
+      },
+      "where ",
+      {
+        "type": "math",
+        "value": "x"
+      },
+      " is the population size at time ",
+      {
+        "type": "math",
+        "value": "t"
+      },
+      ". The initial population size is ",
+      {
+        "type": "math",
+        "value": "x_0 = 100"
+      },
+      " at ",
+      {
+        "type": "math",
+        "value": "t = 0"
+      },
+      ". As ",
+      {
+        "type": "math",
+        "value": "t \\to \\infty"
+      },
+      ", the population size of bacteria asymptotically approaches ____________."
+    ],
+    "options": {
+      "A": "150",
+      "B": "200",
+      "C": "300",
+      "D": "500"
+    },
+    "topics": [
+      "bm-first-order-linear-and-nonlinear-differential-equations"
+    ],
+    "answer": "B",
+    "page": 22
+  },
+  {
+    "n": 37,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "A 20 mV DC signal has been superimposed with a 10 mV RMS band-limited Gaussian noise with a flat spectrum upto 5 kHz. If an integrating voltmeter is used to measure this DC signal, what is the minimum averaging time (in seconds) required to yield a 99 % accurate result with 95 % certainty?",
+    "options": {
+      "A": "0.1",
+      "B": "1.0",
+      "C": "5.0",
+      "D": "10.0"
+    },
+    "topics": [
+      "bm-systematic-and-random-errors-in-measurement"
+    ],
+    "answer": "B",
+    "page": 22
+  },
+  {
+    "n": 38,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "In the circuit below, the two DC voltage sources have voltages of value ",
+      {
+        "type": "math",
+        "value": "V_1"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "V_2"
+      },
+      ". The expression for the power dissipated in the 60 kΩ resistor is proportional to ____________.",
+      {
+        "type": "image",
+        "assetId": "bm23_q38"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "(V_1 + V_2)^2"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "(3V_1 + V_2)^2"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "(2V_1 + V_2)^2"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "(V_1 + 2V_2)^2"
+        }
+      ]
+    },
+    "topics": [
+      "bm-network-theorems-superposition-thevenin-norton-maximum-power"
+    ],
+    "answer": "C",
+    "page": 23
+  },
+  {
+    "n": 39,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The Laplace transform of ",
+      {
+        "type": "math",
+        "value": "x_1(t) = e^{-t}u(t)"
+      },
+      " is ",
+      {
+        "type": "math",
+        "value": "X_1(s)"
+      },
+      ", where ",
+      {
+        "type": "math",
+        "value": "u(t)"
+      },
+      " is the unit step function. The Laplace transform of ",
+      {
+        "type": "math",
+        "value": "x_2(t) = e^{t}u(-t)"
+      },
+      " is ",
+      {
+        "type": "math",
+        "value": "X_2(s)"
+      },
+      ". Which one of the following statements is TRUE?"
+    ],
+    "options": {
+      "A": [
+        "The region of convergence of ",
+        {
+          "type": "math",
+          "value": "X_1(s)"
+        },
+        " is ",
+        {
+          "type": "math",
+          "value": "Re(s) > 0"
+        },
+        "."
+      ],
+      "B": [
+        "The region of convergence of ",
+        {
+          "type": "math",
+          "value": "X_2(s)"
+        },
+        " is confined to the left half-plane of ",
+        {
+          "type": "math",
+          "value": "s"
+        },
+        "."
+      ],
+      "C": [
+        "The region of convergence of ",
+        {
+          "type": "math",
+          "value": "X_1(s)"
+        },
+        " is confined to the right half-plane of ",
+        {
+          "type": "math",
+          "value": "s"
+        },
+        "."
+      ],
+      "D": [
+        "The imaginary axis in the ",
+        {
+          "type": "math",
+          "value": "s"
+        },
+        "-plane is included in both the region of convergence of ",
+        {
+          "type": "math",
+          "value": "X_1(s)"
+        },
+        " and the region of convergence of ",
+        {
+          "type": "math",
+          "value": "X_2(s)"
+        },
+        "."
+      ]
+    },
+    "topics": [
+      "bm-laplace-and-fourier-transforms"
+    ],
+    "answer": "D",
+    "page": 23
+  },
+  {
+    "n": 40,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A circular disc of radius ",
+      {
+        "type": "math",
+        "value": "R"
+      },
+      " (in cm) has a uniform absorption coefficient of 1 cm⁻¹. Consider a single ray passing through the disc in the plane of the disc. The shortest distance from the center of the disc to the ray is ",
+      {
+        "type": "math",
+        "value": "t"
+      },
+      " (in cm). If ",
+      {
+        "type": "math",
+        "value": "I_i"
+      },
+      " is the intensity of the incident ray and ",
+      {
+        "type": "math",
+        "value": "I_o"
+      },
+      " is the intensity of the transmitted ray, then ",
+      {
+        "type": "math",
+        "value": "\\log\\left(\\frac{I_i}{I_o}\\right)"
+      },
+      " is given by ____________."
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "2\\sqrt{R^2 - t^2}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "2R"
+        }
+      ],
+      "C": "1",
+      "D": [
+        {
+          "type": "math",
+          "value": "2\\sqrt{R - t}"
+        }
+      ]
+    },
+    "topics": [
+      "bm-computed-tomography"
+    ],
+    "answer": "A",
+    "page": 24
+  },
+  {
+    "n": 41,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The free induction decay (FID) in the MRI of an object can be approximated as",
+      {
+        "type": "math",
+        "value": "s(t) = \\iint m(x,y)\\, e^{-j2\\pi(K_x(t)x + K_y(t)y)}\\, dx\\,dy,",
+        "display": true
+      },
+      "where ",
+      {
+        "type": "math",
+        "value": "K_x(t) = \\int_0^t G_x(\\tau)d\\tau"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "K_y(t) = \\int_0^t G_y(\\tau)d\\tau"
+      },
+      ".",
+      "Here ",
+      {
+        "type": "math",
+        "value": "G_x"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "G_y"
+      },
+      " are pulses of identical period and are in-phase. By changing the amplitude of the pulses, one can obtain the two dimensional Fourier transform of the object ______________."
+    ],
+    "options": {
+      "A": [
+        "over radial lines in ",
+        {
+          "type": "math",
+          "value": "(K_x, K_y)"
+        },
+        " space"
+      ],
+      "B": [
+        "over a parabolic contour in ",
+        {
+          "type": "math",
+          "value": "(K_x, K_y)"
+        },
+        " space"
+      ],
+      "C": [
+        "along ",
+        {
+          "type": "math",
+          "value": "K_y"
+        },
+        " only"
+      ],
+      "D": [
+        "along ",
+        {
+          "type": "math",
+          "value": "K_x"
+        },
+        " only"
+      ]
+    },
+    "topics": [
+      "bm-magnetic-resonance-imaging"
+    ],
+    "answer": "A",
+    "page": 25
+  },
+  {
+    "n": 42,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "In the circuit shown below, it is observed that the amplitude of the voltage across the resistor is the same as the amplitude of the source voltage. What is the angular frequency ",
+      {
+        "type": "math",
+        "value": "\\omega_0"
+      },
+      " (in rad/s)?",
+      {
+        "type": "image",
+        "assetId": "bm23_q42"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "10^4"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "10^3"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "10^3\\pi"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "10^4\\pi"
+        }
+      ]
+    },
+    "topics": [
+      "bm-series-and-parallel-resonance"
+    ],
+    "answer": "A",
+    "page": 26
+  },
+  {
+    "n": 43,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "In a biomaterial, formation of hydrogen bonds on alcoholic groups will lead to a ________________________.",
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\text{shift in the infra-red peak around } 1700\\ \\text{cm}^{-1}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\text{shift in the infra-red peak around } 2800\\ \\text{cm}^{-1}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\text{broadening of the infra-red peak around } 3500\\ \\text{cm}^{-1}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\text{disappearance of the infra-red peak around } 1700\\ \\text{cm}^{-1}"
+        }
+      ]
+    },
+    "topics": [
+      "bm-fourier-transform-infrared-spectroscopy"
+    ],
+    "answer": "C",
+    "page": 26
+  },
+  {
+    "n": 44,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "In the circuit shown below, the input voltage is sinusoidal and 2.5 V peak to peak. The capacitors are 20 μF each. Assume that the knee voltage of the diodes is 0 V and ",
+      {
+        "type": "math",
+        "value": "R_L"
+      },
+      " is very large (almost infinite). Which one of the following options is closest to the peak to peak voltage across ",
+      {
+        "type": "math",
+        "value": "R_L"
+      },
+      ", after a large number of cycles?",
+      {
+        "type": "image",
+        "assetId": "bm23_q44"
+      }
+    ],
+    "options": {
+      "A": "1.25 V",
+      "B": "2.50 V",
+      "C": "5.00 V",
+      "D": "10.0 V"
+    },
+    "topics": [
+      "bm-basic-characteristics-and-applications-of-diode-bjt-and-mosf"
+    ],
+    "answer": "C",
+    "page": 27
+  },
+  {
+    "n": 45,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "An ultrasound plane wave of amplitude ",
+      {
+        "type": "math",
+        "value": "P_0"
+      },
+      " hits the semi-infinite boundary of two media having acoustic impedances ",
+      {
+        "type": "math",
+        "value": "Z_1"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "Z_2"
+      },
+      ". The sum of the amplitudes of the reflected and the incident waves at the boundary is equal to ______________."
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{2P_0 Z_2}{(Z_1 + Z_2)}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{P_0 (Z_2 - Z_1)}{(Z_1 + Z_2)}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{P_0 Z_2}{Z_1}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{P_0 Z_1}{(Z_1 + Z_2)}"
+        }
+      ]
+    },
+    "topics": [
+      "bm-ultrasound"
+    ],
+    "answer": "A",
+    "page": 28
+  },
+  {
+    "n": 46,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "In the circuit given below, what should be the value of the resistance R for maximum dissipation of power in R?",
+      {
+        "type": "image",
+        "assetId": "bm23_q46"
+      }
+    ],
+    "options": {
+      "A": "1.2 kΩ",
+      "B": "2.2 kΩ",
+      "C": "3.2 kΩ",
+      "D": "4.2 kΩ"
+    },
+    "topics": [
+      "bm-network-theorems-superposition-thevenin-norton-maximum-power"
+    ],
+    "answer": "B",
+    "page": 29
+  },
+  {
+    "n": 47,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Two sequences ",
+      {
+        "type": "math",
+        "value": "x_1[n]"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "x_2[n]"
+      },
+      " are described as follows:",
+      {
+        "type": "math",
+        "value": "x_1[0] = x_2[0] = 1",
+        "display": true
+      },
+      {
+        "type": "math",
+        "value": "x_1[1] = x_2[2] = 2",
+        "display": true
+      },
+      {
+        "type": "math",
+        "value": "x_1[2] = x_2[1] = 1",
+        "display": true
+      },
+      {
+        "type": "math",
+        "value": "x_1[n] = x_2[n] = 0 \\text{ for all } n < 0 \\text{ and } n > 2",
+        "display": true
+      },
+      "If ",
+      {
+        "type": "math",
+        "value": "x[n]"
+      },
+      " is obtained by convolving ",
+      {
+        "type": "math",
+        "value": "x_1[n]"
+      },
+      " with ",
+      {
+        "type": "math",
+        "value": "x_2[n]"
+      },
+      ", which of the following equations is/are TRUE?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "x[2] = x[3]"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "x[1] = 2"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "x[4] = 3"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "x[2] = 5"
+        }
+      ]
+    },
+    "topics": [
+      "bm-convolution-and-correlation"
+    ],
+    "answer": [
+      "A",
+      "D"
+    ],
+    "page": 30
+  },
+  {
+    "n": 48,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "The function ",
+      {
+        "type": "math",
+        "value": "f(Z) = \\frac{1}{Z - 1}"
+      },
+      " of a complex variable ",
+      {
+        "type": "math",
+        "value": "Z"
+      },
+      " is integrated on a closed contour in an anti-clockwise direction. For which of the following contours, does this integral have a non-zero value?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "|Z - 2| = 0.01"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "|Z - 1| = 0.1"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "|Z - 3| = 5"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "|Z| = 2"
+        }
+      ]
+    },
+    "topics": [
+      "bm-cauchy-s-integral-theorem-and-integral-formula"
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "page": 31
+  },
+  {
+    "n": 49,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "The continuous time signal ",
+      {
+        "type": "math",
+        "value": "x(t)"
+      },
+      " is described by",
+      {
+        "type": "math",
+        "value": "x(t) = \\begin{cases} 1, & 0 \\le t \\le 1 \\\\ 0, & \\text{elsewhere} \\end{cases}",
+        "display": true
+      },
+      "If ",
+      {
+        "type": "math",
+        "value": "y(t)"
+      },
+      " represents ",
+      {
+        "type": "math",
+        "value": "x(t)"
+      },
+      " convolved with itself, which of the following statements is/are TRUE?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "y(t) = 0 \\text{ for all } t < 0"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "y(t) = 0 \\text{ for all } t > 1"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "y(t) = 0 \\text{ for all } t > 3"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\int_{0.1}^{0.75} \\frac{dy(t)}{dt}\\, dt \\ne 0"
+        }
+      ]
+    },
+    "topics": [
+      "bm-convolution-and-correlation"
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "page": 31
+  },
+  {
+    "n": 50,
+    "type": "MSQ",
+    "marks": 2,
+    "content": "Which of the following relations is/are CORRECT in terms of various lung volume measurements?",
+    "options": {
+      "A": "Vital capacity minus expiratory reserve volume equals inspiratory capacity.",
+      "B": "Vital capacity plus expiratory reserve volume equals inspiratory capacity.",
+      "C": "Total lung capacity equals the sum of inspiratory capacity and functional residual capacity.",
+      "D": "Functional residual capacity is the difference between expiratory reserve volume and residual volume."
+    },
+    "topics": [
+      "bm-respiratory-system"
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "page": 32
+  },
+  {
+    "n": 51,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Assuming the operational amplifier in the circuit shown below to be ideal, which of the following properties hold(s) TRUE for the circuit?",
+      {
+        "type": "image",
+        "assetId": "bm23_q51"
+      }
+    ],
+    "options": {
+      "A": "It acts as a voltage follower.",
+      "B": "It is bistable.",
+      "C": "It is astable.",
+      "D": "The output voltage is at saturation."
+    },
+    "topics": [
+      "bm-operational-amplifiers"
+    ],
+    "answer": [
+      "B",
+      "D"
+    ],
+    "page": 32
+  },
+  {
+    "n": 52,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "A water insoluble polymeric biomaterial can become water soluble in vivo by which of the following mechanisms?"
+    ],
+    "options": {
+      "A": "Cleavage of crosslinks between water soluble polymer chains",
+      "B": "Cleavage of side chains leading to formation of non-polar groups",
+      "C": "Cleavage of backbone linkages between polymer repeat units leading to the formation of polar groups",
+      "D": "Enzymatic degradation of crosslinks between water soluble polymer chains"
+    },
+    "topics": [
+      "bm-biodegradability"
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "page": 33
+  },
+  {
+    "n": 53,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "For the function ",
+      {
+        "type": "math",
+        "value": "f(x) = x^4 - x^2"
+      },
+      ", which of the following statements is/are TRUE?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\text{The function is symmetric about } x = 0."
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\text{The minimum value of the function is } -0.5."
+        }
+      ],
+      "C": "The function has two minima.",
+      "D": "The function is an odd function."
+    },
+    "topics": [
+      "bm-maxima-and-minima"
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "page": 33
+  },
+  {
+    "n": 54,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A system is described by the following differential equation",
+      {
+        "type": "math",
+        "value": "0.01\\frac{d^2y(t)}{dt^2} + 0.2\\frac{dy(t)}{dt} + y(t) = 6x(t),",
+        "display": true
+      },
+      "where time (",
+      {
+        "type": "math",
+        "value": "t"
+      },
+      ") is in seconds. If ",
+      {
+        "type": "math",
+        "value": "x(t)"
+      },
+      " is the unit step input applied at ",
+      {
+        "type": "math",
+        "value": "t = 0"
+      },
+      " s to this system, the magnitude of the output at ",
+      {
+        "type": "math",
+        "value": "t = 1"
+      },
+      " s is ______. (Round off the answer to two decimal places.)"
+    ],
+    "topics": [
+      "bm-higher-order-linear-differential-equations-with-constant-coe"
+    ],
+    "answer": {
+      "min": 5.8,
+      "max": 6
+    },
+    "page": 34
+  },
+  {
+    "n": 55,
+    "type": "NAT",
+    "marks": 2,
+    "content": "The resistance of a thermistor is 1 kΩ at 25 °C and 500 Ω at 50 °C. Find the temperature coefficient of resistance (in units of °C⁻¹) at 35 °C. (Round off the answer to three decimal places.)",
+    "topics": [
+      "bm-resistive"
+    ],
+    "answer": {
+      "min": -0.03,
+      "max": -0.025
+    },
+    "page": 34
+  },
+  {
+    "n": 56,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A normally incident X-ray of energy 140 keV passes through a tissue phantom and is detected by the detector as shown in the figure below. The phantom consists of tissue P with an absorption coefficient of 1 cm⁻¹ and a thickness of 1 cm, and tissue Q with an absorption coefficient of 10 cm⁻¹ and a thickness of 2 cm. Calculate the intensity (in μeV) detected by the detector. (Round off the answer to one decimal place.)",
+      {
+        "type": "image",
+        "assetId": "bm23_q56"
+      }
+    ],
+    "topics": [
+      "bm-x-ray"
+    ],
+    "answer": {
+      "min": 106,
+      "max": 106.4
+    },
+    "page": 34
+  },
+  {
+    "n": 57,
+    "type": "NAT",
+    "marks": 2,
+    "content": "A two-dimensional square plate (20 mm sides) contains a homogeneous circular inclusion of 5 mm diameter in it. A parallel beam of X-rays (beam width 30 mm) is used in a tomography system to determine the location of the inclusion. What is the minimum number of views required to approximately determine the location of the inclusion?",
+    "topics": [
+      "bm-computed-tomography"
+    ],
+    "answer": 2,
+    "page": 34
+  },
+  {
+    "n": 58,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Calculate the reciprocal of the coefficient of ",
+      {
+        "type": "math",
+        "value": "z^3"
+      },
+      " in the Taylor series expansion of the function ",
+      {
+        "type": "math",
+        "value": "f(z) = \\sin(z)"
+      },
+      " around ",
+      {
+        "type": "math",
+        "value": "z = 0"
+      },
+      ". (Provide the answer as an integer.)"
+    ],
+    "topics": [
+      "bm-taylor-s-and-laurent-s-series"
+    ],
+    "answer": -6,
+    "page": 35
+  },
+  {
+    "n": 59,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "In a cell viability experiment, 10,000 cells were cultured in the absence and presence of a compound Q for 24 h. The absorbance of a dye associated with cellular metabolic activity was measured at a wavelength of 570 nm at 24 h. The measured absorbances were 0.8 a.u. in the absence of the compound Q, and 0.5 a.u. in its presence.",
+      "If the dye gives an absorbance (at 570 nm) of 0.1 a.u. in the absence of cells, what is the percentage cell growth inhibition caused by the compound Q? (Round off the answer to one decimal place.)"
+    ],
+    "topics": [
+      "bm-optical"
+    ],
+    "answer": {
+      "min": 42,
+      "max": 44
+    },
+    "page": 35
+  },
+  {
+    "n": 60,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The volume percentage of oxygen in inspired air is 20 % and that of expired air is 16 %. A person is breathing at a rate of 12 breaths per minute. Each breath is 500 ml in volume. The cardiac output is 5 liters per minute.",
+      "Assuming ideal, healthy lung and cardiac conditions, what is the change in percentage of oxygen in blood over 1 minute? (Round off the answer to one decimal place.)"
+    ],
+    "topics": [
+      "bm-respiratory-system"
+    ],
+    "answer": 4.8,
+    "page": 35
+  },
+  {
+    "n": 61,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The intracellular and extracellular concentrations (in mM) of three important ions are given in the table below. The relative permeability of the cell membrane to each ion is provided. Universal gas constant is 8.31 J/(mol.K) and Faraday’s constant is 96500 C/mol.",
+      "What is the absolute value of the resting membrane potential (in mV) across the cell membrane at 27 °C? (Round off the answer to one decimal place.)",
+      {
+        "type": "table",
+        "header": [
+          "Ion",
+          "Extracellular concentration (mM)",
+          "Intracellular concentration (mM)",
+          "Relative permeability"
+        ],
+        "rows": [
+          [
+            "Sodium",
+            "140",
+            "10",
+            "0.02"
+          ],
+          [
+            "Potassium",
+            "3",
+            "140",
+            "1.00"
+          ],
+          [
+            "Chloride",
+            "90",
+            "3",
+            "0.38"
+          ]
+        ]
+      }
+    ],
+    "topics": [
+      "bm-nervous-system"
+    ],
+    "answer": {
+      "min": 82.6,
+      "max": 86
+    },
+    "page": 36
+  },
+  {
+    "n": 62,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A metallic strain gauge with negligible piezoresistive effect is subjected to a strain of ",
+      {
+        "type": "math",
+        "value": "50 \\times 10^{-6}"
+      },
+      ". For the metal, Young’s Modulus = 80 GPa and Poisson’s Ratio = 0.42. What is the change in resistance (in mΩ), if the unstrained resistance of the strain gauge is 200 Ω ? (Round off the answer to one decimal place.)"
+    ],
+    "topics": [
+      "bm-resistive"
+    ],
+    "answer": 18.4,
+    "page": 36
+  },
+  {
+    "n": 63,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider the total hip joint prosthesis as shown in the figure. The geometric parameters of the prosthesis are such that ",
+      {
+        "type": "math",
+        "value": "L_1 = 40"
+      },
+      " mm, ",
+      {
+        "type": "math",
+        "value": "L_2 = 60"
+      },
+      " mm, ",
+      {
+        "type": "math",
+        "value": "\\theta_1 = 45^\\circ"
+      },
+      ", ",
+      {
+        "type": "math",
+        "value": "\\theta_2 = 90^\\circ"
+      },
+      ". Assume that, when standing symmetrically on both feet, a joint reaction force of 400 N is acting vertically at the femoral head (point A) due to the body weight of the subject. Calculate the magnitude of the moment (in Nm) about point C. (Round off the answer to one decimal place.)",
+      {
+        "type": "image",
+        "assetId": "bm23_q63"
+      }
+    ],
+    "topics": [
+      "bm-biomechanical-analysis-of-joints"
+    ],
+    "answer": {
+      "min": 11,
+      "max": 12
+    },
+    "page": 37
+  },
+  {
+    "n": 64,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A Wheatstone bridge strain gauge transducer is constructed on a diaphragm in such a way that when a force is applied on the diaphragm, the resistors ",
+      {
+        "type": "math",
+        "value": "R_1"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "R_4"
+      },
+      " will be in compression, and the resistors ",
+      {
+        "type": "math",
+        "value": "R_2"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "R_3"
+      },
+      " will be in tension.",
+      "The bridge excitation voltage (",
+      {
+        "type": "math",
+        "value": "E_{in}"
+      },
+      ") is 10 Volts. If all the resistors have a resistance of 200 Ω in the absence of any force, and each resistance changes by 20 Ω upon application of a force, what is the output voltage ",
+      {
+        "type": "math",
+        "value": "V_{out}"
+      },
+      " (in Volts) from the Wheatstone bridge? (Round off your answer to the nearest integer.)",
+      {
+        "type": "image",
+        "assetId": "bm23_q64"
+      }
+    ],
+    "topics": [
+      "bm-resistive",
+      "bm-bridges-for-measurement-of-r-l-and-c"
+    ],
+    "answer": -1,
+    "page": 38
+  },
+  {
+    "n": 65,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A stone is thrown from an elevation of 2 m above ground level, at an angle of 30° to the horizontal axis. If the stone hits the ground at a horizontal distance of 6 m from the point of release, at what speed (in m/s) was the stone thrown? Use g = 10 m/s² and assume that there is no air resistance. (Round off your answer to one decimal place.)",
+      {
+        "type": "image",
+        "assetId": "bm23_q65"
+      }
+    ],
+    "topics": [
+      "bm-kinematics-of-muscles-and-joints"
+    ],
+    "answer": {
+      "min": 6.3,
+      "max": 6.9
+    },
+    "page": 38
+  }
+]
