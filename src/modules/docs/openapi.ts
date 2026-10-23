@@ -254,6 +254,21 @@ export const operations: Operation[] = [
   },
   {
     method: 'get',
+    path: '/app-config',
+    tag: 'App',
+    summary: 'The update policy for the app',
+    description:
+      'Empty strings mean "no policy". An app older than `minAppVersion` must be updated; one older than `recommendedAppVersion` is only asked. Apps announce their build with `X-App-Version` / `X-App-Build`; the headers are advisory and only counted.',
+    data: {
+      type: 'object',
+      properties: {
+        minAppVersion: { type: 'string', examples: ['1.6.0', ''] },
+        recommendedAppVersion: { type: 'string', examples: ['1.7.0', ''] },
+      },
+    },
+  },
+  {
+    method: 'get',
     path: '/health/db',
     tag: 'Health',
     summary: 'Is the database up (also wakes it)',

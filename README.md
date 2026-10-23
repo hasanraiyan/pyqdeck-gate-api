@@ -50,6 +50,17 @@ Fewer round trips (added, never replacing the endpoints above; see `docs/API-COM
 `/content/version` (fingerprint for on-device caches), and `?expand=assets` on `/questions`, `/questions/:id`,
 `/editions/:id/questions`, `/search` and `/batch/questions` to get the images next to the questions.
 
+App versions: the app sends `X-App-Version` (`1.6.3`) and `X-App-Build` (`10`) on every request. They are advisory only.
+Requests are counted per UTC day, app version and route pattern in memory and written to `api_metric_days` every
+5 minutes (counts only, no IP or ids; `/health` and the docs are not counted; builds without the header count as
+`legacy`). `GET /app-config` serves the update policy. Read and set both with the CLI:
+
+```
+pnpm gate metrics [days]                                     # requests per day and per app version
+pnpm gate app-config show
+pnpm gate app-config set --min 1.6.0 --recommended 1.7.0     # "" switches a part off
+```
+
 Interactive docs: `/api/v1/docs` (Swagger UI). The machine-readable spec is `/api/v1/openapi.json` (OpenAPI 3.1),
 built from the same zod schemas that validate requests. Generate a typed client from it, for example
 `npx openapi-typescript https://<api>/api/v1/openapi.json -o api.d.ts`. A test fails when a route and the spec drift apart,

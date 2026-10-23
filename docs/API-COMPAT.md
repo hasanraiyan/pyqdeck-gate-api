@@ -28,7 +28,7 @@ is not backward compatible: move the change into a new endpoint or an opt-in par
 
 ## Retiring something
 
-Send `X-App-Version` from new builds (the app does) and look at the request logs. Only remove an old endpoint when no
+Builds send `X-App-Version` / `X-App-Build`; run `pnpm gate metrics 30` to see how many requests still come from each version (and from `legacy`, builds that predate the header). Only remove an old endpoint when no
 supported build still calls it, and announce it in the release notes first.
 
 ## Order of a release

@@ -23,6 +23,9 @@ import {
 } from '@/cli/ops';
 import { providerEmbedder } from '@/modules/search/embeddings';
 import { syncEmbeddings } from '@/modules/search/sync';
+import { formatMetrics, readMetrics } from '@/cli/metrics';
+import { AppConfigRepository } from '@/modules/app-config/app-config.repository';
+import { policyVersion } from '@/modules/app-config/app-config.schema';
 import { downloadPdf, parsePages, pdfImage, pdfInfo, pdfText } from '@/cli/pdf';
 
 /**
@@ -479,6 +482,60 @@ db.command('reset')
       print(
         { database: host(), before, after },
         `Content deleted from ${host()}. Now holds ${JSON.stringify(after)}`,
+      );
+    }),
+  );
+
+// --- app versions ------------------------------------------------------------
+
+program
+  .command('metrics [days]')
+  .description('requests per day and per app version (default: the last 7 days)')
+  .action(
+    run(async (days?: string) => {
+      const n = days === undefined ? 7 : Number(days);
+      if (!Number.isInteger(n) || n < 1) throw new Error('days must be a whole number, 1 or more');
+      const summary = await readMetrics(getDb(), n);
+      print(summary, formatMetrics(summary));
+    }),
+  );
+
+const appConfig = program
+  .command('app-config')
+  .description('the update policy the app checks on start');
+
+appConfig
+  .command('show')
+  .description('print the minimum and the recommended app version')
+  .action(
+    run(async () => {
+      const c = await new AppConfigRepository(getDb()).get();
+      print(
+        c,
+        `minimum: ${c.minAppVersion || '(none)'}\nrecommended: ${c.recommendedAppVersion || '(none)'}`,
+      );
+    }),
+  );
+
+appConfig
+  .command('set')
+  .description('set the policy; an empty value ("") switches that part off')
+  .option('--min <version>', 'oldest version that may still be used (blocks older ones)')
+  .option('--recommended <version>', 'version the app suggests updating to (dismissible)')
+  .action(
+    run(async (o: { min?: string; recommended?: string }) => {
+      if (o.min === undefined && o.recommended === undefined) {
+        throw new Error('Give --min and/or --recommended (x.y.z, or "" for none).');
+      }
+      const change: { minAppVersion?: string; recommendedAppVersion?: string } = {};
+      if (o.min !== undefined) change.minAppVersion = policyVersion.parse(o.min);
+      if (o.recommended !== undefined) {
+        change.recommendedAppVersion = policyVersion.parse(o.recommended);
+      }
+      const c = await new AppConfigRepository(getDb()).set(change);
+      print(
+        c,
+        `minimum: ${c.minAppVersion || '(none)'}\nrecommended: ${c.recommendedAppVersion || '(none)'}`,
       );
     }),
   );
