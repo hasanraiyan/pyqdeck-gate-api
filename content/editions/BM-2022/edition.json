@@ -1,0 +1,22 @@
+{
+  "paper": "BM",
+  "year": 2022,
+  "totalQuestions": 65,
+  "totalMarks": 100,
+  "documents": [
+    {
+      "kind": "question_paper",
+      "title": "BM 2022 question paper",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/2022/bm_2022.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    },
+    {
+      "kind": "answer_key",
+      "title": "BM 2022 answer key",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/bm_2022.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    }
+  ],
+  "durationMinutes": 180,
+  "organisingInstitute": "IIT Kharagpur"
+}

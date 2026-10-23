@@ -1,5 +1,173 @@
 [
   {
+    "id": "bm22_q05",
+    "url": "/static/images/bm22_q05.png",
+    "width": 246,
+    "height": 120,
+    "altText": "Two letter plates: A and D"
+  },
+  {
+    "id": "bm22_q05_a",
+    "url": "/static/images/bm22_q05_a.png",
+    "width": 456,
+    "height": 132,
+    "altText": "Three plates: D, a mirrored D, and J"
+  },
+  {
+    "id": "bm22_q05_b",
+    "url": "/static/images/bm22_q05_b.png",
+    "width": 456,
+    "height": 132,
+    "altText": "Three plates: R, an inverted A, and a mirrored R"
+  },
+  {
+    "id": "bm22_q05_c",
+    "url": "/static/images/bm22_q05_c.png",
+    "width": 456,
+    "height": 132,
+    "altText": "Three plates: Z, a mirrored E, and D"
+  },
+  {
+    "id": "bm22_q05_d",
+    "url": "/static/images/bm22_q05_d.png",
+    "width": 456,
+    "height": 132,
+    "altText": "Three plates: I, a mirrored L, and Y"
+  },
+  {
+    "id": "bm22_q10",
+    "url": "/static/images/bm22_q10.png",
+    "width": 510,
+    "height": 486,
+    "altText": "A plot of land shown as a grid of equally spaced poles with two existing ropes: R1 horizontal along the lower left and R2 vertical near the upper right"
+  },
+  {
+    "id": "bm22_q14",
+    "url": "/static/images/bm22_q14.png",
+    "width": 870,
+    "height": 600,
+    "altText": "Magnitude spectrum |X(jw)| versus w (rad/s): a triangle near 0, and a spike P near 150 rad/s with dashed lines at 50, 100, 150 and 200, a 12.5 rad/s gap marked next to P"
+  },
+  {
+    "id": "bm22_q15",
+    "url": "/static/images/bm22_q15.png",
+    "width": 960,
+    "height": 510,
+    "altText": "Two stem plots over n = 0 to 7: x[n] and y[n], with sample values at plus and minus 1 and plus and minus 1/sqrt 2"
+  },
+  {
+    "id": "bm22_q16",
+    "url": "/static/images/bm22_q16.png",
+    "width": 624,
+    "height": 345,
+    "altText": "Logic circuit: inputs A and B feed two NAND gates whose outputs X and Y are cross-connected into the other gate's inputs, and X and Y feed an XNOR gate with output Z"
+  },
+  {
+    "id": "bm22_q17",
+    "url": "/static/images/bm22_q17.png",
+    "width": 591,
+    "height": 582,
+    "altText": "Combinational logic: inputs D1, D3, D0, D2 each gated with X, Y and their complements through four AND gates whose outputs feed an OR gate giving the sum S"
+  },
+  {
+    "id": "bm22_q19",
+    "url": "/static/images/bm22_q19.png",
+    "width": 714,
+    "height": 549,
+    "altText": "Owen bridge: AC source across the bridge, arms with capacitor C1, resistor R2, variable capacitor C3 in series with resistor R3, and resistor Rx in series with inductor Lx, with a detector D across the bridge"
+  },
+  {
+    "id": "bm22_q35",
+    "url": "/static/images/bm22_q35.png",
+    "width": 681,
+    "height": 549,
+    "altText": "Circuit: a 10 V source feeding a 2 ohm resistor in parallel with a 1 ohm resistor, in series with a parallel group of 3 ohm, 2 ohm and R"
+  },
+  {
+    "id": "bm22_q38",
+    "url": "/static/images/bm22_q38.png",
+    "width": 966,
+    "height": 603,
+    "altText": "System X to H(jw) to Y. Phase of H(jw) falls from 0 to -180 degrees across 10^3 to 10^6 rad/s, passing -90 degrees near 10^4.5; magnitude |H(jw)| is flat at 1"
+  },
+  {
+    "id": "bm22_q39",
+    "url": "/static/images/bm22_q39.png",
+    "width": 684,
+    "height": 417,
+    "altText": "Two-tap FIR filter: input X goes through a z^-1 delay and gain beta0, and directly through gain beta1; the two paths are summed to give Y"
+  },
+  {
+    "id": "bm22_q40",
+    "url": "/static/images/bm22_q40.png",
+    "width": 1158,
+    "height": 291,
+    "altText": "Ideal system: h1(t) = e^(-alpha t) u(t). Real system: h1(t) = e^(-alpha(t-T)) u(t-T) in parallel with an auxiliary path hau(t) = beta [u(t) - u(t-5T)], summed to Y"
+  },
+  {
+    "id": "bm22_q41",
+    "url": "/static/images/bm22_q41.png",
+    "width": 885,
+    "height": 669,
+    "altText": "Filter built from three ideal op-amps with resistors 1 kilohm, 2 kilohm, 4 kilohm, 5 kilohm, 10 kilohm, unknown R2, and a 100 pF capacitor, with input Vi(s) and output Vo(s)"
+  },
+  {
+    "id": "bm22_q43",
+    "url": "/static/images/bm22_q43.png",
+    "width": 930,
+    "height": 741,
+    "altText": "Einthoven's triangle with electrodes RA (top left), LA (top right) and LL (bottom); lead I along RA-LA, lead II along RA-LL, lead III along LA-LL, augmented leads aVR, aVL, aVF bisecting; the cardiac vector M points straight down from the centre"
+  },
+  {
+    "id": "bm22_q45",
+    "url": "/static/images/bm22_q45.png",
+    "width": 672,
+    "height": 450,
+    "altText": "Deltoid muscle from the shoulder blade to the humerus, attached 15 cm from the joint, with the arm weight W acting down at 30 cm"
+  },
+  {
+    "id": "bm22_q48",
+    "url": "/static/images/bm22_q48.png",
+    "width": 849,
+    "height": 582,
+    "altText": "Stress-strain curves X, Y and Z: X rises very steeply to a small strain and fails, Y rises to a high peak and then drops at a larger strain, Z has a low shallow curve reaching the same large strain"
+  },
+  {
+    "id": "bm22_q52",
+    "url": "/static/images/bm22_q52.png",
+    "width": 1026,
+    "height": 495,
+    "altText": "Circuit: current source Iin feeding a 5 kilohm resistor and a 1 kilohm resistor carrying base current Ib; a dependent current source 100 Ib drives a 10 kilohm resistor and a 1 kilohm resistor carrying Iload"
+  },
+  {
+    "id": "bm22_q55",
+    "url": "/static/images/bm22_q55.png",
+    "width": 735,
+    "height": 609,
+    "altText": "NMOS amplifier: 2.5 V supply, 625 ohm drain resistor, gate bias 0.7 V with small-signal source vi, source resistor 625 ohm to ground, drain output Vo through a coupling capacitor at 1.25 V"
+  },
+  {
+    "id": "bm22_q56",
+    "url": "/static/images/bm22_q56.png",
+    "width": 765,
+    "height": 615,
+    "altText": "Two-transistor BJT amplifier: 5 V supply, resistors 3.9 kilohm, 6.4 kilohm, 2.5 kilohm, 1.1 kilohm and 50 ohm load, bias sources 1.1 V and 2.5 V, input vi, output Vo through a coupling capacitor"
+  },
+  {
+    "id": "bm22_q57",
+    "url": "/static/images/bm22_q57.png",
+    "width": 765,
+    "height": 465,
+    "altText": "Ideal op-amp circuit: 0.1 V source through 1 kilohm to the inverting input with 2 kilohm feedback from the output; 1 V source through 1 kilohm to the non-inverting input, which is also connected through 5 kilohm to the output Vo"
+  },
+  {
+    "id": "bm22_q61",
+    "url": "/static/images/bm22_q61.png",
+    "width": 765,
+    "height": 735,
+    "altText": "Wheatstone bridge of four strain gauges RG with strains +e, -e, -e, +e on the four arms, a 2 V excitation, and output voltage Vo across the bridge"
+  },
+  {
     "id": "bm23_q05",
     "url": "/static/images/bm23_q05.png",
     "width": 630,

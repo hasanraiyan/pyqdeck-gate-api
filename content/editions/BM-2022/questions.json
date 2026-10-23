@@ -1,0 +1,2103 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "The _________ is too high for it to be considered _________.",
+    "options": {
+      "A": "fair / fare",
+      "B": "faer / fair",
+      "C": "fare / fare",
+      "D": "fare / fair"
+    },
+    "topics": [
+      "ga-basic-vocabulary-words-idioms-and-phrases-in-context"
+    ],
+    "answer": "D",
+    "page": 1
+  },
+  {
+    "n": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A function ",
+      {
+        "type": "math",
+        "value": "y(x)"
+      },
+      " is defined in the interval [0, 1] on the ",
+      {
+        "type": "math",
+        "value": "x"
+      },
+      "-axis as",
+      {
+        "type": "math",
+        "value": "y(x) = \\begin{cases} 2 & \\text{if } 0 \\le x < \\frac{1}{3} \\\\ 3 & \\text{if } \\frac{1}{3} \\le x < \\frac{3}{4} \\\\ 1 & \\text{if } \\frac{3}{4} \\le x \\le 1 \\end{cases}",
+        "display": true
+      },
+      "Which one of the following is the area under the curve for the interval [0, 1] on the ",
+      {
+        "type": "math",
+        "value": "x"
+      },
+      "-axis?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{5}{6}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{6}{5}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{13}{6}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{6}{13}"
+        }
+      ]
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "C",
+    "page": 2
+  },
+  {
+    "n": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Let ",
+      {
+        "type": "math",
+        "value": "r"
+      },
+      " be a root of the equation ",
+      {
+        "type": "math",
+        "value": "x^2 + 2x + 6 = 0"
+      },
+      ".",
+      "Then the value of the expression ",
+      {
+        "type": "math",
+        "value": "(r+2)(r+3)(r+4)(r+5)"
+      },
+      " is"
+    ],
+    "options": {
+      "A": "51",
+      "B": [
+        {
+          "type": "math",
+          "value": "-51"
+        }
+      ],
+      "C": "126",
+      "D": [
+        {
+          "type": "math",
+          "value": "-126"
+        }
+      ]
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "D",
+    "page": 3
+  },
+  {
+    "n": 4,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Given below are four statements.",
+      "Statement 1: All students are inquisitive.",
+      "Statement 2: Some students are inquisitive.",
+      "Statement 3: No student is inquisitive.",
+      "Statement 4: Some students are not inquisitive.",
+      "From the given four statements, find the two statements that CANNOT BE TRUE simultaneously, assuming that there is at least one student in the class."
+    ],
+    "options": {
+      "A": "Statement 1 and Statement 3",
+      "B": "Statement 1 and Statement 2",
+      "C": "Statement 2 and Statement 4",
+      "D": "Statement 3 and Statement 4"
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "A",
+    "page": 4
+  },
+  {
+    "n": 5,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A palindrome is a word that reads the same forwards and backwards. In a game of words, a player has the following two plates painted with letters.",
+      {
+        "type": "image",
+        "assetId": "bm22_q05"
+      },
+      "From the additional plates given in the options, which one of the combinations of additional plates would allow the player to construct a five-letter palindrome. The player should use all the five plates exactly once. The plates can be rotated in their plane."
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "bm22_q05_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "bm22_q05_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "bm22_q05_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "bm22_q05_d"
+        }
+      ]
+    },
+    "topics": [
+      "ga-transformation-of-shapes-translation-rotation-scaling-mirror"
+    ],
+    "answer": "B",
+    "page": 5
+  },
+  {
+    "n": 6,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Some people believe that “what gets measured, improves”. Some others believe that “what gets measured, gets gamed”. One possible reason for the difference in the beliefs is the work culture in organizations. In organizations with good work culture, metrics help improve outcomes. However, the same metrics are counterproductive in organizations with poor work culture.",
+      "Which one of the following is the CORRECT logical inference based on the information in the above passage?"
+    ],
+    "options": {
+      "A": "Metrics are useful in organizations with poor work culture",
+      "B": "Metrics are useful in organizations with good work culture",
+      "C": "Metrics are always counterproductive in organizations with good work culture",
+      "D": "Metrics are never useful in organizations with good work culture"
+    },
+    "topics": [
+      "ga-reading-and-comprehension"
+    ],
+    "answer": "B",
+    "page": 6
+  },
+  {
+    "n": 7,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "In a recently conducted national entrance test, boys constituted 65% of those who appeared for the test. Girls constituted the remaining candidates and they accounted for 60% of the qualified candidates.",
+      "Which one of the following is the correct logical inference based on the information provided in the above passage?"
+    ],
+    "options": {
+      "A": "Equal number of boys and girls qualified",
+      "B": "Equal number of boys and girls appeared for the test",
+      "C": "The number of boys who appeared for the test is less than the number of girls who appeared",
+      "D": "The number of boys who qualified the test is less than the number of girls who qualified"
+    },
+    "topics": [
+      "ga-data-interpretation-graphs-plots-maps-and-tables"
+    ],
+    "answer": "D",
+    "page": 7
+  },
+  {
+    "n": 8,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "A box contains five balls of same size and shape. Three of them are green coloured balls and two of them are orange coloured balls. Balls are drawn from the box one at a time. If a green ball is drawn, it is not replaced. If an orange ball is drawn, it is replaced with another orange ball. First ball is drawn. What is the probability of getting an orange ball in the next draw?",
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{2}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{8}{25}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{19}{50}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{23}{50}"
+        }
+      ]
+    },
+    "topics": [
+      "ga-elementary-statistics-and-probability"
+    ],
+    "answer": "D",
+    "page": 8
+  },
+  {
+    "n": 9,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The corners and mid-points of the sides of a triangle are named using the distinct letters P, Q, R, S, T and U, but not necessarily in the same order. Consider the following statements:",
+      "• The line joining P and R is parallel to the line joining Q and S.",
+      "• P is placed on the side opposite to the corner T.",
+      "• S and U cannot be placed on the same side.",
+      "Which one of the following statements is correct based on the above information?"
+    ],
+    "options": {
+      "A": "P cannot be placed at a corner",
+      "B": "S cannot be placed at a corner",
+      "C": "U cannot be placed at a mid-point",
+      "D": "R cannot be placed at a corner"
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "B",
+    "page": 9
+  },
+  {
+    "n": 10,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A plot of land must be divided between four families. They want their individual plots to be similar in shape, not necessarily equal in area. The land has equally spaced poles, marked as dots in the below figure. Two ropes, R1 and R2, are already present and cannot be moved.",
+      "What is the least number of additional straight ropes needed to create the desired plots? A single rope can pass through three poles that are aligned in a straight line.",
+      {
+        "type": "image",
+        "assetId": "bm22_q10"
+      }
+    ],
+    "options": {
+      "A": "2",
+      "B": "4",
+      "C": "5",
+      "D": "3"
+    },
+    "topics": [
+      "ga-paper-folding-cutting-and-patterns-in-2-and-3-dimensions"
+    ],
+    "answer": "D",
+    "page": 10
+  },
+  {
+    "n": 11,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "If the given matrices ",
+      {
+        "type": "math",
+        "value": "A = \\begin{bmatrix} 3 & -2 \\\\ 4 & -2 \\end{bmatrix}"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "I = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}"
+      },
+      " satisfy ",
+      {
+        "type": "math",
+        "value": "A^2 = kA - 2I"
+      },
+      ", the value of coefficient ",
+      {
+        "type": "math",
+        "value": "k"
+      },
+      " is ________."
+    ],
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "0",
+      "D": "4"
+    },
+    "topics": [
+      "bm-matrix-algebra"
+    ],
+    "answer": "A",
+    "page": 11
+  },
+  {
+    "n": 12,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Evaluation of the integral ",
+      {
+        "type": "math",
+        "value": "\\int \\frac{dx}{\\sqrt{2x - x^2}}"
+      },
+      " results in"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\sin^{-1}(x-1) + c"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\cos^{-1}(x-1) + c"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\sin^{-1}\\left(\\frac{x}{2}\\right) + c"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\cos^{-1}\\left(\\frac{x}{2}\\right) + c"
+        }
+      ]
+    },
+    "topics": [
+      "bm-theorems-of-integral-calculus"
+    ],
+    "answer": "A",
+    "page": 12
+  },
+  {
+    "n": 13,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "If ",
+      {
+        "type": "math",
+        "value": "\\vec{V} = a\\hat{i} + b\\hat{j} + c\\hat{k}"
+      },
+      ", identify the INVALID operation on ",
+      {
+        "type": "math",
+        "value": "\\vec{V}"
+      },
+      "."
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\nabla \\bullet \\nabla \\times (\\vec{V})"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\nabla \\times \\nabla \\bullet (\\vec{V})"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\nabla(\\nabla \\bullet (\\vec{V}))"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\nabla \\times \\nabla(\\vec{V})"
+        }
+      ]
+    },
+    "topics": [
+      "bm-vector-identities"
+    ],
+    "answer": "B",
+    "page": 12
+  },
+  {
+    "n": 14,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "math",
+        "value": "x(t)"
+      },
+      " is a real continuous-time signal whose magnitude frequency response (",
+      {
+        "type": "math",
+        "value": "|X(j\\omega)|"
+      },
+      ") is shown below. After sampling ",
+      {
+        "type": "math",
+        "value": "x(t)"
+      },
+      " at 100 rad.s⁻¹, the spectral point P is down-converted to ________ rad.s⁻¹ in the spectrum of the sampled signal.",
+      {
+        "type": "image",
+        "assetId": "bm22_q14"
+      }
+    ],
+    "options": {
+      "A": "12.5",
+      "B": "25",
+      "C": "6.25",
+      "D": "37.5"
+    },
+    "topics": [
+      "bm-sampling-theorem"
+    ],
+    "answer": "D",
+    "page": 13
+  },
+  {
+    "n": 15,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Discrete signals ",
+      {
+        "type": "math",
+        "value": "x[n]"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "y[n]"
+      },
+      " are shown below. The cross-correlation ",
+      {
+        "type": "math",
+        "value": "r_{xy}[0]"
+      },
+      " is ____________.",
+      {
+        "type": "image",
+        "assetId": "bm22_q15"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "2\\sqrt{2}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{2\\sqrt{2}}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{2}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{\\sqrt{2}}"
+        }
+      ]
+    },
+    "topics": [
+      "bm-convolution-and-correlation"
+    ],
+    "answer": "B",
+    "page": 14
+  },
+  {
+    "n": 16,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "In the circuit diagram shown below, the logic gates operate with a supply voltage of 1 V. NAND and XNOR have 200 ps and 400 ps input-to-output delay, respectively.",
+      "At time ",
+      {
+        "type": "math",
+        "value": "t = T"
+      },
+      ", ",
+      {
+        "type": "math",
+        "value": "A(t) = 0"
+      },
+      ", ",
+      {
+        "type": "math",
+        "value": "B(t) = 1"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "Z(t) = 0"
+      },
+      ". When the inputs are changed to ",
+      {
+        "type": "math",
+        "value": "A(t) = 1"
+      },
+      ", ",
+      {
+        "type": "math",
+        "value": "B(t) = 0"
+      },
+      " at ",
+      {
+        "type": "math",
+        "value": "t = 2T"
+      },
+      ", a 1 V pulse is observed at ",
+      {
+        "type": "math",
+        "value": "Z"
+      },
+      ". The pulse width of the 1 V pulse is __________ ps.",
+      {
+        "type": "image",
+        "assetId": "bm22_q16"
+      }
+    ],
+    "options": {
+      "A": "100",
+      "B": "200",
+      "C": "400",
+      "D": "600"
+    },
+    "topics": [
+      "bm-combinational-logic-circuits"
+    ],
+    "answer": "B",
+    "page": 15
+  },
+  {
+    "n": 17,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Input bits X and Y are added by using the combinational logic as shown below. ",
+      {
+        "type": "math",
+        "value": "S"
+      },
+      " represents the sum of the two bits. For a correct implementation of the sum, the signals ",
+      {
+        "type": "math",
+        "value": "D_0, D_1, D_2, D_3"
+      },
+      " are _____________, respectively.",
+      {
+        "type": "image",
+        "assetId": "bm22_q17"
+      }
+    ],
+    "options": {
+      "A": "1, 0, 0, 1",
+      "B": "0, 1, 0, 1",
+      "C": "1, 0, 1, 1",
+      "D": "0, 1, 1, 0"
+    },
+    "topics": [
+      "bm-arithmetic-circuits"
+    ],
+    "answer": "A",
+    "page": 16
+  },
+  {
+    "n": 18,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The time delay between the peaks of the voltage signals ",
+      {
+        "type": "math",
+        "value": "v_1(t) = 2\\cos(6t + 60^\\circ)"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "v_2(t) = -3\\sin(6t)"
+      },
+      " is _______ s."
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "300\\pi/360"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "10\\pi/360"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "50\\pi/360"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "200\\pi/360"
+        }
+      ]
+    },
+    "topics": [
+      "bm-phasor-analysis-impedance-and-admittance"
+    ],
+    "answer": "C",
+    "page": 17
+  },
+  {
+    "n": 19,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "For the balanced Owen-bridge circuit shown in the figure, the values of ",
+      {
+        "type": "math",
+        "value": "L_x"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "R_x"
+      },
+      " are:",
+      {
+        "type": "image",
+        "assetId": "bm22_q19"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "L_x = \\frac{R_2 R_3}{C_3},\\quad R_x = \\frac{R_2 C_1}{C_3}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "L_x = R_2 R_3 C_1,\\quad R_x = \\frac{R_2 C_1}{C_3}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "L_x = R_2 R_3 C_1,\\quad R_x = \\frac{R_2 C_3}{C_1}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "L_x = R_2 R_3 C_3,\\quad R_x = R_2 C_1 C_3"
+        }
+      ]
+    },
+    "topics": [
+      "bm-bridges-for-measurement-of-r-l-and-c"
+    ],
+    "answer": "B",
+    "page": 18
+  },
+  {
+    "n": 20,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Myopia occurs when the focal point falls __________ the retina. This can be corrected using a __________ lens.",
+    "options": {
+      "A": "in front of, convex",
+      "B": "behind, convex",
+      "C": "in front of, concave",
+      "D": "behind, concave"
+    },
+    "topics": [
+      "bm-types-of-tissues-and-organ-systems"
+    ],
+    "answer": "C",
+    "page": 19
+  },
+  {
+    "n": 21,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Choose the correct sequence for the direction of blood flow in a healthy human being starting and ending with the left ventricle.",
+    "options": {
+      "A": "Left ventricle → Aorta → Systemic arteries → Systemic veins → Vena cavae → Pulmonary vein → Pulmonary artery → Right ventricle → Left ventricle",
+      "B": "Left ventricle → Aorta → Systemic arteries → Systemic veins → Vena cavae → Right ventricle → Pulmonary artery → Pulmonary vein → Left ventricle",
+      "C": "Left ventricle → Systemic arteries → Aorta → Systemic veins → Right ventricle → Pulmonary artery → Pulmonary vein → Left ventricle",
+      "D": "Left ventricle → Aorta → Systemic arteries → Vena cavae → Systemic veins → Right ventricle → Pulmonary artery → Pulmonary vein → Left ventricle"
+    },
+    "topics": [
+      "bm-circulatory-system"
+    ],
+    "answer": "B",
+    "page": 19
+  },
+  {
+    "n": 22,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "In a healthy adult, which one of the following regions of the brain contains primarily white matter?",
+    "options": {
+      "A": "Cerebral cortex",
+      "B": "Basal ganglia",
+      "C": "Limbic system",
+      "D": "Corpus callosum"
+    },
+    "topics": [
+      "bm-nervous-system"
+    ],
+    "answer": "D",
+    "page": 20
+  },
+  {
+    "n": 23,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Skeletal muscles are recruited to lift loads. If the force generated in the muscle due to contraction is not sufficient to lift the load, it is known as _____ contraction.",
+    "options": {
+      "A": "Isometric",
+      "B": "Isotonic",
+      "C": "Isokinetic",
+      "D": "Isoinertial"
+    },
+    "topics": [
+      "bm-musculoskeletal-system"
+    ],
+    "answer": "A",
+    "page": 20
+  },
+  {
+    "n": 24,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Backscattered electron detector of a scanning electron microscope is used to",
+    "options": {
+      "A": "study surface topography of the sample",
+      "B": "quantify surface roughness",
+      "C": "measure atomic number",
+      "D": "contrast areas with different chemical compositions"
+    },
+    "topics": [
+      "bm-electron-microscopy"
+    ],
+    "answer": "D",
+    "page": 21
+  },
+  {
+    "n": 25,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "In the process of obtaining a Magnetic Resonance Image (MRI), the terms ",
+      {
+        "type": "math",
+        "value": "T_1"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "T_2"
+      },
+      " time constants of the material are very crucial to decide on getting suitable weighted images. Choose the correct explanation relating to these two constants from the following options."
+    ],
+    "options": {
+      "A": "T1 is the spin-lattice or longitudinal relaxation time, and T2 is the spin-spin or transverse relaxation time",
+      "B": "T1 and T2 indicate the durations that Free Induction Decay (FID) signal to be recorded in x and y axes directions, respectively",
+      "C": "T1 and T2 refer to the durations of flipping pulses used to tilt the resultant magnetic vector into x-y plane and inverse z-direction, respectively",
+      "D": "T1 is the spin-spin or transverse relaxation time, and T2 is the spin-lattice or longitudinal relaxation time"
+    },
+    "topics": [
+      "bm-magnetic-resonance-imaging"
+    ],
+    "answer": "A",
+    "page": 21
+  },
+  {
+    "n": 26,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      "Given ",
+      {
+        "type": "math",
+        "value": "x"
+      },
+      " is real, identify all the even-functions among the following:"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "x|x|"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{\\cos(x)}{x}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\sin x^2"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "e^{-|x|}"
+        }
+      ]
+    },
+    "topics": [
+      "bm-calculus"
+    ],
+    "answer": [
+      "C",
+      "D"
+    ],
+    "page": 22
+  },
+  {
+    "n": 27,
+    "type": "MSQ",
+    "marks": 1,
+    "content": "An ideal coronary stent should",
+    "options": {
+      "A": "be thromboresistant",
+      "B": "promote accumulation of smooth muscle cells",
+      "C": "be fatigue resistant",
+      "D": "support deposition of extracellular matrix"
+    },
+    "topics": [
+      "bm-fundamental-characteristics-of-implants"
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "page": 22
+  },
+  {
+    "n": 28,
+    "type": "MSQ",
+    "marks": 1,
+    "content": "Which of the following statements related to the safety of biomedical instruments are TRUE?",
+    "options": {
+      "A": "When a person is exposed to an electrical hazard, let-go current is defined as the maximum current at which the subject can withdraw voluntarily",
+      "B": "Microshock is a physiological response resulting from an electrical current passing through heart",
+      "C": "The patient in an intensive care unit is being exposed to the danger of microshock because of using internal conductive electrodes in the vicinity of the heart",
+      "D": "The 50 Hz safe current limit for a microshock is greater than 50 mA"
+    },
+    "topics": [
+      "bm-safety-and-regulatory-aspects-of-biomedical-instruments"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "page": 23
+  },
+  {
+    "n": 29,
+    "type": "MSQ",
+    "marks": 1,
+    "content": "Which of the following statements related to the operating principle of pulse oximetry are CORRECT?",
+    "options": {
+      "A": "Pulse oximeter can non-invasively determine arterial oxygen saturation (SpO2) by analyzing the light transmitted through the skin during the systolic phase of the blood flow through the tissue",
+      "B": "In a pulse oximeter, isosbestic wavelength is the wavelength at which Hb and HbO2 have same optical absorbance",
+      "C": "Pulse oximeter can accurately determine the SpO2 of blood by computing the ratio of absorbances at 660 nm and 905 nm wavelengths",
+      "D": "Pulse oximeter can accurately determine the SpO2 of blood by computing the ratio of absorbances at 850 nm and 950 nm wavelengths"
+    },
+    "topics": [
+      "bm-pulse-oximeter"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "page": 23
+  },
+  {
+    "n": 30,
+    "type": "MSQ",
+    "marks": 1,
+    "content": "Which of the following statements related to biomedical measurements are TRUE?",
+    "options": {
+      "A": "Electrical activity of neurons in the peripheral nervous system can be measured by ENG",
+      "B": "Electrical activity of the retina in response to light stimulus can be measured using EOG",
+      "C": "In a human EEG, Gamma waves are high frequency waves compared to Beta, Delta, and Theta waves",
+      "D": "P wave in ECG manifests ventricular repolarization"
+    },
+    "topics": [
+      "bm-origin-of-bio-potentials-and-their-measurement-techniques"
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "page": 24
+  },
+  {
+    "n": 31,
+    "type": "MSQ",
+    "marks": 1,
+    "content": "Which of the following mechanical prosthetic valves were invented as a replacement for diseased heart valves?",
+    "options": {
+      "A": "Globe valve",
+      "B": "Ball and cage valve",
+      "C": "Bi-leaflet valve",
+      "D": "Swing check valve"
+    },
+    "topics": [
+      "bm-artificial-organs"
+    ],
+    "answer": [
+      "B",
+      "C"
+    ],
+    "page": 24
+  },
+  {
+    "n": 32,
+    "type": "NAT",
+    "marks": 1,
+    "content": "Due to the current COVID pandemic conditions, assume that positive or negative status of any individual are equally likely. There are 3 members in a family. If one of the members has tested COVID positive, the conditional probability that at least 2 members are COVID positive is _____ (rounded off to three decimal places).",
+    "topics": [
+      "bm-conditional-probability"
+    ],
+    "answer": {
+      "min": 0.57,
+      "max": 0.572
+    },
+    "page": 25
+  },
+  {
+    "n": 33,
+    "type": "NAT",
+    "marks": 1,
+    "content": "A series RLC circuit with R = 10 Ω, L = 50 mH and C = 100 µF connected to 200 V, 50 Hz supply consumes power P. The value of L is changed such that this circuit consumes same power P but operates with lagging power factor. The new value of L is _____ mH (rounded off to two decimal places).",
+    "topics": [
+      "bm-apparent-active-and-reactive-powers"
+    ],
+    "answer": {
+      "min": 152.01,
+      "max": 152.99
+    },
+    "page": 25
+  },
+  {
+    "n": 34,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The thickness of piezoelectric crystal (PZT5A) used in ultrasound applications will determine the resonant frequency of the transducer. To work at a resonance frequency of 5 MHz, the thickness of a PZT5A transducer must be _______ mm (rounded off to three decimal places).",
+      "Given: The velocity of sound in PZT5A is 4350 m.s⁻¹."
+    ],
+    "topics": [
+      "bm-piezoelectric"
+    ],
+    "answer": {
+      "min": 0.434,
+      "max": 0.436
+    },
+    "page": 25
+  },
+  {
+    "n": 35,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Power consumed by the 3 Ω resistor is 12 W in the given circuit. The value of the resistor R in the circuit is ________ Ω.",
+      {
+        "type": "image",
+        "assetId": "bm22_q35"
+      }
+    ],
+    "topics": [
+      "bm-kirchhoff-s-laws"
+    ],
+    "answer": 6,
+    "page": 26
+  },
+  {
+    "n": 36,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "In the complex ",
+      {
+        "type": "math",
+        "value": "z"
+      },
+      "-domain, the value of the integral ",
+      {
+        "type": "math",
+        "value": "\\oint_C \\frac{z^3 - 9}{3z - i}\\, dz"
+      },
+      " is"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{2\\pi}{81} - 6i\\pi"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{2\\pi}{81} + 6i\\pi"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "-\\frac{2\\pi}{81} + 6i\\pi"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "-\\frac{2\\pi}{81} - 6i\\pi"
+        }
+      ]
+    },
+    "topics": [
+      "bm-cauchy-s-integral-theorem-and-integral-formula"
+    ],
+    "answer": "A",
+    "page": 27
+  },
+  {
+    "n": 37,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Solution of the differential equation ",
+      {
+        "type": "math",
+        "value": "\\frac{dy}{dx} - y = \\cos x"
+      },
+      " is"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "y = \\frac{\\sin x - \\cos x}{2} + c e^{x}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "y = \\frac{\\sin x + \\cos x}{2} + c e^{x}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "y = \\frac{\\sin x - \\cos x}{2} + c e^{-x}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "y = \\frac{\\sin x + \\cos x}{2} + c e^{-x}"
+        }
+      ]
+    },
+    "topics": [
+      "bm-first-order-linear-and-nonlinear-differential-equations"
+    ],
+    "answer": "A",
+    "page": 28
+  },
+  {
+    "n": 38,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "An input ",
+      {
+        "type": "math",
+        "value": "x(t)"
+      },
+      " is applied to a system with a frequency transfer function given by ",
+      {
+        "type": "math",
+        "value": "H(j\\omega)"
+      },
+      " as shown below. The magnitude and phase response of the transfer function are shown below. If ",
+      {
+        "type": "math",
+        "value": "y(t_d) = 0"
+      },
+      " for ",
+      {
+        "type": "math",
+        "value": "x(t) = u(t)"
+      },
+      ", the time ",
+      {
+        "type": "math",
+        "value": "t_d"
+      },
+      " (> 0) is ______ µs.",
+      {
+        "type": "image",
+        "assetId": "bm22_q38"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "100\\ln(2)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "10\\ln(2)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "1000\\ln(2)"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\ln(2)"
+        }
+      ]
+    },
+    "topics": [
+      "bm-transfer-function-and-frequency-response-of-first-and-second"
+    ],
+    "answer": "A",
+    "page": 29
+  },
+  {
+    "n": 39,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The block diagram of a two-tap high-pass FIR filter is shown below. The filter transfer function is given by ",
+      {
+        "type": "math",
+        "value": "H(z) = Y(z)/X(z)"
+      },
+      ".",
+      "If ratio of the maximum to minimum value of ",
+      {
+        "type": "math",
+        "value": "|H(z)|"
+      },
+      " is 2 and ",
+      {
+        "type": "math",
+        "value": "|H(z)|_{max} = 1"
+      },
+      ", the coefficients ",
+      {
+        "type": "math",
+        "value": "\\beta_0"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "\\beta_1"
+      },
+      " are _________ and ________, respectively.",
+      {
+        "type": "image",
+        "assetId": "bm22_q39"
+      }
+    ],
+    "options": {
+      "A": "0.75, −0.25",
+      "B": "0.67, 0.33",
+      "C": "0.60, −0.40",
+      "D": "−0.64, 0.36"
+    },
+    "topics": [
+      "bm-basics-of-iir-and-fir-filters"
+    ],
+    "answer": "A",
+    "page": 30
+  },
+  {
+    "n": 40,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The block diagrams of an ideal system and a real system with their impulse responses are shown below. An auxiliary path is added to the delayed impulse response in the real system.",
+      "For a unit impulse input (",
+      {
+        "type": "math",
+        "value": "x(t) = \\delta(t)"
+      },
+      ") to both systems, gain ",
+      {
+        "type": "math",
+        "value": "\\beta"
+      },
+      " is chosen such that ",
+      {
+        "type": "math",
+        "value": "y(4T)"
+      },
+      " is same for both systems. The value of ",
+      {
+        "type": "math",
+        "value": "\\beta"
+      },
+      " is __________.",
+      {
+        "type": "image",
+        "assetId": "bm22_q40"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "e^{-3\\alpha T}\\left(1 - e^{-2\\alpha T}\\right)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "-e^{-\\alpha T}\\left(1 - e^{-3\\alpha T}\\right)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "-e^{-3\\alpha T}\\left(1 - e^{-\\alpha T}\\right)"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "e^{-2\\alpha T}\\left(1 - e^{-2\\alpha T}\\right)"
+        }
+      ]
+    },
+    "topics": [
+      "bm-impulse-response-of-systems"
+    ],
+    "answer": "C",
+    "page": 31
+  },
+  {
+    "n": 41,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A filter is designed using opamps, resistors, and capacitors as shown below. Opamps are ideal with infinite gain and infinite bandwidth. If ",
+      {
+        "type": "math",
+        "value": "V_o(s)/V_i(s)"
+      },
+      " is an all-pass transfer function, the value of resistor ",
+      {
+        "type": "math",
+        "value": "R_2"
+      },
+      " is ______________ kΩ.",
+      {
+        "type": "image",
+        "assetId": "bm22_q41"
+      }
+    ],
+    "options": {
+      "A": "1",
+      "B": "10",
+      "C": "5",
+      "D": "2"
+    },
+    "topics": [
+      "bm-operational-amplifiers",
+      "bm-filters"
+    ],
+    "answer": "B",
+    "page": 32
+  },
+  {
+    "n": 42,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "If ",
+      {
+        "type": "math",
+        "value": "g(t) = \\frac{df(t)}{dt}"
+      },
+      ", and ",
+      {
+        "type": "math",
+        "value": "F(s) = \\frac{1 + s}{s^2 + 12s + 32}"
+      },
+      " where ",
+      {
+        "type": "math",
+        "value": "F(s)"
+      },
+      " is the Laplace transform of the function ",
+      {
+        "type": "math",
+        "value": "f(t)"
+      },
+      ", then the value of ",
+      {
+        "type": "math",
+        "value": "g(t)"
+      },
+      " at ",
+      {
+        "type": "math",
+        "value": "t = 0"
+      },
+      " is _______."
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "-11"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "-5"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "-17"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\infty"
+        }
+      ]
+    },
+    "topics": [
+      "bm-laplace-and-fourier-transforms"
+    ],
+    "answer": "A",
+    "page": 33
+  },
+  {
+    "n": 43,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the Einthoven’s triangle of frontal ECG for the 3 electrodes RA, LA and LL shown in the figure. The augmented lead vectors bisect the bipolar lead vectors. At the peak of R wave, the cardiac vector M points vertically downwards with ",
+      {
+        "type": "math",
+        "value": "|M| = 5\\ mV"
+      },
+      ".",
+      "The voltages on leads I and II are ______ mV and ______ mV, respectively.",
+      {
+        "type": "image",
+        "assetId": "bm22_q43"
+      }
+    ],
+    "options": {
+      "A": "0, 4.33",
+      "B": "2.17, 0",
+      "C": "0, 2.17",
+      "D": "4.33, 0"
+    },
+    "topics": [
+      "bm-ecg"
+    ],
+    "answer": "A",
+    "page": 34
+  },
+  {
+    "n": 44,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Which one of the following statements is TRUE?",
+    "options": {
+      "A": "A myelinated axon has a greater ATP requirement than an unmyelinated axon of the same diameter and length",
+      "B": "An unmyelinated axon has a greater ATP requirement than a myelinated axon of the same diameter and length",
+      "C": "An unmyelinated axon has the same ATP requirement as a myelinated axon of the same diameter and length",
+      "D": "An unmyelinated axon always has a greater ATP requirement than a myelinated axon irrespective of their diameter and length"
+    },
+    "topics": [
+      "bm-nervous-system"
+    ],
+    "answer": "B",
+    "page": 35
+  },
+  {
+    "n": 45,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The deltoid muscle connects the humerus to the shoulder blade and facilitates out stretching of the arm as shown in the figure. The humerus is connected to the shoulder blade with a ball and socket joint.",
+      "Assume the equivalent weight (W) of the arm to be 30 N and acts vertically down at a horizontal distance of 30 cm.",
+      "Assume that the deltoid muscle is connected to the humerus at a distance of 15 cm and makes an average angle of 20º with the horizontal. The magnitude of tension in the deltoid muscle is ________ N.",
+      {
+        "type": "image",
+        "assetId": "bm22_q45"
+      }
+    ],
+    "options": {
+      "A": "31.9",
+      "B": "63.8",
+      "C": "87.7",
+      "D": "175.4"
+    },
+    "topics": [
+      "bm-forces-and-stresses-in-joints"
+    ],
+    "answer": "D",
+    "page": 36
+  },
+  {
+    "n": 46,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "For blood flow through arteries, which one of the following relations approximates the pulse wave propagation speed (",
+      {
+        "type": "math",
+        "value": "C"
+      },
+      ") as a function of the inner diameter (",
+      {
+        "type": "math",
+        "value": "D"
+      },
+      ") of the artery, wall thickness (",
+      {
+        "type": "math",
+        "value": "t"
+      },
+      "), modulus of elasticity (",
+      {
+        "type": "math",
+        "value": "E"
+      },
+      "), and fluid density (",
+      {
+        "type": "math",
+        "value": "\\rho"
+      },
+      ")?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "C = \\sqrt{\\frac{Et}{\\rho D}}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "C = \\sqrt{\\frac{\\rho D}{Et}}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "C = \\sqrt{\\frac{\\rho D^3 t^3}{E}}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "C = \\sqrt{\\frac{E\\rho}{Dt}}"
+        }
+      ]
+    },
+    "topics": [
+      "bm-circulatory-system"
+    ],
+    "answer": "A",
+    "page": 37
+  },
+  {
+    "n": 47,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A person has a total blood volume of 5 L. Out of this total, assume that 4 L is contained in the systemic circulation and 1 L in pulmonary circulation. The cardiac output of the person is 5 L.min⁻¹. Time taken for a drop of blood to go from right ventricle to left ventricle is _________ s."
+    ],
+    "options": {
+      "A": "60",
+      "B": "20",
+      "C": "15",
+      "D": "12"
+    },
+    "topics": [
+      "bm-circulatory-system"
+    ],
+    "answer": "D",
+    "page": 38
+  },
+  {
+    "n": 48,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Based on the stress-strain curves of three different materials (X, Y, and Z) shown in the figure, which one of the following choices is CORRECT?",
+      {
+        "type": "image",
+        "assetId": "bm22_q48"
+      }
+    ],
+    "options": {
+      "A": "X – Titanium, Y – Hydroxyapatite, Z – Polyethylene",
+      "B": "X – Hydroxyapatite, Y – Titanium, Z – Polyethylene",
+      "C": "X – Hydroxyapatite, Y – Polyethylene, Z – Titanium",
+      "D": "X – Polyethylene, Y – Titanium, Z – Hydroxyapatite"
+    },
+    "topics": [
+      "bm-basic-properties-of-biomaterials"
+    ],
+    "answer": "B",
+    "page": 39
+  },
+  {
+    "n": 49,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider two radionuclides P and Q. Suppose the half-life of P (",
+      {
+        "type": "math",
+        "value": "t_{1/2}^P"
+      },
+      ") is four times that of Q (",
+      {
+        "type": "math",
+        "value": "t_{1/2}^Q"
+      },
+      "). At time t = 0, there are N₀ atoms of both radionuclides. When will the radioactivity of the two radionuclides be equal?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "t = t_{1/2}^P"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "t = 0.66\\,t_{1/2}^P"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "t = 0.75\\,t_{1/2}^P"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "t = 1.5\\,t_{1/2}^P"
+        }
+      ]
+    },
+    "topics": [
+      "bm-single-photon-emission-computed-tomography"
+    ],
+    "answer": "B",
+    "page": 40
+  },
+  {
+    "n": 50,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "In a biological study, the experimental values measured from 6 subjects are given in the table below. Using this data, the linear regression coefficient for estimating the weight of the heart based on the systolic pressure is _______ (rounded off to two decimal places).",
+      {
+        "type": "table",
+        "header": [
+          "Systolic pressure (in mm Hg)",
+          "120",
+          "90",
+          "100",
+          "110",
+          "140",
+          "130"
+        ],
+        "rows": [
+          [
+            "Weight of the heart (in g)",
+            "500",
+            "300",
+            "420",
+            "390",
+            "490",
+            "450"
+          ]
+        ]
+      }
+    ],
+    "topics": [
+      "bm-linear-regression-and-correlation-analysis"
+    ],
+    "answer": {
+      "min": 3.27,
+      "max": 3.31
+    },
+    "page": 40
+  },
+  {
+    "n": 51,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Using divergence theorem, evaluate the integral ",
+      {
+        "type": "math",
+        "value": "\\iint_S \\vec{F} \\cdot \\vec{n}\\, dA"
+      },
+      ", where ",
+      {
+        "type": "math",
+        "value": "S"
+      },
+      " is the surface of the cone ",
+      {
+        "type": "math",
+        "value": "x^2 + y^2 \\le z^2,\\ 0 \\le z \\le 3"
+      },
+      ". If ",
+      {
+        "type": "math",
+        "value": "\\vec{F} = 4x\\hat{i} + 3z\\hat{j} + 5y\\hat{k}"
+      },
+      " is vector function with outer unit normal vector ",
+      {
+        "type": "math",
+        "value": "\\vec{n}"
+      },
+      ", the value of the integral is _______ (rounded off to the nearest integer)."
+    ],
+    "topics": [
+      "bm-stokes-gauss-and-green-s-theorems"
+    ],
+    "answer": {
+      "min": 111,
+      "max": 114
+    },
+    "page": 41
+  },
+  {
+    "n": 52,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The magnitude of the current gain ",
+      {
+        "type": "math",
+        "value": "\\frac{I_{load}}{I_{in}}"
+      },
+      " in the circuit below is ______ (rounded off to two decimal places).",
+      {
+        "type": "image",
+        "assetId": "bm22_q52"
+      }
+    ],
+    "topics": [
+      "bm-kirchhoff-s-laws"
+    ],
+    "answer": {
+      "min": 75.49,
+      "max": 76.01
+    },
+    "page": 41
+  },
+  {
+    "n": 53,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The linear temperature coefficient of the material of a wire is ",
+      {
+        "type": "math",
+        "value": "x \\times 10^{-4}\\ ^\\circ\\text{C}^{-1}"
+      },
+      ". The resistance of this wire increased from 50 Ω at 25 °C to 60 Ω at 75 °C. The value of ",
+      {
+        "type": "math",
+        "value": "x"
+      },
+      " is _________ (rounded off to two decimal places)."
+    ],
+    "topics": [
+      "bm-resistive"
+    ],
+    "answer": {
+      "min": 44.35,
+      "max": 44.55
+    },
+    "page": 41
+  },
+  {
+    "n": 54,
+    "type": "NAT",
+    "marks": 2,
+    "content": "A series RLC circuit is connected to 220 V, 50 Hz supply. For a fixed value of R and C, the inductor L is varied to deliver the maximum current. This value is 0.4 A and the corresponding potential drop across the capacitor is 330 V. The value of the inductor L is _________ H (rounded off to two decimal places).",
+    "topics": [
+      "bm-series-and-parallel-resonance"
+    ],
+    "answer": {
+      "min": 2.59,
+      "max": 2.7
+    },
+    "page": 42
+  },
+  {
+    "n": 55,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "In the circuit diagram shown below, the MOSFET is biased in saturation region. The MOSFET has a threshold voltage ",
+      {
+        "type": "math",
+        "value": "V_{th} = 0.5\\ V"
+      },
+      ", width ",
+      {
+        "type": "math",
+        "value": "W = 100\\ \\mu m"
+      },
+      ", length ",
+      {
+        "type": "math",
+        "value": "L = 0.1\\ \\mu m"
+      },
+      ", and ",
+      {
+        "type": "math",
+        "value": "\\mu_n C_{ox} = 100\\ \\mu A.V^{-2}"
+      },
+      ".",
+      "Assuming ",
+      {
+        "type": "math",
+        "value": "v_i = 1\\ mV"
+      },
+      " as a small-signal input to MOSFET, the magnitude of the output voltage ",
+      {
+        "type": "math",
+        "value": "V_o"
+      },
+      " is ______ mV (accurate to two decimal places). Ignore channel-length modulation for the MOSFET.",
+      {
+        "type": "image",
+        "assetId": "bm22_q55"
+      }
+    ],
+    "topics": [
+      "bm-basic-characteristics-and-applications-of-diode-bjt-and-mosf"
+    ],
+    "answer": 6.25,
+    "page": 42
+  },
+  {
+    "n": 56,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "In the circuit diagram shown below, BJTs are biased with ",
+      {
+        "type": "math",
+        "value": "V_{EB} = 0.7\\ V"
+      },
+      ". Neglect the base current for operating point calculations. Assume infinite input and output impedance for the BJTs.",
+      "The output voltage ",
+      {
+        "type": "math",
+        "value": "V_o"
+      },
+      " with small input voltage ",
+      {
+        "type": "math",
+        "value": "v_i = 10\\ mV"
+      },
+      " is ________ mV (rounded off to one decimal place). The thermal voltage ",
+      {
+        "type": "math",
+        "value": "V_T = 25\\ mV"
+      },
+      " at room temperature.",
+      {
+        "type": "image",
+        "assetId": "bm22_q56"
+      }
+    ],
+    "topics": [
+      "bm-basic-characteristics-and-applications-of-diode-bjt-and-mosf"
+    ],
+    "answer": {
+      "min": 6.2,
+      "max": 6.8
+    },
+    "page": 43
+  },
+  {
+    "n": 57,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "An ideal opamp with an infinite gain and infinite bandwidth is connected in feedback as shown below. The output voltage ",
+      {
+        "type": "math",
+        "value": "V_o"
+      },
+      " for the given input voltages in the circuit is _______ V (accurate to one decimal place).",
+      {
+        "type": "image",
+        "assetId": "bm22_q57"
+      }
+    ],
+    "topics": [
+      "bm-operational-amplifiers"
+    ],
+    "answer": 4.6,
+    "page": 44
+  },
+  {
+    "n": 58,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Independent voltage measurements (",
+      {
+        "type": "math",
+        "value": "\\mu \\pm \\sigma"
+      },
+      ") of three sensors where ",
+      {
+        "type": "math",
+        "value": "\\mu"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "\\sigma"
+      },
+      " are the mean and standard deviation of the measurements, respectively are as follows:",
+      {
+        "type": "math",
+        "value": "v_1 = 4.52 \\pm 0.02\\ V,\\quad v_2 = 4.21 \\pm 0.20\\ V,\\quad v_3 = 3.96 \\pm 0.15\\ V.",
+        "display": true
+      },
+      "The measurement uncertainty in ",
+      {
+        "type": "math",
+        "value": "v_1 + v_2 + v_3"
+      },
+      " is ____ V (rounded off to two decimal places)."
+    ],
+    "topics": [
+      "bm-expression-of-uncertainty-accuracy-and-precision-index-propa"
+    ],
+    "answer": {
+      "min": 0.25,
+      "max": 0.26
+    },
+    "page": 44
+  },
+  {
+    "n": 59,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A moving coil voltmeter has an internal resistance of 50 Ω. The scale of the meter is divided into 100 equal divisions. When a potential of 1 V is applied to terminals of voltmeter, a deflection of 100 divisions is obtained. However, it is desired that when a potential of 500 V is applied to the terminals, a deflection of 100 divisions should be obtained.",
+      "The value of resistance that needs to be connected in series to achieve this is ________ Ω."
+    ],
+    "topics": [
+      "bm-pmmc-mi-and-dynamometer-type-instruments"
+    ],
+    "answer": 24950,
+    "page": 44
+  },
+  {
+    "n": 60,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A Hall effect flow meter is used to measure the volumetric flow through a blood vessel. The flow meter induces a magnetic field across the vessel and uses a voltmeter to measure the voltage across the vessel which is normal to both magnetic field and blood flow. A caliper is used to measure the vessel diameter. The system calculated the flow rate to be 100 cm³.s⁻¹ using the known magnetic field, and measured values of voltage and vessel diameter.",
+      "After the measurement, a calibration is performed, and it is discovered that the voltmeter was measuring 40% larger than the actual value and the caliper was measuring the diameter 10% smaller than the actual value.",
+      "Assuming a uniform flow profile along the vessel and ignoring viscosity, the actual blood flow is ________ cm³.s⁻¹ (rounded off to two decimal places)."
+    ],
+    "topics": [
+      "bm-hall-effect"
+    ],
+    "answer": {
+      "min": 78.71,
+      "max": 79.91
+    },
+    "page": 45
+  },
+  {
+    "n": 61,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A catheter based arterial blood pressure measurement device uses a flexible diaphragm mounted with four identical strain gauges in a Wheatstone bridge configuration as shown in the figure. Assume that the strain gauges have a nominal resistance value of ",
+      {
+        "type": "math",
+        "value": "R_G = 10\\ k\\Omega"
+      },
+      ", Gauge Factor G = 40 and Young’s Modulus E = 10 MPa. Blood pressure variations results in small finite change in strain ",
+      {
+        "type": "math",
+        "value": "\\epsilon\\ (\\epsilon > 0)"
+      },
+      ".",
+      "If ",
+      {
+        "type": "math",
+        "value": "V_o"
+      },
+      " is the output voltage of the Wheatstone bridge and ",
+      {
+        "type": "math",
+        "value": "\\sigma"
+      },
+      " is the stress in MPa, the sensitivity ",
+      {
+        "type": "math",
+        "value": "\\frac{V_o}{\\sigma}"
+      },
+      " is _______ V.MPa⁻¹.",
+      {
+        "type": "image",
+        "assetId": "bm22_q61"
+      }
+    ],
+    "topics": [
+      "bm-resistive",
+      "bm-principles-of-measuring-blood-pressure-body-temperature-volu"
+    ],
+    "answer": 8,
+    "page": 46
+  },
+  {
+    "n": 62,
+    "type": "NAT",
+    "marks": 2,
+    "content": "A patient has a breathing rate of 18 breaths per minute, with a tidal volume of 500 mL, having an anatomical dead space of 150 mL. If the person has a heart rate of 120 beats per minute and a stroke volume of 50 mL, the alveolar ventilation to perfusion ratio is _____________ (accurate to two decimal places).",
+    "topics": [
+      "bm-respiratory-measurements"
+    ],
+    "answer": 1.05,
+    "page": 46
+  },
+  {
+    "n": 63,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Assume that the ratio of total blood volume in liters to total body weight in kg is 0.07 and the blood consists of plasma and RBCs only. The plasma volume of a 70-kg man with 52% hematocrit is ______ L (rounded off to two decimal places).",
+    "topics": [
+      "bm-circulatory-system"
+    ],
+    "answer": {
+      "min": 2.29,
+      "max": 2.41
+    },
+    "page": 47
+  },
+  {
+    "n": 64,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The 1st generation (1G) CT scanner uses a point X-ray source and a detector. The source detector assembly can move linearly at a speed of 0.5 m.s⁻¹ and that it takes 0.5 s for source-detector assembly to rotate one angular increment, regardless of the angle.",
+      "This scanner is expected to collect 360 projections over 180° of span. The field of view used for data collection has a diameter of 0.5 m. The scan time required is ______ s."
+    ],
+    "topics": [
+      "bm-computed-tomography"
+    ],
+    "answer": {
+      "min": 538,
+      "max": 542
+    },
+    "page": 47
+  },
+  {
+    "n": 65,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The inverse square law has a very practical use in radiography. While taking an acceptable chest radiograph of a subject at a distance of 0.75 m from the X-ray generator, X-ray source settings were kept at 50 kVp, 50 mA.s.",
+      "If the subject is moved to a distance of 1 m, and the kVp is kept the same, the new value of mA.s to obtain the same exposure will be _____ mA.s (rounded off to two decimal places)."
+    ],
+    "topics": [
+      "bm-x-ray"
+    ],
+    "answer": {
+      "min": 88.86,
+      "max": 88.92
+    },
+    "page": 47
+  }
+]
