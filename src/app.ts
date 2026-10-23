@@ -51,6 +51,8 @@ export function createApp(
         'RateLimit',
         'RateLimit-Policy',
         'Server-Timing',
+        'X-Content-Version',
+        'ETag',
       ],
     }),
   );

@@ -14,6 +14,13 @@ Published Android builds cannot be updated by us, so everything they call stays 
    allowed (a test checks key by key).
 5. **New apps fall back.** A new app that gets 404 from a new endpoint (older server) uses the old endpoints.
 
+## Version tracking (SRS FR-API-05)
+
+Every content answer carries `X-Content-Version`, a short fingerprint that changes when content is imported, added or
+removed (`GET /content/version` returns the same value, always revalidated). Together with the `ETag` it lets an app keep
+its stored copies and know, without downloading anything, whether they are still current. Answer keys keep their own
+`answerKeyVersion`; a corrected key changes the content version too.
+
 ## How it is enforced
 
 `tests/legacy-contract.test.ts` pins the exact keys and status codes of every endpoint old apps call. If it fails, the change

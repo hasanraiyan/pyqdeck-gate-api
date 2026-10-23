@@ -81,6 +81,19 @@ describe('GET /content/version', () => {
   });
 });
 
+describe('X-Content-Version', () => {
+  it('is on content answers and matches /content/version (FR-API-05)', async () => {
+    const version = (await get('/content/version')).body.data.version;
+    for (const url of ['/papers', '/papers/CS/syllabus', '/questions?limit=1', '/bootstrap']) {
+      expect((await get(url)).headers['x-content-version'], url).toBe(version);
+    }
+  });
+
+  it('is also on a 404, so an app can still see the version', async () => {
+    expect((await get('/questions/does-not-exist')).headers['x-content-version']).toBeDefined();
+  });
+});
+
 describe('GET /editions/:id/bundle', () => {
   it('has the edition, documents and every question, in order, with their images', async () => {
     const res = await get('/editions/ed_cs_2025/bundle');

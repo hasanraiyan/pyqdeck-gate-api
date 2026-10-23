@@ -55,6 +55,16 @@ export function createContentRouter(
     new ContentService(new ContentRepository(db), options.cacheTtlMs ?? env.CONTENT_CACHE_TTL_MS);
   const router = Router();
   router.use(cacheControl(options.httpMaxAgeSeconds ?? env.HTTP_CACHE_MAX_AGE_S));
+  // FR-API-05: every content answer says which version of the content it belongs to, so an app
+  // can tell its stored copies are current without asking again. Never blocks an answer.
+  router.use(async (_req, res, next) => {
+    try {
+      res.setHeader('X-Content-Version', await service.contentVersion());
+    } catch {
+      // The route reports the real problem (for example a database that is down).
+    }
+    next();
+  });
 
   /** Extra keys for the body: the images of `items`, but only when the request asked for them. */
   const withAssets = async (req: Request, expand: string[] | undefined, items: unknown) =>
