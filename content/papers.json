@@ -10,5 +10,9 @@
   {
     "code": "BM",
     "name": "Biomedical Engineering"
+  },
+  {
+    "code": "IN",
+    "name": "Instrumentation Engineering"
   }
 ]

@@ -14,6 +14,37 @@ Work in `pyqdeck-gate-api` (the backend repo). The format is in `CONTENT.md`; th
 - Not sure of the names? `curl -s https://gate2027.iitm.ac.in/download -A "Mozilla/5.0" | grep -o 'static/doc/download/<YEAR>[^"]*'`. Older years use another pattern (`<year>/cs_<year>.pdf`).
 - Syllabus: `https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/<CODE>_GATE2027_Syllabus.pdf`.
 
+## Adding a syllabus (new paper or new syllabus version)
+
+When adding a syllabus (or when adding a new paper for the first time):
+
+1. **Download and read the syllabus PDF**:
+   ```bash
+   pnpm gate pdf fetch https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/<CODE>_GATE2027_Syllabus.pdf work/<CODE>_GATE2027_Syllabus.pdf
+   pnpm gate pdf text work/<CODE>_GATE2027_Syllabus.pdf --pages 1-5
+   ```
+2. **Register the paper** in `content/papers.json` if not already present:
+   ```json
+   { "code": "<CODE>", "name": "<Full Paper Name>" }
+   ```
+3. **Create `content/syllabus/<CODE>/2027.json`**:
+   - `paper`: Paper code (e.g. `"IN"`).
+   - `id`: Version id, format `sv_<code_lower>_<year>` (e.g. `"sv_in_2027"`).
+   - `label`: `"GATE 2027 syllabus"`.
+   - `fromYear`: Starting year covered (e.g. `2021`).
+   - `toYear`: Ending year covered (e.g. `2027`).
+   - `documentUrl`: Link to official syllabus PDF.
+   - `sections`: Single section `name: "Subjects"`, with `subjects: [...]`.
+   - **Subject IDs**: Lowercase kebab-case (e.g. `engineering-mathematics`, `signals-and-systems`). Reuse shared subject IDs across papers where applicable.
+   - **Topic and subtopic IDs**: Technical topics must start with `<paper>-` (e.g. `in-linear-algebra`, `in-matrix-algebra`). Use lowercase letters, numbers, `-` and `_` (max 63 chars).
+   - **General Aptitude**: Always include the shared `general-aptitude` subject as the final subject, copying its exact structure and `ga-...` topic IDs from existing syllabi (e.g., `BM/2027.json`).
+4. **Validate and import**:
+   ```bash
+   pnpm gate validate          # 0 errors, 0 warnings
+   pnpm gate topics <CODE>     # verify topic hierarchy
+   pnpm gate import            # load into database
+   ```
+
 ## 1. Set up
 
 ```bash
