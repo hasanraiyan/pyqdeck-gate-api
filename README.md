@@ -66,6 +66,24 @@ built from the same zod schemas that validate requests. Generate a typed client 
 `npx openapi-typescript https://<api>/api/v1/openapi.json -o api.d.ts`. A test fails when a route and the spec drift apart,
 so a new endpoint must be added to `src/modules/docs/openapi.ts`.
 
+## Public MCP server (read-only, no sign-in)
+
+`POST /mcp` speaks MCP over Streamable HTTP (stateless). It has no auth: both tools only read what
+the REST API already serves to everyone, and the normal rate limit applies.
+
+| Tool              | Actions (`action` + `level`)                                                                                  |
+| ----------------- | ------------------------------------------------------------------------------------------------------------- |
+| `browse_syllabus` | `list` paper / version, `get` paper / subject / topic, `search`                                               |
+| `browse_content`  | `list` edition, `get` edition / question / answer / answer_key, `search` question, `semantic_search` question |
+
+To give it its own domain (for example `gate.mcp.pyqdeck.in`), add that domain to the same Render
+service and set `MCP_DOMAIN=gate.mcp.pyqdeck.in`. That host then answers MCP at `/` and `/mcp` and
+nothing else, `/mcp` is off on the API domain, and the REST API stays on the API domain. Without
+`MCP_DOMAIN`, `/mcp` works on any host.
+
+Answers (and the answer key) are included. Write tools (`manage_*` with create / read / update /
+patch / delete / bulk_*) are not part of this server.
+
 ## Deploy (free: Render + Neon)
 
 1. **Database:** create a free Postgres project at neon.com and copy its connection string

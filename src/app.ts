@@ -13,6 +13,7 @@ import { closeOnShutdown } from '@/common/http/graceful-shutdown';
 import { getDb, type Db } from '@/db/db';
 import type { Embedder } from '@/modules/search/embeddings';
 import { createApiRouter } from '@/routes';
+import { mcpDomain } from '@/modules/mcp/mcp.host';
 import { serverTiming } from '@/common/middlewares/server-timing';
 import type { EmbedJob } from '@/modules/search/embed-job';
 import { genRequestId } from '@/common/utils/request-id';
@@ -30,6 +31,8 @@ export function createApp(
     adminToken?: string;
     /** Requests per window and visitor; defaults to RATE_LIMIT_MAX. */
     rateLimitMax?: number;
+    /** Host that serves MCP; defaults to MCP_DOMAIN. */
+    mcpDomain?: string;
   } = {},
 ) {
   const app = express();
@@ -52,6 +55,8 @@ export function createApp(
         'If-None-Match',
         'X-App-Version',
         'X-App-Build',
+        'Mcp-Session-Id',
+        'Mcp-Protocol-Version',
       ],
       // Browser apps can only read these response headers when they are listed.
       exposedHeaders: [
@@ -74,6 +79,11 @@ export function createApp(
     }),
   );
 
+  // MCP on its own domain, when there is one. Before the other routes so that host serves only MCP.
+  const mcpHost = options.mcpDomain ?? env.MCP_DOMAIN;
+  const api = createApiRouter(() => options.db ?? getDb(), options.embedder, options);
+  if (mcpHost) app.use(mcpDomain(mcpHost, api.mcp));
+
   // Images and other files that questions refer to by asset id.
   app.use(
     '/static',
@@ -82,8 +92,10 @@ export function createApp(
     }),
   );
 
-  const api = createApiRouter(() => options.db ?? getDb(), options.embedder, options);
   app.use('/api/v1', api);
+  // Public and read-only, so it needs no token; the limiter above still applies. With a MCP domain
+  // it is served there only.
+  if (!mcpHost) app.all('/mcp', api.mcp);
 
   app.use(notFound);
   app.use(errorHandler);

@@ -16,6 +16,14 @@ import { SearchRepository } from '@/modules/search/search.repository';
 import { searchQuery, similarQuery } from '@/modules/search/search.schema';
 import { SearchService } from '@/modules/search/search.service';
 
+export const createSearchService = (db: Db, embedder: Embedder) =>
+  new SearchService(
+    new SearchRepository(db),
+    new ContentRepository(db),
+    embedder,
+    env.SEARCH_SIMILARITY_FLOOR,
+  );
+
 const checked = <P, Q>(res: Response) => res.locals.validated as { params: P; query: Q };
 
 /** `GET /search` and `GET /questions/:id/similar`. Mounted at /api/v1. */
@@ -25,13 +33,9 @@ export function createSearchRouter(
   httpMaxAgeSeconds = env.HTTP_CACHE_MAX_AGE_S,
   /** The content service, so `expand=assets` shares its caches. */
   contentService: ContentService = new ContentService(new ContentRepository(db), 0),
+  /** Shared with the MCP endpoint; created here when omitted. */
+  service: SearchService = createSearchService(db, embedder),
 ) {
-  const service = new SearchService(
-    new SearchRepository(db),
-    new ContentRepository(db),
-    embedder,
-    env.SEARCH_SIMILARITY_FLOOR,
-  );
   const router = Router();
   router.use(cacheControl(httpMaxAgeSeconds));
 

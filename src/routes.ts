@@ -1,10 +1,11 @@
-import { Router } from 'express';
+import { Router, type RequestHandler } from 'express';
 import type { Db } from '@/db/db';
 import { createContentRouter } from '@/modules/content/content.routes';
 import { ContentRepository } from '@/modules/content/content.repository';
 import { ContentService } from '@/modules/content/content.service';
 import { providerEmbedder, type Embedder } from '@/modules/search/embeddings';
-import { createSearchRouter } from '@/modules/search/search.routes';
+import { createMcpRouter } from '@/modules/mcp/mcp.routes';
+import { createSearchRouter, createSearchService } from '@/modules/search/search.routes';
 import { env } from '@/config/env';
 import { logger } from '@/config/logger';
 import { createAdminRouter } from '@/modules/admin/admin.routes';
@@ -19,6 +20,8 @@ import { healthRouter } from '@/modules/health/health.routes';
 export type ApiRouter = Router & {
   /** Fills the read caches before the first student asks. Resolves even when it fails. */
   warm(): Promise<void>;
+  /** The public, read-only MCP endpoint. app.ts mounts it at /mcp. */
+  mcp: RequestHandler;
   /** Writes the counted requests per app version to the database (FR-VER-05). */
   flushMetrics(): Promise<number>;
 };
@@ -68,9 +71,13 @@ export function createApiRouter(
       createAdminRouter(adminToken, options.embedJob ?? new EmbedJob(lazyDb, embedder), warm),
     );
   }
-  apiRouter.use(createSearchRouter(lazyDb, embedder, options.httpMaxAgeSeconds, contentService));
+  const searchService = createSearchService(lazyDb, embedder);
+  apiRouter.use(
+    createSearchRouter(lazyDb, embedder, options.httpMaxAgeSeconds, contentService, searchService),
+  );
   apiRouter.use(createContentRouter(lazyDb, { ...options, service: contentService }));
   apiRouter.use(createAppConfigRouter(lazyDb));
   const flushMetrics = () => metrics.flush(lazyDb);
-  return Object.assign(apiRouter, { warm, flushMetrics });
+  const mcp = createMcpRouter(contentService, searchService);
+  return Object.assign(apiRouter, { warm, flushMetrics, mcp });
 }
