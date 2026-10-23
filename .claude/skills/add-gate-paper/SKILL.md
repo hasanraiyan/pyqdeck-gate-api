@@ -1,6 +1,6 @@
 ---
 name: add-gate-paper
-description: Add a real GATE question paper (one paper, one year, one set) to PYQDeck Gate - download the official question paper and answer key PDFs, read every page as an image, write the questions in the content format, check, import into the Neon database and publish. Use when the user gives a GATE question paper PDF link (e.g. https://gate2027.iitm.ac.in/static/doc/download/2026/QPs/CS2.pdf), asks to add a paper/year/set, or asks to add a syllabus.
+description: Add a real GATE question paper (only one paper per submission, from a specific year and set) to PYQDeck Gate - download the official question paper and answer key PDFs, read every page as an image, write the questions in the content format, check, import into the Neon database and publish. Use when the user gives a GATE question paper PDF link (e.g. https://gate2027.iitm.ac.in/static/doc/download/2026/QPs/CS2.pdf), asks to add a paper/year/set, or asks to add a syllabus.
 ---
 
 # Add a GATE paper to PYQDeck Gate

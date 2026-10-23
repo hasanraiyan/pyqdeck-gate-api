@@ -19,7 +19,7 @@ lines = [
     l
     for l in lines
     if not l.startswith(
-        ("GATE 20", "Page ", "Answer Key", "Final Answer Key", "Computer Science", "Data Science", "Biomedical Engineering")
+        ("GATE 20", "Page ", "Answer Key", "Final Answer Key", "Computer Science", "Data Science", "Biomedical Engineering", "Instrumentation Engineering", "*MTA", "* MTA")
     )
 ]
 # The table header is repeated on every page, between two rows.

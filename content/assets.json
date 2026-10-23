@@ -931,6 +931,55 @@
     "altText": "Digital circuit: the input goes directly to one NAND gate and through a NOT gate to a second NAND gate; the two NAND gates are cross-coupled, and the output is taken at the first NAND gate"
   },
   {
+    "id": "cs19_q07",
+    "url": "/static/images/cs19_q07.png",
+    "width": 1080,
+    "height": 585,
+    "altText": "Venn diagram: teachers (triangle) 70; administrators (rectangle) with 10, 20 and 20; researchers (circle) with 20 and 40"
+  },
+  {
+    "id": "cs19_q10_a",
+    "url": "/static/images/cs19_q10_a.png",
+    "width": 537,
+    "height": 546,
+    "altText": "Option A: floor plan with X in the south-west room, Y in the south-east room and Z on the west side"
+  },
+  {
+    "id": "cs19_q10_b",
+    "url": "/static/images/cs19_q10_b.png",
+    "width": 588,
+    "height": 546,
+    "altText": "Option B: floor plan with X in the north-east room, Y in the south-east room and Z on the west side"
+  },
+  {
+    "id": "cs19_q10_c",
+    "url": "/static/images/cs19_q10_c.png",
+    "width": 537,
+    "height": 516,
+    "altText": "Option C: floor plan with X in the south-west room, Y in the south-east room and Z in the north-east room"
+  },
+  {
+    "id": "cs19_q10_d",
+    "url": "/static/images/cs19_q10_d.png",
+    "width": 588,
+    "height": 525,
+    "altText": "Option D: floor plan with X in the south-west room, Y in the south-east room and Z in the south room"
+  },
+  {
+    "id": "cs19_q12",
+    "url": "/static/images/cs19_q12.png",
+    "width": 675,
+    "height": 261,
+    "altText": "Chip select logic: a five-input AND gate with A15, A14 (negated), A13 (negated), A12 and A11 as inputs and CS as output"
+  },
+  {
+    "id": "cs19_q40",
+    "url": "/static/images/cs19_q40.png",
+    "width": 630,
+    "height": 240,
+    "altText": "Circuit: f1 and f2 into an AND gate, its output and f3 into an XOR gate producing f"
+  },
+  {
     "id": "cs20_q05",
     "url": "/static/images/cs20_q05.png",
     "width": 876,
@@ -2037,52 +2086,178 @@
     "altText": "Three concept hierarchies drawn as vertical chains: Year, Month, Day for time; Country, State, City for location; Item Category, Item Type, Item for product"
   },
   {
-    "id": "cs19_q07",
-    "url": "/static/images/cs19_q07.png",
-    "width": 1080,
-    "height": 585,
-    "altText": "Venn diagram: teachers (triangle) 70; administrators (rectangle) with 10, 20 and 20; researchers (circle) with 20 and 40"
+    "id": "in26_q02",
+    "url": "/static/images/in26_q02.png",
+    "width": 1209,
+    "height": 207,
+    "altText": "Sequence of six tiles with dots and a seventh tile marked with a question mark"
   },
   {
-    "id": "cs19_q10_a",
-    "url": "/static/images/cs19_q10_a.png",
-    "width": 537,
-    "height": 546,
-    "altText": "Option A: floor plan with X in the south-west room, Y in the south-east room and Z on the west side"
+    "id": "in26_q02_a",
+    "url": "/static/images/in26_q02_a.png",
+    "width": 207,
+    "height": 186,
+    "altText": "Tile with 4 dots"
   },
   {
-    "id": "cs19_q10_b",
-    "url": "/static/images/cs19_q10_b.png",
-    "width": 588,
-    "height": 546,
-    "altText": "Option B: floor plan with X in the north-east room, Y in the south-east room and Z on the west side"
+    "id": "in26_q02_b",
+    "url": "/static/images/in26_q02_b.png",
+    "width": 207,
+    "height": 186,
+    "altText": "Tile with 6 dots"
   },
   {
-    "id": "cs19_q10_c",
-    "url": "/static/images/cs19_q10_c.png",
-    "width": 537,
-    "height": 516,
-    "altText": "Option C: floor plan with X in the south-west room, Y in the south-east room and Z in the north-east room"
+    "id": "in26_q02_c",
+    "url": "/static/images/in26_q02_c.png",
+    "width": 207,
+    "height": 186,
+    "altText": "Tile with 7 dots"
   },
   {
-    "id": "cs19_q10_d",
-    "url": "/static/images/cs19_q10_d.png",
-    "width": 588,
-    "height": 525,
-    "altText": "Option D: floor plan with X in the south-west room, Y in the south-east room and Z in the south room"
+    "id": "in26_q02_d",
+    "url": "/static/images/in26_q02_d.png",
+    "width": 207,
+    "height": 186,
+    "altText": "Tile with 9 dots"
   },
   {
-    "id": "cs19_q12",
-    "url": "/static/images/cs19_q12.png",
+    "id": "in26_q03",
+    "url": "/static/images/in26_q03.png",
+    "width": 264,
+    "height": 348,
+    "altText": "Walkways diagram shaped as a pentagon with 5 vertices"
+  },
+  {
+    "id": "in26_q05",
+    "url": "/static/images/in26_q05.png",
+    "width": 1212,
+    "height": 228,
+    "altText": "Starting and Final coin arrangements"
+  },
+  {
+    "id": "in26_q07",
+    "url": "/static/images/in26_q07.png",
+    "width": 1059,
+    "height": 645,
+    "altText": "Unfolded cube in Panel I and folded cubes in Panel II"
+  },
+  {
+    "id": "in26_q10",
+    "url": "/static/images/in26_q10.png",
+    "width": 870,
+    "height": 678,
+    "altText": "Three mutually touching circles C1, C2 and C3 with right angle at O3"
+  },
+  {
+    "id": "in26_q16",
+    "url": "/static/images/in26_q16.png",
+    "width": 378,
+    "height": 309,
+    "altText": "RLC filter with series resistor R and parallel branch of inductor L and capacitor C in series"
+  },
+  {
+    "id": "in26_q22",
+    "url": "/static/images/in26_q22.png",
+    "width": 549,
+    "height": 528,
+    "altText": "BJT circuit with 5V supply, four 5 kilo-ohm resistors and NPN transistor"
+  },
+  {
+    "id": "in26_q33",
+    "url": "/static/images/in26_q33.png",
+    "width": 552,
+    "height": 375,
+    "altText": "Series RL circuit with AC source, resistor R and inductor L"
+  },
+  {
+    "id": "in26_q34",
+    "url": "/static/images/in26_q34.png",
+    "width": 741,
+    "height": 591,
+    "altText": "Diode circuit with 15 cos wt source, 4 ohm resistor, parallel diode with 3V source, and 8 ohm resistor"
+  },
+  {
+    "id": "in26_q39",
+    "url": "/static/images/in26_q39.png",
+    "width": 870,
+    "height": 357,
+    "altText": "Two-port network circuit with z-parameters, source and load RL"
+  },
+  {
+    "id": "in26_q40",
+    "url": "/static/images/in26_q40.png",
+    "width": 741,
+    "height": 399,
+    "altText": "Resistor ladder circuit with 4V sources and output V0"
+  },
+  {
+    "id": "in26_q41",
+    "url": "/static/images/in26_q41.png",
+    "width": 660,
+    "height": 270,
+    "altText": "Signal x(t) waveform"
+  },
+  {
+    "id": "in26_q41_a",
+    "url": "/static/images/in26_q41_a.png",
+    "width": 570,
+    "height": 210,
+    "altText": "Plot of y(t) option A"
+  },
+  {
+    "id": "in26_q41_b",
+    "url": "/static/images/in26_q41_b.png",
+    "width": 570,
+    "height": 207,
+    "altText": "Plot of y(t) option B"
+  },
+  {
+    "id": "in26_q41_c",
+    "url": "/static/images/in26_q41_c.png",
+    "width": 534,
+    "height": 210,
+    "altText": "Plot of y(t) option C"
+  },
+  {
+    "id": "in26_q41_d",
+    "url": "/static/images/in26_q41_d.png",
+    "width": 570,
+    "height": 207,
+    "altText": "Plot of y(t) option D"
+  },
+  {
+    "id": "in26_q45",
+    "url": "/static/images/in26_q45.png",
     "width": 675,
-    "height": 261,
-    "altText": "Chip select logic: a five-input AND gate with A15, A14 (negated), A13 (negated), A12 and A11 as inputs and CS as output"
+    "height": 423,
+    "altText": "Dual op-amp circuit with resistors R, Rf and differential input"
   },
   {
-    "id": "cs19_q40",
-    "url": "/static/images/cs19_q40.png",
-    "width": 630,
-    "height": 240,
-    "altText": "Circuit: f1 and f2 into an AND gate, its output and f3 into an XOR gate producing f"
+    "id": "in26_q46",
+    "url": "/static/images/in26_q46.png",
+    "width": 1140,
+    "height": 369,
+    "altText": "Active filter circuit with three op-amps, resistors R and capacitors C"
+  },
+  {
+    "id": "in26_q47",
+    "url": "/static/images/in26_q47.png",
+    "width": 1158,
+    "height": 357,
+    "altText": "Four-stage D flip-flop circuit with XOR feedback"
+  },
+  {
+    "id": "in26_q55",
+    "url": "/static/images/in26_q55.png",
+    "width": 636,
+    "height": 531,
+    "altText": "CMOS logic gate with inputs A, B, C, pull-up and pull-down networks and output f"
+  },
+  {
+    "id": "in26_q61",
+    "url": "/static/images/in26_q61.png",
+    "width": 1212,
+    "height": 399,
+    "altText": "Phase-locked-loop block diagram with divide-by-20 counter, phase detector, loop filter, VCO and divide-by-1024 counter"
   }
 ]
