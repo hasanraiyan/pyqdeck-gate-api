@@ -15,7 +15,12 @@ const same = (a: string, b: string) => {
  * Operations for a scheduler or a deploy script. Without a token the router is not
  * mounted at all, so these paths answer 404 like any unknown route.
  */
-export function createAdminRouter(token: string, job: EmbedJob) {
+export function createAdminRouter(
+  token: string,
+  job: EmbedJob,
+  /** Runs after the caches were dropped, to fill them again in the background. */
+  afterClear: () => Promise<void> = async () => {},
+) {
   const router = Router();
 
   const authorize: RequestHandler = (req, _res, next) => {
@@ -28,7 +33,12 @@ export function createAdminRouter(token: string, job: EmbedJob) {
   router.use('/admin', authorize);
 
   // After "gate import" the server keeps old answers for up to the cache TTL; this drops them.
-  router.post('/admin/cache/clear', (_req, res) => ok(res, { cleared: clearAllCaches() }));
+  router.post('/admin/cache/clear', (_req, res) => {
+    const cleared = clearAllCaches();
+    ok(res, { cleared });
+    // After the answer, so the import script is not kept waiting for the database.
+    void afterClear();
+  });
 
   router.get('/admin/embed', (_req, res) => ok(res, job.status()));
 

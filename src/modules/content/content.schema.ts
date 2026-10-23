@@ -24,6 +24,8 @@ export const questionsQuery = z
     marks: z.coerce.number().positive().optional(),
     page: z.coerce.number().int().min(1).default(1),
     limit: z.coerce.number().int().min(1).max(MAX_PAGE_SIZE).default(20),
+    /** Opt-in extras, comma-separated. `assets` adds the images the questions use as a sibling `assets` map. */
+    expand: csv.optional(),
   })
   .refine((q) => q.yearFrom === undefined || q.yearTo === undefined || q.yearFrom <= q.yearTo, {
     message: 'yearFrom must not be after yearTo',
@@ -33,3 +35,26 @@ export const questionsQuery = z
 export const idParam = z.object({ id: z.string().min(1) });
 export const codeParam = z.object({ code: z.string().min(1) });
 export const syllabusQuery = z.object({ version: z.string().min(1).optional() });
+
+/** Most ids one batch request may carry. */
+export const MAX_BATCH_IDS = 100;
+
+const idList = csv.pipe(z.array(z.string().min(1)).min(1).max(MAX_BATCH_IDS));
+
+/** Query of `GET /batch/questions`. */
+export const batchQuestionsQuery = z.object({
+  ids: idList,
+  expand: csv.optional(),
+});
+
+/** Query of `GET /batch/answers`. */
+export const batchAnswersQuery = z.object({ ids: idList });
+
+/** Query of `GET /bootstrap`: the papers to include (all when omitted). */
+export const bootstrapQuery = z.object({ papers: csv.optional() });
+
+/** Whether the request asked for the images alongside the questions. */
+export const wantsAssets = (expand: string[] | undefined) => expand?.includes('assets') ?? false;
+
+/** Query of `GET /questions/:id`: only the opt-in extras. */
+export const expandQuery = z.object({ expand: csv.optional() });

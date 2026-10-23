@@ -8,7 +8,9 @@ import { buildPageMeta } from '@/common/utils/pagination';
 import { env } from '@/config/env';
 import type { Db } from '@/db/db';
 import { ContentRepository } from '@/modules/content/content.repository';
-import { idParam } from '@/modules/content/content.schema';
+import { publicAssets } from '@/modules/content/content.routes';
+import { idParam, wantsAssets } from '@/modules/content/content.schema';
+import { ContentService } from '@/modules/content/content.service';
 import type { Embedder } from '@/modules/search/embeddings';
 import { SearchRepository } from '@/modules/search/search.repository';
 import { searchQuery, similarQuery } from '@/modules/search/search.schema';
@@ -21,6 +23,8 @@ export function createSearchRouter(
   db: Db,
   embedder: Embedder,
   httpMaxAgeSeconds = env.HTTP_CACHE_MAX_AGE_S,
+  /** The content service, so `expand=assets` shares its caches. */
+  contentService: ContentService = new ContentService(new ContentRepository(db), 0),
 ) {
   const service = new SearchService(
     new SearchRepository(db),
@@ -38,16 +42,19 @@ export function createSearchRouter(
     message: 'Too many searches. Slow down.',
   });
 
-  router.get('/search', searchLimiter, validate({ query: searchQuery }), async (_req, res) => {
+  router.get('/search', searchLimiter, validate({ query: searchQuery }), async (req, res) => {
     const { query } = checked<unknown, z.infer<typeof searchQuery>>(res);
-    const { q, page, limit, paper, topic, ...rest } = query;
+    const { q, page, limit, paper, topic, expand, ...rest } = query;
     const result = await service.questions(
       q,
       { ...rest, papers: paper, topics: topic },
       page,
       limit,
     );
-    ok(res, result.items, buildPageMeta({ page, limit }, result.meta.total));
+    const extra = wantsAssets(expand)
+      ? { assets: publicAssets(req, await contentService.assetsOf(result.items)) }
+      : undefined;
+    ok(res, result.items, buildPageMeta({ page, limit }, result.meta.total), extra);
   });
 
   router.get(

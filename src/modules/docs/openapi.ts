@@ -1,7 +1,11 @@
 import { z } from 'zod';
 import { healthService } from '@/modules/health/health.service';
 import {
+  batchAnswersQuery,
+  batchQuestionsQuery,
+  bootstrapQuery,
   codeParam,
+  expandQuery,
   idParam,
   questionsQuery,
   syllabusQuery,
@@ -232,8 +236,13 @@ interface Operation {
   limited?: boolean;
 }
 
+const ASSETS_NOTE =
+  'Add `expand=assets` to also get an `assets` object next to `data`: the images the questions use, keyed by asset id (same shape as `GET /assets/{id}`), so the app needs no extra request per image.';
+
+const assetMap = { type: 'object', additionalProperties: ref('Asset') };
+
 const QUESTION_FILTERS =
-  'Filters: `paper` and `topic` take comma-separated lists; `year`, `yearFrom`, `yearTo`, `session`, `subject`, `type` (MCQ, MSQ, NAT), `marks`, `edition`. Pages are 1-based, `limit` is at most 100.';
+  'Filters: `paper` and `topic` take comma-separated lists; `year`, `yearFrom`, `yearTo`, `session`, `subject`, `type` (MCQ, MSQ, NAT), `marks`, `edition`. Pages are 1-based, `limit` is at most 100. Add `expand=assets` to also get an `assets` object next to `data`: the images the questions use, keyed by asset id, so the app needs no extra request per image.';
 
 export const operations: Operation[] = [
   {
@@ -283,6 +292,81 @@ export const operations: Operation[] = [
     query: syllabusQuery,
     data: ref('Syllabus'),
     errors: [404],
+  },
+  {
+    method: 'get',
+    path: '/bootstrap',
+    tag: 'Bundles',
+    summary: 'Everything the first screens need, in one request',
+    description:
+      'Papers plus, for each wanted paper (all when `papers` is omitted), its editions, syllabus versions and latest syllabus. Replaces `/papers`, `/papers/{code}`, `/papers/{code}/syllabus/versions` and `/papers/{code}/syllabus`. `contentVersion` changes when content is imported.',
+    query: bootstrapQuery,
+    data: {
+      type: 'object',
+      properties: {
+        contentVersion: { type: 'string' },
+        papers: list('Paper'),
+        byPaper: {
+          type: 'object',
+          additionalProperties: {
+            type: 'object',
+            properties: {
+              editions: list('Edition'),
+              syllabusVersions: list('SyllabusVersion'),
+              syllabus: ref('Syllabus'),
+            },
+          },
+        },
+      },
+    },
+    errors: [404],
+  },
+  {
+    method: 'get',
+    path: '/content/version',
+    tag: 'Bundles',
+    summary: 'Fingerprint of the content',
+    description:
+      'Changes whenever content is imported, added or removed. Compare it with the value stored on the device to know whether the stored copy is still current. Always revalidated (`Cache-Control: no-cache`).',
+    data: { type: 'object', properties: { version: { type: 'string' } } },
+  },
+  {
+    method: 'get',
+    path: '/editions/{id}/bundle',
+    tag: 'Bundles',
+    summary: 'An edition with its documents, all questions and their images',
+    description:
+      'Replaces `/editions/{id}`, `/editions/{id}/documents`, the pages of `/editions/{id}/questions` and one `/assets/{id}` per image. Never carries answers.',
+    params: idParam,
+    data: {
+      type: 'object',
+      properties: {
+        edition: ref('Edition'),
+        documents: list('Document'),
+        questions: list('Question'),
+        assets: assetMap,
+      },
+    },
+    errors: [404],
+  },
+  {
+    method: 'get',
+    path: '/batch/questions',
+    tag: 'Bundles',
+    summary: 'Several questions in one request',
+    description: `\`ids\` is a comma-separated list of at most 100 ids. The answer keeps the order of \`ids\` and leaves out ids the server does not have. ${ASSETS_NOTE}`,
+    query: batchQuestionsQuery,
+    data: list('Question'),
+  },
+  {
+    method: 'get',
+    path: '/batch/answers',
+    tag: 'Bundles',
+    summary: 'Several answers in one request',
+    description:
+      '`ids` is a comma-separated list of at most 100 question ids. The answer keeps the order of `ids` and leaves out ids without an answer.',
+    query: batchAnswersQuery,
+    data: list('Answer'),
   },
   {
     method: 'get',
@@ -347,7 +431,9 @@ export const operations: Operation[] = [
     path: '/questions/{id}',
     tag: 'Questions',
     summary: 'One question (never carries the answer)',
+    description: ASSETS_NOTE,
     params: idParam,
+    query: expandQuery,
     data: ref('Question'),
     errors: [404],
   },
@@ -519,9 +605,16 @@ export function buildOpenApi(): Json {
         'Read-only previous-year GATE questions, answers and syllabus. Success bodies are `{ data, meta? }`; errors are `{ error: { code, message, details?, requestId } }`.',
     },
     servers: [{ url: '/api/v1' }],
-    tags: ['Health', 'Content', 'Syllabus', 'Questions', 'Documents', 'Search', 'Admin'].map(
-      (name) => ({ name }),
-    ),
+    tags: [
+      'Health',
+      'Content',
+      'Bundles',
+      'Syllabus',
+      'Questions',
+      'Documents',
+      'Search',
+      'Admin',
+    ].map((name) => ({ name })),
     paths,
     components: {
       schemas: clean(converted.schemas) as Json,

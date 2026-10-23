@@ -18,6 +18,8 @@ const app = createApp({ embedJob });
 const server = app.listen(env.PORT, () => {
   logger.info(`API listening on port ${env.PORT} (${env.NODE_ENV})`);
   warmDb(logger, env.DATABASE_KEEPALIVE_MINUTES);
+  // Computes the syllabus counts now, so the first student does not wait for them.
+  if (env.DATABASE_URL) void app.warm().then(() => logger.info('content cache warmed'));
   if (env.EMBED_ON_START || env.EMBED_INTERVAL_MINUTES > 0) {
     if (env.EMBEDDING_API_KEY) {
       scheduleEmbedSync(embedJob, {

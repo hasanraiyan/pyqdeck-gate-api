@@ -227,6 +227,56 @@ export class ContentRepository {
     return rows[0];
   }
 
+  /** Assets by id, in no particular order. Unknown ids are left out. */
+  async assetsByIds(ids: string[]): Promise<AssetRow[]> {
+    if (ids.length === 0) return [];
+    const { rows } = await this.db.query<AssetRow>(
+      `select id, url, width, height, alt_text as "altText" from assets where id = any($1)`,
+      [ids],
+    );
+    return rows;
+  }
+
+  /** Answers of published questions by question id, in no particular order. */
+  async answersByIds(ids: string[]): Promise<AnswerRow[]> {
+    if (ids.length === 0) return [];
+    const { rows } = await this.db.query<AnswerRow>(
+      `${ANSWER_SELECT} join questions q on q.id = a.question_id
+       where a.question_id = any($1) and q.status = 'published'`,
+      [ids],
+    );
+    return rows;
+  }
+
+  /** Every published question of an edition in original order (one edition is at most a few dozen). */
+  async editionQuestions(editionId: string): Promise<QuestionRow[]> {
+    const { rows } = await this.db.query<QuestionRow>(
+      `${QUESTION_SELECT} where q.edition_id = $1 and q.status = 'published'
+       order by q.original_number`,
+      [editionId],
+    );
+    return rows;
+  }
+
+  /**
+   * Cheap fingerprint of the content: it changes when something is imported, added or removed.
+   * Apps compare it to know whether what they stored on the device is still current.
+   */
+  async contentStamp(): Promise<string> {
+    const { rows } = await this.db.query<{ stamp: string }>(
+      `select concat_ws(':',
+         (select count(*) from papers),
+         (select count(*) from editions),
+         (select count(*) from questions where status = 'published'),
+         (select count(*) from answers),
+         (select count(*) from assets),
+         (select count(*) from syllabus_versions),
+         (select coalesce(max(imported_at)::text, '') from content_hashes)
+       ) as stamp`,
+    );
+    return rows[0]?.stamp ?? '';
+  }
+
   /** Subject ids that appear in more than one paper's syllabus. */
   async sharedSubjectIds(): Promise<Set<string>> {
     const { rows } = await this.db.query<{ id: string }>(

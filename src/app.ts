@@ -71,13 +71,11 @@ export function createApp(
     }),
   );
 
-  app.use(
-    '/api/v1',
-    createApiRouter(() => options.db ?? getDb(), options.embedder, options),
-  );
+  const api = createApiRouter(() => options.db ?? getDb(), options.embedder, options);
+  app.use('/api/v1', api);
 
   app.use(notFound);
   app.use(errorHandler);
 
-  return app;
+  return Object.assign(app, { warm: api.warm });
 }
