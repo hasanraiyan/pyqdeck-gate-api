@@ -209,9 +209,21 @@ function parameters(schema: z.ZodType, where: 'query' | 'path'): Json[] {
 }
 
 const ref = (name: string) => ({ $ref: `#/components/schemas/${name}` });
-const envelope = (data: Json, paged = false) => ({
+const envelope = (data: Json, paged = false, withAssets = false) => ({
   type: 'object',
-  properties: { data, ...(paged ? { meta: ref('PageMeta') } : {}) },
+  properties: {
+    data,
+    ...(paged ? { meta: ref('PageMeta') } : {}),
+    ...(withAssets
+      ? {
+          assets: {
+            type: 'object',
+            description: 'Only with `expand=assets`: the images the questions use, by asset id.',
+            additionalProperties: ref('Asset'),
+          },
+        }
+      : {}),
+  },
   required: ['data'],
 });
 const list = (name: string) => ({ type: 'array', items: ref(name) });
@@ -234,6 +246,8 @@ interface Operation {
   admin?: boolean;
   redirect?: boolean;
   limited?: boolean;
+  /** Also accepts `expand=assets`, which adds an `assets` object next to `data`. */
+  withAssets?: boolean;
 }
 
 const ASSETS_NOTE =
@@ -367,6 +381,7 @@ export const operations: Operation[] = [
   {
     method: 'get',
     path: '/batch/questions',
+    withAssets: true,
     tag: 'Bundles',
     summary: 'Several questions in one request',
     description: `\`ids\` is a comma-separated list of at most 100 ids. The answer keeps the order of \`ids\` and leaves out ids the server does not have. ${ASSETS_NOTE}`,
@@ -395,6 +410,7 @@ export const operations: Operation[] = [
   {
     method: 'get',
     path: '/editions/{id}/questions',
+    withAssets: true,
     tag: 'Questions',
     summary: 'Questions of an edition',
     description: QUESTION_FILTERS,
@@ -434,6 +450,7 @@ export const operations: Operation[] = [
   {
     method: 'get',
     path: '/questions',
+    withAssets: true,
     tag: 'Questions',
     summary: 'Search questions with filters',
     description: QUESTION_FILTERS,
@@ -444,6 +461,7 @@ export const operations: Operation[] = [
   {
     method: 'get',
     path: '/questions/{id}',
+    withAssets: true,
     tag: 'Questions',
     summary: 'One question (never carries the answer)',
     description: ASSETS_NOTE,
@@ -475,6 +493,7 @@ export const operations: Operation[] = [
   {
     method: 'get',
     path: '/search',
+    withAssets: true,
     tag: 'Search',
     summary: 'Find questions by meaning',
     description: `Needs the search index. ${QUESTION_FILTERS}`,
@@ -573,7 +592,7 @@ function operationJson(op: Operation): Json {
           description: 'OK',
           headers: { 'X-Request-Id': { schema: { type: 'string' } } },
           content: {
-            'application/json': { schema: envelope(op.data ?? {}, op.paged) },
+            'application/json': { schema: envelope(op.data ?? {}, op.paged, op.withAssets) },
           },
         },
       };

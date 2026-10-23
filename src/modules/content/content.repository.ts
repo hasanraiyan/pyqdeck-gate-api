@@ -259,7 +259,8 @@ export class ContentRepository {
   }
 
   /**
-   * Cheap fingerprint of the content: it changes when something is imported, added or removed.
+   * Cheap fingerprint of the content: it changes when something is imported, added, renamed or removed
+   * (papers and editions are small, so their text is part of it; the rest is covered by counts and import times).
    * Apps compare it to know whether what they stored on the device is still current.
    */
   async contentStamp(): Promise<string> {
@@ -271,6 +272,11 @@ export class ContentRepository {
          (select count(*) from answers),
          (select count(*) from assets),
          (select count(*) from syllabus_versions),
+         (select md5(coalesce(string_agg(code || ':' || name || ':' || sort_order, ',' order by code), ''))
+            from papers),
+         (select md5(coalesce(string_agg(id || ':' || year || ':' || coalesce(session, '') || ':' ||
+            duration_minutes || ':' || total_questions || ':' || total_marks || ':' || marking_scheme::text,
+            ',' order by id), '')) from editions),
          (select coalesce(max(imported_at)::text, '') from content_hashes)
        ) as stamp`,
     );

@@ -68,6 +68,16 @@ describe('GET /content/version', () => {
     expect((await get('/content/version')).body.data.version).toBe(a.body.data.version);
   });
 
+  it('changes when a paper is renamed, even though no import hash changed', async () => {
+    const fresh = () => createApp({ db });
+    const before = (await request(fresh()).get('/api/v1/content/version')).body.data.version;
+    await db.query(`update papers set name = name || ' (renamed)' where code = 'CS'`);
+    const after = (await request(fresh()).get('/api/v1/content/version')).body.data.version;
+    await db.query(`update papers set name = replace(name, ' (renamed)', '') where code = 'CS'`);
+    expect(after).not.toBe(before);
+    expect((await request(fresh()).get('/api/v1/content/version')).body.data.version).toBe(before);
+  });
+
   it('changes after an import, once the cache is dropped', async () => {
     const fresh = createApp({ db });
     const before = (await request(fresh).get('/api/v1/content/version')).body.data.version;

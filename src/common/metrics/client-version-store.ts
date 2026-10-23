@@ -6,6 +6,8 @@ export const LEGACY = 'legacy';
 export const OTHER = 'other';
 export const MAX_VERSION_LABELS = 50;
 const MAX_ENDPOINT_LABELS = 100;
+/** Key of the advisory lock that makes metric flushes take turns. */
+const METRICS_LOCK = 730_501;
 
 const PLAIN_VERSION = /^\d{1,4}\.\d{1,4}\.\d{1,4}$/;
 
@@ -73,6 +75,10 @@ export class ClientVersionStore {
     try {
       for (const [day, add] of [...batch]) {
         await db.transaction(async (tx) => {
+          // Another instance may flush the same (still empty) day at the same moment, and an
+          // empty day has no row to lock. One lock per transaction makes the flushes take turns,
+          // so each one reads what the other wrote and adds to it.
+          await tx.query('select pg_advisory_xact_lock($1)', [METRICS_LOCK]);
           const { rows } = await tx.query<{
             total: string;
             by_version: Counts;

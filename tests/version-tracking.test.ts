@@ -171,6 +171,19 @@ describe('ClientVersionStore', () => {
     expect(store.pendingTotal()).toBe(0);
   });
 
+  it('two instances flushing the same new day add up instead of overwriting', async () => {
+    const a = new ClientVersionStore();
+    const b = new ClientVersionStore();
+    for (let i = 0; i < 3; i++) a.record('1.6.3', 'GET /papers');
+    for (let i = 0; i < 4; i++) b.record('1.6.3', 'GET /papers');
+    b.record('1.7.0', 'GET /papers/:code');
+    await Promise.all([a.flush(db), b.flush(db)]);
+    const [row] = (await db.query<Json>('select total::text, by_version from api_metric_days'))
+      .rows;
+    expect(Number(row.total)).toBe(8);
+    expect(row.by_version).toEqual({ '1.6.3': 7, '1.7.0': 1 });
+  });
+
   it('flushes nothing when nothing was counted', async () => {
     expect(await new ClientVersionStore().flush(db)).toBe(0);
   });

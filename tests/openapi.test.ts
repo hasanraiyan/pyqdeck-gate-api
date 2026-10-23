@@ -47,6 +47,24 @@ describe('GET /api/v1/openapi.json', () => {
     expect(byId).toEqual([expect.objectContaining({ name: 'id', in: 'path', required: true })]);
   });
 
+  it('describes the assets object of every endpoint that accepts expand=assets', async () => {
+    const res = await request(app).get('/api/v1/openapi.json');
+    for (const path of [
+      '/questions',
+      '/questions/{id}',
+      '/editions/{id}/questions',
+      '/search',
+      '/batch/questions',
+    ]) {
+      const body = res.body.paths[path].get.responses['200'].content['application/json'].schema;
+      expect(body.properties.assets, path).toMatchObject({
+        type: 'object',
+        additionalProperties: { $ref: '#/components/schemas/Asset' },
+      });
+      expect(body.required, path).toEqual(['data']);
+    }
+  });
+
   it('gives every operation a unique operationId and an error response', async () => {
     const res = await request(app).get('/api/v1/openapi.json');
     const ids: string[] = [];
