@@ -27,18 +27,28 @@ const json = (data: Record<string, unknown>): ToolResult => ({
   structuredContent: data,
 });
 
+/** Sizes `n` can be cut to so that the next page still starts on a page boundary. */
+const divisorsDesc = (n: number) =>
+  Array.from({ length: n }, (_, i) => n - i).filter((d) => n % d === 0);
+
 /**
- * A page of `items` as a tool answer. Too long an answer drops items from the end, never text from
- * inside one, and says how to ask for the rest.
+ * A page of `items` as a tool answer, with the fields a model needs to ask for the next one:
+ * `total`, `count`, `has_more` and `next_page`. An answer that would be too long drops items from
+ * the end (never text from inside one) and then `next_limit` is the smaller page size to continue
+ * with, so no item is skipped.
  */
-function page(
+export function page(
   key: string,
   items: unknown[],
   meta: { page: number; limit: number; total: number },
   extra: Record<string, unknown> = {},
 ): ToolResult {
-  const build = (shown: unknown[]) => {
-    const hasMore = meta.page * meta.limit < meta.total;
+  const offset = (meta.page - 1) * meta.limit;
+  const build = (size: number) => {
+    const shown = items.slice(0, size);
+    const hasMore = offset + shown.length < meta.total;
+    // A smaller page size that divides the old one keeps the next page aligned.
+    const cut = shown.length < items.length;
     return {
       ...extra,
       total: meta.total,
@@ -47,22 +57,39 @@ function page(
       count: shown.length,
       [key]: shown,
       has_more: hasMore,
-      ...(hasMore ? { next_page: meta.page + 1 } : {}),
-      ...(shown.length < items.length
+      ...(hasMore
+        ? { next_page: (offset + shown.length) / (cut ? shown.length : meta.limit) + 1 }
+        : {}),
+      ...(cut
         ? {
             truncated: true,
-            note: `Answer was too long, so only ${shown.length} of ${items.length} items are shown. Call again with limit=${shown.length} and page=${Math.floor(((meta.page - 1) * meta.limit) / shown.length) + 1}, or narrow the filters.`,
+            next_limit: shown.length,
+            note: `Answer was too long, so ${shown.length} of ${items.length} items are shown. Continue with limit=${shown.length} and page=${(offset + shown.length) / shown.length + 1}, or narrow the filters.`,
           }
         : {}),
     };
   };
-  let shown = items;
-  let data = build(shown);
-  while (shown.length > 1 && JSON.stringify(data, null, 2).length > CHARACTER_LIMIT) {
-    shown = shown.slice(0, Math.ceil(shown.length / 2));
-    data = build(shown);
+  let size = items.length;
+  let data = build(size);
+  const sizes = divisorsDesc(meta.limit).filter((d) => d < items.length);
+  for (const d of sizes) {
+    if (JSON.stringify(data, null, 2).length <= CHARACTER_LIMIT) break;
+    size = d;
+    data = build(size);
   }
   return json(data);
+}
+
+/** Page `pageNo` of a list that is already in memory. */
+function paged(
+  key: string,
+  all: unknown[],
+  pageNo: number,
+  limit: number,
+  extra: Record<string, unknown> = {},
+): ToolResult {
+  const items = all.slice((pageNo - 1) * limit, pageNo * limit);
+  return page(key, items, { page: pageNo, limit, total: all.length }, extra);
 }
 
 const need = (value: unknown, name: string, action: string) => {
@@ -124,13 +151,13 @@ export function registerPublicTools(
 action + level:
   - list/paper: every paper (CS, DA, BM, ...).
   - list/version: syllabus versions of one paper (needs paper).
-  - get/paper: the whole syllabus tree of a paper (needs paper; version optional, latest by default).
+  - get/paper: the syllabus tree of a paper, one page of subjects at a time (needs paper; version optional, latest by default).
   - get/subject: one subject with its topics (needs paper, id).
   - get/topic: one topic or subtopic with its children (needs paper, id).
   - search: subjects/topics/subtopics whose name contains query (needs paper, query).
 
 Examples: "What does the CS syllabus cover?" -> action=get, level=paper, paper="CS". "Find graph topics" -> action=search, paper="CS", query="graph".
-Use browse_content to read the questions of a topic: pass the topic id as topic.`,
+Every list is paged: pass page and limit, and keep calling with next_page while has_more is true. Use browse_content to read the questions of a topic: pass the topic id as topic.`,
       inputSchema: z.strictObject({
         action: z.enum(['list', 'get', 'search']).describe('What to do'),
         level: z
@@ -149,34 +176,49 @@ Use browse_content to read the questions of a topic: pass the topic id as topic.
           .optional()
           .describe("Subject or topic id, e.g. 'engineering-mathematics'"),
         query: z.string().min(2).max(200).optional().describe('Name to look for (search only)'),
+        page: z.number().int().min(1).default(1).describe('Page number, from 1'),
+        limit: z
+          .number()
+          .int()
+          .min(1)
+          .max(MAX_LIMIT)
+          .default(10)
+          .describe(`Items per page, at most ${MAX_LIMIT}`),
       }),
       annotations: READ_ONLY,
     },
-    async ({ action, level, paper, version, id, query }) => {
+    async ({ action, level, paper, version, id, query, page: pageNo, limit }) => {
       const label = `${action}${level ? `/${level}` : ''}`;
       if (action === 'search') {
         need(paper, 'paper', label);
         need(query, 'query', label);
         const tree = await content.syllabus(paper!, version);
         const hits = searchTree(tree, query!);
-        return json({
+        return paged('results', hits, pageNo, limit, {
           paper: tree.paper,
           version: tree.version.id,
           query,
-          count: hits.length,
-          results: hits.slice(0, 100),
-          ...(hits.length > 100 ? { truncated: true, note: 'Only the first 100 are shown.' } : {}),
         });
       }
       need(level, 'level', label);
-      if (action === 'list' && level === 'paper') return json({ papers: await content.papers() });
+      if (action === 'list' && level === 'paper') {
+        return paged('papers', await content.papers(), pageNo, limit);
+      }
       if (action === 'list' && level === 'version') {
         need(paper, 'paper', label);
-        return json({ paper, versions: await content.syllabusVersions(paper!) });
+        return paged('versions', await content.syllabusVersions(paper!), pageNo, limit, { paper });
       }
       if (action === 'get' && level === 'paper') {
         need(paper, 'paper', label);
-        return json({ ...(await content.syllabus(paper!, version)) });
+        const tree = await content.syllabus(paper!, version);
+        // The tree is big, so it is paged by subject; each subject keeps its section name.
+        const subjects = tree.sections.flatMap((section) =>
+          section.subjects.map((subject) => ({ section: section.name, ...subject })),
+        );
+        return paged('subjects', subjects, pageNo, limit, {
+          paper: tree.paper,
+          version: tree.version,
+        });
       }
       if (action === 'get' && (level === 'subject' || level === 'topic')) {
         need(paper, 'paper', label);
@@ -216,8 +258,9 @@ action + level:
   - semantic_search/question: find questions by meaning (needs query); same filters. Slower and rate limited.
   - get/question: questions by id (needs ids, up to ${MAX_IDS}); include_answers=true adds each answer.
   - get/answer: answers by question id (needs ids).
-  - get/answer_key: the whole answer key of an edition (needs id).
+  - get/answer_key: the answer key of an edition, paged (needs id).
 
+Every list is paged: pass page and limit, and keep calling with next_page while has_more is true.
 Answers: MCQ/MSQ give correctOptions, NAT gives numeric exact or min/max range.
 Examples: "2024 CS questions on graphs" -> action=search, level=question, paper="CS", year=2024, topic=<id from browse_syllabus>. "Questions like deadlock" -> action=semantic_search, level=question, query="deadlock".`,
       inputSchema: z.strictObject({
@@ -292,7 +335,9 @@ Examples: "2024 CS questions on graphs" -> action=search, level=question, paper=
 
       if (action === 'list' && level === 'edition') {
         need(args.paper, 'paper', label);
-        return json({ paper: args.paper, editions: await content.editions(args.paper!) });
+        return paged('editions', await content.editions(args.paper!), pageNo, limit, {
+          paper: args.paper,
+        });
       }
       if (action === 'get' && level === 'edition') {
         need(id, 'id', label);
@@ -300,13 +345,11 @@ Examples: "2024 CS questions on graphs" -> action=search, level=question, paper=
       }
       if (action === 'get' && level === 'answer_key') {
         need(id, 'id', label);
-        const answers = await content.answerKey(id!);
-        return json({ edition: id, count: answers.length, answers });
+        return paged('answers', await content.answerKey(id!), pageNo, limit, { edition: id });
       }
       if (action === 'get' && level === 'answer') {
         need(ids, 'ids', label);
-        const answers = await content.answersByIds(ids!);
-        return json({ count: answers.length, answers });
+        return paged('answers', await content.answersByIds(ids!), pageNo, limit);
       }
       if (action === 'get' && level === 'question') {
         need(ids, 'ids', label);
@@ -315,7 +358,7 @@ Examples: "2024 CS questions on graphs" -> action=search, level=question, paper=
           ? new Map((await content.answersByIds(ids!)).map((a) => [a.questionId, a]))
           : undefined;
         const items = questions.map((q) => (answers ? { ...q, answer: answers.get(q.id) } : q));
-        return page('questions', items, { page: 1, limit: items.length || 1, total: items.length });
+        return paged('questions', items, pageNo, limit);
       }
       if (action === 'search' && level === 'question') {
         const result = await content.questions(filter, pageNo, limit);

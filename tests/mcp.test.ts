@@ -1,6 +1,7 @@
 import request from 'supertest';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { createApp } from '@/app';
+import { CHARACTER_LIMIT, page } from '@/modules/mcp/mcp.tools';
 import { seededDb } from './test-db';
 
 type Json = any; // eslint-disable-line @typescript-eslint/no-explicit-any
@@ -58,13 +59,13 @@ describe('public MCP endpoint', () => {
     const papers = await call('browse_syllabus', { action: 'list', level: 'paper' });
     expect(papers.structuredContent.papers.map((p: Json) => p.code)).toEqual(['CS', 'EC', 'ME']);
     const tree = await call('browse_syllabus', { action: 'get', level: 'paper', paper: 'CS' });
-    expect(tree.structuredContent.sections.length).toBeGreaterThan(0);
+    expect(tree.structuredContent.subjects.length).toBeGreaterThan(0);
   });
 
   it('finds a subject and a topic by name and by id', async () => {
     const tree = (await call('browse_syllabus', { action: 'get', level: 'paper', paper: 'CS' }))
       .structuredContent;
-    const subject = tree.sections[0].subjects[0];
+    const subject = tree.subjects[0];
     const found = await call('browse_syllabus', {
       action: 'get',
       level: 'subject',
@@ -142,5 +143,59 @@ describe('public MCP endpoint', () => {
 
   it('keeps the REST API and its limiter working next to it', async () => {
     expect((await request(app).get('/api/v1/papers')).status).toBe(200);
+  });
+
+  it('pages every list with total, has_more and next_page', async () => {
+    const first = (await call('browse_syllabus', { action: 'list', level: 'paper', limit: 2 }))
+      .structuredContent;
+    expect(first).toMatchObject({ total: 3, count: 2, page: 1, has_more: true, next_page: 2 });
+    const second = (
+      await call('browse_syllabus', { action: 'list', level: 'paper', limit: 2, page: 2 })
+    ).structuredContent;
+    expect(second).toMatchObject({ count: 1, has_more: false });
+    expect(second.next_page).toBeUndefined();
+    const codes = [...first.papers, ...second.papers].map((p: Json) => p.code);
+    expect(codes).toEqual(['CS', 'EC', 'ME']);
+
+    const subjects = (
+      await call('browse_syllabus', { action: 'get', level: 'paper', paper: 'CS', limit: 1 })
+    ).structuredContent;
+    expect(subjects.count).toBe(1);
+    expect(subjects.subjects[0].section).toBeTruthy();
+    expect(subjects.total).toBeGreaterThan(0);
+
+    const key = (
+      await call('browse_content', {
+        action: 'get',
+        level: 'answer_key',
+        id: 'ed_cs_2025',
+        limit: 4,
+        page: 3,
+      })
+    ).structuredContent;
+    expect(key).toMatchObject({ total: 10, count: 2, page: 3, has_more: false });
+  });
+});
+
+describe('answers that are too long', () => {
+  const big = (n: number) => Array.from({ length: n }, (_, i) => ({ i, text: 'x'.repeat(4000) }));
+
+  it('drops items from the end and says how to continue without skipping any', () => {
+    // Page 2 of 10 items per page: items 10..19 of 100.
+    const data = page('items', big(10), { page: 2, limit: 10, total: 100 }).structuredContent!;
+    expect(JSON.stringify(data, null, 2).length).toBeLessThanOrEqual(CHARACTER_LIMIT);
+    expect(data.truncated).toBe(true);
+    const shown = data.count as number;
+    expect(shown).toBeLessThan(10);
+    expect(10 % shown).toBe(0);
+    // Asking again with next_limit and next_page starts exactly after the last item shown.
+    expect(((data.next_page as number) - 1) * (data.next_limit as number)).toBe(10 + shown);
+    expect(data.has_more).toBe(true);
+  });
+
+  it('leaves a page that fits alone', () => {
+    const data = page('items', [{ a: 1 }], { page: 1, limit: 10, total: 1 }).structuredContent!;
+    expect(data.truncated).toBeUndefined();
+    expect(data.has_more).toBe(false);
   });
 });
