@@ -2086,6 +2086,160 @@
     "altText": "Three concept hierarchies drawn as vertical chains: Year, Month, Day for time; Country, State, City for location; Item Category, Item Type, Item for product"
   },
   {
+    "id": "in23_q05",
+    "url": "/static/images/in23_q05.png",
+    "width": 1212,
+    "height": 1038,
+    "altText": "Ovals marked at different positions on the map with distance details"
+  },
+  {
+    "id": "in23_q09",
+    "url": "/static/images/in23_q09.png",
+    "width": 1242,
+    "height": 888,
+    "altText": "Figures P, Q, R and S representing different surface unfoldings / reflections"
+  },
+  {
+    "id": "in23_q10",
+    "url": "/static/images/in23_q10.png",
+    "width": 1065,
+    "height": 816,
+    "altText": "Opaque cylinder suspended in path of parallel light beam projecting shadows"
+  },
+  {
+    "id": "in23_q26",
+    "url": "/static/images/in23_q26.png",
+    "width": 747,
+    "height": 348,
+    "altText": "Opamp circuit with input resistor and feedback network"
+  },
+  {
+    "id": "in23_q30",
+    "url": "/static/images/in23_q30.png",
+    "width": 1035,
+    "height": 654,
+    "altText": "Bridge circuit with resistors and resistor Ra"
+  },
+  {
+    "id": "in23_q31",
+    "url": "/static/images/in23_q31.png",
+    "width": 1047,
+    "height": 486,
+    "altText": "Circuit with independent and dependent sources across terminals a and b"
+  },
+  {
+    "id": "in23_q33",
+    "url": "/static/images/in23_q33.png",
+    "width": 525,
+    "height": 438,
+    "altText": "Ideal diode and current source circuit with voltmeter"
+  },
+  {
+    "id": "in23_q34",
+    "url": "/static/images/in23_q34.png",
+    "width": 855,
+    "height": 606,
+    "altText": "Wattmeter circuit measuring load power"
+  },
+  {
+    "id": "in23_q41",
+    "url": "/static/images/in23_q41.png",
+    "width": 1029,
+    "height": 405,
+    "altText": "Digital circuit with NAND and NOR gates"
+  },
+  {
+    "id": "in23_q42",
+    "url": "/static/images/in23_q42.png",
+    "width": 1197,
+    "height": 459,
+    "altText": "Shift register circuit with D flip-flops and XOR feedback"
+  },
+  {
+    "id": "in23_q43",
+    "url": "/static/images/in23_q43.png",
+    "width": 816,
+    "height": 606,
+    "altText": "Magnitude and phase Bode plots showing asymptotes"
+  },
+  {
+    "id": "in23_q46",
+    "url": "/static/images/in23_q46.png",
+    "width": 720,
+    "height": 498,
+    "altText": "AC circuit with resistors R1, R2, inductor L, and capacitor C"
+  },
+  {
+    "id": "in23_q47",
+    "url": "/static/images/in23_q47.png",
+    "width": 876,
+    "height": 423,
+    "altText": "RL circuit with periodic voltage waveform"
+  },
+  {
+    "id": "in23_q48",
+    "url": "/static/images/in23_q48.png",
+    "width": 1212,
+    "height": 660,
+    "altText": "Negative feedback control system block diagram with plant and controller"
+  },
+  {
+    "id": "in23_q54",
+    "url": "/static/images/in23_q54.png",
+    "width": 870,
+    "height": 648,
+    "altText": "Wheatstone bridge circuit with four strain gauges RA, RB, RC, RD"
+  },
+  {
+    "id": "in23_q55",
+    "url": "/static/images/in23_q55.png",
+    "width": 336,
+    "height": 330,
+    "altText": "Coupled inductor circuit with sinusoidal current source"
+  },
+  {
+    "id": "in23_q56",
+    "url": "/static/images/in23_q56.png",
+    "width": 756,
+    "height": 765,
+    "altText": "Feedback amplifier circuit with BJT and feedback network"
+  },
+  {
+    "id": "in23_q59",
+    "url": "/static/images/in23_q59.png",
+    "width": 882,
+    "height": 546,
+    "altText": "Opamp comparator circuit with diode and triangular wave input"
+  },
+  {
+    "id": "in23_q60",
+    "url": "/static/images/in23_q60.png",
+    "width": 840,
+    "height": 414,
+    "altText": "Circuit with input voltage Vin and resistor-diode network"
+  },
+  {
+    "id": "in23_q61",
+    "url": "/static/images/in23_q61.png",
+    "width": 870,
+    "height": 498,
+    "altText": "RC oscillator / filter diagram with sinusoidal voltage source"
+  },
+  {
+    "id": "in23_q62",
+    "url": "/static/images/in23_q62.png",
+    "width": 954,
+    "height": 711,
+    "altText": "Opamp integrator and amplifier circuit"
+  },
+  {
+    "id": "in23_q65",
+    "url": "/static/images/in23_q65.png",
+    "width": 948,
+    "height": 378,
+    "altText": "Circuit with sinusoidal voltage source Vs, internal resistance, and resistor R"
+  },
+  {
     "id": "in24_q07",
     "url": "/static/images/in24_q07.png",
     "width": 462,

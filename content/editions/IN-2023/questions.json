@@ -1,0 +1,1890 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "The village was nestled in a green spot, _______ the ocean and the hills.",
+    "options": {
+      "A": "through",
+      "B": "in",
+      "C": "at",
+      "D": "between"
+    },
+    "topics": [
+      "ga-basic-english-grammar-tenses-articles-adjectives-preposition"
+    ],
+    "answer": "D",
+    "page": 1
+  },
+  {
+    "n": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Disagree : Protest : : Agree : _______\n(By word meaning)",
+    "options": {
+      "A": "Refuse",
+      "B": "Pretext",
+      "C": "Recommend",
+      "D": "Refute"
+    },
+    "topics": [
+      "ga-analogy"
+    ],
+    "answer": "C",
+    "page": 1
+  },
+  {
+    "n": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "A ‘frabjous’ number is defined as a 3 digit number with all digits odd, and no two adjacent digits being the same. For example, 137 is a frabjous number, while 133 is not. How many such frabjous numbers exist?",
+    "options": {
+      "A": "125",
+      "B": "720",
+      "C": "60",
+      "D": "80"
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "D",
+    "page": 2
+  },
+  {
+    "n": 4,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one among the following statements must be TRUE about the mean and the median of the scores of all candidates appearing for GATE 2023?",
+    "options": {
+      "A": "The median is at least as large as the mean.",
+      "B": "The mean is at least as large as the median.",
+      "C": "At most half the candidates have a score that is larger than the median.",
+      "D": "At most half the candidates have a score that is larger than the mean."
+    },
+    "topics": [
+      "ga-elementary-statistics-and-probability"
+    ],
+    "answer": "C",
+    "page": 2
+  },
+  {
+    "n": 5,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "In the given diagram, ovals are marked at different heights (h) of a hill. Which one of the following options P, Q, R, and S depicts the top view of the hill?\n\n",
+      {
+        "type": "image",
+        "assetId": "in23_q05"
+      }
+    ],
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    },
+    "topics": [
+      "ga-transformation-of-shapes-translation-rotation-scaling-mirror"
+    ],
+    "answer": "B",
+    "page": 3
+  },
+  {
+    "n": 6,
+    "type": "MSQ",
+    "marks": 2,
+    "content": "Residency is a famous housing complex with many well-established individuals among its residents. A recent survey conducted among the residents of the complex revealed that all of those residents who are well established in their respective fields happen to be academicians. The survey also revealed that most of these academicians are authors of some best-selling books.\n\nBased only on the information provided above, which one of the following statements can be logically inferred with certainty?",
+    "options": {
+      "A": "Some residents of the complex who are well established in their fields are also authors of some best-selling books.",
+      "B": "All academicians residing in the complex are well established in their fields.",
+      "C": "Some authors of best-selling books are residents of the complex who are well established in their fields.",
+      "D": "Some academicians residing in the complex are well established in their fields."
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "page": 4
+  },
+  {
+    "n": 7,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Ankita has to climb 5 stairs starting at the ground, while respecting the following rules:\n1. At any stage, Ankita can move either one or two stairs up.\n2. At any stage, Ankita cannot move to a lower step.\n\nLet ",
+      {
+        "type": "math",
+        "value": "F(N)"
+      },
+      " denote the number of possible ways in which Ankita can reach the ",
+      {
+        "type": "math",
+        "value": "N^{\\text{th}}"
+      },
+      " stair. For example, ",
+      {
+        "type": "math",
+        "value": "F(1) = 1, F(2) = 2, F(3) = 3"
+      },
+      ".\n\nThe value of ",
+      {
+        "type": "math",
+        "value": "F(5)"
+      },
+      " is _______."
+    ],
+    "options": {
+      "A": "8",
+      "B": "7",
+      "C": "6",
+      "D": "5"
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "A",
+    "page": 5
+  },
+  {
+    "n": 8,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "The information contained in DNA is used to synthesize proteins that are necessary for the functioning of life. DNA is composed of four nucleotides: Adenine (A), Thymine (T), Cytosine (C), and Guanine (G). The information contained in DNA can then be thought of as a sequence of these four nucleotides: A, T, C, and G. DNA has coding and non-coding regions. Coding regions—where the sequence of these nucleotides are read in groups of three to produce individual amino acids—constitute only about 2% of human DNA. For example, the triplet of nucleotides CCG codes for the amino acid glycine, while the triplet GGA codes for the amino acid proline. Multiple amino acids are then assembled to form a protein.\n\nBased only on the information provided above, which of the following statements can be logically inferred with certainty?\n(i) The majority of human DNA has no role in the synthesis of proteins.\n(ii) The function of about 98% of human DNA is not understood.",
+    "options": {
+      "A": "only (i)",
+      "B": "only (ii)",
+      "C": "both (i) and (ii)",
+      "D": "neither (i) nor (ii)"
+    },
+    "topics": [
+      "ga-reading-and-comprehension"
+    ],
+    "answer": "D",
+    "page": 6
+  },
+  {
+    "n": 9,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Which one of the given figures P, Q, R and S represents the graph of the following function?\n",
+      {
+        "type": "math",
+        "value": "f(x) = | |x+2| - |x-1| |"
+      },
+      "\n\n",
+      {
+        "type": "image",
+        "assetId": "in23_q09"
+      }
+    ],
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    },
+    "topics": [
+      "ga-data-interpretation-graphs-plots-maps-and-tables"
+    ],
+    "answer": "A",
+    "page": 7
+  },
+  {
+    "n": 10,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "An opaque cylinder (shown below) is suspended in the path of a parallel beam of light, such that its shadow is cast on a screen oriented perpendicular to the direction of the light beam. The cylinder can be reoriented in any direction within the light beam. Under these conditions, which one of the shadows P, Q, R, and S is NOT possible?\n\n",
+      {
+        "type": "image",
+        "assetId": "in23_q10"
+      }
+    ],
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    },
+    "topics": [
+      "ga-transformation-of-shapes-translation-rotation-scaling-mirror"
+    ],
+    "answer": "D",
+    "page": 8
+  },
+  {
+    "n": 11,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Choose solution set ",
+      {
+        "type": "math",
+        "value": "S"
+      },
+      " corresponding to the systems of two equations\n",
+      {
+        "type": "math",
+        "value": "x - 2y + z = 0"
+      },
+      "\n",
+      {
+        "type": "math",
+        "value": "x - z = 0"
+      },
+      "\n\nNote: ",
+      {
+        "type": "math",
+        "value": "\\mathbb{R}"
+      },
+      " denotes the set of real numbers"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "S = \\left\\{ \\alpha \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix} \\;\\middle|\\; \\alpha \\in \\mathbb{R} \\right\\}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "S = \\left\\{ \\alpha \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix} + \\beta \\begin{pmatrix} 1 \\\\ 0 \\\\ 1 \\end{pmatrix} \\;\\middle|\\; \\alpha, \\beta \\in \\mathbb{R} \\right\\}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "S = \\left\\{ \\alpha \\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix} + \\beta \\begin{pmatrix} 2 \\\\ 1 \\\\ 2 \\end{pmatrix} \\;\\middle|\\; \\alpha, \\beta \\in \\mathbb{R} \\right\\}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "S = \\left\\{ \\alpha \\begin{pmatrix} 1 \\\\ 0 \\\\ 1 \\end{pmatrix} \\;\\middle|\\; \\alpha \\in \\mathbb{R} \\right\\}"
+        }
+      ]
+    },
+    "topics": [
+      "in-systems-of-linear-equations"
+    ],
+    "answer": "A",
+    "page": 9
+  },
+  {
+    "n": 12,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Inductance of a coil is measured as 10 mH, using an LCR meter, when no other objects are present near the coil. The LCR meter uses a sinusoidal excitation at 10 kHz. If a pure copper sheet is brought near the coil, the same LCR meter will read____________.",
+    "options": {
+      "A": "less than 10 mH",
+      "B": "10 mH",
+      "C": "more than 10 mH",
+      "D": "less than 10 mH initially and then stabilizes to more than 10 mH"
+    },
+    "topics": [
+      "in-bridges-wheatstone-kelvin-maxwell-schering-wien"
+    ],
+    "answer": "A",
+    "page": 10
+  },
+  {
+    "n": 13,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which of the following flow meters offers the lowest resistance to the flow?",
+    "options": {
+      "A": "Turbine flow meter",
+      "B": "Orifice flow meter",
+      "C": "Venturi meter",
+      "D": "Electromagnetic flow meter"
+    },
+    "topics": [
+      "in-flow-measurement-variable-head-area-ultrasonic"
+    ],
+    "answer": "D",
+    "page": 10
+  },
+  {
+    "n": 14,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Pair the quantities (p) to (s) with the measuring devices (i) to (iv).\n\n| Measuring Device | Quantity |\n|---|---|\n| (i) Linear Variable Differential Transformer (LVDT) | (p) Torque |\n| (ii) Thermistor | (q) Pressure |\n| (iii) Strain gauge | (r) Linear position |\n| (iv) Diaphragm | (s) Temperature |",
+    "options": {
+      "A": "(i) - (r), (ii) - (s), (iii) - (q), (iv) - (p)",
+      "B": "(i) - (p), (ii) - (s), (iii) - (r), (iv) - (q)",
+      "C": "(i) - (r), (ii) - (s), (iii) - (p), (iv) - (q)",
+      "D": "(i) - (q), (ii) - (s), (iii) - (p), (iv) - (r)"
+    },
+    "topics": [
+      "in-sensors-and-transducers"
+    ],
+    "answer": "C",
+    "page": 11
+  },
+  {
+    "n": 15,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Capacitance ‘",
+      {
+        "type": "math",
+        "value": "C"
+      },
+      "’ of a parallel plate structure is calculated as 20 pF using ",
+      {
+        "type": "math",
+        "value": "C = \\frac{\\varepsilon_o \\varepsilon_r A}{d}"
+      },
+      ", where ",
+      {
+        "type": "math",
+        "value": "\\varepsilon_o"
+      },
+      " is the permittivity of free space, ",
+      {
+        "type": "math",
+        "value": "\\varepsilon_r"
+      },
+      " is the relative permittivity of the dielectric, ",
+      {
+        "type": "math",
+        "value": "A"
+      },
+      " is the overlapping area of the electrodes and ",
+      {
+        "type": "math",
+        "value": "d"
+      },
+      " is the distance between them. The value of ",
+      {
+        "type": "math",
+        "value": "C"
+      },
+      " is then measured using an LCR meter. If the meter is assumed to be ideal and it introduces no error due to cable capacitance, which one of the following readings is likely to be correct?"
+    ],
+    "options": {
+      "A": "20.5 pF",
+      "B": "20 pF",
+      "C": "19.5 pF",
+      "D": "10 pF"
+    },
+    "topics": [
+      "in-capacitance"
+    ],
+    "answer": "A",
+    "page": 12
+  },
+  {
+    "n": 16,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "The table shows the present state Q(t), next state Q(t+1), and the control input in a flip-flop. Identify the flip-flop.\n\n| Q(t) | Q(t+1) | Input |\n|---|---|---|\n| 0 | 0 | 0 |\n| 0 | 1 | 1 |\n| 1 | 0 | 1 |\n| 1 | 1 | 0 |",
+    "options": {
+      "A": "T flip-flop",
+      "B": "D flip-flop",
+      "C": "SR flip-flop",
+      "D": "JK flip-flop"
+    },
+    "topics": [
+      "in-sequential-circuits-fsm-flipflops-registers-counters"
+    ],
+    "answer": "A",
+    "page": 13
+  },
+  {
+    "n": 17,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Match the Exclusive-OR (XOR) operations (i) to (iv) with the results (p) to (s), where ",
+      {
+        "type": "math",
+        "value": "X"
+      },
+      " is a Boolean input.\n\n| Operation | Result |\n|---|---|\n| (i) ",
+      {
+        "type": "math",
+        "value": "X \\oplus X"
+      },
+      " | (p) 1 |\n| (ii) ",
+      {
+        "type": "math",
+        "value": "X \\oplus \\overline{X}"
+      },
+      " | (q) 0 |\n| (iii) ",
+      {
+        "type": "math",
+        "value": "X \\oplus 0"
+      },
+      " | (r) ",
+      {
+        "type": "math",
+        "value": "\\overline{X}"
+      },
+      " |\n| (iv) ",
+      {
+        "type": "math",
+        "value": "X \\oplus 1"
+      },
+      " | (s) ",
+      {
+        "type": "math",
+        "value": "X"
+      },
+      " |"
+    ],
+    "options": {
+      "A": "(i) - (q), (ii) - (r), (iii) - (s), (iv) - (p)",
+      "B": "(i) - (q), (ii) - (r), (iii) - (p), (iv) - (s)",
+      "C": "(i) - (p), (ii) - (s), (iii) - (q), (iv) - (r)",
+      "D": "(i) - (q), (ii) - (p), (iii) - (s), (iv) - (r)"
+    },
+    "topics": [
+      "in-combinational-logic-circuits-mux-demux-boolean"
+    ],
+    "answer": "D",
+    "page": 14
+  },
+  {
+    "n": 18,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "A light emitting diode (LED) emits light when it is _____biased. A photodiode provides maximum sensitivity to light when it is_____ biased.",
+    "options": {
+      "A": "forward, forward",
+      "B": "forward, reverse",
+      "C": "reverse, reverse",
+      "D": "reverse, forward"
+    },
+    "topics": [
+      "in-optical-sources-and-detectors"
+    ],
+    "answer": "B",
+    "page": 15
+  },
+  {
+    "n": 19,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "math",
+        "value": "F(z) = \\frac{1}{1-z}"
+      },
+      ", when expanded as a power series around ",
+      {
+        "type": "math",
+        "value": "z = 2"
+      },
+      ", would result in\n",
+      {
+        "type": "math",
+        "value": "F(z) = \\sum_{k=0}^{\\infty} a_k (z-2)^k"
+      },
+      ",\nwith the region of convergence (ROC) ",
+      {
+        "type": "math",
+        "value": "|z-2| < 1"
+      },
+      ".\n\nThe coefficients ",
+      {
+        "type": "math",
+        "value": "a_k,\\; k \\ge 0"
+      },
+      ", are given by the expression__________."
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "(-1)^k"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "(-1)^{k+1}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\left(\\frac{1}{2}\\right)^k"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\left(-\\frac{1}{2}\\right)^{k+1}"
+        }
+      ]
+    },
+    "topics": [
+      "in-taylor-s-and-laurent-s-series"
+    ],
+    "answer": "B",
+    "page": 15
+  },
+  {
+    "n": 20,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The solution ",
+      {
+        "type": "math",
+        "value": "x(t),\\; t \\ge 0"
+      },
+      ", to the differential equation\n",
+      {
+        "type": "math",
+        "value": "\\ddot{x} = -k\\dot{x},\\; k > 0"
+      },
+      " with initial conditions ",
+      {
+        "type": "math",
+        "value": "x(0) = 1"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "\\dot{x}(0) = 0"
+      },
+      " is"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "x(t) = 2e^{-kt} + 2kt - 1"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "x(t) = 2e^{-kt} - 1"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "x(t) = 1"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "x(t) = 2e^{-kt} - kt - 1"
+        }
+      ]
+    },
+    "topics": [
+      "in-first-order-linear-differential-equations"
+    ],
+    "answer": "C",
+    "page": 16
+  },
+  {
+    "n": 21,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A system has the transfer-function\n",
+      {
+        "type": "math",
+        "value": "\\frac{Y(s)}{X(s)} = \\frac{s-\\pi}{s+\\pi}"
+      },
+      "\n\nLet ",
+      {
+        "type": "math",
+        "value": "u(t)"
+      },
+      " be the unit-step function. The input ",
+      {
+        "type": "math",
+        "value": "x(t)"
+      },
+      " that results in a steady-state output ",
+      {
+        "type": "math",
+        "value": "y(t) = \\sin \\pi t"
+      },
+      " is ______."
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "x(t) = \\sin(\\pi t) u(t)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "x(t) = \\sin\\left(\\pi t + \\frac{\\pi}{2}\\right) u(t)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "x(t) = \\sin\\left(\\pi t - \\frac{\\pi}{2}\\right) u(t)"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "x(t) = \\cos\\left(\\pi t + \\frac{\\pi}{4}\\right) u(t)"
+        }
+      ]
+    },
+    "topics": [
+      "in-lti-systems-impulse-response-frequency-response"
+    ],
+    "answer": "C",
+    "page": 16
+  },
+  {
+    "n": 22,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Choose the fastest logic family among the following:",
+    "options": {
+      "A": "Transistor-Transistor Logic",
+      "B": "Emitter-Coupled Logic",
+      "C": "CMOS Logic",
+      "D": "Resistor-Transistor Logic"
+    },
+    "topics": [
+      "in-combinational-and-sequential-circuits"
+    ],
+    "answer": "B",
+    "page": 17
+  },
+  {
+    "n": 23,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "What is ",
+      {
+        "type": "math",
+        "value": "\\lim_{x\\to 0} f(x)"
+      },
+      ", where ",
+      {
+        "type": "math",
+        "value": "f(x) = x\\sin\\left(\\frac{1}{x}\\right)"
+      },
+      "?"
+    ],
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "∞",
+      "D": "Limit does not exist"
+    },
+    "topics": [
+      "in-functions-limits-continuity"
+    ],
+    "answer": "A",
+    "page": 17
+  },
+  {
+    "n": 24,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The number of zeros of the polynomial ",
+      {
+        "type": "math",
+        "value": "P(s) = s^3 + 2s^2 + 5s + 80"
+      },
+      " in the right-half plane is ______."
+    ],
+    "topics": [
+      "in-routh-and-nyquist-criteria"
+    ],
+    "answer": 2,
+    "page": 17
+  },
+  {
+    "n": 25,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The number of times the Nyquist plot of ",
+      {
+        "type": "math",
+        "value": "G(s)H(s) = \\frac{1}{2} \\frac{(s-1)(s-2)}{(s+1)(s+2)}"
+      },
+      " encircles the origin is ____."
+    ],
+    "topics": [
+      "in-routh-and-nyquist-criteria"
+    ],
+    "answer": 2,
+    "page": 17
+  },
+  {
+    "n": 26,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The opamp in the circuit shown is ideal, except that it has an input bias current of 1 nA and an input offset voltage of 10 µV. The resulting worst-case output voltage will be ±_____ µV (rounded off to the nearest integer).\n\n",
+      {
+        "type": "image",
+        "assetId": "in23_q26"
+      }
+    ],
+    "topics": [
+      "in-characteristics-of-ideal-and-practical-opamps"
+    ],
+    "answer": 1110,
+    "page": 18
+  },
+  {
+    "n": 27,
+    "type": "NAT",
+    "marks": 1,
+    "content": "The force per unit length between two infinitely long parallel conductors, with a gap of 2 cm between them is 10 µN/m. When the gap is doubled, the force per unit length will be __________ µN/m (rounded off to one decimal place).",
+    "topics": [
+      "in-magnetostatics-and-electromagnetism"
+    ],
+    "answer": {
+      "min": 4.9,
+      "max": 5.1
+    },
+    "page": 18
+  },
+  {
+    "n": 28,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Consider the discrete-time signal ",
+      {
+        "type": "math",
+        "value": "x[n] = u[-n+5] - u[n+3]"
+      },
+      ", where ",
+      {
+        "type": "math",
+        "value": "u[n] = \\begin{cases} 1, & n \\ge 0 \\\\ 0, & n < 0 \\end{cases}"
+      },
+      ".\n\nThe smallest ",
+      {
+        "type": "math",
+        "value": "n"
+      },
+      " for which ",
+      {
+        "type": "math",
+        "value": "x[n] = 0"
+      },
+      " is _______."
+    ],
+    "topics": [
+      "in-continuous-and-discrete-time-systems"
+    ],
+    "answer": -3,
+    "page": 18
+  },
+  {
+    "n": 29,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Let ",
+      {
+        "type": "math",
+        "value": "y(t) = x(4t)"
+      },
+      ", where ",
+      {
+        "type": "math",
+        "value": "x(t)"
+      },
+      " is a continuous-time periodic signal with fundamental period of 100 s. The fundamental period of ",
+      {
+        "type": "math",
+        "value": "y(t)"
+      },
+      " is ______ s (rounded off to the nearest integer)."
+    ],
+    "topics": [
+      "in-continuous-and-discrete-time-systems"
+    ],
+    "answer": 25,
+    "page": 18
+  },
+  {
+    "n": 30,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "When the bridge given below is balanced, the current through the resistor Ra is _____mA (rounded off to two decimal places).\n\n",
+      {
+        "type": "image",
+        "assetId": "in23_q30"
+      }
+    ],
+    "topics": [
+      "in-bridges-wheatstone-kelvin-maxwell-schering-wien"
+    ],
+    "answer": {
+      "min": 0.99,
+      "max": 1.01
+    },
+    "page": 19
+  },
+  {
+    "n": 31,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "In the circuit given, the Thevenin equivalent resistance Rth across the terminals ‘a’ and ‘b’ is ___________Ω (rounded off to one decimal place).\n\n",
+      {
+        "type": "image",
+        "assetId": "in23_q31"
+      }
+    ],
+    "topics": [
+      "in-network-theorems"
+    ],
+    "answer": 1,
+    "page": 19
+  },
+  {
+    "n": 32,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      {
+        "type": "math",
+        "value": "X"
+      },
+      " is a discrete random variable which takes values 0, 1 and 2. The probabilities are ",
+      {
+        "type": "math",
+        "value": "P(X = 0) = 0.25"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "P(X = 1) = 0.5"
+      },
+      ". With ",
+      {
+        "type": "math",
+        "value": "E[\\cdot]"
+      },
+      " denoting the expectation operator, the value of ",
+      {
+        "type": "math",
+        "value": "E[X] - E[X^2]"
+      },
+      " is _______(rounded off to one decimal place)."
+    ],
+    "topics": [
+      "in-mean-median-mode-standard-deviation-and-variance"
+    ],
+    "answer": -0.5,
+    "page": 20
+  },
+  {
+    "n": 33,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The diode in the circuit is ideal. The current source ",
+      {
+        "type": "math",
+        "value": "i_s(t) = \\pi \\sin (3000\\pi t)\\text{ mA}"
+      },
+      ". The magnitude of the average current flowing through the resistor R is ______mA (rounded off to two decimal places).\n\n",
+      {
+        "type": "image",
+        "assetId": "in23_q33"
+      }
+    ],
+    "topics": [
+      "in-types-of-diode-and-their-applications"
+    ],
+    "answer": {
+      "min": 0.95,
+      "max": 1.05
+    },
+    "page": 20
+  },
+  {
+    "n": 34,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The full-scale range of the wattmeter shown in the circuit is 100 W. The turns ratio of the individual transformers are indicated in the figure. The RMS value of the ac source voltage Vs is 200 V. The wattmeter reading will be __________W (rounded off to the nearest integer).\n\n",
+      {
+        "type": "image",
+        "assetId": "in23_q34"
+      }
+    ],
+    "topics": [
+      "in-voltage-current-power-measurement-and-instruments"
+    ],
+    "answer": 0,
+    "page": 20
+  },
+  {
+    "n": 35,
+    "type": "NAT",
+    "marks": 1,
+    "content": "The no-load steady-state output voltage of a DC shunt generator is 200 V when it is driven in the clockwise direction at its rated speed. If the same machine is driven at the rated speed but in the opposite direction, the steady-state output voltage will be ________V (rounded off to the nearest integer).",
+    "topics": [
+      "in-electrical-machines-and-power-converters"
+    ],
+    "answer": 0,
+    "page": 21
+  },
+  {
+    "n": 36,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The impulse response of an LTI system is ",
+      {
+        "type": "math",
+        "value": "h(t) = \\delta(t) + 0.5 \\delta(t-4)"
+      },
+      ", where ",
+      {
+        "type": "math",
+        "value": "\\delta(t)"
+      },
+      " is the continuous-time unit impulse signal. If the input signal ",
+      {
+        "type": "math",
+        "value": "x(t) = \\cos\\left(\\frac{7\\pi}{4} t\\right)"
+      },
+      ", the output is ______."
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "0.5 \\cos\\left(\\frac{7\\pi}{4} t\\right)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "1.5 \\cos\\left(\\frac{7\\pi}{4} t\\right)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "0.5 \\sin\\left(\\frac{7\\pi}{4} t\\right)"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "1.5 \\sin\\left(\\frac{7\\pi}{4} t\\right)"
+        }
+      ]
+    },
+    "topics": [
+      "in-lti-systems-impulse-response-frequency-response"
+    ],
+    "answer": "A",
+    "page": 22
+  },
+  {
+    "n": 37,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The Laplace transform of the continuous-time signal ",
+      {
+        "type": "math",
+        "value": "x(t) = e^{-3t}u(t-5)"
+      },
+      " is ______, where ",
+      {
+        "type": "math",
+        "value": "u(t)"
+      },
+      " denotes the continuous-time unit step signal."
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{e^{-5s}}{s+3},\\; \\text{Re}\\{s\\} > -3"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{e^{-5(s-3)}}{s-3},\\; \\text{Re}\\{s\\} > 3"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{e^{-5(s+3)}}{s+3},\\; \\text{Re}\\{s\\} > -3"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{e^{-5(s-3)}}{s+3},\\; \\text{Re}\\{s\\} > -3"
+        }
+      ]
+    },
+    "topics": [
+      "in-laplace-fourier-and-z-transforms"
+    ],
+    "answer": "C",
+    "page": 22
+  },
+  {
+    "n": 38,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "In a p-i-n photodiode, a pulse of light containing ",
+      {
+        "type": "math",
+        "value": "8 \\times 10^{12}"
+      },
+      " incident photons at wavelength ",
+      {
+        "type": "math",
+        "value": "\\lambda_0 = 1.55\\text{ }\\mu\\text{m}"
+      },
+      " gives rise to an average ",
+      {
+        "type": "math",
+        "value": "4 \\times 10^{12}"
+      },
+      " electrons collected at the terminals of the device. The quantum efficiency of the photodiode at this wavelength is _______%."
+    ],
+    "options": {
+      "A": "50",
+      "B": "54.2",
+      "C": "62.5",
+      "D": "80"
+    },
+    "topics": [
+      "in-optical-sources-and-detectors"
+    ],
+    "answer": "A",
+    "page": 23
+  },
+  {
+    "n": 39,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Let ",
+      {
+        "type": "math",
+        "value": "f(z) = j \\frac{1-z}{1+z}"
+      },
+      ", where ",
+      {
+        "type": "math",
+        "value": "z"
+      },
+      " denotes a complex number and ",
+      {
+        "type": "math",
+        "value": "j = \\sqrt{-1}"
+      },
+      ". The inverse function ",
+      {
+        "type": "math",
+        "value": "f^{-1}(z)"
+      },
+      " maps the real axis to the_________."
+    ],
+    "options": {
+      "A": "unit circle with centre at the origin",
+      "B": "unit circle with centre not at the origin",
+      "C": "imaginary axis",
+      "D": "real axis"
+    },
+    "topics": [
+      "in-analytic-functions"
+    ],
+    "answer": "A",
+    "page": 23
+  },
+  {
+    "n": 40,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The simplified form of the Boolean function ",
+      {
+        "type": "math",
+        "value": "F(W, X, Y, Z) = \\Sigma (4, 5, 10, 11, 12, 13, 14, 15)"
+      },
+      " with the minimum number of terms and smallest number of literals in each term is_________."
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "WX + \\overline{W}X\\overline{Y} + W\\overline{X}Y"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "WX + WY + X\\overline{Y}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "X\\overline{Y} + WY"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\overline{X}Y + \\overline{W}\\,\\overline{Y}"
+        }
+      ]
+    },
+    "topics": [
+      "in-combinational-logic-circuits-mux-demux-boolean"
+    ],
+    "answer": "C",
+    "page": 24
+  },
+  {
+    "n": 41,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "For the given digital circuit, A = B = 1. Assume that AND, OR, and NOT gates have propagation delays of 10 ns, 10 ns, and 5 ns respectively. All lines have zero propagation delay. Given that C = 1 when the circuit is turned on, the frequency of steady-state oscillation of the output Y is ______.\n\n",
+      {
+        "type": "image",
+        "assetId": "in23_q41"
+      }
+    ],
+    "options": {
+      "A": "20 MHz",
+      "B": "15 MHz",
+      "C": "40 MHz",
+      "D": "50 MHz"
+    },
+    "topics": [
+      "in-sequential-circuits-fsm-flipflops-registers-counters"
+    ],
+    "answer": "A",
+    "page": 24
+  },
+  {
+    "n": 42,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "In the circuit shown, the initial binary content of shift register A is 1101 and that of shift register B is 1010. The shift registers are positive-edge triggered, and the gates have no delay.\n\n",
+      {
+        "type": "image",
+        "assetId": "in23_q42"
+      },
+      "\n\nWhen the shift control is high, what will be the binary content of the shift registers A and B after four clock pulses?"
+    ],
+    "options": {
+      "A": "A = 1101, B = 1101",
+      "B": "A = 1110, B = 1001",
+      "C": "A = 0101, B = 1101",
+      "D": "A = 1010, B = 1111"
+    },
+    "topics": [
+      "in-sequential-circuits-fsm-flipflops-registers-counters"
+    ],
+    "answer": "C",
+    "page": 25
+  },
+  {
+    "n": 43,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The magnitude and phase plots shown in the figure match with the transfer-function_______.\n\n",
+      {
+        "type": "image",
+        "assetId": "in23_q43"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{10000}{s^2 + 2s + 10000}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{10000}{s^2 + 2s + 10000} e^{-0.05s}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{10000}{s^2 + 2s + 10000} e^{-0.5\\times 10^{-12}s}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{100}{s^2 + 2s + 100}"
+        }
+      ]
+    },
+    "topics": [
+      "in-bode-plot-phase-and-gain-margins"
+    ],
+    "answer": "B",
+    "page": 26
+  },
+  {
+    "n": 44,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "A continuous real-valued signal ",
+      {
+        "type": "math",
+        "value": "x(t)"
+      },
+      " has finite positive energy and ",
+      {
+        "type": "math",
+        "value": "x(t) = 0,\\; \\forall\\; t < 0"
+      },
+      ". From the list given below, select ALL the signals whose continuous-time Fourier transform is purely imaginary."
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "x(t) + x(-t)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "x(t) - x(-t)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "j(x(t) + x(-t))"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "j(x(t) - x(-t))"
+        }
+      ]
+    },
+    "topics": [
+      "in-laplace-fourier-and-z-transforms"
+    ],
+    "answer": [
+      "B",
+      "C"
+    ],
+    "page": 27
+  },
+  {
+    "n": 45,
+    "type": "NAT",
+    "marks": 2,
+    "content": "A silica-glass fiber has a core refractive index of 1.47 and a cladding refractive index of 1.44. If the cladding is completely stripped out and the core is dipped in water having a refractive index of 1.33, the numerical aperture of the modified fiber is_______ (rounded off to three decimal places).",
+    "topics": [
+      "in-basics-of-fiber-optic-sensing"
+    ],
+    "answer": {
+      "min": 0.62,
+      "max": 0.64
+    },
+    "page": 27
+  },
+  {
+    "n": 46,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "In the circuit shown, ",
+      {
+        "type": "math",
+        "value": "\\omega = 100\\pi\\text{ rad/s}"
+      },
+      ", ",
+      {
+        "type": "math",
+        "value": "R_1 = R_2 = 2.2\\text{ }\\Omega"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "L = 7\\text{ mH}"
+      },
+      ". The capacitance C for which Yin is purely real is _______________mF (rounded off to two decimal places).\n\n",
+      {
+        "type": "image",
+        "assetId": "in23_q46"
+      }
+    ],
+    "topics": [
+      "in-transient-analysis-of-rlc-circuits-with-ac-excitation"
+    ],
+    "answer": {
+      "min": 1.4,
+      "max": 1.5
+    },
+    "page": 28
+  },
+  {
+    "n": 47,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The R-L circuit with ",
+      {
+        "type": "math",
+        "value": "R = 10\\text{ k}\\Omega"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "L = 1\\text{ mH}"
+      },
+      " is excited by a step current ",
+      {
+        "type": "math",
+        "value": "I_0 u(t)"
+      },
+      ". At ",
+      {
+        "type": "math",
+        "value": "t = 0^-"
+      },
+      ", there is a current ",
+      {
+        "type": "math",
+        "value": "I_L = I_0/5"
+      },
+      " flowing through the inductor. The minimum time taken for the current through the inductor to reach 99% of its final value is _____µs (rounded off to two decimal places).\n\n",
+      {
+        "type": "image",
+        "assetId": "in23_q47"
+      }
+    ],
+    "topics": [
+      "in-transient-analysis-of-rc-rl-lc-rlc-circuits"
+    ],
+    "answer": {
+      "min": 0.43,
+      "max": 0.45
+    },
+    "page": 28
+  },
+  {
+    "n": 48,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider a standard negative feedback configuration with ",
+      {
+        "type": "math",
+        "value": "G(s) = \\frac{1}{(s-2)(s-3)}"
+      },
+      " and the controller ",
+      {
+        "type": "math",
+        "value": "C(s) = K_P + \\frac{K_I}{s} + K_D s"
+      },
+      ". The root-locus of ",
+      {
+        "type": "math",
+        "value": "G(s)C(s)"
+      },
+      " is presented in the figure below. The gain ",
+      {
+        "type": "math",
+        "value": "C(j\\omega) = 2"
+      },
+      " at ",
+      {
+        "type": "math",
+        "value": "\\omega = 1\\text{ rad/s}"
+      },
+      ". The value of ",
+      {
+        "type": "math",
+        "value": "K_D"
+      },
+      " is _______ (rounded off to one decimal place).\n\n",
+      {
+        "type": "image",
+        "assetId": "in23_q48"
+      }
+    ],
+    "topics": [
+      "in-transient-response-and-steady-state-error"
+    ],
+    "answer": {
+      "min": 0.9,
+      "max": 1.1
+    },
+    "page": 29
+  },
+  {
+    "n": 49,
+    "type": "NAT",
+    "marks": 2,
+    "content": "How many five-digit numbers can be formed using the integers 3, 4, 5 and 6 with exactly one digit appearing twice?",
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": 240,
+    "page": 29
+  },
+  {
+    "n": 50,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The phase margin of the transfer function ",
+      {
+        "type": "math",
+        "value": "G(s) = \\frac{2(1 - s)}{(1 + s)^2}"
+      },
+      " is __________degrees (rounded off to the nearest integer)."
+    ],
+    "topics": [
+      "in-bode-plot-phase-and-gain-margins"
+    ],
+    "answer": {
+      "min": -2,
+      "max": 2
+    },
+    "page": 29
+  },
+  {
+    "n": 51,
+    "type": "NAT",
+    "marks": 2,
+    "content": "A wire-wound ‘resistive potentiometer type' angle sensor with 72 turns is used in an application. The first turn of the potentiometer is connected to ground while its last turn is connected to 3.6 V. The width of the wiper covers two turns ensuring make-before-break. The output (wiper) voltage when the wiper is on top of both the turns 35 and 36 is _______V (rounded off to two decimal places).",
+    "topics": [
+      "in-resistive-capacitive-inductive-piezoelectric-sensors"
+    ],
+    "answer": {
+      "min": 1.77,
+      "max": 1.78
+    },
+    "page": 29
+  },
+  {
+    "n": 52,
+    "type": "NAT",
+    "marks": 2,
+    "content": "The two secondaries of a linear variable differential transformer (LVDT) showed a magnitude of 2 V (RMS) for zero displacement position of the core. It is noted that the phase of one of the secondaries has a deviation of one degree from the expected phase. Other than this deviation, the LVDT is ideal.\n\nIf the differential output sensitivity of the LVDT is 1 mV (RMS)/1 µm, the output for zero displacement is __________ µm (rounded off to one decimal place).",
+    "topics": [
+      "in-displacement-velocity-acceleration-transducers"
+    ],
+    "answer": {
+      "min": 34.5,
+      "max": 35.5
+    },
+    "page": 30
+  },
+  {
+    "n": 53,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Five measurements are made using a weighing machine, and the readings are 80 kg, 79 kg, 81 kg, 79 kg and 81 kg. The sample standard deviation of the measurement is ______________ kg (rounded off to two decimal places).",
+    "topics": [
+      "in-mean-median-mode-standard-deviation-and-variance"
+    ],
+    "answer": {
+      "min": 0.98,
+      "max": 1.02
+    },
+    "page": 30
+  },
+  {
+    "n": 54,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Four strain gauges RA, RB, RC and RD, each with nominal resistance R, are connected in a bridge configuration. When a force is applied, RA and RD increase by ∆R and RB and RC decrease by ∆R as shown. A potentiometer with total resistance Rv is connected as shown. If R = 100 Ω, and ∆R = 1 Ω, the minimum value of resistance Rv required to balance the bridge is ______Ω (rounded off to two decimal places).\n\n",
+      {
+        "type": "image",
+        "assetId": "in23_q54"
+      }
+    ],
+    "topics": [
+      "in-bridges-wheatstone-kelvin-maxwell-schering-wien"
+    ],
+    "answer": {
+      "min": 4,
+      "max": 4.1
+    },
+    "page": 30
+  },
+  {
+    "n": 55,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A sinusoidal current of ",
+      {
+        "type": "math",
+        "value": "i_1(t) = 1 \\sin(200\\pi t)\\text{ mA}"
+      },
+      " is flowing through a 4 H inductor which is mutually coupled to another 5 H inductor carrying ",
+      {
+        "type": "math",
+        "value": "i_2(t) = 2 \\sin(200\\pi t)\\text{ mA}"
+      },
+      " as shown in the figure. The coupling coefficient between the inductors is 0.6. The peak energy stored in the circuit is _______µJ (rounded off to two decimal places).\n\n",
+      {
+        "type": "image",
+        "assetId": "in23_q55"
+      }
+    ],
+    "topics": [
+      "in-resistor-inductor-coupled-inductor-capacitor"
+    ],
+    "answer": {
+      "min": 17,
+      "max": 18
+    },
+    "page": 31
+  },
+  {
+    "n": 56,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The figure below shows a feedback amplifier constructed using an nMOS transistor. Assume that ",
+      {
+        "type": "math",
+        "value": "\\mu_n C_{ox} = 1\\text{ mA/V}^2"
+      },
+      ", threshold voltage ",
+      {
+        "type": "math",
+        "value": "V_T = 1\\text{ V}"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "W/L = 2"
+      },
+      ". The bias voltage at the drain terminal is 4 V. The capacitors ",
+      {
+        "type": "math",
+        "value": "C_\\infty"
+      },
+      " offer zero impedance at the signal frequency. The ratio ",
+      {
+        "type": "math",
+        "value": "V_{out}/V_{in}"
+      },
+      " is _____________(rounded off to two decimal places).\n\n",
+      {
+        "type": "image",
+        "assetId": "in23_q56"
+      }
+    ],
+    "topics": [
+      "in-bjt-and-mosfet-circuits-biasing-power-dissipation-dc"
+    ],
+    "answer": {
+      "min": 0.64,
+      "max": 0.7
+    },
+    "page": 31
+  },
+  {
+    "n": 57,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider the real-valued function ",
+      {
+        "type": "math",
+        "value": "g(x) = \\max\\{(x-2)^2, -2x + 7\\}"
+      },
+      ", where ",
+      {
+        "type": "math",
+        "value": "x \\in (-\\infty, \\infty)"
+      },
+      ". The minimum value attained by ",
+      {
+        "type": "math",
+        "value": "g(x)"
+      },
+      " is _______ (rounded off to one decimal place)."
+    ],
+    "topics": [
+      "in-maxima-and-minima"
+    ],
+    "answer": {
+      "min": 0.9,
+      "max": 1.1
+    },
+    "page": 32
+  },
+  {
+    "n": 58,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A short-circuit test is conducted on a single-phase transformer by shorting its secondary. The frequency of input voltage is 1 kHz. The corresponding wattmeter reading, primary current and primary voltage are 8 W, 2 A and 6 V respectively. Assume that the no-load losses and the no-load currents are negligible, and the core has linear magnetic characteristics. Keeping the secondary shorted, the primary is connected to a 2 V (RMS), 1 kHz sinusoidal source in series with a ",
+      {
+        "type": "math",
+        "value": "\\frac{1}{2\\pi\\sqrt{5}}\\text{ mF}"
+      },
+      " capacitor. The primary current (RMS) will be _____ A (rounded off to two decimal places)."
+    ],
+    "topics": [
+      "in-single-phase-transformers"
+    ],
+    "answer": {
+      "min": 0.95,
+      "max": 1.05
+    },
+    "page": 32
+  },
+  {
+    "n": 59,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The opamps in the circuit are ideal. The input signals are ",
+      {
+        "type": "math",
+        "value": "V_{S1} = 3 + 0.10 \\sin(300t)\\text{ V}"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "V_{S2} = -2 + 0.11 \\sin(300t)\\text{ V}"
+      },
+      ". The average value of the voltage ",
+      {
+        "type": "math",
+        "value": "V_0"
+      },
+      " is ______V (rounded off to two decimal places).\n\n",
+      {
+        "type": "image",
+        "assetId": "in23_q59"
+      }
+    ],
+    "topics": [
+      "in-opamp-circuits-adder-subtractor-integrator-diff"
+    ],
+    "answer": {
+      "min": 0.49,
+      "max": 0.51
+    },
+    "page": 32
+  },
+  {
+    "n": 60,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "In the circuit shown, the input voltage ",
+      {
+        "type": "math",
+        "value": "V_{in} = 100\\text{ mV}"
+      },
+      ". The switch and the opamp are ideal. At time ",
+      {
+        "type": "math",
+        "value": "t = 0"
+      },
+      ", the initial charge stored in the 10 nF capacitor is 1 nC, with the polarity as indicated in the figure. The switch S is controlled using a 1 kHz square-wave voltage signal Vs as shown. Whenever Vs is ‘High’, S is in position ‘1’ and when Vs is ‘Low’, S is in position ‘2’.\n\n",
+      {
+        "type": "image",
+        "assetId": "in23_q60"
+      },
+      "\n\nAt ",
+      {
+        "type": "math",
+        "value": "t = 20\\text{ ms}"
+      },
+      ", the magnitude of the voltage ",
+      {
+        "type": "math",
+        "value": "V_o"
+      },
+      " will be _______ mV (rounded off to the nearest integer)."
+    ],
+    "topics": [
+      "in-opamp-circuits-adder-subtractor-integrator-diff"
+    ],
+    "answer": {
+      "min": 99,
+      "max": 101
+    },
+    "page": 33
+  },
+  {
+    "n": 61,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "In the diagram shown, the frequency of the sinusoidal source voltage VS is 50 Hz. The load voltage is 230 V (RMS), and the load impedance is ",
+      {
+        "type": "math",
+        "value": "\\frac{230}{\\sqrt{2}} + j \\frac{230}{\\sqrt{2}}\\text{ }\\Omega"
+      },
+      ". The value of attenuator ",
+      {
+        "type": "math",
+        "value": "A_1 = \\frac{1}{50\\sqrt{2}}"
+      },
+      ". The multiplier output voltage ",
+      {
+        "type": "math",
+        "value": "V_o = \\frac{V_x V_y}{1\\text{ V}}"
+      },
+      ", where ",
+      {
+        "type": "math",
+        "value": "V_x"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "V_y"
+      },
+      " are the inputs. The magnitude of the average value of the multiplier output Vo is ____________V (rounded off to one decimal place).\n\n",
+      {
+        "type": "image",
+        "assetId": "in23_q61"
+      }
+    ],
+    "topics": [
+      "in-apparent-active-and-reactive-power-power-factor"
+    ],
+    "answer": {
+      "min": 2.1,
+      "max": 2.5
+    },
+    "page": 33
+  },
+  {
+    "n": 62,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "In the circuit shown, assuming an ideal opamp, the value of the output voltage Vo = ____ V (rounded off to one decimal place).\n\n",
+      {
+        "type": "image",
+        "assetId": "in23_q62"
+      }
+    ],
+    "topics": [
+      "in-opamp-circuits-adder-subtractor-integrator-diff"
+    ],
+    "answer": {
+      "min": 1.9,
+      "max": 2.1
+    },
+    "page": 34
+  },
+  {
+    "n": 63,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The rank of the matrix ",
+      {
+        "type": "math",
+        "value": "A"
+      },
+      " given below is one. The ratio ",
+      {
+        "type": "math",
+        "value": "\\frac{\\alpha}{\\beta}"
+      },
+      " is _______ (rounded off to the nearest integer).\n\n",
+      {
+        "type": "math",
+        "value": "A = \\begin{bmatrix} 1 & 4 & -3 \\\\ \\alpha & \\beta & 6 \\end{bmatrix}"
+      }
+    ],
+    "topics": [
+      "in-consistency-and-rank"
+    ],
+    "answer": -8,
+    "page": 34
+  },
+  {
+    "n": 64,
+    "type": "NAT",
+    "marks": 2,
+    "content": "A 1.999 V True RMS 3-1/2 digit multimeter has an accuracy of ±0.1 % of reading ±2 digits. It is used to measure 100 A (RMS) current flowing through a line using a 100:5 ratio, Class-1 current transformer with a burden of 0.1 Ω ±0.5 %.\n\nThe worst-case absolute error in the multimeter output is _________ V (rounded off to three decimal places).",
+    "topics": [
+      "in-true-rms-meters-voltage-current-scaling-transformers"
+    ],
+    "answer": {
+      "min": 0.009,
+      "max": 0.011
+    },
+    "page": 34
+  },
+  {
+    "n": 65,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The voltage source ",
+      {
+        "type": "math",
+        "value": "V_s = 10\\sqrt{2}\\sin(20000\\pi t)\\text{ V}"
+      },
+      " has an internal resistance of 50 Ω. The RMS value of the current through R is_______mA (rounded off to one decimal place).\n\n",
+      {
+        "type": "image",
+        "assetId": "in23_q65"
+      }
+    ],
+    "topics": [
+      "in-resistor-inductor-coupled-inductor-capacitor"
+    ],
+    "answer": {
+      "min": 99,
+      "max": 101
+    },
+    "page": 35
+  }
+]
