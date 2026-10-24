@@ -13,7 +13,7 @@ import { idParam, wantsAssets } from '@/modules/content/content.schema';
 import { ContentService } from '@/modules/content/content.service';
 import type { Embedder } from '@/modules/search/embeddings';
 import { SearchRepository } from '@/modules/search/search.repository';
-import { searchQuery, similarQuery } from '@/modules/search/search.schema';
+import { repeatsQuery, searchQuery, similarQuery } from '@/modules/search/search.schema';
 import { SearchService } from '@/modules/search/search.service';
 
 export const createSearchService = (db: Db, embedder: Embedder) =>
@@ -22,11 +22,13 @@ export const createSearchService = (db: Db, embedder: Embedder) =>
     new ContentRepository(db),
     embedder,
     env.SEARCH_SIMILARITY_FLOOR,
+    env.REPEAT_SIMILARITY_FLOOR,
+    env.REPEATS_ENABLED,
   );
 
 const checked = <P, Q>(res: Response) => res.locals.validated as { params: P; query: Q };
 
-/** `GET /search` and `GET /questions/:id/similar`. Mounted at /api/v1. */
+/** `GET /search`, `GET /questions/:id/similar`, and `GET /questions/:id/repeats`. Mounted at /api/v1. */
 export function createSearchRouter(
   db: Db,
   embedder: Embedder,
@@ -68,6 +70,26 @@ export function createSearchRouter(
     async (_req, res) => {
       const { params, query } = checked<{ id: string }, z.infer<typeof similarQuery>>(res);
       ok(res, await service.similar(params.id, query.limit));
+    },
+  );
+
+  router.get(
+    '/questions/:id/repeats',
+    searchLimiter,
+    validate({ params: idParam, query: repeatsQuery }),
+    async (_req, res) => {
+      const { params, query } = checked<{ id: string }, z.infer<typeof repeatsQuery>>(res);
+      if (!service.isRepeatsEnabled()) {
+        res.setHeader('X-Feature-Enabled', 'false');
+        ok(res, [], { enabled: false });
+        return;
+      }
+      const items = await service.repeats(params.id, query.limit, {
+        samePaper: query.samePaper,
+        paper: query.paper,
+      });
+      res.setHeader('X-Feature-Enabled', 'true');
+      ok(res, items, { enabled: true });
     },
   );
 

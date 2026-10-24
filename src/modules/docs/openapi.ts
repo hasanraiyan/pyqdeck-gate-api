@@ -10,7 +10,7 @@ import {
   questionsQuery,
   syllabusQuery,
 } from '@/modules/content/content.schema';
-import { searchQuery, similarQuery } from '@/modules/search/search.schema';
+import { repeatsQuery, searchQuery, similarQuery } from '@/modules/search/search.schema';
 
 type Json = Record<string, unknown>;
 
@@ -486,6 +486,19 @@ export const operations: Operation[] = [
     summary: 'Questions similar to this one',
     params: idParam,
     query: similarQuery,
+    data: list('Question'),
+    errors: [404, 503],
+    limited: true,
+  },
+  {
+    method: 'get',
+    path: '/questions/{id}/repeats',
+    tag: 'Search',
+    summary: 'Questions that repeat this one in other exam years',
+    description:
+      'Finds identical or near-identical questions in other exam years using vector similarity floor 0.9. Excludes same-year questions.',
+    params: idParam,
+    query: repeatsQuery,
     data: list('Question'),
     errors: [404, 503],
     limited: true,

@@ -16,6 +16,7 @@ import { createApiRouter } from '@/routes';
 import { mcpDomain } from '@/modules/mcp/mcp.host';
 import { serverTiming } from '@/common/middlewares/server-timing';
 import type { EmbedJob } from '@/modules/search/embed-job';
+import type { SearchService } from '@/modules/search/search.service';
 import { genRequestId } from '@/common/utils/request-id';
 
 /** `db` and `embedder` are injectable so tests run on an in-process Postgres with no provider. */
@@ -33,6 +34,7 @@ export function createApp(
     rateLimitMax?: number;
     /** Host that serves MCP; defaults to MCP_DOMAIN. */
     mcpDomain?: string;
+    searchService?: SearchService;
   } = {},
 ) {
   const app = express();
@@ -67,6 +69,7 @@ export function createApp(
         'Server-Timing',
         'X-Content-Version',
         'ETag',
+        'X-Feature-Enabled',
       ],
     }),
   );

@@ -36,7 +36,17 @@ export class SearchService {
     private readonly content: ContentRepository,
     private readonly embedder: Embedder,
     private readonly floor: number,
+    private readonly repeatFloor: number = 0.9,
+    private repeatsEnabled: boolean = true,
   ) {}
+
+  setRepeatsEnabled(enabled: boolean) {
+    this.repeatsEnabled = enabled;
+  }
+
+  isRepeatsEnabled(): boolean {
+    return this.repeatsEnabled;
+  }
 
   /** `query` is already trimmed and has single spaces. */
   async questions(query: string, filter: QuestionFilter, page: number, limit: number) {
@@ -81,6 +91,62 @@ export class SearchService {
       .slice(0, limit)
       .map((s) => s.id);
     return this.load(ids);
+  }
+
+  /**
+   * Questions that repeat this one in other exam years.
+   * Scoped to the same paper by default (unless disabled or paper overridden),
+   * gated by a high similarity floor (e.g. 0.9), and strictly excludes questions from the same year.
+   * If repeats are disabled, returns an empty array.
+   */
+  async repeats(
+    questionId: string,
+    limit: number,
+    options?: { samePaper?: boolean; paper?: string },
+  ) {
+    if (!this.repeatsEnabled) return [];
+
+    const index = this.currentIndex();
+    index.catch(() => {}); // surfaced below, after the 404 check
+    const source = await this.content.question(questionId);
+    if (!source) throw AppError.notFound('Question not found');
+
+    const filter: QuestionFilter = options?.paper
+      ? { papers: [options.paper] }
+      : (options?.samePaper ?? true)
+        ? { papers: [source.paperCode] }
+        : {};
+
+    const published = await this.search.candidates(filter);
+    const vectors = await index;
+    const own = vectors.get(questionId);
+    if (!own) throw unavailable('Search is being prepared. Try again in a little while.', 30);
+
+    const matches: { id: string; score: number }[] = [];
+    for (const id of published) {
+      if (id === questionId) continue;
+      const v = vectors.get(id);
+      if (!v) continue;
+      const score = dot(v, own);
+      if (score >= this.repeatFloor) matches.push({ id, score });
+    }
+
+    if (matches.length === 0) return [];
+
+    matches.sort((a, b) => b.score - a.score || (a.id < b.id ? -1 : 1));
+
+    const rows = await this.content.questionsByIds(matches.map((m) => m.id));
+    const rowsById = new Map(rows.map((r) => [r.id, r]));
+
+    const candidateIds = matches
+      .filter((m) => {
+        const row = rowsById.get(m.id);
+        return row && row.year !== source.year;
+      })
+      .slice(0, limit)
+      .map((m) => m.id);
+
+    return this.load(candidateIds);
   }
 
   /** The vectors in memory, reloaded when the index fingerprint changed (a sync ran). */

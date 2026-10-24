@@ -51,6 +51,13 @@ const schema = z.object({
   SEARCH_RATE_LIMIT_MAX: z.coerce.number().int().positive().default(30),
   /** Results less similar than this are dropped. Calibrate on the real corpus. */
   SEARCH_SIMILARITY_FLOOR: z.coerce.number().min(-1).max(1).default(0.2),
+  /** High similarity floor for repeated questions across years (0.9 catches literal repeats and close rephrasings). */
+  REPEAT_SIMILARITY_FLOOR: z.coerce.number().min(-1).max(1).default(0.9),
+  /** Feature flag: when false, the repeated questions feature is turned off gracefully (returns empty data). */
+  REPEATS_ENABLED: z
+    .enum(['true', 'false'])
+    .default('true')
+    .transform((v) => v === 'true'),
   /** Embedding provider (OpenAI-compatible). Search answers 503 without a key. */
   EMBEDDING_API_KEY: z.string().optional(),
   EMBEDDING_BASE_URL: z.string().default('https://gen.pollinations.ai/v1'),

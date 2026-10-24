@@ -1,6 +1,9 @@
 import request from 'supertest';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { createApp } from '@/app';
+import { ContentRepository } from '@/modules/content/content.repository';
+import { SearchRepository } from '@/modules/search/search.repository';
+import { SearchService } from '@/modules/search/search.service';
 import { EmbeddingError, type Embedder } from '@/modules/search/embeddings';
 import { renderQuestionText } from '@/modules/search/renderQuestionText';
 import { syncEmbeddings } from '@/modules/search/sync';
@@ -164,5 +167,71 @@ describe('sync and search', () => {
     const res = await get('/search?q=nothing is published now');
     await db.query(`update questions set status = 'published'`);
     expect(res.status).toBe(503);
+  });
+
+  it('lists repeated questions in other years, excluding same-year questions and source question', async () => {
+    await db.query(
+      `insert into editions (id, paper_code, year, total_questions, total_marks, duration_minutes, marking_scheme)
+       values ('CS-2024', 'CS', 2024, 65, 100, 180, '{}'::jsonb)
+       on conflict do nothing`,
+    );
+
+    const source = (
+      await db.query<{ id: string; editionId: string; content: unknown }>(
+        `select id, edition_id as "editionId", content from questions where status = 'published' order by id limit 1`,
+      )
+    ).rows[0]!;
+
+    await db.query(
+      `insert into questions (id, edition_id, original_number, type, marks, negative_marks, content, options, status, version)
+       values ('q_cs_2024_dup', 'CS-2024', 1, 'MCQ', 1, 0.33, $1, '[]'::json, 'published', 1)
+       on conflict do nothing`,
+      [JSON.stringify(source.content)],
+    );
+
+    await db.query(
+      `insert into questions (id, edition_id, original_number, type, marks, negative_marks, content, options, status, version)
+       values ('q_cs_2025_same_year', '${source.editionId}', 99, 'MCQ', 1, 0.33, $1, '[]'::json, 'published', 1)
+       on conflict do nothing`,
+      [JSON.stringify(source.content)],
+    );
+
+    await syncEmbeddings(db, embedder);
+
+    const res = await get(`/questions/${source.id}/repeats`);
+    expect(res.status).toBe(200);
+    expect(res.body.data.length).toBeGreaterThanOrEqual(1);
+    expect(res.body.data[0].id).toBe('q_cs_2024_dup');
+    expect(res.body.data[0].edition.year).toBe(2024);
+
+    const resultIds = (res.body.data as Json[]).map((q) => q.id);
+    expect(resultIds).not.toContain(source.id);
+    expect(resultIds).not.toContain('q_cs_2025_same_year');
+
+    const raw = JSON.stringify(res.body);
+    expect(raw).not.toMatch(/correctOptions|numeric|"score"/);
+
+    expect((await get('/questions/nope/repeats')).status).toBe(404);
+  });
+
+  it('gracefully returns empty results and enabled=false when repeats are disabled', async () => {
+    const disabledApp = createApp({
+      db,
+      embedder,
+      searchService: new SearchService(
+        new SearchRepository(db),
+        new ContentRepository(db),
+        embedder,
+        0.2,
+        0.9,
+        false,
+      ),
+    });
+
+    const res = await request(disabledApp).get('/api/v1/questions/some_id/repeats');
+    expect(res.status).toBe(200);
+    expect(res.body.data).toEqual([]);
+    expect(res.body.meta).toEqual({ enabled: false });
+    expect(res.headers['x-feature-enabled']).toBe('false');
   });
 });

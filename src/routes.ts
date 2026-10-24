@@ -6,6 +6,7 @@ import { ContentService } from '@/modules/content/content.service';
 import { providerEmbedder, type Embedder } from '@/modules/search/embeddings';
 import { createMcpRouter } from '@/modules/mcp/mcp.routes';
 import { createSearchRouter, createSearchService } from '@/modules/search/search.routes';
+import type { SearchService } from '@/modules/search/search.service';
 import { env } from '@/config/env';
 import { logger } from '@/config/logger';
 import { createAdminRouter } from '@/modules/admin/admin.routes';
@@ -35,6 +36,7 @@ export function createApiRouter(
     embedJob?: EmbedJob;
     adminToken?: string;
     metrics?: ClientVersionStore;
+    searchService?: SearchService;
   } = {},
 ): ApiRouter {
   const apiRouter = Router();
@@ -71,7 +73,7 @@ export function createApiRouter(
       createAdminRouter(adminToken, options.embedJob ?? new EmbedJob(lazyDb, embedder), warm),
     );
   }
-  const searchService = createSearchService(lazyDb, embedder);
+  const searchService = options.searchService ?? createSearchService(lazyDb, embedder);
   apiRouter.use(
     createSearchRouter(lazyDb, embedder, options.httpMaxAgeSeconds, contentService, searchService),
   );

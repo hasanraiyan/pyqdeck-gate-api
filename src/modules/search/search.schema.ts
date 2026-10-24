@@ -23,3 +23,12 @@ export const searchQuery = z
 export const similarQuery = z.object({
   limit: z.coerce.number().int().min(1).max(20).default(5),
 });
+
+export const repeatsQuery = z.object({
+  limit: z.coerce.number().int().min(1).max(20).default(5),
+  samePaper: z
+    .union([z.boolean(), z.enum(['true', 'false'])])
+    .optional()
+    .transform((v) => (v === undefined ? true : v === true || v === 'true')),
+  paper: z.string().optional(),
+});
