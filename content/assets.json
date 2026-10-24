@@ -3295,5 +3295,215 @@
     "width": 1159,
     "height": 216,
     "altText": "Phase-locked-loop block diagram with divide-by-20 counter, phase detector, loop filter, VCO and divide-by-1024 counter"
+  },
+  {
+    "id": "me26_q03",
+    "url": "/static/images/me26_q03.png",
+    "width": 870,
+    "height": 285,
+    "altText": "Q3 sequence of three 3x4 grids with a black dot and a black triangle, followed by a question mark"
+  },
+  {
+    "id": "me26_q03_a",
+    "url": "/static/images/me26_q03_a.png",
+    "width": 240,
+    "height": 252,
+    "altText": "Option A: 3x4 grid with a black dot in the second row first column and a black triangle in the bottom-right cell"
+  },
+  {
+    "id": "me26_q03_b",
+    "url": "/static/images/me26_q03_b.png",
+    "width": 240,
+    "height": 252,
+    "altText": "Option B: 3x4 grid with a black triangle in the second row first column and a black dot in the bottom-right cell"
+  },
+  {
+    "id": "me26_q03_c",
+    "url": "/static/images/me26_q03_c.png",
+    "width": 240,
+    "height": 246,
+    "altText": "Option C: 3x4 grid with a black triangle in the top-right cell and a black dot in the third row second column"
+  },
+  {
+    "id": "me26_q03_d",
+    "url": "/static/images/me26_q03_d.png",
+    "width": 240,
+    "height": 282,
+    "altText": "Option D: 3x4 grid with a black triangle in the top-right cell and a black dot in the bottom-left cell"
+  },
+  {
+    "id": "me26_q08",
+    "url": "/static/images/me26_q08.png",
+    "width": 1086,
+    "height": 522,
+    "altText": "Figure (i): semicircular string K on diameter string P of length l. Figure (ii): shortened string K forming a full circle on shortened string P as diameter"
+  },
+  {
+    "id": "me26_q10",
+    "url": "/static/images/me26_q10.png",
+    "width": 948,
+    "height": 1140,
+    "altText": "Target pixel pattern at the top and four candidate patterns labelled P, Q, R and S below it"
+  },
+  {
+    "id": "me26_q17",
+    "url": "/static/images/me26_q17.png",
+    "width": 855,
+    "height": 450,
+    "altText": "Gear train with five gears labelled 1 to 5, teeth N1 to N5, gear 1 marked Driver and gear 5 marked Driven"
+  },
+  {
+    "id": "me26_q21",
+    "url": "/static/images/me26_q21.png",
+    "width": 735,
+    "height": 396,
+    "altText": "Rectangular plate welded to a vertical gusset plate by two parallel fillet welds, with tensile force P acting to the right"
+  },
+  {
+    "id": "me26_q27",
+    "url": "/static/images/me26_q27.png",
+    "width": 450,
+    "height": 621,
+    "altText": "Two vertical parallel plates at temperatures T1 and T2 with a bidirectional velocity profile between them and gravity acting downward"
+  },
+  {
+    "id": "me26_q29",
+    "url": "/static/images/me26_q29.png",
+    "width": 570,
+    "height": 378,
+    "altText": "Hydraulic crane with a piston-cylinder actuator inclined at 60 degrees to the horizontal, a pressure gage, and a 500 kg load"
+  },
+  {
+    "id": "me26_q32",
+    "url": "/static/images/me26_q32.png",
+    "width": 855,
+    "height": 861,
+    "altText": "Slab milling cutter above a 100 mm wide work piece held between two fixtures of height H, with the work piece height marked 205 mm"
+  },
+  {
+    "id": "me26_q33",
+    "url": "/static/images/me26_q33.png",
+    "width": 1209,
+    "height": 369,
+    "altText": "Surface profile trace with peaks and valleys labelled with heights in micrometres and a reference line AA"
+  },
+  {
+    "id": "me26_q40",
+    "url": "/static/images/me26_q40.png",
+    "width": 690,
+    "height": 237,
+    "altText": "Cantilever beam fixed at the left end, with a concentrated downward load P at mid-span and a clockwise moment M equal to PL/2 at the free end"
+  },
+  {
+    "id": "me26_q40_a",
+    "url": "/static/images/me26_q40_a.png",
+    "width": 1101,
+    "height": 249,
+    "altText": "Option A: shear force diagram constant over the left half only, and bending moment diagram rising from zero at the fixed end to PL/2 then constant"
+  },
+  {
+    "id": "me26_q40_b",
+    "url": "/static/images/me26_q40_b.png",
+    "width": 1101,
+    "height": 303,
+    "altText": "Option B: shear force diagram constant over the left half only, and bending moment diagram decreasing linearly from PL at the fixed end to PL/2 then constant"
+  },
+  {
+    "id": "me26_q40_c",
+    "url": "/static/images/me26_q40_c.png",
+    "width": 1101,
+    "height": 270,
+    "altText": "Option C: shear force diagram constant over the full length, and bending moment diagram rising from zero to PL/2 then constant"
+  },
+  {
+    "id": "me26_q40_d",
+    "url": "/static/images/me26_q40_d.png",
+    "width": 1101,
+    "height": 330,
+    "altText": "Option D: shear force diagram constant over the full length, and bending moment diagram decreasing linearly from PL to PL/2 then constant"
+  },
+  {
+    "id": "me26_q41",
+    "url": "/static/images/me26_q41.png",
+    "width": 1005,
+    "height": 447,
+    "altText": "Two members connected by a hinge, supported by rollers at A and B and a pin at C, with a 10 kN downward load on the left member and a 25 kN downward load on the right member, and dimensions 0.5 m, 0.5 m, 0.2 m, 0.2 m and 0.6 m"
+  },
+  {
+    "id": "me26_q42",
+    "url": "/static/images/me26_q42.png",
+    "width": 810,
+    "height": 366,
+    "altText": "Overhanging massless beam with a pin support at the left end, a roller support 1 m away, and a 5 kg mass suspended at the free end 2 m beyond the roller"
+  },
+  {
+    "id": "me26_q44",
+    "url": "/static/images/me26_q44.png",
+    "width": 660,
+    "height": 504,
+    "altText": "Schematic of an ideal regenerative Rankine cycle with boiler, turbine, condenser, pump and feedwater heater, with states 1 to 5 marked"
+  },
+  {
+    "id": "me26_q44_a",
+    "url": "/static/images/me26_q44_a.png",
+    "width": 390,
+    "height": 285,
+    "altText": "Option A: temperature-entropy diagram of the regenerative Rankine cycle"
+  },
+  {
+    "id": "me26_q44_b",
+    "url": "/static/images/me26_q44_b.png",
+    "width": 390,
+    "height": 288,
+    "altText": "Option B: temperature-entropy diagram of the regenerative Rankine cycle"
+  },
+  {
+    "id": "me26_q44_c",
+    "url": "/static/images/me26_q44_c.png",
+    "width": 390,
+    "height": 285,
+    "altText": "Option C: temperature-entropy diagram of the regenerative Rankine cycle"
+  },
+  {
+    "id": "me26_q44_d",
+    "url": "/static/images/me26_q44_d.png",
+    "width": 390,
+    "height": 285,
+    "altText": "Option D: temperature-entropy diagram of the regenerative Rankine cycle"
+  },
+  {
+    "id": "me26_q48",
+    "url": "/static/images/me26_q48.png",
+    "width": 780,
+    "height": 533,
+    "altText": "Block of 50 kg on a 30 degree inclined plane connected by a string over two pulleys to a hanging mass M"
+  },
+  {
+    "id": "me26_q49",
+    "url": "/static/images/me26_q49.png",
+    "width": 846,
+    "height": 423,
+    "altText": "Simply supported beam with a point load P, pin support at A, roller support at B, and point C on the neutral axis 1 m from A"
+  },
+  {
+    "id": "me26_q50",
+    "url": "/static/images/me26_q50.png",
+    "width": 606,
+    "height": 510,
+    "altText": "Rigid slender bar AB sliding against mutually perpendicular frictionless walls with midpoint G and downward velocity at A"
+  },
+  {
+    "id": "me26_q52",
+    "url": "/static/images/me26_q52.png",
+    "width": 744,
+    "height": 543,
+    "altText": "Welded square plate of 1 m by 1 m subjected to biaxial stresses of 6.5 MPa and 25 MPa with a diagonal weld"
+  },
+  {
+    "id": "me26_q55",
+    "url": "/static/images/me26_q55.png",
+    "width": 943,
+    "height": 531,
+    "altText": "Concentric tube heat exchanger showing Fluid 1 flowing inside the inner tube and Fluid 2 in the outer annulus"
   }
 ]

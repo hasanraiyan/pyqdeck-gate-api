@@ -1,0 +1,1828 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "‘The team ____ more than 300 runs in 20 overs ____ rains. However, some players needed to improve their batting skills.’\n\nChoose the option with the correct sequence of words to fill the blanks.",
+    "options": {
+      "A": "score; despite",
+      "B": "scoring; instead of",
+      "C": "scored; despite",
+      "D": "scoring; in spite of"
+    },
+    "topics": [
+      "ga-basic-english-grammar-tenses-articles-adjectives-preposition"
+    ],
+    "answer": "C",
+    "page": 1
+  },
+  {
+    "n": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "If a positive real $x$ satisfies the following equation",
+      {
+        "type": "math",
+        "value": "\\log_2 x + \\log_{\\sqrt{2}} x = 48,",
+        "display": true
+      },
+      "then the value of $x$ is ________."
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "2^{16}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "4^{16}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "2^{14}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "4^{14}"
+        }
+      ]
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "A",
+    "page": 2
+  },
+  {
+    "n": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The next figure (indicated by ‘?’) in the sequence is",
+      {
+        "type": "image",
+        "assetId": "me26_q03"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "me26_q03_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "me26_q03_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "me26_q03_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "me26_q03_d"
+        }
+      ]
+    },
+    "topics": [
+      "ga-transformation-of-shapes-translation-rotation-scaling-mirror"
+    ],
+    "answer": "A",
+    "page": 3
+  },
+  {
+    "n": 4,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "‘All the mangoes in the basket are good.’",
+      "If the above statement is **false**, then which one of the following statements is necessarily true?"
+    ],
+    "options": {
+      "A": "All the mangoes in the basket are not good.",
+      "B": "No mango in the basket is good.",
+      "C": "In the basket, some of the mangoes are good and some are not good.",
+      "D": "There exists at least one mango in the basket that is not good."
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "D",
+    "page": 4
+  },
+  {
+    "n": 5,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the following statements about four numbers:",
+      "(S1) The average of the four numbers is 25",
+      "(S2) Each number is at most 40",
+      "(S3) Each number is at least 20",
+      "Choose the option that is necessarily correct."
+    ],
+    "options": {
+      "A": "(S1) and (S2) together imply (S3)",
+      "B": "(S2) and (S3) together imply (S1)",
+      "C": "(S1) and (S3) together imply (S2)",
+      "D": "(S1) implies (S3)"
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "C",
+    "page": 5
+  },
+  {
+    "n": 6,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "‘People are crowding around ____ pit into which ____ elephant has fallen. I have never seen an elephant looking more bewildered ____ miserable. Here it is in a most undignified position, thrust into a pit and made to look up ____ a vast, curiosity-stricken crowd.’\n\nChoose the option with the correct sequence of words to fill the blanks.",
+    "options": {
+      "A": "an; a; at; and",
+      "B": "a; an; and; at",
+      "C": "and; a; an; at",
+      "D": "at; a; an; and"
+    },
+    "topics": [
+      "ga-basic-english-grammar-tenses-articles-adjectives-preposition"
+    ],
+    "answer": "B",
+    "page": 6
+  },
+  {
+    "n": 7,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The table lists the unit selling price of five products P, Q, R, S, and T. On a particular day, 250 items were sold with the average selling price of Rs. 60. The following observations were made:",
+      "(i) The quantity of S sold was twice that of T.",
+      "(ii) The quantity of R sold was thrice that of T.",
+      "(iii) The quantity of Q sold was four times that of T.",
+      {
+        "type": "table",
+        "header": [
+          "Product",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "T"
+        ],
+        "rows": [
+          [
+            "Unit selling price (Rs.)",
+            "100",
+            "50",
+            "40",
+            "60",
+            "60"
+          ]
+        ]
+      },
+      "What is the quantity of product P sold on that day?"
+    ],
+    "options": {
+      "A": "40",
+      "B": "50",
+      "C": "60",
+      "D": "70"
+    },
+    "topics": [
+      "ga-data-interpretation-graphs-plots-maps-and-tables"
+    ],
+    "answer": "B",
+    "page": 7
+  },
+  {
+    "n": 8,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider a string P of length $l$ that is laid out as a straight-line segment. Another string K is laid out as a semicircular arc with string P as its diameter, as represented in Figure (i). When both the strings are shortened by a length $x$ they can be re-arranged such that the shortened string K forms a full circle with the shortened string P as its diameter, as represented in Figure (ii). The value of $x/l$ is ________.",
+      {
+        "type": "image",
+        "assetId": "me26_q08"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\pi"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{\\pi-1}{2\\pi}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{\\pi}{2(\\pi-1)}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{\\pi}{\\pi-1}"
+        }
+      ]
+    },
+    "topics": [
+      "ga-mensuration-and-geometry"
+    ],
+    "answer": "C",
+    "page": 8
+  },
+  {
+    "n": 9,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The Roman senator Meritorius, his brother, his son, and his daughter have varying oratory skill levels. They are seated in rows and columns as shown in the figure with exactly one person sitting in each box. It is known that",
+      "(i) Meritorius’ daughter and his brother are seated in the same column.",
+      "(ii) His son is seated diagonally across the sibling of the worst orator.",
+      "(iii) The best and worst orators are seated in the same row.",
+      "Who is the best orator?",
+      "Seating Arrangement",
+      {
+        "type": "table",
+        "header": [
+          "",
+          "Column 1",
+          "Column 2"
+        ],
+        "rows": [
+          [
+            "Row 1",
+            "",
+            ""
+          ],
+          [
+            "Row 2",
+            "",
+            ""
+          ]
+        ]
+      }
+    ],
+    "options": {
+      "A": "Meritorius",
+      "B": "Meritorius’ brother",
+      "C": "Meritorius’ son",
+      "D": "Meritorius’ daughter"
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "B",
+    "page": 9
+  },
+  {
+    "n": 10,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Which one of the patterns labelled P, Q, R, and S is used to generate the following figure?",
+      {
+        "type": "image",
+        "assetId": "me26_q10"
+      }
+    ],
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    },
+    "topics": [
+      "ga-transformation-of-shapes-translation-rotation-scaling-mirror"
+    ],
+    "answer": "B",
+    "page": 10
+  },
+  {
+    "n": 11,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Domain A is bounded by curve $x^2 = 4y$, ordinate $x = 2$, and $x$ axis.",
+      "The value of",
+      {
+        "type": "math",
+        "value": "\\iint_A y \\, dxdy",
+        "display": true
+      },
+      "is"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{5}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{3}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{5}{12}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{2}"
+        }
+      ]
+    },
+    "topics": [
+      "me-double-and-triple-integrals"
+    ],
+    "answer": "A",
+    "page": 11
+  },
+  {
+    "n": 12,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Let $\\varphi$ be a scalar function. Then $\\nabla\\varphi$ is",
+    "options": {
+      "A": "always perpendicular to the surface of constant $\\varphi$",
+      "B": "always parallel to the surface of constant $\\varphi$",
+      "C": "the minimum rate of change of scalar $\\varphi$",
+      "D": "always zero"
+    },
+    "topics": [
+      "me-gradient-divergence-and-curl"
+    ],
+    "answer": "A",
+    "page": 11
+  },
+  {
+    "n": 13,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The order and degree of the following differential equation are $m$ and $n$, respectively.",
+      {
+        "type": "math",
+        "value": "\\frac{\\partial^3 \\varphi}{\\partial x^3} + \\frac{\\partial^2 \\varphi}{\\partial y^2}\\frac{\\partial \\varphi}{\\partial x} + \\left(\\frac{\\partial^2 \\varphi}{\\partial x^2}\\right)^2 + \\frac{\\partial \\varphi}{\\partial y} = 0",
+        "display": true
+      },
+      "The value of $(m-n)$ is"
+    ],
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "1",
+      "D": "0"
+    },
+    "topics": [
+      "me-differential-equations"
+    ],
+    "answer": "A",
+    "page": 12
+  },
+  {
+    "n": 14,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Newton-Raphson method for solving algebraic equations is based on",
+    "options": {
+      "A": "Taylor series",
+      "B": "Fourier series",
+      "C": "Laurent series",
+      "D": "Power series"
+    },
+    "topics": [
+      "me-numerical-solutions-of-algebraic-equations"
+    ],
+    "answer": "A",
+    "page": 12
+  },
+  {
+    "n": 15,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The exact solution of",
+      {
+        "type": "math",
+        "value": "\\int_0^4 \\frac{dx}{1+x}",
+        "display": true
+      },
+      "is represented as $n$.",
+      "If $m$ represents numerically evaluated value of the above integral using Trapezoidal rule by considering four equal subintervals in the range of $x$, then $(m-n)$ is"
+    ],
+    "options": {
+      "A": "0.074",
+      "B": "-0.074",
+      "C": "-0.003",
+      "D": "0.003"
+    },
+    "topics": [
+      "me-trapezoidal-and-simpson-s-rules"
+    ],
+    "answer": "A",
+    "page": 13
+  },
+  {
+    "n": 16,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "A horizontal disk has a radial frictionless slot in which a small block is confined to slide. The disk turns anticlockwise about its centre with a constant angular velocity of 3 rad/s. If the block slides along the slot with a constant speed of 0.2 m/s relative to the slot, then the magnitude of Coriolis acceleration in m/s$^2$ is",
+    "options": {
+      "A": "1.2",
+      "B": "0.6",
+      "C": "2.4",
+      "D": "0.3"
+    },
+    "topics": [
+      "me-kinematics-and-dynamics-of-rigid-bodies"
+    ],
+    "answer": "A",
+    "page": 13
+  },
+  {
+    "n": 17,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A gear train with five gears is shown in the figure below. The number of teeth on each gear is $N_1$, $N_2$, $N_3$, $N_4$, and $N_5$. The idler gear in this gear train is",
+      {
+        "type": "image",
+        "assetId": "me26_q17"
+      }
+    ],
+    "options": {
+      "A": "gear 4",
+      "B": "gear 2",
+      "C": "gear 3",
+      "D": "gear 1"
+    },
+    "topics": [
+      "me-gears-and-gear-trains"
+    ],
+    "answer": "A",
+    "page": 14
+  },
+  {
+    "n": 18,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "In a single degree of freedom vibrating system with only viscous damping, the critical damping coefficient is 350 N s/m and the damping coefficient is 35 N s/m.\n\nThe logarithmic decrement of the vibrating system is",
+    "options": {
+      "A": "0.63",
+      "B": "1.26",
+      "C": "0.32",
+      "D": "1.89"
+    },
+    "topics": [
+      "me-damping-estimation-and-effects"
+    ],
+    "answer": "A",
+    "page": 15
+  },
+  {
+    "n": 19,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "A closely coiled helical compression spring of mean coil diameter $D$ and wire diameter $d$, is loaded by an axial force $F$.\n\nThe maximum shear stress developed in the wire is",
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{8FD}{\\pi d^3} + \\frac{4F}{\\pi d^2}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{8FD}{\\pi d^3} + \\frac{2F}{\\pi d^2}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{16FD}{\\pi d^3} + \\frac{4F}{\\pi d^2}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{32FD}{\\pi d^3} + \\frac{4F}{\\pi d^2}"
+        }
+      ]
+    },
+    "topics": [
+      "me-springs"
+    ],
+    "answer": "A",
+    "page": 15
+  },
+  {
+    "n": 20,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "The rotor of an aeroplane engine has a mass moment of inertia 1.0 kg m$^2$. The engine rotates at a speed of 500 RPM in the clockwise direction if viewed from the front of the aeroplane. If the aeroplane while flying at 1200 km/hr turns with a radius of 2 km at same elevation, then the magnitude of the gyroscopic moment exerted by the rotor on the aeroplane structure in N m is",
+    "options": {
+      "A": "8.73",
+      "B": "17.46",
+      "C": "4.37",
+      "D": "26.19"
+    },
+    "topics": [
+      "me-gyroscope"
+    ],
+    "answer": "A",
+    "page": 16
+  },
+  {
+    "n": 21,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A rectangular plate is perfectly welded to a gusset plate with parallel fillet weld joints as shown in the figure below. The length of the weld is $l$ and the fillet weld leg size is $h$. The allowable shear strength of the weldment is $\\tau_{all}$. A tensile force $P$ is applied on the plate in a direction parallel to the length of the weld. Assuming the throat of the weld as the weakest section, the critical load is",
+      {
+        "type": "image",
+        "assetId": "me26_q21"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\sqrt{2} h l \\tau_{all}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "h l \\tau_{all}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{h l \\tau_{all}}{\\sqrt{2}}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{h l \\tau_{all}}{2}"
+        }
+      ]
+    },
+    "topics": [
+      "me-bolted-riveted-and-welded-joints"
+    ],
+    "answer": "A",
+    "page": 17
+  },
+  {
+    "n": 22,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Worm gearsets are used for transmitting rotary motion between",
+    "options": {
+      "A": "non-parallel and non-intersecting shafts",
+      "B": "intersecting shafts",
+      "C": "parallel shafts",
+      "D": "non-parallel and intersecting shafts"
+    },
+    "topics": [
+      "me-gears-and-gear-trains"
+    ],
+    "answer": "A",
+    "page": 18
+  },
+  {
+    "n": 23,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "For an ideal gas, starting from state point 1, two different processes take place. The corresponding final states in these two processes are 2 and 3, lying on same isotherm. If $P$ and $h$ represent pressure and enthalpy, respectively, then which one of the following options is correct?",
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "h_2 = h_3"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "h_2 > h_3"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "P_2 h_3 = P_3 h_2"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "P_3 h_3 = P_2 h_2"
+        }
+      ]
+    },
+    "topics": [
+      "me-behaviour-of-ideal-and-real-gases"
+    ],
+    "answer": "A",
+    "page": 18
+  },
+  {
+    "n": 24,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "A steady incompressible laminar flow passes through a 90° tube bend placed on a horizontal surface. In horizontal diametric plane, two pressure taps $P_i$ and $P_o$ are provided across the cross-section at inner and outer walls of the bend, respectively. Which one of the following options is correct?",
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "P_o > P_i"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "P_o < P_i"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "(P_o - P_i)"
+        },
+        " is directly proportional to the bend radius."
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "(P_i - P_o)"
+        },
+        " is inversely proportional to the average flow velocity."
+      ]
+    },
+    "topics": [
+      "me-flow-through-pipes"
+    ],
+    "answer": "A",
+    "page": 19
+  },
+  {
+    "n": 25,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "An ideal gas passes isothermally through a long horizontal uniform cross-section pipe under steady flow. Consider that the pressure gradient in the pipe is sufficient for a finite change in the density of the gas. If the flow of the gas is purely pressure driven and subsonic throughout, then the average flow velocity",
+    "options": {
+      "A": "increases along the flow",
+      "B": "decreases along the flow",
+      "C": "does not change throughout the pipe",
+      "D": "increases in the hydrodynamic entrance region and then decreases thereafter"
+    },
+    "topics": [
+      "me-one-dimensional-compressible-fluid-flow"
+    ],
+    "answer": "A",
+    "page": 19
+  },
+  {
+    "n": 26,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Bernoulli’s equation CANNOT be applied between",
+    "options": {
+      "A": "any two arbitrary points in the flow field for steady incompressible rotational flow",
+      "B": "any two arbitrary points in the flow field for steady incompressible irrotational flow",
+      "C": "any two points along a streamline for steady incompressible flow",
+      "D": "any two points along a streamline for steady incompressible rotational flow"
+    },
+    "topics": [
+      "me-bernoulli-s-equation"
+    ],
+    "answer": "A",
+    "page": 20
+  },
+  {
+    "n": 27,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A quiescent fluid at temperature $T_3$ is confined between two vertical parallel plates. While plate 1 is kept at temperature $T_1$ and plate 2 is maintained at temperature $T_2$, a velocity profile between the plates, as shown in the figure below, is generated due to heat transfer. Which one of the following options shows the correct relations among $T_1$, $T_2$, and $T_3$?",
+      {
+        "type": "image",
+        "assetId": "me26_q27"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "T_1 > T_3 \\text{ and } T_3 > T_2"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "T_1 > T_3 \\text{ and } T_3 < T_2"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "T_1 < T_3 \\text{ and } T_3 < T_2"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "T_1 < T_3 \\text{ and } T_3 > T_2"
+        }
+      ]
+    },
+    "topics": [
+      "me-dimensionless-parameters-in-convective-heat-transfer"
+    ],
+    "answer": "A",
+    "page": 21
+  },
+  {
+    "n": 28,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "For the isothermal expansion of an ideal gas in a piston cylinder system, the net heat supplied during the process is equal to the net work. Which one of the following statements is correct for the given process?",
+    "options": {
+      "A": "The process is possible.",
+      "B": "The process is not possible as it violates the second law of thermodynamics.",
+      "C": "The process is not possible as it violates the first law of thermodynamics.",
+      "D": "The process is possible, however, it violates the second law of thermodynamics."
+    },
+    "topics": [
+      "me-zeroth-first-and-second-laws-of-thermodynamics"
+    ],
+    "answer": "A",
+    "page": 22
+  },
+  {
+    "n": 29,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A hydraulic crane supports a mass of 500 kg with its piston-cylinder actuator, inclined at 60° with horizontal, as shown in the figure below. The diameter of the piston is 30 cm and gravitational acceleration is 10 m/s$^2$. Neglecting mass of the piston, the reading of the pressure gage in kPa (gage) is",
+      {
+        "type": "image",
+        "assetId": "me26_q29"
+      }
+    ],
+    "options": {
+      "A": "61.26",
+      "B": "6.13",
+      "C": "35.35",
+      "D": "70.71"
+    },
+    "topics": [
+      "me-fluid-properties"
+    ],
+    "answer": "A",
+    "page": 23
+  },
+  {
+    "n": 30,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "In relation to metal casting defects, match the following",
+      {
+        "type": "table",
+        "header": [
+          "Defect",
+          "",
+          "Description",
+          ""
+        ],
+        "rows": [
+          [
+            "P",
+            "Dross",
+            "I",
+            "Shallow blow found on a flat casting surface"
+          ],
+          [
+            "Q",
+            "Scab",
+            "II",
+            "Lighter impurities appearing on the top surface of a casting"
+          ],
+          [
+            "R",
+            "Scar",
+            "III",
+            "A rough, thin layer of metal, protruding above the casting surface, on top of a thin layer of sand"
+          ]
+        ]
+      }
+    ],
+    "options": {
+      "A": "P–II, Q–III, R–I",
+      "B": "P–II, Q–I, R–III",
+      "C": "P–III, Q–I, R–II",
+      "D": "P–III, Q–II, R–I"
+    },
+    "topics": [
+      "me-casting-defects"
+    ],
+    "answer": "A",
+    "page": 24
+  },
+  {
+    "n": 31,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following options is NOT an error associated with STereoLithography (STL) file in additive manufacturing?",
+    "options": {
+      "A": "Staircase effect",
+      "B": "Missing facet",
+      "C": "Non-manifold topology conditions",
+      "D": "Degenerate facets"
+    },
+    "topics": [
+      "me-additive-manufacturing-processes"
+    ],
+    "answer": "A",
+    "page": 25
+  },
+  {
+    "n": 32,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A work piece is to be firmly held in a fixture. It is to be machined by using a plain slab milling cutter as shown in the figure below.",
+      "Which one of the following options is the most suitable value of height H of the fixture in mm?",
+      {
+        "type": "image",
+        "assetId": "me26_q32"
+      }
+    ],
+    "options": {
+      "A": "200",
+      "B": "210",
+      "C": "150",
+      "D": "70"
+    },
+    "topics": [
+      "me-work-holding-jigs-and-fixtures"
+    ],
+    "answer": "A",
+    "page": 26
+  },
+  {
+    "n": 33,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A two-dimensional surface profile is obtained over a sampling length by using a contact type stylus profilometer as shown in the figure below. A line AA parallel to the general lay of the trace is considered. The true heights from AA to the peaks and valleys (in µm) in the trace are also shown in the figure (not to scale).",
+      "The ten-point height average in µm is",
+      {
+        "type": "image",
+        "assetId": "me26_q33"
+      }
+    ],
+    "options": {
+      "A": "4.57",
+      "B": "5.99",
+      "C": "3.09",
+      "D": "2.90"
+    },
+    "topics": [
+      "me-form-and-finish-measurement"
+    ],
+    "answer": "A",
+    "page": 27
+  },
+  {
+    "n": 34,
+    "type": "NAT",
+    "marks": 1,
+    "content": "A steel plate having yield strength of 550 MPa, is subjected to biaxial state of stress as $\\sigma_x = \\sigma$ and $\\sigma_y = -2\\sigma$. Using distortion energy theory and considering the factor of safety as 2, the permissible value of $\\sigma$ that can be applied to the plate is ________ MPa (rounded off to 1 decimal place).",
+    "topics": [
+      "me-failure-theories"
+    ],
+    "answer": {
+      "min": 102,
+      "max": 105
+    },
+    "page": 28
+  },
+  {
+    "n": 35,
+    "type": "NAT",
+    "marks": 1,
+    "content": "A sphere of radius 5 mm is initially in equilibrium at 400 °C in a furnace. It is suddenly removed from the furnace and dipped in a well-stirred water bath at 20 °C, with a convection heat transfer coefficient of 500 W/(m²K). For the given range of temperatures, the thermophysical properties of the material of the sphere are: density $\\rho = 3000$ kg/m³, thermal conductivity $k = 10$ W/(mK), and specific heat $c = 1000$ J/(kgK). Neglecting radiation heat transfer, the time required for the centre of the sphere to cool from 400 °C to 50 °C is ________ seconds (rounded off to 2 decimal places).",
+    "topics": [
+      "me-unsteady-heat-conduction"
+    ],
+    "answer": {
+      "min": 24.5,
+      "max": 26
+    },
+    "page": 28
+  },
+  {
+    "n": 36,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "If $w = \\log_e z = \\log_e (x+iy)$, where $i = \\sqrt{-1}$, then which one of the following statements is correct?",
+    "options": {
+      "A": "$w$ is analytic everywhere except at $z = 0$",
+      "B": "$w$ is non-analytic everywhere",
+      "C": "The conjugate functions of $w$ are $\\log_e(x^2+y^2)$ and $\\log_e(x^2-y^2)$",
+      "D": "The conjugate functions of $w$ are $\\tan^{-1}(x/y)$ and $\\tan^{-1}(y/x)$"
+    },
+    "topics": [
+      "me-analytic-functions"
+    ],
+    "answer": "A",
+    "page": 29
+  },
+  {
+    "n": 37,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following differential equation",
+      {
+        "type": "math",
+        "value": "\\frac{\\partial y}{\\partial x} = 3\\frac{\\partial y}{\\partial t} + y",
+        "display": true
+      },
+      "If $y(x,0) = 10e^{-2x}$, then the solution of the differential equation is"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "y(x,t) = 10e^{-2x-t}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "y(x,t) = 10e^{-2x+t}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "y(x,t) = 10e^{-2x-2t}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "y(x,t) = 10e^{-2x+2t}"
+        }
+      ]
+    },
+    "topics": [
+      "me-differential-equations"
+    ],
+    "answer": "A",
+    "page": 29
+  },
+  {
+    "n": 38,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Let $f(t)$ be a function of $t$ defined for all positive values of $t$. The Laplace transform of $f(t)$ denoted by $L\\{f(t)\\} = \\int_0^\\infty e^{-st} f(t) dt$, provided that the integral exists where $s$ is a parameter which may be a real or complex number.",
+      "The Laplace transform of $f(t) = \\sin 2t \\sin 4t$ is"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{16s}{(s^2+4)(s^2+36)}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{32s}{(s^2+4)(s^2+36)}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{16}{(s^2+4)(s^2+36)}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{32}{(s^2+4)(s^2+36)}"
+        }
+      ]
+    },
+    "topics": [
+      "me-laplace-transforms"
+    ],
+    "answer": "A",
+    "page": 30
+  },
+  {
+    "n": 39,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "A student council of 10 members consists of two students from engineering school, three students from science school and five students from arts school. The university administration selects three students from the council at random. What is the chance that out of the selected students, two belong to the same school and the third belongs to different school?",
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{79}{120}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{2}{120}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{89}{120}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{69}{120}"
+        }
+      ]
+    },
+    "topics": [
+      "me-definitions-of-probability"
+    ],
+    "answer": "A",
+    "page": 31
+  },
+  {
+    "n": 40,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A cantilever beam of length $L$ is subjected to a concentrated load $P$ and a moment $M$ as shown in the figure below. Neglecting the mass of the beam, which one of the following options is the correct representation of shear force diagram (SFD) and bending moment diagram (BMD)?",
+      {
+        "type": "image",
+        "assetId": "me26_q40"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "me26_q40_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "me26_q40_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "me26_q40_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "me26_q40_d"
+        }
+      ]
+    },
+    "topics": [
+      "me-shear-force-and-bending-moment-diagrams"
+    ],
+    "answer": "A",
+    "page": 32
+  },
+  {
+    "n": 41,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Two structural members are connected by a hinge and they are externally loaded as shown in the figure below. A and B are roller supports, and C is a pin support. Neglecting the mass of the members, the magnitude of the vertical reaction force at C in kN is",
+      {
+        "type": "image",
+        "assetId": "me26_q41"
+      }
+    ],
+    "options": {
+      "A": "5",
+      "B": "10",
+      "C": "20",
+      "D": "15"
+    },
+    "topics": [
+      "me-plane-trusses-and-frames"
+    ],
+    "answer": "A",
+    "page": 33
+  },
+  {
+    "n": 42,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A 5 kg mass is suspended at the free end of an overhanging massless beam, having a pin support and a roller support, as shown in the figure below. Young’s modulus of the material of the beam is 200 GPa and area moment of inertia of the beam is 10$^{-8}$ m$^4$. The natural frequency of the beam in rad/s is",
+      {
+        "type": "image",
+        "assetId": "me26_q42"
+      }
+    ],
+    "options": {
+      "A": "10",
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{10}{3}"
+        }
+      ],
+      "C": "5",
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{20}{3}"
+        }
+      ]
+    },
+    "topics": [
+      "me-free-and-forced-vibration-of-linear-systems"
+    ],
+    "answer": "A",
+    "page": 34
+  },
+  {
+    "n": 43,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "A very long fin of a uniform square cross-section is replaced by another very long fin of a uniform circular cross-section of the same material. Assume uniform and identical heat transfer coefficient for both the fins. If the diameter of the circular fin is equal to the side length of the square fin, then the ratio of heat transfer rates before and after the replacement is",
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{4}{\\pi}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{16}{\\pi^2}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{\\pi}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{\\pi^2}"
+        }
+      ]
+    },
+    "topics": [
+      "me-heat-transfer-through-fins"
+    ],
+    "answer": "A",
+    "page": 35
+  },
+  {
+    "n": 44,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "For an ideal regenerative Rankine cycle, as shown in the figure below, which one of the following options is the correct representation of temperature-entropy (T-s) diagram?",
+      {
+        "type": "image",
+        "assetId": "me26_q44"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "me26_q44_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "me26_q44_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "me26_q44_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "me26_q44_d"
+        }
+      ]
+    },
+    "topics": [
+      "me-regeneration-and-reheat"
+    ],
+    "answer": "A",
+    "page": 36
+  },
+  {
+    "n": 45,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the Euler variables of polyhedral objects namely, P1, P2, P3, and P4 as given in the table below.",
+      {
+        "type": "table",
+        "header": [
+          "Polyhedral objects",
+          "Faces (F)",
+          "Edges (E)",
+          "Vertices (V)",
+          "Faces’ inner loops (L)",
+          "Bodies (B)",
+          "Genus (G)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "6",
+            "12",
+            "8",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "P2",
+            "5",
+            "8",
+            "5",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "P3",
+            "5",
+            "12",
+            "8",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "P4",
+            "10",
+            "24",
+            "16",
+            "0",
+            "1",
+            "0"
+          ]
+        ]
+      },
+      "Which one of the following options is NOT a topologically valid closed polyhedral object as per Euler’s law?"
+    ],
+    "options": {
+      "A": "P3",
+      "B": "P1",
+      "C": "P4",
+      "D": "P2"
+    },
+    "topics": [
+      "me-cad-cam-and-integration-tools"
+    ],
+    "answer": "A",
+    "page": 37
+  },
+  {
+    "n": 46,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "An objective function $Z$ of primal variables ($x_1$ and $x_2$) is described below:",
+      {
+        "type": "math",
+        "value": "\\text{Minimize } Z = 0.07x_1 + 0.05x_2",
+        "display": true
+      },
+      "subject to",
+      {
+        "type": "math",
+        "value": "\\begin{aligned} 0.1x_1 &\\ge 0.4 \\\\ 0.1x_2 &\\ge 0.6 \\\\ 0.1x_1 + 0.2x_2 &\\ge 2.0 \\\\ 0.2x_1 + 0.1x_2 &\\ge 1.8 \\\\ x_1, x_2 &\\ge 0 \\end{aligned}",
+        "display": true
+      },
+      "$W$ is the objective function of the dual of $Z$.",
+      "$k_1, k_2, k_3,$ and $k_4$ represent the corresponding dual variables.",
+      "Which one of the following options represents the correct form of $W$?"
+    ],
+    "options": {
+      "A": [
+        "Maximize $W = 0.4k_1 + 0.6k_2 + 2.0k_3 + 1.8k_4$",
+        "subject to",
+        "$0.1k_1 + 0.1k_3 + 0.2k_4 \\le 0.07$",
+        "$0.1k_2 + 0.2k_3 + 0.1k_4 \\le 0.05$",
+        "$k_1, k_2, k_3, k_4 \\ge 0$"
+      ],
+      "B": [
+        "Maximize $W = 0.4k_1 + 0.6k_2 + 2.0k_3 + 1.8k_4$",
+        "subject to",
+        "$0.1k_1 + 0.1k_2 + 0.2k_4 \\le 0.07$",
+        "$0.1k_2 + 0.2k_3 + 0.1k_4 \\le 0.05$",
+        "$k_1, k_2, k_3, k_4 \\ge 0$"
+      ],
+      "C": [
+        "Maximize $W = 0.4k_1 + 0.6k_2 + 2.0k_3 + 1.8k_4$",
+        "subject to",
+        "$0.1k_1 + 0.1k_2 + 0.2k_4 \\le 0.05$",
+        "$0.1k_1 + 0.2k_3 + 0.1k_4 \\le 0.07$",
+        "$k_1, k_2, k_3, k_4 \\ge 0$"
+      ],
+      "D": [
+        "Maximize $W = 0.4k_1 + 0.6k_2 + 2.0k_3 + 1.8k_4$",
+        "subject to",
+        "$0.1k_1 + 0.1k_3 + 0.2k_4 \\le 0.05$",
+        "$0.1k_2 + 0.2k_3 + 0.1k_4 \\le 0.07$",
+        "$k_1, k_2, k_3, k_4 \\ge 0$"
+      ]
+    },
+    "topics": [
+      "me-linear-programming"
+    ],
+    "answer": "A",
+    "page": 38
+  },
+  {
+    "n": 47,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Four jobs are on order in a factory. As on day 20 of the production calendar, the corresponding due date and work remaining to complete these jobs (in days) are given in the table below.",
+      {
+        "type": "table",
+        "header": [
+          "Job",
+          "Due date",
+          "Work remaining (in days)"
+        ],
+        "rows": [
+          [
+            "M",
+            "26",
+            "5"
+          ],
+          [
+            "N",
+            "24",
+            "10"
+          ],
+          [
+            "O",
+            "28",
+            "10"
+          ],
+          [
+            "P",
+            "31",
+            "5"
+          ]
+        ]
+      },
+      "Which job(s) has/have critical ratio less than unity?"
+    ],
+    "options": {
+      "A": "Job N and Job O",
+      "B": "Job M and Job N",
+      "C": "Job P",
+      "D": "Job O and Job P"
+    },
+    "topics": [
+      "me-scheduling"
+    ],
+    "answer": "A",
+    "page": 39
+  },
+  {
+    "n": 48,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A block of 50 kg mass is on an inclined plane. The block is connected to another hanging mass M by an inextensible massless string through two massless pulleys as shown in the figure below. The coefficient of static friction between the block and the inclined plane is 0.3. Neglecting pulley friction, the minimum value of M required to start the upward motion of the block is ________ kg (rounded off to 1 decimal place).",
+      {
+        "type": "image",
+        "assetId": "me26_q48"
+      }
+    ],
+    "topics": [
+      "me-friction-and-its-applications"
+    ],
+    "answer": {
+      "min": 18.5,
+      "max": 19.5
+    },
+    "page": 40
+  },
+  {
+    "n": 49,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A simply supported beam is subjected to an external point load P as shown in the figure below. The beam has a rectangular cross-section of 20 mm × 45 mm. A is a pin support and B is a roller support. The shear stress developed at point C, lying on the neutral axis of the beam, is 3 MPa. Neglecting the mass of the beam, the magnitude of the applied load is ________ kN (rounded off to 1 decimal place).",
+      {
+        "type": "image",
+        "assetId": "me26_q49"
+      }
+    ],
+    "topics": [
+      "me-bending-and-shear-stresses"
+    ],
+    "answer": {
+      "min": 2.9,
+      "max": 3.1
+    },
+    "page": 40
+  },
+  {
+    "n": 50,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A rigid slender bar, AB, is sliding against two mutually perpendicular frictionless walls, as shown in the figure below. The velocity of A in the downward direction at a given instant is 6 m/s. At that instant, the magnitude of absolute velocity of the midpoint G is ________ m/s (rounded off to 2 decimal places).",
+      {
+        "type": "image",
+        "assetId": "me26_q50"
+      }
+    ],
+    "topics": [
+      "me-kinematics-and-dynamics-of-rigid-bodies"
+    ],
+    "answer": {
+      "min": 4.2,
+      "max": 4.29
+    },
+    "page": 41
+  },
+  {
+    "n": 51,
+    "type": "NAT",
+    "marks": 2,
+    "content": "A cylindrical pressure vessel made of steel has diameter of 3 m and wall thickness of 15 mm. For steel, Young’s modulus and Poisson’s ratio are 210 GPa and 0.3, respectively. The cylinder is designed such that the allowable normal strain at the outer cylindrical surface is equal to 0.00034. The permissible pressure in the tank is ________ kPa (rounded off to 1 decimal place).",
+    "topics": [
+      "me-thin-walled-pressure-vessels"
+    ],
+    "answer": {
+      "min": 838,
+      "max": 842
+    },
+    "page": 41
+  },
+  {
+    "n": 52,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A welded square plate of 1 m × 1 m is subjected to biaxial stress of magnitude 6.5 MPa and 25 MPa, as shown in the figure below. The ratio of the normal stress acting in the perpendicular direction of the weld to the shear stress of the weld is ________ (rounded off to 2 decimal places).",
+      {
+        "type": "image",
+        "assetId": "me26_q52"
+      }
+    ],
+    "topics": [
+      "me-stress-and-strain-transformations-in-2d"
+    ],
+    "answer": {
+      "min": -0.61,
+      "max": -0.57
+    },
+    "page": 41
+  },
+  {
+    "n": 53,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Water with a density of 1000 kg/m3 comes out of an industrial condenser through a horizontal pipe of 15 cm radius at the flow rate of 4.5 m3/min. The outlet of the pipe is connected to a coaxial diffuser of 0.5 m length using a flange to raise the pressure of water to atmospheric condition without any backflow. The inner radius (r, in m) of the diffuser cross-section is expressed as",
+      {
+        "type": "math",
+        "value": "r = 0.15 + 0.4 x^2",
+        "display": true
+      },
+      "where, x represents the axial distance of the diffuser in m, from its inlet. Considering frictionless flow, the magnitude of the force exerted by the diffuser on the flange is ________ N (rounded off to 2 decimal places)."
+    ],
+    "topics": [
+      "me-control-volume-analysis-of-mass-momentum-and-energy"
+    ],
+    "answer": {
+      "min": 15.5,
+      "max": 17.1
+    },
+    "page": 42
+  },
+  {
+    "n": 54,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Two rectangular surfaces both having 1 m2 area are placed perpendicular to each other with a common edge. One surface is hot, having a temperature of 1000 K and emissivity of 0.4, while the other is insulated and in radiant balance with a large surrounding room at 300 K. If the fraction of radiation leaving the hot surface which reaches the cold surface is 0.2, then the equivalent overall resistance for the radiation heat loss from the hot surface is _______ m−2 (rounded off to 2 decimal places).",
+    "topics": [
+      "me-radiation-network-analysis"
+    ],
+    "answer": {
+      "min": 2.5,
+      "max": 2.6
+    },
+    "page": 42
+  },
+  {
+    "n": 55,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Convective heat transfer coefficients for Fluid 1 and Fluid 2 in a heat exchanger, as shown in the figure below, are 50 W/(m2K) and 80 W/(m2K), respectively. The inner tube is made of a material which has a thermal conductivity 386 W/(m K) for the given range of temperatures in the heat exchanger. The length of the heat exchanging surface, the inside radius of the inner tube, and thickness of the inner tube are 1 m, 10 mm, and 1 mm, respectively. Considering no heat exchange between the outer tube and the surrounding, the heat transfer rate for the heat exchanger is ________ W (rounded off to 1 decimal place).",
+      {
+        "type": "image",
+        "assetId": "me26_q55"
+      }
+    ],
+    "topics": [
+      "me-heat-exchanger-performance-lmtd-and-ntu-methods"
+    ],
+    "answer": {
+      "min": 49.5,
+      "max": 51.5
+    },
+    "page": 42
+  },
+  {
+    "n": 56,
+    "type": "NAT",
+    "marks": 2,
+    "content": "A liquid comes out of the reactor of a chemical plant at 250 ℃ temperature with a flow rate of 100 LPM. The ambient temperature is 25 ℃. Density and specific heat of the liquid remain constant at 1000 kg/m3 and 4.18 kJ/kg K, respectively, for the given range of temperature. The rate of exergy associated with the hot liquid stream at the exit of the plant is ________ kW (rounded off to 2 decimal places).",
+    "topics": [
+      "me-availability-and-irreversibility"
+    ],
+    "answer": {
+      "min": 396,
+      "max": 406
+    },
+    "page": 43
+  },
+  {
+    "n": 57,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A rigid closed vertical cylindrical vessel of 15 cm diameter contains 5 kg water at 80 ℃ with 10% quality. The water is heated till its temperature reaches 130 ℃. Considering only a horizontal separated interface between liquid and vapor, the dip in the liquid level after the heating process is ________ cm (rounded off to 2 decimal places).",
+      "Properties of water at various saturation temperatures are given in the table below.",
+      {
+        "type": "table",
+        "header": [
+          "Temperature T (℃)",
+          "Specific volume vf (m3/kg)",
+          "Specific volume vg (m3/kg)",
+          "Specific internal energy uf (kJ/kg)",
+          "Specific internal energy ug (kJ/kg)"
+        ],
+        "rows": [
+          [
+            "80",
+            "0.001029",
+            "3.4053",
+            "334.97",
+            "2481.60"
+          ],
+          [
+            "130",
+            "0.001070",
+            "0.66808",
+            "546.10",
+            "2539.50"
+          ]
+        ]
+      },
+      "T, v, and u are temperature, specific volume, and specific internal energy, respectively. Subscripts f and g represent saturated liquid and saturated vapor, respectively."
+    ],
+    "topics": [
+      "me-properties-of-pure-substances"
+    ],
+    "answer": {
+      "min": 11,
+      "max": 11.9
+    },
+    "page": 43
+  },
+  {
+    "n": 58,
+    "type": "NAT",
+    "marks": 2,
+    "content": "An inward flow reaction turbine, having an outer diameter of 1 m, runs at 600 RPM. The normal component of absolute velocity at the inlet is 10 m/s. If the guide blade angle is 15°, then the inlet vane angle of the runner is ________ degree (rounded off to 1 decimal place).",
+    "topics": [
+      "me-pelton-wheel-francis-and-kaplan-turbines"
+    ],
+    "answer": {
+      "min": 57.5,
+      "max": 61.5
+    },
+    "page": 43
+  },
+  {
+    "n": 59,
+    "type": "NAT",
+    "marks": 2,
+    "content": "In a deep drawing operation of a rectangular sheet metal, 30% stretching in length results in 15% reduction in thickness. Assuming volume constancy, the normal anisotropy of the sheet metal is ________ (rounded off to 2 decimal places).",
+    "topics": [
+      "me-bulk-forming-and-sheet-forming-processes"
+    ],
+    "answer": {
+      "min": 0.59,
+      "max": 0.63
+    },
+    "page": 43
+  },
+  {
+    "n": 60,
+    "type": "NAT",
+    "marks": 2,
+    "content": "The actual demand for castings in a factory is 500 units and 635 units for the months of January 2026 and February 2026, respectively. The forecasted demand for January 2026 is 250 units and smoothing constant is 0.7. Using the exponential smoothing method, the forecast of the demand for castings in March 2026 is ________ units (in integer).",
+    "topics": [
+      "me-forecasting-models"
+    ],
+    "answer": 572,
+    "page": 43
+  },
+  {
+    "n": 61,
+    "type": "NAT",
+    "marks": 2,
+    "content": "The inventory holding cost of an item is ₹ 0.50 per unit per month and the ordering cost per order is ₹ 550. A stockist needs to supply 10000 units of the item per year to the customers. Assume demand is fixed and shortage cost is infinite. Using classical economic order quantity (EOQ) model, the optimal lot size is ________ units per order (rounded off to nearest integer).",
+    "topics": [
+      "me-inventory-control"
+    ],
+    "answer": {
+      "min": 1353,
+      "max": 1355
+    },
+    "page": 44
+  },
+  {
+    "n": 62,
+    "type": "NAT",
+    "marks": 2,
+    "content": "A metal has FCC crystal structure with 2.71 g/cm3 of density and 26.98 g/mol of atomic weight. The Avogadro’s number is 6.023 × 1023. The atomic radius of the metal is ________ nm (rounded off to 2 decimal places).",
+    "topics": [
+      "me-crystal-structure-of-common-metals"
+    ],
+    "answer": {
+      "min": 0.12,
+      "max": 0.16
+    },
+    "page": 44
+  },
+  {
+    "n": 63,
+    "type": "NAT",
+    "marks": 2,
+    "content": "During orthogonal turning by using a single point cutting tool, feed rate is 0.24 mm/rev. The uncut chip thickness is 0.23 mm. The shear angle, tangential force component, and radial force component are 20°, 800 N, and 150 N, respectively. The value of shear force is ________ N (rounded off to 2 decimal places).",
+    "topics": [
+      "me-mechanics-of-machining"
+    ],
+    "answer": {
+      "min": 571,
+      "max": 574
+    },
+    "page": 44
+  },
+  {
+    "n": 64,
+    "type": "NAT",
+    "marks": 2,
+    "content": "A drill bit during its lifetime can produce 150 through holes in a plate at a drill-speed of 200 RPM. If the drill-speed increases to 300 RPM, then it can produce 60 through holes in the same plate before the drill bit fails. Assume all other parameters remain constant. The value of the exponent in Taylor’s tool life equation is ________ (rounded off to 2 decimal places).",
+    "topics": [
+      "me-tool-life-and-tool-wear"
+    ],
+    "answer": {
+      "min": 0.29,
+      "max": 0.33
+    },
+    "page": 44
+  },
+  {
+    "n": 65,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The activities of a PERT network and their corresponding activity time estimates (in weeks) i.e., optimistic (to), most likely (tm), and pessimistic (tp) are given in the table below.",
+      {
+        "type": "table",
+        "header": [
+          "Activity",
+          "to",
+          "tm",
+          "tp"
+        ],
+        "rows": [
+          [
+            "1−2",
+            "2",
+            "4",
+            "12"
+          ],
+          [
+            "1−3",
+            "2",
+            "4",
+            "6"
+          ],
+          [
+            "1−4",
+            "3",
+            "4",
+            "11"
+          ],
+          [
+            "2−5",
+            "3",
+            "6",
+            "9"
+          ],
+          [
+            "3−4",
+            "2",
+            "5",
+            "14"
+          ],
+          [
+            "3−5",
+            "3",
+            "3",
+            "3"
+          ],
+          [
+            "4−5",
+            "3",
+            "6",
+            "15"
+          ],
+          [
+            "5−6",
+            "2",
+            "5",
+            "8"
+          ]
+        ]
+      },
+      "The expected project length is ________ weeks (in integer)."
+    ],
+    "topics": [
+      "me-pert-and-cpm"
+    ],
+    "answer": 22,
+    "page": 44
+  }
+]
