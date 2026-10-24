@@ -40,22 +40,46 @@ Official IIT GATE portal: `https://gate2027.iitm.ac.in`
 
 ---
 
-## 3. LaTeX Math & Markdown Formatting
+## 3. Block Types, LaTeX Math & Code Formatting
 
-The API schema (`src/content/schema.ts`) includes an auto-normalizer that runs on all questions:
-1. **Inline Math (`$...$`)**:
-   - `"A sphere of radius $r\\text{ cm}$"` auto-converts to:
-     `[ { "type": "text", "text": "A sphere of radius " }, { "type": "math", "value": "r\\text{ cm}", "display": false } ]`
-   - Options can be written directly as `"A": "$\\frac{r^3}{8}$"` and will be converted into structured `math` blocks.
-2. **Display Math (`$$...$$`)**:
-   - Auto-converts to `{ "type": "math", "value": "...", "display": true }`.
-3. **Escaping in JSON**:
-   - Every backslash in LaTeX MUST be escaped in JSON: `"\\frac{a}{b}"`, `"\\theta"`, `"\\Omega"`.
-4. **Solitary `$` symbols**:
-   - Symbols like `Print($)` in code or LL(1) table columns `$` are safely preserved as text and not corrupted into math.
-5. **Markdown Tables**:
-   - Text containing pipe tables (`| col1 | col2 |\n|---|---|...`) auto-converts to `{ "type": "table", "header": [...], "rows": [...] }`.
-   - In table cells, prefer readable unicode symbols (e.g. `⊕`, `X̄`, `x²(t)`) or text rather than complex raw LaTeX, so Flutter's `_TableView` renders cleanly.
+**CRITICAL PRINCIPLE: Always prefer explicit block objects over dumping everything into a single raw text string.**
+Embedding code fences, math equations, or HTML into a raw text string triggers regex misparsing in the schema normalizer, causes backslash escaping nightmares (`\\\\dots`, `\\\\{`), and causes severe UI rendering bugs on mobile/web clients.
+
+### 1. Code Blocks
+- **NEVER** embed markdown code fences like ````c ... ```` or ````sql ... ```` inside a raw text string. The schema normalizer (`parseTextToBlocks`) only parses tables and math; it **does NOT** convert markdown code blocks into structured `code` blocks!
+- Always use explicit `{ "type": "code", "language": "c"|"sql"|"python", "value": "..." }` blocks.
+- If code is side-by-side in the PDF (e.g., Producer & Consumer or Thread 1 & Thread 2), structure it cleanly:
+  ```json
+  [
+    "Intro text...",
+    "**Producer:**",
+    { "type": "code", "language": "c", "value": "do {\n  wait(P);\n  ...\n} while (1);" },
+    "**Consumer:**",
+    { "type": "code", "language": "c", "value": "do {\n  wait(R);\n  ...\n} while (1);" },
+    "Question prompt..."
+  ]
+  ```
+
+### 2. Math Blocks
+- For formulas, equations, generating functions, fractions, matrices, and expressions with sets or dots (e.g. `\{a_n\}`, `\dots`, `\begin{pmatrix}`), use explicit `{ "type": "math", "value": "...", "display": false/true }` blocks.
+- **Display math**: For equations on their own line, use `{ "type": "math", "value": "...", "display": true }`.
+- **Options with math**: Prefer explicit math blocks in options when complex:
+  `"A": [{ "type": "math", "value": "\\frac{3}{(1-x)^2}" }]`
+- **Escaping in JSON**: Every backslash in LaTeX is escaped once in JSON: `"\\frac{a}{b}"`, `"\\{a_n\\}"`, `"\\dots"`. Never double-escape into `\\\\dots` or `\\\\{`!
+
+### 3. Plain Sequences and Tuples (Do NOT Wrap in Math)
+- Do NOT wrap plain number sequences (`2, 12, 60, ..., _____`) or disk request tuples (`[120, 72, 2], ...`) inside `$$...$$` with `\text{_____}`.
+- Keep them as clean, natural text strings: `"2, 12, 60, 240, 720, 1440, _____, 0"`.
+
+### 4. No Raw HTML
+- **NEVER** use HTML tags like `<u>`, `<br>`, or `<table>`.
+- Flutter markdown does not support `<u>` and displays literal `<u>isbn</u>` in the UI!
+- For primary keys or emphasis, use markdown bold `**rollno**` or code blocks instead of `<u>`.
+- For multi-line queries or tables, use structured `code` or `table` blocks instead of table cells with `<br>`.
+
+### 5. Markdown Tables
+- Text containing pipe tables (`| col1 | col2 |\n|---|---|...`) auto-converts to `{ "type": "table", "header": [...], "rows": [...] }`.
+- In table cells, prefer readable unicode symbols (e.g. `⊕`, `X̄`, `x²(t)`) or text rather than complex raw LaTeX, so Flutter's `_TableView` renders cleanly.
 
 ---
 
