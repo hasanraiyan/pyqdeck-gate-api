@@ -1,0 +1,1051 @@
+{
+  "paper": "ME",
+  "id": "sv_me_2027",
+  "label": "GATE 2027 syllabus",
+  "fromYear": 2027,
+  "toYear": 2027,
+  "documentUrl": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/ME_GATE2027_Syllabus.pdf",
+  "sections": [
+    {
+      "name": "Subjects",
+      "subjects": [
+        {
+          "id": "engineering-mathematics",
+          "name": "Engineering Mathematics",
+          "topics": [
+            {
+              "id": "me-linear-algebra",
+              "name": "Linear Algebra",
+              "subtopics": [
+                {
+                  "id": "me-matrix-algebra",
+                  "name": "Matrix algebra"
+                },
+                {
+                  "id": "me-systems-of-linear-equations",
+                  "name": "Systems of linear equations"
+                },
+                {
+                  "id": "me-eigenvalues-and-eigenvectors",
+                  "name": "Eigenvalues and eigenvectors"
+                }
+              ]
+            },
+            {
+              "id": "me-calculus",
+              "name": "Calculus",
+              "subtopics": [
+                {
+                  "id": "me-functions-of-single-variable",
+                  "name": "Functions of single variable"
+                },
+                {
+                  "id": "me-limit-continuity-and-differentiability",
+                  "name": "Limit, continuity and differentiability"
+                },
+                {
+                  "id": "me-mean-value-theorems",
+                  "name": "Mean value theorems"
+                },
+                {
+                  "id": "me-indeterminate-forms",
+                  "name": "Indeterminate forms"
+                },
+                {
+                  "id": "me-definite-and-improper-integrals",
+                  "name": "Evaluation of definite and improper integrals"
+                },
+                {
+                  "id": "me-double-and-triple-integrals",
+                  "name": "Double and triple integrals"
+                },
+                {
+                  "id": "me-partial-derivatives",
+                  "name": "Partial derivatives"
+                },
+                {
+                  "id": "me-total-derivative",
+                  "name": "Total derivative"
+                },
+                {
+                  "id": "me-taylor-series",
+                  "name": "Taylor series (in one and two variables)"
+                },
+                {
+                  "id": "me-maxima-and-minima",
+                  "name": "Maxima and minima"
+                },
+                {
+                  "id": "me-fourier-series",
+                  "name": "Fourier series"
+                },
+                {
+                  "id": "me-gradient-divergence-and-curl",
+                  "name": "Gradient, divergence and curl"
+                },
+                {
+                  "id": "me-vector-identities",
+                  "name": "Vector identities"
+                },
+                {
+                  "id": "me-directional-derivatives",
+                  "name": "Directional derivatives"
+                },
+                {
+                  "id": "me-line-surface-and-volume-integrals",
+                  "name": "Line, surface and volume integrals"
+                },
+                {
+                  "id": "me-gauss-stokes-and-green-s-theorems",
+                  "name": "Applications of Gauss, Stokes and Green's theorems"
+                }
+              ]
+            },
+            {
+              "id": "me-differential-equations",
+              "name": "Differential Equations",
+              "subtopics": [
+                {
+                  "id": "me-first-order-equations",
+                  "name": "First order equations (linear and nonlinear)"
+                },
+                {
+                  "id": "me-higher-order-linear-differential-equations",
+                  "name": "Higher order linear differential equations with constant coefficients"
+                },
+                {
+                  "id": "me-euler-cauchy-equation",
+                  "name": "Euler-Cauchy equation"
+                },
+                {
+                  "id": "me-initial-and-boundary-value-problems",
+                  "name": "Initial and boundary value problems"
+                },
+                {
+                  "id": "me-laplace-transforms",
+                  "name": "Laplace transforms"
+                },
+                {
+                  "id": "me-heat-wave-and-laplace-equations",
+                  "name": "Solutions of heat, wave and Laplace's equations"
+                }
+              ]
+            },
+            {
+              "id": "me-complex-variables",
+              "name": "Complex Variables",
+              "subtopics": [
+                {
+                  "id": "me-analytic-functions",
+                  "name": "Analytic functions"
+                },
+                {
+                  "id": "me-cauchy-riemann-equations",
+                  "name": "Cauchy-Riemann equations"
+                },
+                {
+                  "id": "me-cauchy-s-integral-theorem-and-contour-integral-formula",
+                  "name": "Cauchy's integral theorem and contour integral formula"
+                },
+                {
+                  "id": "me-taylor-and-laurent-series",
+                  "name": "Taylor and Laurent series"
+                }
+              ]
+            },
+            {
+              "id": "me-probability-and-statistics",
+              "name": "Probability and Statistics",
+              "subtopics": [
+                {
+                  "id": "me-definitions-of-probability",
+                  "name": "Definitions of probability"
+                },
+                {
+                  "id": "me-sampling-theorems",
+                  "name": "Sampling theorems"
+                },
+                {
+                  "id": "me-conditional-probability",
+                  "name": "Conditional probability"
+                },
+                {
+                  "id": "me-mean-median-mode-and-standard-deviation",
+                  "name": "Mean, median, mode and standard deviation"
+                },
+                {
+                  "id": "me-random-variables",
+                  "name": "Random variables"
+                },
+                {
+                  "id": "me-binomial-poisson-and-normal-distributions",
+                  "name": "Binomial, Poisson and normal distributions"
+                }
+              ]
+            },
+            {
+              "id": "me-numerical-methods",
+              "name": "Numerical Methods",
+              "subtopics": [
+                {
+                  "id": "me-numerical-solutions-of-algebraic-equations",
+                  "name": "Numerical solutions of linear and non-linear algebraic equations"
+                },
+                {
+                  "id": "me-trapezoidal-and-simpson-s-rules",
+                  "name": "Integration by trapezoidal and Simpson's rules"
+                },
+                {
+                  "id": "me-single-and-multi-step-methods-for-odes",
+                  "name": "Single and multi-step methods for ordinary differential equations"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "applied-mechanics-and-design",
+          "name": "Applied Mechanics and Design",
+          "topics": [
+            {
+              "id": "me-engineering-mechanics",
+              "name": "Engineering Mechanics",
+              "subtopics": [
+                {
+                  "id": "me-free-body-diagrams-and-equilibrium",
+                  "name": "Free-body diagrams and equilibrium"
+                },
+                {
+                  "id": "me-friction-and-its-applications",
+                  "name": "Friction and its applications including rolling resistance, belt-pulley, brakes, clutches, screw jack, wedge and vehicles"
+                },
+                {
+                  "id": "me-plane-trusses-and-frames",
+                  "name": "Plane trusses and frames"
+                },
+                {
+                  "id": "me-virtual-work",
+                  "name": "Virtual work"
+                },
+                {
+                  "id": "me-kinematics-and-dynamics-of-rigid-bodies",
+                  "name": "Kinematics and dynamics of rigid bodies in plane motion"
+                },
+                {
+                  "id": "me-impulse-and-momentum",
+                  "name": "Impulse and momentum (linear and angular)"
+                },
+                {
+                  "id": "me-energy-formulations",
+                  "name": "Energy formulations"
+                }
+              ]
+            },
+            {
+              "id": "me-mechanics-of-materials",
+              "name": "Mechanics of Materials",
+              "subtopics": [
+                {
+                  "id": "me-stress-and-strain",
+                  "name": "Stress and strain"
+                },
+                {
+                  "id": "me-elastic-constants-and-their-relationships",
+                  "name": "Elastic constants and their relationships"
+                },
+                {
+                  "id": "me-stress-and-strain-transformations-in-2d",
+                  "name": "Stress and strain components transformations in 2D"
+                },
+                {
+                  "id": "me-mohr-s-circle",
+                  "name": "Mohr's circle for plane stress and plane strain"
+                },
+                {
+                  "id": "me-thin-walled-pressure-vessels",
+                  "name": "Thin-walled pressure vessels"
+                },
+                {
+                  "id": "me-shear-force-and-bending-moment-diagrams",
+                  "name": "Shear force and bending moment diagrams"
+                },
+                {
+                  "id": "me-bending-and-shear-stresses",
+                  "name": "Bending and shear stresses"
+                },
+                {
+                  "id": "me-shear-centre",
+                  "name": "Concept of shear centre"
+                },
+                {
+                  "id": "me-deflection-of-beams",
+                  "name": "Deflection of beams"
+                },
+                {
+                  "id": "me-torsion-of-circular-shafts",
+                  "name": "Torsion of circular shafts"
+                },
+                {
+                  "id": "me-euler-s-theory-of-columns",
+                  "name": "Euler's theory of columns"
+                },
+                {
+                  "id": "me-energy-methods",
+                  "name": "Energy methods"
+                },
+                {
+                  "id": "me-thermal-stresses",
+                  "name": "Thermal stresses"
+                },
+                {
+                  "id": "me-strain-gauges-and-rosettes",
+                  "name": "Strain gauges and rosettes"
+                },
+                {
+                  "id": "me-mechanical-properties-of-materials",
+                  "name": "Mechanical properties of materials, toughness, hardness and impact strength"
+                }
+              ]
+            },
+            {
+              "id": "me-theory-of-machines",
+              "name": "Theory of Machines",
+              "subtopics": [
+                {
+                  "id": "me-displacement-velocity-and-acceleration-analysis",
+                  "name": "Displacement, velocity and acceleration analysis of plane mechanisms"
+                },
+                {
+                  "id": "me-dynamic-analysis-of-linkages",
+                  "name": "Dynamic analysis of linkages"
+                },
+                {
+                  "id": "me-cams",
+                  "name": "Cams"
+                },
+                {
+                  "id": "me-gears-and-gear-trains",
+                  "name": "Gears and gear trains"
+                },
+                {
+                  "id": "me-flywheels-and-governors",
+                  "name": "Flywheels and governors"
+                },
+                {
+                  "id": "me-balancing-of-reciprocating-and-rotating-masses",
+                  "name": "Balancing of reciprocating and rotating masses"
+                },
+                {
+                  "id": "me-gyroscope",
+                  "name": "Gyroscope"
+                }
+              ]
+            },
+            {
+              "id": "me-vibrations",
+              "name": "Vibrations",
+              "subtopics": [
+                {
+                  "id": "me-free-and-forced-vibration-of-linear-systems",
+                  "name": "Free and forced vibration of linear systems with single and two degrees of freedom"
+                },
+                {
+                  "id": "me-damping-estimation-and-effects",
+                  "name": "Damping estimation and effects"
+                },
+                {
+                  "id": "me-vibration-isolation-and-transmissibility-ratio",
+                  "name": "Vibration isolation and transmissibility ratio"
+                },
+                {
+                  "id": "me-resonance",
+                  "name": "Resonance"
+                },
+                {
+                  "id": "me-critical-speeds-of-shafts",
+                  "name": "Critical speeds of shafts"
+                },
+                {
+                  "id": "me-control-system-pid-controller-transfer-function",
+                  "name": "Control system, PID controller and transfer function"
+                }
+              ]
+            },
+            {
+              "id": "me-machine-design",
+              "name": "Machine Design",
+              "subtopics": [
+                {
+                  "id": "me-design-for-static-and-dynamic-loading",
+                  "name": "Design for static and dynamic loading"
+                },
+                {
+                  "id": "me-failure-theories",
+                  "name": "Failure theories"
+                },
+                {
+                  "id": "me-fatigue-strength-and-s-n-diagram",
+                  "name": "Fatigue strength and the S-N diagram"
+                },
+                {
+                  "id": "me-bolted-riveted-and-welded-joints",
+                  "name": "Bolted, riveted and welded joints"
+                },
+                {
+                  "id": "me-shafts-gears-and-belt-drives",
+                  "name": "Shafts, gears and belt drives"
+                },
+                {
+                  "id": "me-rolling-and-sliding-contact-bearings",
+                  "name": "Rolling and sliding contact bearings"
+                },
+                {
+                  "id": "me-brakes-and-clutches",
+                  "name": "Brakes and clutches"
+                },
+                {
+                  "id": "me-springs",
+                  "name": "Springs"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fluid-mechanics-and-thermal-sciences",
+          "name": "Fluid Mechanics and Thermal Sciences",
+          "topics": [
+            {
+              "id": "me-fluid-mechanics",
+              "name": "Fluid Mechanics",
+              "subtopics": [
+                {
+                  "id": "me-fluid-properties",
+                  "name": "Fluid properties"
+                },
+                {
+                  "id": "me-fluid-statics-and-forces-on-submerged-bodies",
+                  "name": "Fluid statics and forces on submerged bodies"
+                },
+                {
+                  "id": "me-stability-of-floating-bodies",
+                  "name": "Stability of floating bodies"
+                },
+                {
+                  "id": "me-control-volume-analysis-of-mass-momentum-and-energy",
+                  "name": "Control-volume analysis of mass, momentum and energy"
+                },
+                {
+                  "id": "me-fluid-acceleration",
+                  "name": "Fluid acceleration"
+                },
+                {
+                  "id": "me-differential-equations-of-continuity-and-momentum",
+                  "name": "Differential equations of continuity and momentum"
+                },
+                {
+                  "id": "me-velocity-potential",
+                  "name": "Concept of velocity potential"
+                },
+                {
+                  "id": "me-bernoulli-s-equation",
+                  "name": "Bernoulli's equation"
+                },
+                {
+                  "id": "me-dimensional-analysis",
+                  "name": "Dimensional analysis"
+                },
+                {
+                  "id": "me-viscous-flow-of-incompressible-fluids",
+                  "name": "Viscous flow of incompressible fluids"
+                },
+                {
+                  "id": "me-boundary-layer",
+                  "name": "Boundary layer"
+                },
+                {
+                  "id": "me-elementary-turbulent-flow",
+                  "name": "Elementary turbulent flow"
+                },
+                {
+                  "id": "me-flow-through-pipes",
+                  "name": "Flow through pipes"
+                },
+                {
+                  "id": "me-head-losses-in-pipes-bends-and-fittings",
+                  "name": "Head losses in pipes, bends and fittings"
+                },
+                {
+                  "id": "me-one-dimensional-compressible-fluid-flow",
+                  "name": "One dimensional high speed compressible fluid flow"
+                },
+                {
+                  "id": "me-flow-through-converging-and-diverging-nozzles",
+                  "name": "Flow through converging and converging-diverging nozzles"
+                }
+              ]
+            },
+            {
+              "id": "me-heat-transfer",
+              "name": "Heat Transfer",
+              "subtopics": [
+                {
+                  "id": "me-modes-of-heat-transfer",
+                  "name": "Modes of heat transfer"
+                },
+                {
+                  "id": "me-one-dimensional-heat-conduction",
+                  "name": "One dimensional heat conduction"
+                },
+                {
+                  "id": "me-resistance-concept-and-electrical-analogy",
+                  "name": "Resistance concept and electrical analogy"
+                },
+                {
+                  "id": "me-heat-transfer-through-fins",
+                  "name": "Heat transfer through fins"
+                },
+                {
+                  "id": "me-unsteady-heat-conduction",
+                  "name": "Unsteady heat conduction"
+                },
+                {
+                  "id": "me-lumped-parameter-system",
+                  "name": "Lumped parameter system"
+                },
+                {
+                  "id": "me-thermal-boundary-layer",
+                  "name": "Thermal boundary layer"
+                },
+                {
+                  "id": "me-dimensionless-parameters-in-convective-heat-transfer",
+                  "name": "Dimensionless parameters in free and forced convective heat transfer"
+                },
+                {
+                  "id": "me-heat-transfer-correlations",
+                  "name": "Heat transfer correlations for flow over flat plates and through pipes"
+                },
+                {
+                  "id": "me-boiling-and-condensation",
+                  "name": "Boiling and condensation"
+                },
+                {
+                  "id": "me-effect-of-turbulence",
+                  "name": "Effect of turbulence"
+                },
+                {
+                  "id": "me-heat-exchanger-performance-lmtd-and-ntu-methods",
+                  "name": "Heat exchanger performance, LMTD and NTU methods"
+                },
+                {
+                  "id": "me-radiative-heat-transfer",
+                  "name": "Radiative heat transfer"
+                },
+                {
+                  "id": "me-stefan-boltzmann-law",
+                  "name": "Stefan-Boltzmann law"
+                },
+                {
+                  "id": "me-wien-s-displacement-law",
+                  "name": "Wien's displacement law"
+                },
+                {
+                  "id": "me-black-and-grey-surfaces",
+                  "name": "Black and grey surfaces"
+                },
+                {
+                  "id": "me-view-factors",
+                  "name": "View factors"
+                },
+                {
+                  "id": "me-radiation-network-analysis",
+                  "name": "Radiation network analysis"
+                }
+              ]
+            },
+            {
+              "id": "me-thermodynamics",
+              "name": "Thermodynamics",
+              "subtopics": [
+                {
+                  "id": "me-thermodynamic-systems-and-processes",
+                  "name": "Thermodynamic systems and processes"
+                },
+                {
+                  "id": "me-properties-of-pure-substances",
+                  "name": "Properties of pure substances"
+                },
+                {
+                  "id": "me-behaviour-of-ideal-and-real-gases",
+                  "name": "Behaviour of ideal and real gases"
+                },
+                {
+                  "id": "me-zeroth-first-and-second-laws-of-thermodynamics",
+                  "name": "Zeroth, first and second laws of thermodynamics"
+                },
+                {
+                  "id": "me-work-heat-energy-and-entropy-changes",
+                  "name": "Calculation of work, heat, energy changes and entropy changes"
+                },
+                {
+                  "id": "me-analysis-of-closed-and-open-systems",
+                  "name": "Analysis of closed and open systems"
+                },
+                {
+                  "id": "me-thermodynamic-property-charts-and-tables",
+                  "name": "Thermodynamic property charts and tables"
+                },
+                {
+                  "id": "me-availability-and-irreversibility",
+                  "name": "Availability and irreversibility"
+                },
+                {
+                  "id": "me-thermodynamic-relations",
+                  "name": "Thermodynamic relations"
+                }
+              ]
+            },
+            {
+              "id": "me-applications",
+              "name": "Applications",
+              "subtopics": [
+                {
+                  "id": "me-power-engineering-vapour-and-gas-power-cycles",
+                  "name": "Power Engineering: vapour and gas power cycles"
+                },
+                {
+                  "id": "me-regeneration-and-reheat",
+                  "name": "Concepts of regeneration and reheat"
+                },
+                {
+                  "id": "me-ic-engines-air-standard-otto-diesel-and-dual-cycles",
+                  "name": "I.C. Engines: air-standard Otto, Diesel and dual cycles"
+                },
+                {
+                  "id": "me-combustion-air-fuel-ratio-and-equivalence-ratio",
+                  "name": "Basics of Combustion: air-fuel ratio and equivalence ratio"
+                },
+                {
+                  "id": "me-vapour-and-gas-refrigeration-and-heat-pump-cycles",
+                  "name": "Vapour and gas refrigeration and heat pump cycles"
+                },
+                {
+                  "id": "me-properties-of-moist-air-and-psychrometric-chart",
+                  "name": "Properties of moist air and psychrometric chart"
+                },
+                {
+                  "id": "me-basic-psychrometric-processes",
+                  "name": "Basic psychrometric processes"
+                },
+                {
+                  "id": "me-turbomachinery-impulse-and-reaction-principles",
+                  "name": "Turbomachinery: impulse and reaction principles"
+                },
+                {
+                  "id": "me-velocity-diagrams",
+                  "name": "Velocity diagrams"
+                },
+                {
+                  "id": "me-pelton-wheel-francis-and-kaplan-turbines",
+                  "name": "Pelton-wheel, Francis and Kaplan turbines"
+                },
+                {
+                  "id": "me-steam-and-gas-turbines",
+                  "name": "Steam and gas turbines"
+                },
+                {
+                  "id": "me-air-and-gas-compressors",
+                  "name": "Air and gas compressors"
+                },
+                {
+                  "id": "me-pumps-and-pump-characteristics",
+                  "name": "Pumps and pump characteristics"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "materials-manufacturing-and-industrial-engineering",
+          "name": "Materials, Manufacturing and Industrial Engineering",
+          "topics": [
+            {
+              "id": "me-engineering-materials",
+              "name": "Engineering Materials",
+              "subtopics": [
+                {
+                  "id": "me-crystal-structure-of-common-metals",
+                  "name": "Crystal structure of common metals"
+                },
+                {
+                  "id": "me-phase-diagrams",
+                  "name": "Phase diagrams"
+                },
+                {
+                  "id": "me-heat-treatment",
+                  "name": "Heat treatment"
+                },
+                {
+                  "id": "me-properties-of-metals-alloys-polymers-composites-ceramics",
+                  "name": "Properties and applications of metals, alloys, polymers, composites and ceramics"
+                },
+                {
+                  "id": "me-engineering-and-true-stress-strain-diagrams",
+                  "name": "Engineering and true stress-strain diagrams"
+                }
+              ]
+            },
+            {
+              "id": "me-casting-forming-and-joining-processes",
+              "name": "Casting, Forming and Joining Processes",
+              "subtopics": [
+                {
+                  "id": "me-types-of-casting-processes",
+                  "name": "Different types of casting processes"
+                },
+                {
+                  "id": "me-patterns-moulds-and-core",
+                  "name": "Patterns, moulds and core"
+                },
+                {
+                  "id": "me-solidification-and-cooling",
+                  "name": "Solidification and cooling"
+                },
+                {
+                  "id": "me-riser-and-gating-design",
+                  "name": "Riser and gating design"
+                },
+                {
+                  "id": "me-casting-defects",
+                  "name": "Casting defects"
+                },
+                {
+                  "id": "me-plastic-deformation-and-yield-criteria",
+                  "name": "Plastic deformation and yield criteria"
+                },
+                {
+                  "id": "me-hot-working-and-cold-working",
+                  "name": "Hot working and cold working"
+                },
+                {
+                  "id": "me-bulk-forming-and-sheet-forming-processes",
+                  "name": "Principles of bulk forming and sheet forming processes"
+                },
+                {
+                  "id": "me-load-estimation-in-forming-processes",
+                  "name": "Estimation of load in forming processes"
+                },
+                {
+                  "id": "me-powder-metallurgy",
+                  "name": "Fundamentals of powder metallurgy and its applications"
+                },
+                {
+                  "id": "me-principles-of-welding-brazing-and-soldering",
+                  "name": "Principles of welding, brazing and soldering"
+                },
+                {
+                  "id": "me-solid-state-welding-and-adhesive-bonding",
+                  "name": "Solid-state welding processes and adhesive bonding"
+                },
+                {
+                  "id": "me-non-destructive-testing-methods",
+                  "name": "Non-destructive testing methods"
+                }
+              ]
+            },
+            {
+              "id": "me-machining-and-machine-tool-operations",
+              "name": "Machining and Machine Tool Operations",
+              "subtopics": [
+                {
+                  "id": "me-basic-machining-operations-and-machine-tools",
+                  "name": "Basic machining operations and machine tools"
+                },
+                {
+                  "id": "me-single-point-and-multipoint-cutting-tools",
+                  "name": "Single-point and multipoint cutting tools"
+                },
+                {
+                  "id": "me-geometry-of-single-point-turning-tools",
+                  "name": "Geometry of single-point turning tools"
+                },
+                {
+                  "id": "me-asa-and-ors-systems",
+                  "name": "ASA and ORS systems"
+                },
+                {
+                  "id": "me-mechanics-of-machining",
+                  "name": "Mechanics of machining"
+                },
+                {
+                  "id": "me-cutting-tool-materials",
+                  "name": "Cutting tool materials"
+                },
+                {
+                  "id": "me-tool-life-and-tool-wear",
+                  "name": "Tool life and tool wear"
+                },
+                {
+                  "id": "me-economics-of-machining",
+                  "name": "Economics of machining"
+                },
+                {
+                  "id": "me-abrasive-machining-processes",
+                  "name": "Abrasive machining processes"
+                },
+                {
+                  "id": "me-non-traditional-machining-processes",
+                  "name": "Principles and applications of non-traditional machining processes"
+                },
+                {
+                  "id": "me-work-holding-jigs-and-fixtures",
+                  "name": "Principles of work holding, jigs and fixtures"
+                }
+              ]
+            },
+            {
+              "id": "me-additive-manufacturing",
+              "name": "Additive Manufacturing",
+              "subtopics": [
+                {
+                  "id": "me-additive-manufacturing-processes",
+                  "name": "Principles of different types of additive manufacturing processes"
+                },
+                {
+                  "id": "me-additively-manufactured-products",
+                  "name": "Additively manufactured products: advantages, limitations and applications"
+                }
+              ]
+            },
+            {
+              "id": "me-metrology-and-inspection",
+              "name": "Metrology and Inspection",
+              "subtopics": [
+                {
+                  "id": "me-limits-fits-and-tolerances",
+                  "name": "Limits, fits and tolerances"
+                },
+                {
+                  "id": "me-linear-and-angular-measurements",
+                  "name": "Linear and angular measurements"
+                },
+                {
+                  "id": "me-comparators",
+                  "name": "Comparators"
+                },
+                {
+                  "id": "me-interferometry",
+                  "name": "Interferometry"
+                },
+                {
+                  "id": "me-form-and-finish-measurement",
+                  "name": "Form and finish measurement"
+                },
+                {
+                  "id": "me-alignment-and-testing-methods",
+                  "name": "Alignment and testing methods"
+                },
+                {
+                  "id": "me-tolerance-analysis-in-manufacturing-and-assembly",
+                  "name": "Tolerance analysis in manufacturing and assembly"
+                },
+                {
+                  "id": "me-coordinate-measuring-machine",
+                  "name": "Principle of coordinate-measuring machine (CMM)"
+                }
+              ]
+            },
+            {
+              "id": "me-computer-aided-manufacturing-and-automation",
+              "name": "Computer Aided Manufacturing and Automation",
+              "subtopics": [
+                {
+                  "id": "me-cad-cam-and-integration-tools",
+                  "name": "Basic concepts of CAD/CAM and their integration tools"
+                },
+                {
+                  "id": "me-nc-cnc-machines-and-cnc-programming",
+                  "name": "NC/CNC machines and CNC programming"
+                },
+                {
+                  "id": "me-pneumatic-electro-pneumatic-and-hydraulic-actuators",
+                  "name": "Pneumatic, electro-pneumatic and hydraulic actuators for automation"
+                },
+                {
+                  "id": "me-programmable-logic-controllers",
+                  "name": "Programmable logic controllers"
+                }
+              ]
+            },
+            {
+              "id": "me-production-planning-and-control",
+              "name": "Production Planning and Control",
+              "subtopics": [
+                {
+                  "id": "me-work-study",
+                  "name": "Work study"
+                },
+                {
+                  "id": "me-productivity",
+                  "name": "Productivity"
+                },
+                {
+                  "id": "me-forecasting-models",
+                  "name": "Forecasting models"
+                },
+                {
+                  "id": "me-aggregate-production-planning",
+                  "name": "Aggregate production planning"
+                },
+                {
+                  "id": "me-scheduling",
+                  "name": "Scheduling"
+                },
+                {
+                  "id": "me-materials-requirement-planning",
+                  "name": "Materials requirement planning"
+                },
+                {
+                  "id": "me-six-sigma",
+                  "name": "Six sigma"
+                },
+                {
+                  "id": "me-lean-manufacturing",
+                  "name": "Lean manufacturing"
+                },
+                {
+                  "id": "me-inventory-control",
+                  "name": "Inventory control: deterministic models"
+                },
+                {
+                  "id": "me-safety-stock-and-inventory-control-systems",
+                  "name": "Safety stock and inventory control systems"
+                },
+                {
+                  "id": "me-quality-and-reliability-concepts",
+                  "name": "Quality and reliability concepts for product lifecycle analysis"
+                }
+              ]
+            },
+            {
+              "id": "me-operations-research",
+              "name": "Operations Research",
+              "subtopics": [
+                {
+                  "id": "me-linear-programming",
+                  "name": "Linear programming"
+                },
+                {
+                  "id": "me-simplex-method",
+                  "name": "Simplex method"
+                },
+                {
+                  "id": "me-transportation",
+                  "name": "Transportation"
+                },
+                {
+                  "id": "me-assignment",
+                  "name": "Assignment"
+                },
+                {
+                  "id": "me-network-flow-models",
+                  "name": "Network flow models"
+                },
+                {
+                  "id": "me-simple-queuing-models",
+                  "name": "Simple queuing models"
+                },
+                {
+                  "id": "me-pert-and-cpm",
+                  "name": "PERT and CPM"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "general-aptitude",
+          "name": "General Aptitude",
+          "topics": [
+            {
+              "id": "ga-verbal-aptitude",
+              "name": "Verbal Aptitude",
+              "subtopics": [
+                {
+                  "id": "ga-basic-english-grammar-tenses-articles-adjectives-preposition",
+                  "name": "Basic English grammar (tenses, articles, adjectives, prepositions, conjunctions, verb-noun agreement)"
+                },
+                {
+                  "id": "ga-basic-vocabulary-words-idioms-and-phrases-in-context",
+                  "name": "Basic vocabulary: words, idioms and phrases in context"
+                },
+                {
+                  "id": "ga-reading-and-comprehension",
+                  "name": "Reading and comprehension"
+                },
+                {
+                  "id": "ga-narrative-sequencing",
+                  "name": "Narrative sequencing"
+                }
+              ]
+            },
+            {
+              "id": "ga-quantitative-aptitude",
+              "name": "Quantitative Aptitude",
+              "subtopics": [
+                {
+                  "id": "ga-data-interpretation-graphs-plots-maps-and-tables",
+                  "name": "Data interpretation (graphs, plots, maps and tables)"
+                },
+                {
+                  "id": "ga-numerical-computation-and-estimation",
+                  "name": "Numerical computation and estimation"
+                },
+                {
+                  "id": "ga-mensuration-and-geometry",
+                  "name": "Mensuration and geometry"
+                },
+                {
+                  "id": "ga-elementary-statistics-and-probability",
+                  "name": "Elementary statistics and probability"
+                }
+              ]
+            },
+            {
+              "id": "ga-analytical-aptitude",
+              "name": "Analytical Aptitude",
+              "subtopics": [
+                {
+                  "id": "ga-logic-deduction-and-induction",
+                  "name": "Logic: deduction and induction"
+                },
+                {
+                  "id": "ga-analogy",
+                  "name": "Analogy"
+                },
+                {
+                  "id": "ga-numerical-relations-and-reasoning",
+                  "name": "Numerical relations and reasoning"
+                }
+              ]
+            },
+            {
+              "id": "ga-spatial-aptitude",
+              "name": "Spatial Aptitude",
+              "subtopics": [
+                {
+                  "id": "ga-transformation-of-shapes-translation-rotation-scaling-mirror",
+                  "name": "Transformation of shapes (translation, rotation, scaling, mirroring, assembling, grouping)"
+                },
+                {
+                  "id": "ga-paper-folding-cutting-and-patterns-in-2-and-3-dimensions",
+                  "name": "Paper folding, cutting, and patterns in 2 and 3 dimensions"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
