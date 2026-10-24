@@ -931,6 +931,55 @@
     "altText": "Digital circuit: the input goes directly to one NAND gate and through a NOT gate to a second NAND gate; the two NAND gates are cross-coupled, and the output is taken at the first NAND gate"
   },
   {
+    "id": "cs18_q09",
+    "url": "/static/images/cs18_q09.png",
+    "width": 604,
+    "height": 560,
+    "altText": "Geometric figure showing two intersecting triangles forming quadrilateral ABCD with extensions to vertices E and F, with angles DEC and BFC"
+  },
+  {
+    "id": "cs18_q13",
+    "url": "/static/images/cs18_q13.png",
+    "width": 1050,
+    "height": 236,
+    "altText": "Queue implementation using a singly linked list with head pointer at the first node and tail pointer at the last node"
+  },
+  {
+    "id": "cs18_q28",
+    "url": "/static/images/cs18_q28.png",
+    "width": 528,
+    "height": 366,
+    "altText": "Graph with 6 vertices a, b, c, d, e, f for chromatic number determination"
+  },
+  {
+    "id": "cs18_q32",
+    "url": "/static/images/cs18_q32.png",
+    "width": 765,
+    "height": 222,
+    "altText": "Sequential circuit with two cascaded positive edge-triggered D flip-flops with inputs 'in' and 'clock' and output 'out'"
+  },
+  {
+    "id": "cs18_q48",
+    "url": "/static/images/cs18_q48.png",
+    "width": 495,
+    "height": 429,
+    "altText": "Parse tree for the expression a # b $ c $ d # e # f with nodes # and $"
+  },
+  {
+    "id": "cs18_q57",
+    "url": "/static/images/cs18_q57.png",
+    "width": 539,
+    "height": 464,
+    "altText": "Undirected graph with 5 vertices and weighted edges (weights 4, 1, 3, 4, 5, and x)"
+  },
+  {
+    "id": "cs18_q62",
+    "url": "/static/images/cs18_q62.png",
+    "width": 656,
+    "height": 202,
+    "altText": "Finite automaton over alphabet {0} with three states: initial accepting state, second accepting state, and third non-accepting state"
+  },
+  {
     "id": "cs19_q07",
     "url": "/static/images/cs19_q07.png",
     "width": 1080,
@@ -2086,6 +2135,377 @@
     "altText": "Three concept hierarchies drawn as vertical chains: Year, Month, Day for time; Country, State, City for location; Item Category, Item Type, Item for product"
   },
   {
+    "id": "in21_q02",
+    "url": "/static/images/in21_q02.png",
+    "width": 639,
+    "height": 525,
+    "altText": "Axes with the word TRIANGLE written in the first quadrant"
+  },
+  {
+    "id": "in21_q02_a",
+    "url": "/static/images/in21_q02_a.png",
+    "width": 600,
+    "height": 177,
+    "altText": "Option A: mirror reflection of TRIANGLE"
+  },
+  {
+    "id": "in21_q02_b",
+    "url": "/static/images/in21_q02_b.png",
+    "width": 600,
+    "height": 168,
+    "altText": "Option B: mirror reflection of TRIANGLE"
+  },
+  {
+    "id": "in21_q02_c",
+    "url": "/static/images/in21_q02_c.png",
+    "width": 600,
+    "height": 189,
+    "altText": "Option C: mirror reflection of TRIANGLE"
+  },
+  {
+    "id": "in21_q02_d",
+    "url": "/static/images/in21_q02_d.png",
+    "width": 600,
+    "height": 117,
+    "altText": "Option D: mirror reflection of TRIANGLE"
+  },
+  {
+    "id": "in21_q08",
+    "url": "/static/images/in21_q08.png",
+    "width": 690,
+    "height": 510,
+    "altText": "Five-pointed star formed by five line segments PR, PS, QS, QT, and RT with angle theta at top vertex P"
+  },
+  {
+    "id": "in21_q14_inp",
+    "url": "/static/images/in21_q14_inp.png",
+    "width": 510,
+    "height": 315,
+    "altText": "Discrete-time input signal x[n] with stems at n=0 with height 1 and n=1 with height 2"
+  },
+  {
+    "id": "in21_q14_sys",
+    "url": "/static/images/in21_q14_sys.png",
+    "width": 870,
+    "height": 345,
+    "altText": "Block diagram of an LTI system h with input impulse at 0 of height 1 and output response having stems at 0, 1, 2 with heights 1, 2, 1"
+  },
+  {
+    "id": "in21_q24",
+    "url": "/static/images/in21_q24.png",
+    "width": 999,
+    "height": 480,
+    "altText": "Ideal OpAmp circuit with diode in feedback and AC input source vs = 0.4 sin(100 pi t)"
+  },
+  {
+    "id": "in21_q25",
+    "url": "/static/images/in21_q25.png",
+    "width": 780,
+    "height": 510,
+    "altText": "Darlington transistor pair Q1 and Q2 with gains beta1 = 99, beta2 = 49 and emitter current 50 mA"
+  },
+  {
+    "id": "in21_q39",
+    "url": "/static/images/in21_q39.png",
+    "width": 675,
+    "height": 261,
+    "altText": "Unity feedback block diagram with PID controller C(s) in cascade with plant G(s)"
+  },
+  {
+    "id": "in21_q40",
+    "url": "/static/images/in21_q40.png",
+    "width": 765,
+    "height": 666,
+    "altText": "OpAmp circuit with four 10 kOhm resistors, load resistor RL to ground, and 1 V input to non-inverting terminal"
+  },
+  {
+    "id": "in21_q43",
+    "url": "/static/images/in21_q43.png",
+    "width": 795,
+    "height": 345,
+    "altText": "J-type thermocouple with junction temperature theta_x and reference theta_Ref connected to Instrumentation Amplifier with gain G=20"
+  },
+  {
+    "id": "in21_q44",
+    "url": "/static/images/in21_q44.png",
+    "width": 780,
+    "height": 531,
+    "altText": "Concrete water tank filled with water from depth 2 m to x m with laser and detector at ground level 0 m"
+  },
+  {
+    "id": "in21_q45",
+    "url": "/static/images/in21_q45.png",
+    "width": 810,
+    "height": 612,
+    "altText": "4 to 1 multiplexer with inputs I3=Z W_bar, I2=Z W, I1=0, I0=Z_bar+W and selectors S1=X, S0=Y"
+  },
+  {
+    "id": "in21_q46",
+    "url": "/static/images/in21_q46.png",
+    "width": 1086,
+    "height": 384,
+    "altText": "Synchronous sequential circuit with J-K flip-flop A and T flip-flop B driven by Clock"
+  },
+  {
+    "id": "in21_q49",
+    "url": "/static/images/in21_q49.png",
+    "width": 1005,
+    "height": 354,
+    "altText": "Electrically conductive bar of square cross-section resting on a plane surface under uniform downward magnetic field B and horizontal acceleration along x-axis"
+  },
+  {
+    "id": "in21_q54_sig",
+    "url": "/static/images/in21_q54_sig.png",
+    "width": 960,
+    "height": 351,
+    "altText": "Discrete-time input signal sequence with repeated amplitude values 0, 1, 2, 3, 1, 0"
+  },
+  {
+    "id": "in21_q54_tap",
+    "url": "/static/images/in21_q54_tap.png",
+    "width": 480,
+    "height": 375,
+    "altText": "Discrete-time FIR filter impulse response taps at -1, 0, 1 with values -1, 2, -1"
+  },
+  {
+    "id": "in21_q57",
+    "url": "/static/images/in21_q57.png",
+    "width": 900,
+    "height": 534,
+    "altText": "OpAmp circuit with T-network feedback containing two 10 kOhm resistors and one 1 kOhm resistor, 12 kOhm input resistor to ground, and 50 mV non-inverting input"
+  },
+  {
+    "id": "in21_q58",
+    "url": "/static/images/in21_q58.png",
+    "width": 840,
+    "height": 645,
+    "altText": "Multi-output BJT current mirror driven by 1.25 mA reference current source connected to four matched transistors with current gain beta = 20"
+  },
+  {
+    "id": "in21_q59",
+    "url": "/static/images/in21_q59.png",
+    "width": 840,
+    "height": 510,
+    "altText": "Two-wattmeter method W1 and W2 measuring power in a 400 V three-phase three-wire RYB sequence star-connected balanced load Z"
+  },
+  {
+    "id": "in21_q62",
+    "url": "/static/images/in21_q62.png",
+    "width": 780,
+    "height": 600,
+    "altText": "Kelvin double bridge circuit with resistors R1 = 100 Ohm, R2 = 110 Ohm, R3 = 90 Ohm, ratio arms RA and RB, yoke resistor 1 Ohm, and unknown resistor R4"
+  },
+  {
+    "id": "in21_q63",
+    "url": "/static/images/in21_q63.png",
+    "width": 480,
+    "height": 720,
+    "altText": "Full bridge strain gage circuit excited by 1 mA constant current source with four active gages R1, R2, R3, R4"
+  },
+  {
+    "id": "in21_q65",
+    "url": "/static/images/in21_q65.png",
+    "width": 1035,
+    "height": 480,
+    "altText": "Large multimode optical fiber with core and cladding, middle cladding section replaced by liquid for refractive index sensing, illuminated by LED and projecting 1 cm radius spot onto paper 1 cm away"
+  },
+  {
+    "id": "in22_q05",
+    "url": "/static/images/in22_q05.png",
+    "width": 500,
+    "height": 480,
+    "altText": "Top view schematic of building rooms and doors from point P to Q"
+  },
+  {
+    "id": "in22_q07",
+    "url": "/static/images/in22_q07.png",
+    "width": 1634,
+    "height": 920,
+    "altText": "Two eight-sector spinning arrow disks numbered 1 through 8"
+  },
+  {
+    "id": "in22_q10_a",
+    "url": "/static/images/in22_q10_a.png",
+    "width": 798,
+    "height": 273,
+    "altText": "Option A puzzle pieces"
+  },
+  {
+    "id": "in22_q10_b",
+    "url": "/static/images/in22_q10_b.png",
+    "width": 798,
+    "height": 273,
+    "altText": "Option B puzzle pieces"
+  },
+  {
+    "id": "in22_q10_c",
+    "url": "/static/images/in22_q10_c.png",
+    "width": 798,
+    "height": 273,
+    "altText": "Option C puzzle pieces"
+  },
+  {
+    "id": "in22_q10_d",
+    "url": "/static/images/in22_q10_d.png",
+    "width": 798,
+    "height": 273,
+    "altText": "Option D puzzle pieces"
+  },
+  {
+    "id": "in22_q19",
+    "url": "/static/images/in22_q19.png",
+    "width": 1685,
+    "height": 937,
+    "altText": "Chromel-Alumel thermocouple circuit with copper wire extensions"
+  },
+  {
+    "id": "in22_q21",
+    "url": "/static/images/in22_q21.png",
+    "width": 662,
+    "height": 854,
+    "altText": "Logic block diagram with inputs A, B and output F"
+  },
+  {
+    "id": "in22_q23",
+    "url": "/static/images/in22_q23.png",
+    "width": 1336,
+    "height": 614,
+    "altText": "Digital logic circuit with NOR, NAND and NOT gates"
+  },
+  {
+    "id": "in22_q31",
+    "url": "/static/images/in22_q31.png",
+    "width": 809,
+    "height": 362,
+    "altText": "Zener diode 4V voltage regulator circuit with load RL"
+  },
+  {
+    "id": "in22_q33",
+    "url": "/static/images/in22_q33.png",
+    "width": 722,
+    "height": 302,
+    "altText": "RLC bandpass filter circuit with R0, L0, C0"
+  },
+  {
+    "id": "in22_q36",
+    "url": "/static/images/in22_q36.png",
+    "width": 1162,
+    "height": 464,
+    "altText": "Input signal Vin(t) triangular waveform and diode-capacitor clamper circuit"
+  },
+  {
+    "id": "in22_q37",
+    "url": "/static/images/in22_q37.png",
+    "width": 1194,
+    "height": 408,
+    "altText": "Signal flow graph with transfer gains G1(s), G2(s), G3(s)"
+  },
+  {
+    "id": "in22_q42",
+    "url": "/static/images/in22_q42.png",
+    "width": 1016,
+    "height": 677,
+    "altText": "Resistor ladder digital-to-analog converter circuit with switches"
+  },
+  {
+    "id": "in22_q43",
+    "url": "/static/images/in22_q43.png",
+    "width": 1194,
+    "height": 576,
+    "altText": "Nyquist polar plot of stable open-loop system G(jw)"
+  },
+  {
+    "id": "in22_q44",
+    "url": "/static/images/in22_q44.png",
+    "width": 306,
+    "height": 405,
+    "altText": "Small signal n-channel MOSFET amplifier circuit looking into node P"
+  },
+  {
+    "id": "in22_q46",
+    "url": "/static/images/in22_q46.png",
+    "width": 1003,
+    "height": 535,
+    "altText": "Digital counter circuit using flip-flops and logic gates"
+  },
+  {
+    "id": "in22_q47",
+    "url": "/static/images/in22_q47.png",
+    "width": 759,
+    "height": 788,
+    "altText": "Small signal MOSFET circuit with vd injected at the supply terminal"
+  },
+  {
+    "id": "in22_q52",
+    "url": "/static/images/in22_q52.png",
+    "width": 1047,
+    "height": 825,
+    "altText": "Sinusoidal AC circuit driven by source V1 with branches R1, C1, L1, R2"
+  },
+  {
+    "id": "in22_q54",
+    "url": "/static/images/in22_q54.png",
+    "width": 1509,
+    "height": 1556,
+    "altText": "Reciprocal linear circuits: Circuit A and Circuit B with currents I1, I2, I3"
+  },
+  {
+    "id": "in22_q55",
+    "url": "/static/images/in22_q55.png",
+    "width": 1350,
+    "height": 1103,
+    "altText": "Balanced three-phase circuit with wattmeter and delta-connected capacitors"
+  },
+  {
+    "id": "in22_q56",
+    "url": "/static/images/in22_q56.png",
+    "width": 1469,
+    "height": 1050,
+    "altText": "Op-amp active filter circuit driven by sinusoidal input Vin"
+  },
+  {
+    "id": "in22_q57",
+    "url": "/static/images/in22_q57.png",
+    "width": 555,
+    "height": 569,
+    "altText": "Semi-circular conducting loop rotating in x-y plane through uniform magnetic field"
+  },
+  {
+    "id": "in22_q58",
+    "url": "/static/images/in22_q58.png",
+    "width": 335,
+    "height": 587,
+    "altText": "NPN BJT biasing circuit with base and collector resistors R1 and R2"
+  },
+  {
+    "id": "in22_q62",
+    "url": "/static/images/in22_q62.png",
+    "width": 674,
+    "height": 301,
+    "altText": "LC circuit with diode and initial voltage across capacitor C0"
+  },
+  {
+    "id": "in22_q63",
+    "url": "/static/images/in22_q63.png",
+    "width": 605,
+    "height": 547,
+    "altText": "Balanced AC bridge circuit with R1, R2, C2, R4 and detector"
+  },
+  {
+    "id": "in22_q64",
+    "url": "/static/images/in22_q64.png",
+    "width": 811,
+    "height": 722,
+    "altText": "Op-amp comparator circuit with RC charging network and switch"
+  },
+  {
+    "id": "in22_q65",
+    "url": "/static/images/in22_q65.png",
+    "width": 842,
+    "height": 793,
+    "altText": "Wheatstone bridge circuit with variable resistor arm AD and switch"
+  },
+  {
     "id": "in23_q05",
     "url": "/static/images/in23_q05.png",
     "width": 1212,
@@ -2875,376 +3295,5 @@
     "width": 1159,
     "height": 216,
     "altText": "Phase-locked-loop block diagram with divide-by-20 counter, phase detector, loop filter, VCO and divide-by-1024 counter"
-  },
-  {
-    "id": "in22_q05",
-    "url": "/static/images/in22_q05.png",
-    "width": 500,
-    "height": 480,
-    "altText": "Top view schematic of building rooms and doors from point P to Q"
-  },
-  {
-    "id": "in22_q07",
-    "url": "/static/images/in22_q07.png",
-    "width": 1634,
-    "height": 920,
-    "altText": "Two eight-sector spinning arrow disks numbered 1 through 8"
-  },
-  {
-    "id": "in22_q10_a",
-    "url": "/static/images/in22_q10_a.png",
-    "width": 798,
-    "height": 273,
-    "altText": "Option A puzzle pieces"
-  },
-  {
-    "id": "in22_q10_b",
-    "url": "/static/images/in22_q10_b.png",
-    "width": 798,
-    "height": 273,
-    "altText": "Option B puzzle pieces"
-  },
-  {
-    "id": "in22_q10_c",
-    "url": "/static/images/in22_q10_c.png",
-    "width": 798,
-    "height": 273,
-    "altText": "Option C puzzle pieces"
-  },
-  {
-    "id": "in22_q10_d",
-    "url": "/static/images/in22_q10_d.png",
-    "width": 798,
-    "height": 273,
-    "altText": "Option D puzzle pieces"
-  },
-  {
-    "id": "in22_q19",
-    "url": "/static/images/in22_q19.png",
-    "width": 1685,
-    "height": 937,
-    "altText": "Chromel-Alumel thermocouple circuit with copper wire extensions"
-  },
-  {
-    "id": "in22_q21",
-    "url": "/static/images/in22_q21.png",
-    "width": 662,
-    "height": 854,
-    "altText": "Logic block diagram with inputs A, B and output F"
-  },
-  {
-    "id": "in22_q23",
-    "url": "/static/images/in22_q23.png",
-    "width": 1336,
-    "height": 614,
-    "altText": "Digital logic circuit with NOR, NAND and NOT gates"
-  },
-  {
-    "id": "in22_q31",
-    "url": "/static/images/in22_q31.png",
-    "width": 809,
-    "height": 362,
-    "altText": "Zener diode 4V voltage regulator circuit with load RL"
-  },
-  {
-    "id": "in22_q33",
-    "url": "/static/images/in22_q33.png",
-    "width": 722,
-    "height": 302,
-    "altText": "RLC bandpass filter circuit with R0, L0, C0"
-  },
-  {
-    "id": "in22_q36",
-    "url": "/static/images/in22_q36.png",
-    "width": 1162,
-    "height": 464,
-    "altText": "Input signal Vin(t) triangular waveform and diode-capacitor clamper circuit"
-  },
-  {
-    "id": "in22_q37",
-    "url": "/static/images/in22_q37.png",
-    "width": 1194,
-    "height": 408,
-    "altText": "Signal flow graph with transfer gains G1(s), G2(s), G3(s)"
-  },
-  {
-    "id": "in22_q42",
-    "url": "/static/images/in22_q42.png",
-    "width": 1016,
-    "height": 677,
-    "altText": "Resistor ladder digital-to-analog converter circuit with switches"
-  },
-  {
-    "id": "in22_q43",
-    "url": "/static/images/in22_q43.png",
-    "width": 1194,
-    "height": 576,
-    "altText": "Nyquist polar plot of stable open-loop system G(jw)"
-  },
-  {
-    "id": "in22_q44",
-    "url": "/static/images/in22_q44.png",
-    "width": 306,
-    "height": 405,
-    "altText": "Small signal n-channel MOSFET amplifier circuit looking into node P"
-  },
-  {
-    "id": "in22_q46",
-    "url": "/static/images/in22_q46.png",
-    "width": 1003,
-    "height": 535,
-    "altText": "Digital counter circuit using flip-flops and logic gates"
-  },
-  {
-    "id": "in22_q47",
-    "url": "/static/images/in22_q47.png",
-    "width": 759,
-    "height": 788,
-    "altText": "Small signal MOSFET circuit with vd injected at the supply terminal"
-  },
-  {
-    "id": "in22_q52",
-    "url": "/static/images/in22_q52.png",
-    "width": 1047,
-    "height": 825,
-    "altText": "Sinusoidal AC circuit driven by source V1 with branches R1, C1, L1, R2"
-  },
-  {
-    "id": "in22_q54",
-    "url": "/static/images/in22_q54.png",
-    "width": 1509,
-    "height": 1556,
-    "altText": "Reciprocal linear circuits: Circuit A and Circuit B with currents I1, I2, I3"
-  },
-  {
-    "id": "in22_q55",
-    "url": "/static/images/in22_q55.png",
-    "width": 1350,
-    "height": 1103,
-    "altText": "Balanced three-phase circuit with wattmeter and delta-connected capacitors"
-  },
-  {
-    "id": "in22_q56",
-    "url": "/static/images/in22_q56.png",
-    "width": 1469,
-    "height": 1050,
-    "altText": "Op-amp active filter circuit driven by sinusoidal input Vin"
-  },
-  {
-    "id": "in22_q57",
-    "url": "/static/images/in22_q57.png",
-    "width": 555,
-    "height": 569,
-    "altText": "Semi-circular conducting loop rotating in x-y plane through uniform magnetic field"
-  },
-  {
-    "id": "in22_q58",
-    "url": "/static/images/in22_q58.png",
-    "width": 335,
-    "height": 587,
-    "altText": "NPN BJT biasing circuit with base and collector resistors R1 and R2"
-  },
-  {
-    "id": "in22_q62",
-    "url": "/static/images/in22_q62.png",
-    "width": 674,
-    "height": 301,
-    "altText": "LC circuit with diode and initial voltage across capacitor C0"
-  },
-  {
-    "id": "in22_q63",
-    "url": "/static/images/in22_q63.png",
-    "width": 605,
-    "height": 547,
-    "altText": "Balanced AC bridge circuit with R1, R2, C2, R4 and detector"
-  },
-  {
-    "id": "in22_q64",
-    "url": "/static/images/in22_q64.png",
-    "width": 811,
-    "height": 722,
-    "altText": "Op-amp comparator circuit with RC charging network and switch"
-  },
-  {
-    "id": "in22_q65",
-    "url": "/static/images/in22_q65.png",
-    "width": 842,
-    "height": 793,
-    "altText": "Wheatstone bridge circuit with variable resistor arm AD and switch"
-  },
-  {
-    "id": "in21_q02",
-    "url": "/static/images/in21_q02.png",
-    "width": 639,
-    "height": 525,
-    "altText": "Axes with the word TRIANGLE written in the first quadrant"
-  },
-  {
-    "id": "in21_q02_a",
-    "url": "/static/images/in21_q02_a.png",
-    "width": 600,
-    "height": 177,
-    "altText": "Option A: mirror reflection of TRIANGLE"
-  },
-  {
-    "id": "in21_q02_b",
-    "url": "/static/images/in21_q02_b.png",
-    "width": 600,
-    "height": 168,
-    "altText": "Option B: mirror reflection of TRIANGLE"
-  },
-  {
-    "id": "in21_q02_c",
-    "url": "/static/images/in21_q02_c.png",
-    "width": 600,
-    "height": 189,
-    "altText": "Option C: mirror reflection of TRIANGLE"
-  },
-  {
-    "id": "in21_q02_d",
-    "url": "/static/images/in21_q02_d.png",
-    "width": 600,
-    "height": 117,
-    "altText": "Option D: mirror reflection of TRIANGLE"
-  },
-  {
-    "id": "in21_q08",
-    "url": "/static/images/in21_q08.png",
-    "width": 690,
-    "height": 510,
-    "altText": "Five-pointed star formed by five line segments PR, PS, QS, QT, and RT with angle theta at top vertex P"
-  },
-  {
-    "id": "in21_q14_sys",
-    "url": "/static/images/in21_q14_sys.png",
-    "width": 870,
-    "height": 345,
-    "altText": "Block diagram of an LTI system h with input impulse at 0 of height 1 and output response having stems at 0, 1, 2 with heights 1, 2, 1"
-  },
-  {
-    "id": "in21_q14_inp",
-    "url": "/static/images/in21_q14_inp.png",
-    "width": 510,
-    "height": 315,
-    "altText": "Discrete-time input signal x[n] with stems at n=0 with height 1 and n=1 with height 2"
-  },
-  {
-    "id": "in21_q24",
-    "url": "/static/images/in21_q24.png",
-    "width": 999,
-    "height": 480,
-    "altText": "Ideal OpAmp circuit with diode in feedback and AC input source vs = 0.4 sin(100 pi t)"
-  },
-  {
-    "id": "in21_q25",
-    "url": "/static/images/in21_q25.png",
-    "width": 780,
-    "height": 510,
-    "altText": "Darlington transistor pair Q1 and Q2 with gains beta1 = 99, beta2 = 49 and emitter current 50 mA"
-  },
-  {
-    "id": "in21_q39",
-    "url": "/static/images/in21_q39.png",
-    "width": 675,
-    "height": 261,
-    "altText": "Unity feedback block diagram with PID controller C(s) in cascade with plant G(s)"
-  },
-  {
-    "id": "in21_q40",
-    "url": "/static/images/in21_q40.png",
-    "width": 765,
-    "height": 666,
-    "altText": "OpAmp circuit with four 10 kOhm resistors, load resistor RL to ground, and 1 V input to non-inverting terminal"
-  },
-  {
-    "id": "in21_q43",
-    "url": "/static/images/in21_q43.png",
-    "width": 795,
-    "height": 345,
-    "altText": "J-type thermocouple with junction temperature theta_x and reference theta_Ref connected to Instrumentation Amplifier with gain G=20"
-  },
-  {
-    "id": "in21_q44",
-    "url": "/static/images/in21_q44.png",
-    "width": 780,
-    "height": 531,
-    "altText": "Concrete water tank filled with water from depth 2 m to x m with laser and detector at ground level 0 m"
-  },
-  {
-    "id": "in21_q45",
-    "url": "/static/images/in21_q45.png",
-    "width": 810,
-    "height": 612,
-    "altText": "4 to 1 multiplexer with inputs I3=Z W_bar, I2=Z W, I1=0, I0=Z_bar+W and selectors S1=X, S0=Y"
-  },
-  {
-    "id": "in21_q46",
-    "url": "/static/images/in21_q46.png",
-    "width": 1086,
-    "height": 384,
-    "altText": "Synchronous sequential circuit with J-K flip-flop A and T flip-flop B driven by Clock"
-  },
-  {
-    "id": "in21_q49",
-    "url": "/static/images/in21_q49.png",
-    "width": 1005,
-    "height": 354,
-    "altText": "Electrically conductive bar of square cross-section resting on a plane surface under uniform downward magnetic field B and horizontal acceleration along x-axis"
-  },
-  {
-    "id": "in21_q54_sig",
-    "url": "/static/images/in21_q54_sig.png",
-    "width": 960,
-    "height": 351,
-    "altText": "Discrete-time input signal sequence with repeated amplitude values 0, 1, 2, 3, 1, 0"
-  },
-  {
-    "id": "in21_q54_tap",
-    "url": "/static/images/in21_q54_tap.png",
-    "width": 480,
-    "height": 375,
-    "altText": "Discrete-time FIR filter impulse response taps at -1, 0, 1 with values -1, 2, -1"
-  },
-  {
-    "id": "in21_q57",
-    "url": "/static/images/in21_q57.png",
-    "width": 900,
-    "height": 534,
-    "altText": "OpAmp circuit with T-network feedback containing two 10 kOhm resistors and one 1 kOhm resistor, 12 kOhm input resistor to ground, and 50 mV non-inverting input"
-  },
-  {
-    "id": "in21_q58",
-    "url": "/static/images/in21_q58.png",
-    "width": 840,
-    "height": 645,
-    "altText": "Multi-output BJT current mirror driven by 1.25 mA reference current source connected to four matched transistors with current gain beta = 20"
-  },
-  {
-    "id": "in21_q59",
-    "url": "/static/images/in21_q59.png",
-    "width": 840,
-    "height": 510,
-    "altText": "Two-wattmeter method W1 and W2 measuring power in a 400 V three-phase three-wire RYB sequence star-connected balanced load Z"
-  },
-  {
-    "id": "in21_q62",
-    "url": "/static/images/in21_q62.png",
-    "width": 780,
-    "height": 600,
-    "altText": "Kelvin double bridge circuit with resistors R1 = 100 Ohm, R2 = 110 Ohm, R3 = 90 Ohm, ratio arms RA and RB, yoke resistor 1 Ohm, and unknown resistor R4"
-  },
-  {
-    "id": "in21_q63",
-    "url": "/static/images/in21_q63.png",
-    "width": 480,
-    "height": 720,
-    "altText": "Full bridge strain gage circuit excited by 1 mA constant current source with four active gages R1, R2, R3, R4"
-  },
-  {
-    "id": "in21_q65",
-    "url": "/static/images/in21_q65.png",
-    "width": 1035,
-    "height": 480,
-    "altText": "Large multimode optical fiber with core and cladding, middle cladding section replaced by liquid for refractive index sensing, illuminated by LED and projecting 1 cm radius spot onto paper 1 cm away"
   }
 ]

@@ -101,3 +101,13 @@ The API schema (`src/content/schema.ts`) includes an auto-normalizer that runs o
 4. **Deployment & Cache**:
    - Render server caches responses in-memory with a TTL.
    - Pushing commits to `origin main` triggers an automatic Render deploy, restarting the server and clearing the in-memory cache immediately.
+
+---
+
+## 6. Older Papers & Syllabus Coverage (e.g. GATE 2018)
+
+1. **Embedded Answer Keys**:
+   - For older papers like 2018, 2019, 2020, the official answer keys are often attached as the final pages of the official question paper PDF itself.
+2. **Syllabus `fromYear` Range**:
+   - When adding an earlier year (e.g. 2018), ensure `fromYear` in `content/syllabus/<PAPER>/2027.json` is updated to include that year (e.g. `"fromYear": 2018`). This ensures syllabus topic hits query accurately includes all available past questions.
+

@@ -1,0 +1,1064 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "“From where are they bringing their books? ________ bringing _______ books from _____.”\n\nThe words that best fill the blanks in the above sentence are",
+    "options": {
+      "A": "Their, they’re, there",
+      "B": "They’re, their, there",
+      "C": "There, their, they’re",
+      "D": "They’re, there, there"
+    },
+    "topics": [
+      "ga-basic-english-grammar-tenses-articles-adjectives-preposition"
+    ],
+    "answer": "B",
+    "page": 1
+  },
+  {
+    "n": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "“A _________ investigation can sometimes yield new facts, but typically organized ones are more successful.”\n\nThe word that best fills the blank in the above sentence is",
+    "options": {
+      "A": "meandering",
+      "B": "timely",
+      "C": "consistent",
+      "D": "systematic"
+    },
+    "topics": [
+      "ga-basic-vocabulary-words-idioms-and-phrases-in-context"
+    ],
+    "answer": "A",
+    "page": 1
+  },
+  {
+    "n": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "The area of a square is $d$. What is the area of the circle which has the diagonal of the square as its diameter?",
+    "options": {
+      "A": "$\\pi d$",
+      "B": "$\\pi d^2$",
+      "C": "$\\frac{1}{4}\\pi d^2$",
+      "D": "$\\frac{1}{2}\\pi d$"
+    },
+    "topics": [
+      "ga-mensuration-and-geometry"
+    ],
+    "answer": "D",
+    "page": 1
+  },
+  {
+    "n": 4,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "What would be the smallest natural number which when divided either by 20 or by 42 or by 76 leaves a remainder of 7 in each case?",
+    "options": {
+      "A": "3047",
+      "B": "6047",
+      "C": "7987",
+      "D": "63847"
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "C",
+    "page": 1
+  },
+  {
+    "n": 5,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "What is the missing number in the following sequence?\n\n$$2,\\ 12,\\ 60,\\ 240,\\ 720,\\ 1440,\\ \\text{_____},\\ 0$$",
+    "options": {
+      "A": "2880",
+      "B": "1440",
+      "C": "720",
+      "D": "0"
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "B",
+    "page": 1
+  },
+  {
+    "n": 6,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "In appreciation of the social improvements completed in a town, a wealthy philanthropist decided to gift Rs 750 to each male senior citizen in the town and Rs 1000 to each female senior citizen. Altogether, there were 300 senior citizens eligible for this gift. However, only 8/9ᵗʰ of the eligible men and 2/3ʳᵈ of the eligible women claimed the gift. How much money (in Rupees) did the philanthropist give away in total?",
+    "options": {
+      "A": "1,50,000",
+      "B": "2,00,000",
+      "C": "1,75,000",
+      "D": "1,51,000"
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "B",
+    "page": 2
+  },
+  {
+    "n": 7,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "If $pqr \\neq 0$ and $p^{-x} = \\frac{1}{q},\\ q^{-y} = \\frac{1}{r},\\ r^{-z} = \\frac{1}{p}$, what is the value of the product $xyz$?",
+    "options": {
+      "A": "-1",
+      "B": "$\\frac{1}{pqr}$",
+      "C": "1",
+      "D": "$pqr$"
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "C",
+    "page": 2
+  },
+  {
+    "n": 8,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "In a party, 60% of the invited guests are male and 40% are female. If 80% of the invited guests attended the party and if all the invited female guests attended, what would be the ratio of males to females among the attendees in the party?",
+    "options": {
+      "A": "2:3",
+      "B": "1:1",
+      "C": "3:2",
+      "D": "2:1"
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "B",
+    "page": 2
+  },
+  {
+    "n": 9,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "In the figure below, $\\angle DEC + \\angle BFC$ is equal to _________ .",
+      {
+        "type": "image",
+        "assetId": "cs18_q09"
+      }
+    ],
+    "options": {
+      "A": "$\\angle BCD - \\angle BAD$",
+      "B": "$\\angle BAD + \\angle BCF$",
+      "C": "$\\angle BAD + \\angle BCD$",
+      "D": "$\\angle CBA + \\angle ADC$"
+    },
+    "topics": [
+      "ga-mensuration-and-geometry"
+    ],
+    "answer": "A",
+    "page": 2
+  },
+  {
+    "n": 10,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "A six sided unbiased die with four green faces and two red faces is rolled seven times. Which of the following combinations is the most likely outcome of the experiment?",
+    "options": {
+      "A": "Three green faces and four red faces.",
+      "B": "Four green faces and three red faces.",
+      "C": "Five green faces and two red faces.",
+      "D": "Six green faces and one red face."
+    },
+    "topics": [
+      "ga-elementary-statistics-and-probability"
+    ],
+    "answer": "C",
+    "page": 3
+  },
+  {
+    "n": 11,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following is a closed form expression for the generating function of the sequence $\\\\{a_n\\\\}$, where $a_n = 2n + 3$ for all $n = 0, 1, 2, \\\\dots$ ?",
+    "options": {
+      "A": "$\\frac{3}{(1-x)^2}$",
+      "B": "$\\frac{3x}{(1-x)^2}$",
+      "C": "$\\frac{2-x}{(1-x)^2}$",
+      "D": "$\\frac{3-x}{(1-x)^2}$"
+    },
+    "topics": [
+      "cs-combinatorics-counting-recurrence-relations-generating-funct"
+    ],
+    "answer": "D",
+    "page": 4
+  },
+  {
+    "n": 12,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the following C program.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "#include<stdio.h> \nstruct Ournode{ \n    char x,y,z; \n}; \n\nint main(){ \n    struct Ournode p = {'1', '0', 'a'+2}; \n    struct Ournode *q = &p; \n    printf (\"%c, %c\", *((char*)q+1), *((char*)q+2)); \n    return 0; \n}"
+      },
+      "The output of this program is:"
+    ],
+    "options": {
+      "A": "0, c",
+      "B": "0, a+2",
+      "C": "'0', 'a+2'",
+      "D": "'0', 'c'"
+    },
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": "A",
+    "page": 4
+  },
+  {
+    "n": 13,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A queue is implemented using a non-circular singly linked list. The queue has a head pointer and a tail pointer, as shown in the figure. Let $n$ denote the number of nodes in the queue. Let `enqueue` be implemented by inserting a new node at the head, and `dequeue` be implemented by deletion of a node from the tail.",
+      {
+        "type": "image",
+        "assetId": "cs18_q13"
+      },
+      "Which one of the following is the time complexity of the most time-efficient implementation of `enqueue` and `dequeue`, respectively, for this data structure?"
+    ],
+    "options": {
+      "A": "$\\Theta(1), \\Theta(1)$",
+      "B": "$\\Theta(1), \\Theta(n)$",
+      "C": "$\\Theta(n), \\Theta(1)$",
+      "D": "$\\Theta(n), \\Theta(n)$"
+    },
+    "topics": [
+      "cs-queues"
+    ],
+    "answer": "B",
+    "page": 4
+  },
+  {
+    "n": 14,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Let $\\oplus$ and $\\odot$ denote the Exclusive OR and Exclusive NOR operations, respectively. Which one of the following is NOT CORRECT?",
+    "options": {
+      "A": "$\\overline{P \\oplus Q} = P \\odot Q$",
+      "B": "$\\overline{P} \\oplus Q = P \\odot Q$",
+      "C": "$\\overline{P} \\oplus \\overline{Q} = P \\oplus Q$",
+      "D": "$(P \\oplus \\overline{P}) \\oplus Q = (P \\odot \\overline{P}) \\odot \\overline{Q}$"
+    },
+    "topics": [
+      "cs-boolean-algebra-and-minimization"
+    ],
+    "answer": "D",
+    "page": 5
+  },
+  {
+    "n": 15,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Consider the following processor design characteristics.\n\nI. Register-to-register arithmetic operations only\nII. Fixed-length instruction format\nIII. Hardwired control unit\n\nWhich of the characteristics above are used in the design of a RISC processor?",
+    "options": {
+      "A": "I and II only",
+      "B": "II and III only",
+      "C": "I and III only",
+      "D": "I, II and III"
+    },
+    "topics": [
+      "cs-instruction-set-and-addressing-modes"
+    ],
+    "answer": "D",
+    "page": 5
+  },
+  {
+    "n": 16,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Let $N$ be an NFA with $n$ states. Let $k$ be the number of states of a minimal DFA which is equivalent to $N$. Which one of the following is necessarily true?",
+    "options": {
+      "A": "$k \\ge 2^n$",
+      "B": "$k \\ge n$",
+      "C": "$k \\le n^2$",
+      "D": "$k \\le 2^n$"
+    },
+    "topics": [
+      "cs-regular-expressions-and-finite-automata"
+    ],
+    "answer": "D",
+    "page": 5
+  },
+  {
+    "n": 17,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "The set of all recursively enumerable languages is",
+    "options": {
+      "A": "closed under complementation.",
+      "B": "closed under intersection.",
+      "C": "a subset of the set of all recursive languages.",
+      "D": "an uncountable set."
+    },
+    "topics": [
+      "cs-turing-machines-and-undecidability"
+    ],
+    "answer": "B",
+    "page": 5
+  },
+  {
+    "n": 18,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following statements is FALSE?",
+    "options": {
+      "A": "Context-free grammar can be used to specify both lexical and syntax rules.",
+      "B": "Type checking is done before parsing.",
+      "C": "High-level language programs can be translated to different Intermediate Representations.",
+      "D": "Arguments to a function can be passed using the program stack."
+    },
+    "topics": [
+      "cs-syntax-directed-translation"
+    ],
+    "answer": "B",
+    "page": 5
+  },
+  {
+    "n": 19,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "The following are some events that occur after a device controller issues an interrupt while process $L$ is under execution.\n\n(P) The processor pushes the process status of $L$ onto the control stack.\n(Q) The processor finishes the execution of the current instruction.\n(R) The processor executes the interrupt service routine.\n(S) The processor pops the process status of $L$ from the control stack.\n(T) The processor loads the new PC value based on the interrupt.\n\nWhich one of the following is the correct order in which the events above occur?",
+    "options": {
+      "A": "QPTRS",
+      "B": "PTRSQ",
+      "C": "TRPQS",
+      "D": "QTPRS"
+    },
+    "topics": [
+      "cs-i-o-interface-interrupt-and-dma"
+    ],
+    "answer": "A",
+    "page": 6
+  },
+  {
+    "n": 20,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Consider a process executing on an operating system that uses demand paging. The average time for a memory access in the system is $M$ units if the corresponding memory page is available in memory, and $D$ units if the memory access causes a page fault. It has been experimentally measured that the average time taken for a memory access in the process is $X$ units.\n\nWhich one of the following is the correct expression for the page fault rate experienced by the process?",
+    "options": {
+      "A": "$(D - M) / (X - M)$",
+      "B": "$(X - M) / (D - M)$",
+      "C": "$(D - X) / (D - M)$",
+      "D": "$(X - M) / (D - X)$"
+    },
+    "topics": [
+      "cs-memory-management-and-virtual-memory"
+    ],
+    "answer": "B",
+    "page": 6
+  },
+  {
+    "n": 21,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "In an Entity-Relationship (ER) model, suppose $R$ is a many-to-one relationship from entity set E1 to entity set E2. Assume that E1 and E2 participate totally in $R$ and that the cardinality of E1 is greater than the cardinality of E2.\n\nWhich one of the following is true about $R$?",
+    "options": {
+      "A": "Every entity in E1 is associated with exactly one entity in E2.",
+      "B": "Some entity in E1 is associated with more than one entity in E2.",
+      "C": "Every entity in E2 is associated with exactly one entity in E1.",
+      "D": "Every entity in E2 is associated with at most one entity in E1."
+    },
+    "topics": [
+      "cs-er-model"
+    ],
+    "answer": "A",
+    "page": 6
+  },
+  {
+    "n": 22,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Consider the following two tables and four queries in SQL.\n\nBook (<u>isbn</u>, bname), Stock (<u>isbn</u>, copies)\n\n| Query | SQL Statement |\n|---|---|\n| Query 1: | SELECT B.isbn, S.copies<br>FROM Book B INNER JOIN Stock S<br>ON B.isbn = S.isbn; |\n| Query 2: | SELECT B.isbn, S.copies<br>FROM Book B LEFT OUTER JOIN Stock S<br>ON B.isbn = S.isbn; |\n| Query 3: | SELECT B.isbn, S.copies<br>FROM Book B RIGHT OUTER JOIN Stock S<br>ON B.isbn = S.isbn; |\n| Query 4: | SELECT B.isbn, S.copies<br>FROM Book B FULL OUTER JOIN Stock S<br>ON B.isbn = S.isbn; |\n\nWhich one of the queries above is certain to have an output that is a superset of the outputs of the other three queries?",
+    "options": {
+      "A": "Query 1",
+      "B": "Query 2",
+      "C": "Query 3",
+      "D": "Query 4"
+    },
+    "topics": [
+      "cs-sql"
+    ],
+    "answer": "D",
+    "page": 7
+  },
+  {
+    "n": 23,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Match the following:\n\n| Field | Length in bits |\n|---|---|\n| P. UDP Header’s Port Number | I. 48 |\n| Q. Ethernet MAC Address | II. 8 |\n| R. IPv6 Next Header | III. 32 |\n| S. TCP Header’s Sequence Number | IV. 16 |",
+    "options": {
+      "A": "P-III, Q-IV, R-II, S-I",
+      "B": "P-II, Q-I, R-IV, S-III",
+      "C": "P-IV, Q-I, R-II, S-III",
+      "D": "P-IV, Q-I, R-III, S-II"
+    },
+    "topics": [
+      "cs-tcp"
+    ],
+    "answer": "C",
+    "page": 7
+  },
+  {
+    "n": 24,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Consider the following statements regarding the slow start phase of the TCP congestion control algorithm. Note that cwnd stands for the TCP congestion window and MSS denotes the Maximum Segment Size.\n\n(i) The cwnd increases by 2 MSS on every successful acknowledgment.\n(ii) The cwnd approximately doubles on every successful acknowledgement.\n(iii) The cwnd increases by 1 MSS every round trip time.\n(iv) The cwnd approximately doubles every round trip time.\n\nWhich one of the following is correct?",
+    "options": {
+      "A": "Only (ii) and (iii) are true",
+      "B": "Only (i) and (iii) are true",
+      "C": "Only (iv) is true",
+      "D": "Only (i) and (iv) are true"
+    },
+    "topics": [
+      "cs-congestion-control"
+    ],
+    "answer": "C",
+    "page": 8
+  },
+  {
+    "n": 25,
+    "type": "NAT",
+    "marks": 1,
+    "content": "Two people, P and Q, decide to independently roll two identical dice, each with 6 faces, numbered 1 to 6. The person with the lower number wins. In case of a tie, they roll the dice repeatedly until there is no tie. Define a trial as a throw of the dice by P and Q. Assume that all 6 numbers on each dice are equi-probable and that all trials are independent. The probability (rounded to 3 decimal places) that one of them wins on the third trial is _____.",
+    "topics": [
+      "cs-conditional-probability-and-bayes-theorem"
+    ],
+    "answer": {
+      "min": 0.021,
+      "max": 0.024
+    },
+    "page": 8
+  },
+  {
+    "n": 26,
+    "type": "NAT",
+    "marks": 1,
+    "content": "The value of $\\int_{0}^{\\pi/4} x \\cos(x^2)\\,dx$ correct to three decimal places (assuming that $\\pi = 3.14$ ) is _____.",
+    "topics": [
+      "cs-integration"
+    ],
+    "answer": {
+      "min": 0.27,
+      "max": 0.3
+    },
+    "page": 8
+  },
+  {
+    "n": 27,
+    "type": "NAT",
+    "marks": 1,
+    "content": "Consider a matrix $A = uv^T$ where $u = \\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix},\\ v = \\begin{pmatrix} 1 \\\\ 1 \\end{pmatrix}$. Note that $v^T$ denotes the transpose of $v$. The largest eigenvalue of $A$ is _____.",
+    "topics": [
+      "cs-eigenvalues-and-eigenvectors"
+    ],
+    "answer": 3,
+    "page": 8
+  },
+  {
+    "n": 28,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The chromatic number of the following graph is _____.",
+      {
+        "type": "image",
+        "assetId": "cs18_q28"
+      }
+    ],
+    "topics": [
+      "cs-graphs-connectivity-matching-colouring"
+    ],
+    "answer": 3,
+    "page": 8
+  },
+  {
+    "n": 29,
+    "type": "NAT",
+    "marks": 1,
+    "content": "Let $G$ be a finite group on 84 elements. The size of a largest possible proper subgroup of $G$ is ________.",
+    "topics": [
+      "cs-monoids-groups"
+    ],
+    "answer": 42,
+    "page": 9
+  },
+  {
+    "n": 30,
+    "type": "NAT",
+    "marks": 1,
+    "content": "The postorder traversal of a binary tree is 8,9,6,7,4,5,2,3,1. The inorder traversal of the same tree is 8,6,9,4,7,2,5,1,3. The height of a tree is the length of the longest path from the root to any leaf. The height of the binary tree above is ______.",
+    "topics": [
+      "cs-trees"
+    ],
+    "answer": 4,
+    "page": 9
+  },
+  {
+    "n": 31,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Consider the following C program:",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "#include <stdio.h>\n\nint counter = 0;\n\nint calc (int a, int b) {\n    int c;\n    counter++;\n    if (b==3) return (a*a*a);\n    else {\n        c = calc(a, b/3);\n        return (c*c*c);\n    }\n}\n\nint main (){\n    calc(4, 81);\n    printf (\"%d\", counter);\n}"
+      },
+      "The output of this program is _____."
+    ],
+    "topics": [
+      "cs-recursion"
+    ],
+    "answer": 4,
+    "page": 9
+  },
+  {
+    "n": 32,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Consider the sequential circuit shown in the figure, where both flip-flops used are positive edge-triggered D flip-flops.",
+      {
+        "type": "image",
+        "assetId": "cs18_q32"
+      },
+      "The number of states in the state transition diagram of this circuit that have a transition back to the same state on some value of “in” is _____."
+    ],
+    "topics": [
+      "cs-design-of-combinational-and-sequential-circuits"
+    ],
+    "answer": 2,
+    "page": 9
+  },
+  {
+    "n": 33,
+    "type": "NAT",
+    "marks": 1,
+    "content": "A 32-bit wide main memory unit with a capacity of 1 GB is built using 256M $\\times$ 4-bit DRAM chips. The number of rows of memory cells in the DRAM chip is $2^{14}$. The time taken to perform one refresh operation is 50 nanoseconds. The refresh period is 2 milliseconds. The percentage (rounded to the closest integer) of the time available for performing the memory read/write operations in the main memory unit is ________.",
+    "topics": [
+      "cs-memory-interfacing-and-hierarchy"
+    ],
+    "answer": {
+      "min": 59,
+      "max": 60
+    },
+    "page": 10
+  },
+  {
+    "n": 34,
+    "type": "NAT",
+    "marks": 1,
+    "content": "Consider a system with 3 processes that share 4 instances of the same resource type. Each process can request a maximum of $K$ instances. Resource instances can be requested and released only one at a time. The largest value of $K$ that will always avoid deadlock is _____.",
+    "topics": [
+      "cs-deadlock"
+    ],
+    "answer": 2,
+    "page": 10
+  },
+  {
+    "n": 35,
+    "type": "NAT",
+    "marks": 1,
+    "content": "Consider a long-lived TCP session with an end-to-end bandwidth of 1 Gbps ($= 10^9$ bits-per-second). The session starts with a sequence number of 1234. The minimum time (in seconds, rounded to the closest integer) before this sequence number can be used again is ________.",
+    "topics": [
+      "cs-tcp"
+    ],
+    "answer": {
+      "min": 34,
+      "max": 35
+    },
+    "page": 10
+  },
+  {
+    "n": 36,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Consider a matrix $P$ whose only eigenvectors are the multiples of $\\begin{bmatrix} 1 \\\\ 4 \\end{bmatrix}$.\n\nConsider the following statements.\n\n(I) $P$ does not have an inverse\n(II) $P$ has a repeated eigenvalue\n(III) $P$ cannot be diagonalized\n\nWhich one of the following options is correct?",
+    "options": {
+      "A": "Only I and III are necessarily true",
+      "B": "Only II is necessarily true",
+      "C": "Only I and II are necessarily true",
+      "D": "Only II and III are necessarily true"
+    },
+    "topics": [
+      "cs-eigenvalues-and-eigenvectors"
+    ],
+    "answer": "D",
+    "page": 10
+  },
+  {
+    "n": 37,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Let $\\mathbb{N}$ be the set of natural numbers. Consider the following sets.\n\n$P$: Set of Rational numbers (positive and negative)\n$Q$: Set of functions from $\\{0, 1\\}$ to $\\mathbb{N}$\n$R$: Set of functions from $\\mathbb{N}$ to $\\{0, 1\\}$\n$S$: Set of finite subsets of $\\mathbb{N}$.\n\nWhich of the sets above are countable?",
+    "options": {
+      "A": "$Q$ and $S$ only",
+      "B": "$P$ and $S$ only",
+      "C": "$P$ and $R$ only",
+      "D": "$P$, $Q$ and $S$ only"
+    },
+    "topics": [
+      "cs-sets-relations-functions-partial-orders-and-lattices"
+    ],
+    "answer": "D",
+    "page": 11
+  },
+  {
+    "n": 38,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Consider the first-order logic sentence\n\n$$\\varphi \\equiv \\exists s \\exists t \\exists u \\forall v \\forall w \\forall x \\forall y\\ \\psi(s, t, u, v, w, x, y)$$\n\nwhere $\\psi(s, t, u, v, w, x, y)$ is a quantifier-free first-order logic formula using only predicate symbols, and possibly equality, but no function symbols. Suppose $\\varphi$ has a model with a universe containing 7 elements.\n\nWhich one of the following statements is necessarily true?",
+    "options": {
+      "A": "There exists at least one model of $\\varphi$ with universe of size less than or equal to 3.",
+      "B": "There exists no model of $\\varphi$ with universe of size less than or equal to 3.",
+      "C": "There exists no model of $\\varphi$ with universe of size greater than 7.",
+      "D": "Every model of $\\varphi$ has a universe of size equal to 7."
+    },
+    "topics": [
+      "cs-propositional-and-first-order-logic"
+    ],
+    "answer": "A",
+    "page": 11
+  },
+  {
+    "n": 39,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following C program:",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "#include<stdio.h>\n\nvoid fun1(char *s1, char *s2){\n    char *tmp;\n    tmp = s1;\n    s1 = s2;\n    s2 = tmp;\n}\n\nvoid fun2(char **s1, char **s2){\n    char *tmp;\n    tmp = *s1;\n    *s1 = *s2;\n    *s2 = tmp;\n}\n\nint main(){\n    char *str1 = \"Hi\", *str2 = \"Bye\";\n    fun1(str1, str2);    printf(\"%s %s \", str1, str2);\n    fun2(&str1, &str2);  printf(\"%s %s\", str1, str2);\n    return 0;\n}"
+      },
+      "The output of the program above is"
+    ],
+    "options": {
+      "A": "Hi Bye Bye Hi",
+      "B": "Hi Bye Hi Bye",
+      "C": "Bye Hi Hi Bye",
+      "D": "Bye Hi Bye Hi"
+    },
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": "A",
+    "page": 12
+  },
+  {
+    "n": 40,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Let $G$ be a simple undirected graph. Let $T_D$ be a depth first search tree of $G$. Let $T_B$ be a breadth first search tree of $G$. Consider the following statements.\n\n(I) No edge of $G$ is a cross edge with respect to $T_D$. (A cross edge in $G$ is between two nodes neither of which is an ancestor of the other in $T_D$.)\n(II) For every edge $(u, v)$ of $G$, if $u$ is at depth $i$ and $v$ is at depth $j$ in $T_B$, then $|i - j| = 1$.\n\nWhich of the statements above must necessarily be true?",
+    "options": {
+      "A": "(I) only",
+      "B": "(II) only",
+      "C": "Both (I) and (II)",
+      "D": "Neither (I) nor (II)"
+    },
+    "topics": [
+      "cs-graphs"
+    ],
+    "answer": "A",
+    "page": 12
+  },
+  {
+    "n": 41,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Assume that multiplying a matrix $G_1$ of dimension $p \\times q$ with another matrix $G_2$ of dimension $q \\times r$ requires $pqr$ scalar multiplications. Computing the product of $n$ matrices $G_1G_2G_3\\dots G_n$ can be done by parenthesizing in different ways. Define $G_i G_{i+1}$ as an explicitly computed pair for a given parenthesization if they are directly multiplied. For example, in the matrix multiplication chain $G_1G_2G_3G_4G_5G_6$ using parenthesization $(G_1(G_2G_3))((G_4(G_5G_6))$, $G_2G_3$ and $G_5G_6$ are the only explicitly computed pairs.\n\nConsider a matrix multiplication chain $F_1F_2F_3F_4F_5$, where matrices $F_1, F_2, F_3, F_4$ and $F_5$ are of dimensions $2 \\times 25$, $25 \\times 3$, $3 \\times 16$, $16 \\times 1$ and $1 \\times 1000$, respectively. In the parenthesization of $F_1F_2F_3F_4F_5$ that minimizes the total number of scalar multiplications, the explicitly computed pairs is/are",
+    "options": {
+      "A": "$F_1F_2$ and $F_3F_4$ only",
+      "B": "$F_2F_3$ only",
+      "C": "$F_3F_4$ only",
+      "D": "$F_1F_2$ and $F_4F_5$ only"
+    },
+    "topics": [
+      "cs-dynamic-programming"
+    ],
+    "answer": "C",
+    "page": 13
+  },
+  {
+    "n": 42,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following C code. Assume that `unsigned long int` type length is 64 bits.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "unsigned long int fun(unsigned long int n){\n    unsigned long int i, j = 0, sum = 0;\n    for (i = n; i > 1; i = i/2) j++;\n    for ( ; j > 1; j = j/2) sum++;\n    return(sum);\n}"
+      },
+      "The value returned when we call `fun` with the input $2^{40}$ is"
+    ],
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "40"
+    },
+    "topics": [
+      "cs-asymptotic-worst-case-time-and-space-complexity"
+    ],
+    "answer": "B",
+    "page": 13
+  },
+  {
+    "n": 43,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Consider the unsigned 8-bit fixed point binary number representation below,\n\n$$b_7\\ b_6\\ b_5\\ b_4\\ b_3\\ .\\ b_2\\ b_1\\ b_0$$\n\nwhere the position of the binary point is between $b_3$ and $b_2$. Assume $b_7$ is the most significant bit. Some of the decimal numbers listed below cannot be represented exactly in the above representation:\n\n(i) 31.500\n(ii) 0.875\n(iii) 12.100\n(iv) 3.001\n\nWhich one of the following statements is true?",
+    "options": {
+      "A": "None of (i), (ii), (iii), (iv) can be exactly represented",
+      "B": "Only (ii) cannot be exactly represented",
+      "C": "Only (iii) and (iv) cannot be exactly represented",
+      "D": "Only (i) and (ii) cannot be exactly represented"
+    },
+    "topics": [
+      "cs-number-representation-and-arithmetic-fixed-and-floating-poin"
+    ],
+    "answer": "C",
+    "page": 13
+  },
+  {
+    "n": 44,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "The size of the physical address space of a processor is $2^P$ bytes. The word length is $2^W$ bytes. The capacity of cache memory is $2^N$ bytes. The size of each cache block is $2^M$ words. For a $K$-way set-associative cache memory, the length (in number of bits) of the tag field is",
+    "options": {
+      "A": "$P - N - \\log_2 K$",
+      "B": "$P - N + \\log_2 K$",
+      "C": "$P - N - M - W - \\log_2 K$",
+      "D": "$P - N - M - W + \\log_2 K$"
+    },
+    "topics": [
+      "cs-cache-memory-mapping"
+    ],
+    "answer": "B",
+    "page": 14
+  },
+  {
+    "n": 45,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Consider the following languages:\n\nI. $\\{a^m b^n c^p d^q \\mid m + p = n + q,\\text{ where } m, n, p, q \\ge 0\\}$\nII. $\\{a^m b^n c^p d^q \\mid m = n\\text{ and } p = q,\\text{ where } m, n, p, q \\ge 0\\}$\nIII. $\\{a^m b^n c^p d^q \\mid m = n = p\\text{ and } p \\neq q,\\text{ where } m, n, p, q \\ge 0\\}$\nIV. $\\{a^m b^n c^p d^q \\mid mn = p + q,\\text{ where } m, n, p, q \\ge 0\\}$\n\nWhich of the languages above are context-free?",
+    "options": {
+      "A": "I and IV only",
+      "B": "I and II only",
+      "C": "II and III only",
+      "D": "II and IV only"
+    },
+    "topics": [
+      "cs-context-free-grammars-and-push-down-automata"
+    ],
+    "answer": "B",
+    "page": 14
+  },
+  {
+    "n": 46,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Consider the following problems. $L(G)$ denotes the language generated by a grammar $G$. $L(M)$ denotes the language accepted by a machine $M$.\n\n(I) For an unrestricted grammar $G$ and a string $w$, whether $w \\in L(G)$\n(II) Given a Turing machine $M$, whether $L(M)$ is regular\n(III) Given two grammars $G_1$ and $G_2$, whether $L(G_1) = L(G_2)$\n(IV) Given an NFA $N$, whether there is a deterministic PDA $P$ such that $N$ and $P$ accept the same language.\n\nWhich one of the following statements is correct?",
+    "options": {
+      "A": "Only I and II are undecidable",
+      "B": "Only III is undecidable",
+      "C": "Only II and IV are undecidable",
+      "D": "Only I, II and III are undecidable"
+    },
+    "topics": [
+      "cs-turing-machines-and-undecidability"
+    ],
+    "answer": "D",
+    "page": 14
+  },
+  {
+    "n": 47,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "A lexical analyzer uses the following patterns to recognize three tokens $T_1$, $T_2$, and $T_3$ over the alphabet {a, b, c}.\n\n$T_1$: `a? (b|c)* a`\n$T_2$: `b? (a|c)* b`\n$T_3$: `c? (b|a)* c`\n\nNote that ‘`x?`’ means 0 or 1 occurrence of the symbol $x$. Note also that the analyzer outputs the token that matches the longest possible prefix.\n\nIf the string `bbaacabc` is processed by the analyzer, which one of the following is the sequence of tokens it outputs?",
+    "options": {
+      "A": "$T_1 T_2 T_3$",
+      "B": "$T_1 T_1 T_3$",
+      "C": "$T_2 T_1 T_3$",
+      "D": "$T_3 T_3$"
+    },
+    "topics": [
+      "cs-lexical-analysis"
+    ],
+    "answer": "D",
+    "page": 15
+  },
+  {
+    "n": 48,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following parse tree for the expression `a # b $ c $ d # e # f`, involving two binary operators `$` and `#`.",
+      {
+        "type": "image",
+        "assetId": "cs18_q48"
+      },
+      "Which one of the following is correct for the given parse tree?"
+    ],
+    "options": {
+      "A": "$ has higher precedence and is left associative; # is right associative",
+      "B": "# has higher precedence and is left associative; $ is right associative",
+      "C": "$ has higher precedence and is left associative; # is left associative",
+      "D": "# has higher precedence and is right associative; $ is left associative"
+    },
+    "topics": [
+      "cs-parsing"
+    ],
+    "answer": "A",
+    "page": 15
+  },
+  {
+    "n": 49,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "In a system, there are three types of resources: $E$, $F$ and $G$. Four processes $P_0, P_1, P_2$ and $P_3$ execute concurrently. At the outset, the processes have declared their maximum resource requirements using a matrix named Max as given below. For example, $\\text{Max}[P_2, F]$ is the maximum number of instances of $F$ that $P_2$ would require. The number of instances of the resources allocated to the various processes at any given state is given by a matrix named Allocation.\n\nConsider a state of the system with the Allocation matrix as shown below, and in which 3 instances of $E$ and 3 instances of $F$ are the only resources available.\n\n| Process | Allocation (E) | Allocation (F) | Allocation (G) | Max (E) | Max (F) | Max (G) |\n|---|---|---|---|---|---|---|\n| $P_0$ | 1 | 0 | 1 | 4 | 3 | 1 |\n| $P_1$ | 1 | 1 | 2 | 2 | 1 | 4 |\n| $P_2$ | 1 | 0 | 3 | 1 | 3 | 3 |\n| $P_3$ | 2 | 0 | 0 | 5 | 4 | 1 |\n\nFrom the perspective of deadlock avoidance, which one of the following is true?",
+    "options": {
+      "A": "The system is in safe state.",
+      "B": "The system is not in safe state, but would be safe if one more instance of E were available",
+      "C": "The system is not in safe state, but would be safe if one more instance of F were available",
+      "D": "The system is not in safe state, but would be safe if one more instance of G were available"
+    },
+    "topics": [
+      "cs-deadlock"
+    ],
+    "answer": "A",
+    "page": 16
+  },
+  {
+    "n": 50,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Consider the following solution to the producer-consumer synchronization problem. The shared buffer size is $N$. Three semaphores `empty`, `full` and `mutex` are defined with respective initial values of $0$, $N$ and $1$. Semaphore `empty` denotes the number of available slots in the buffer, for the consumer to read from. Semaphore `full` denotes the number of available slots in the buffer, for the producer to write to. The placeholder variables, denoted by `P`, `Q`, `R`, and `S`, in the code below can be assigned either `empty` or `full`. The valid semaphore operations are: `wait()` and `signal()`.\n\n```c\nProducer:                      Consumer:\n\ndo {                           do {\n    wait(P);                       wait(R);\n    wait(mutex);                   wait(mutex);\n    //Add item to buffer           //Consume item from buffer\n    signal(mutex);                 signal(mutex);\n    signal(Q);                     signal(S);\n} while(1);                    } while(1);\n```\n\nWhich one of the following assignments to `P`, `Q`, `R` and `S` will yield the correct solution?",
+    "options": {
+      "A": "P: full,   Q: full,   R: empty, S: empty",
+      "B": "P: empty,  Q: empty,  R: full,  S: full",
+      "C": "P: full,   Q: empty,  R: empty, S: full",
+      "D": "P: empty,  Q: full,   R: full,  S: empty"
+    },
+    "topics": [
+      "cs-concurrency-and-synchronization"
+    ],
+    "answer": "C",
+    "page": 17
+  },
+  {
+    "n": 51,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Consider the relations $r(A, B)$ and $s(B, C)$, where $s.B$ is a primary key and $r.B$ is a foreign key referencing $s.B$. Consider the query\n\n$$Q: r \\bowtie (\\sigma_{B < 5}(s))$$\n\nLet $LOJ$ denote the natural left outer-join operation. Assume that $r$ and $s$ contain no null values.\n\nWhich one of the following queries is NOT equivalent to Q?",
+    "options": {
+      "A": "$\\sigma_{B < 5}(r \\bowtie s)$",
+      "B": "$\\sigma_{B < 5}(r \\text{ LOJ } s)$",
+      "C": "$r \\text{ LOJ } (\\sigma_{B < 5}(s))$",
+      "D": "$\\sigma_{B < 5}(r) \\text{ LOJ } s$"
+    },
+    "topics": [
+      "cs-relational-algebra"
+    ],
+    "answer": "C",
+    "page": 17
+  },
+  {
+    "n": 52,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Consider the following four relational schemas. For each schema, all non-trivial functional dependencies are listed. The underlined attributes are the respective primary keys.\n\nSchema I: *Registration* (<u>rollno</u>, courses)\nField ‘courses’ is a set-valued attribute containing the set of courses a student has registered for.\nNon-trivial functional dependency:\n*rollno* $\\to$ *courses*\n\nSchema II: *Registration* (<u>rollno, courseid</u>, email)\nNon-trivial functional dependencies:\n*rollno, courseid* $\\to$ *email*\n*email* $\\to$ *rollno*\n\nSchema III: *Registration* (<u>rollno, courseid</u>, marks, grade)\nNon-trivial functional dependencies:\n*rollno, courseid* $\\to$ *marks, grade*\n*marks* $\\to$ *grade*\n\nSchema IV: *Registration* (<u>rollno, courseid</u>, credit)\nNon-trivial functional dependencies:\n*rollno, courseid* $\\to$ *credit*\n*courseid* $\\to$ *credit*\n\nWhich one of the relational schemas above is in 3NF but not in BCNF?",
+    "options": {
+      "A": "Schema I",
+      "B": "Schema II",
+      "C": "Schema III",
+      "D": "Schema IV"
+    },
+    "topics": [
+      "cs-normal-forms"
+    ],
+    "answer": "B",
+    "page": 18
+  },
+  {
+    "n": 53,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Let $G$ be a graph with $100!$ vertices, with each vertex labelled by a distinct permutation of the numbers $1, 2, \\dots, 100$. There is an edge between vertices $u$ and $v$ if and only if the label of $u$ can be obtained by swapping two adjacent numbers in the label of $v$. Let $y$ denote the degree of a vertex in $G$, and $z$ denote the number of connected components in $G$. Then, $y + 10z = $ _______.",
+    "topics": [
+      "cs-graphs-connectivity-matching-colouring"
+    ],
+    "answer": 109,
+    "page": 18
+  },
+  {
+    "n": 54,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Consider Guwahati (G) and Delhi (D) whose temperatures can be classified as high ($H$), medium ($M$) and low ($L$). Let $P(H_G)$ denote the probability that Guwahati has high temperature. Similarly, $P(M_G)$ and $P(L_G)$ denotes the probability of Guwahati having medium and low temperatures respectively. Similarly, we use $P(H_D)$, $P(M_D)$ and $P(L_D)$ for Delhi.\n\nThe following table gives the conditional probabilities for Delhi’s temperature given Guwahati’s temperature.\n\n| | $H_D$ | $M_D$ | $L_D$ |\n|---|---|---|---|\n| $H_G$ | 0.40 | 0.48 | 0.12 |\n| $M_G$ | 0.10 | 0.65 | 0.25 |\n| $L_G$ | 0.01 | 0.50 | 0.49 |\n\nConsider the first row in the table above. The first entry denotes that if Guwahati has high temperature ($H_G$) then the probability of Delhi also having a high temperature ($H_D$) is 0.40; i.e., $P(H_D \\mid H_G) = 0.40$. Similarly, the next two entries are $P(M_D \\mid H_G) = 0.48$ and $P(L_D \\mid H_G) = 0.12$. Similarly for the other rows.\n\nIf it is known that $P(H_G) = 0.2$, $P(M_G) = 0.5$, and $P(L_G) = 0.3$, then the probability (correct to two decimal places) that Guwahati has high temperature given that Delhi has high temperature is ________.",
+    "topics": [
+      "cs-conditional-probability-and-bayes-theorem"
+    ],
+    "answer": {
+      "min": 0.6,
+      "max": 0.62
+    },
+    "page": 19
+  },
+  {
+    "n": 55,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider the following program written in pseudo-code. Assume that `x` and `y` are integers.",
+      {
+        "type": "pseudocode",
+        "value": "Count(x, y) {\n    if (y != 1) {\n        if (x != 1) {\n            print(\"*\");\n            Count(x/2, y);\n        }\n        else {\n            y = y-1;\n            Count(1024, y);\n        }\n    }\n}"
+      },
+      "The number of times that the `print` statement is executed by the call `Count(1024, 1024)` is _____."
+    ],
+    "topics": [
+      "cs-recursion"
+    ],
+    "answer": 10230,
+    "page": 19
+  },
+  {
+    "n": 56,
+    "type": "NAT",
+    "marks": 2,
+    "content": "The number of possible min-heaps containing each value from {1, 2, 3, 4, 5, 6, 7} exactly once is _____.",
+    "topics": [
+      "cs-binary-heaps"
+    ],
+    "answer": 80,
+    "page": 19
+  },
+  {
+    "n": 57,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider the following undirected graph G:",
+      {
+        "type": "image",
+        "assetId": "cs18_q57"
+      },
+      "Choose a value for $x$ that will maximize the number of minimum weight spanning trees (MWSTs) of G. The number of MWSTs of G for this value of $x$ is _______."
+    ],
+    "topics": [
+      "cs-graph-algorithms"
+    ],
+    "answer": 4,
+    "page": 20
+  },
+  {
+    "n": 58,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Consider the weights and values of items listed below. Note that there is only one unit of each item.\n\n| Item number | Weight (in Kgs) | Value (in Rupees) |\n|---|---|---|\n| 1 | 10 | 60 |\n| 2 | 7 | 28 |\n| 3 | 4 | 20 |\n| 4 | 2 | 24 |\n\nThe task is to pick a subset of these items such that their total weight is no more than 11 Kgs and their total value is maximized. Moreover, no item may be split. The total value of items picked by an optimal algorithm is denoted by $V_{\\text{opt}}$. A greedy algorithm sorts the items by their value-to-weight ratios in descending order and packs them greedily, starting from the first item in the ordered list. The total value of items picked by the greedy algorithm is denoted by $V_{\\text{greedy}}$.\n\nThe value of $V_{\\text{opt}} - V_{\\text{greedy}}$ is ________.",
+    "topics": [
+      "cs-greedy"
+    ],
+    "answer": 16,
+    "page": 20
+  },
+  {
+    "n": 59,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Consider the minterm list form of a Boolean function $F$ given below.\n\n$$F(P, Q, R, S) = \\sum m(0, 2, 5, 7, 9, 11) + d(3, 8, 10, 12, 14)$$\n\nHere, $m$ denotes a minterm and $d$ denotes a don’t care term. The number of essential prime implicants of the function $F$ is ________.",
+    "topics": [
+      "cs-karnaugh-map"
+    ],
+    "answer": 3,
+    "page": 20
+  },
+  {
+    "n": 60,
+    "type": "NAT",
+    "marks": 2,
+    "content": "The instruction pipeline of a RISC processor has the following stages: Instruction Fetch (IF), Instruction Decode (ID), Operand Fetch (OF), Perform Operation (PO) and Writeback (WB). The IF, ID, OF and WB stages take 1 clock cycle each for every instruction. Consider a sequence of 100 instructions. In the PO stage, 40 instructions take 3 clock cycles each, 35 instructions take 2 clock cycles each, and the remaining 25 instructions take 1 clock cycle each. Assume that there are no data hazards and no control hazards.\n\nThe number of clock cycles required for completion of execution of the sequence of instructions is ________.",
+    "topics": [
+      "cs-instruction-pipelining-and-pipeline-hazards"
+    ],
+    "answer": 219,
+    "page": 21
+  },
+  {
+    "n": 61,
+    "type": "NAT",
+    "marks": 2,
+    "content": "A processor has 16 integer registers (R0, R1, … , R15) and 64 floating point registers (F0, F1,… , F63). It uses a 2-byte instruction format. There are four categories of instructions: Type-1, Type-2, Type-3, and Type-4. Type-1 category consists of four instructions, each with 3 integer register operands (3Rs). Type-2 category consists of eight instructions, each with 2 floating point register operands (2Fs). Type-3 category consists of fourteen instructions, each with one integer register operand and one floating point register operand (1R+1F). Type-4 category consists of N instructions, each with a floating point register operand (1F).\n\nThe maximum value of N is ________.",
+    "topics": [
+      "cs-instruction-set-and-addressing-modes"
+    ],
+    "answer": 32,
+    "page": 21
+  },
+  {
+    "n": 62,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Given a language $L$, define $L^i$ as follows:\n\n$$L^0 = \\{\\varepsilon\\}$$\n$$L^i = L^{i-1} \\cdot L \\text{ for all } i > 0$$\n\nThe order of a language $L$ is defined as the smallest $k$ such that $L^k = L^{k+1}$.\n\nConsider the language $L_1$ (over alphabet 0) accepted by the following automaton.",
+      {
+        "type": "image",
+        "assetId": "cs18_q62"
+      },
+      "The order of $L_1$ is _____."
+    ],
+    "topics": [
+      "cs-regular-expressions-and-finite-automata"
+    ],
+    "answer": 2,
+    "page": 21
+  },
+  {
+    "n": 63,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Consider a storage disk with 4 platters (numbered as 0, 1, 2 and 3), 200 cylinders (numbered as 0, 1, … , 199), and 256 sectors per track (numbered as 0, 1, … , 255). The following 6 disk requests of the form [sector number, cylinder number, platter number] are received by the disk controller at the same time:\n\n$$[120, 72, 2]\\ ,\\ [180, 134, 1]\\ ,\\ [60, 20, 0]\\ ,\\ [212, 86, 3]\\ ,\\ [56, 116, 2]\\ ,\\ [118, 16, 1]$$\n\nCurrently the head is positioned at sector number 100 of cylinder 80, and is moving towards higher cylinder numbers. The average power dissipation in moving the head over 100 cylinders is 20 milliwatts and for reversing the direction of the head movement once is 15 milliwatts. Power dissipation associated with rotational latency and switching of head between different platters is negligible.\n\nThe total power consumption in milliwatts to satisfy all of the above disk requests using the Shortest Seek Time First disk scheduling algorithm is ________.",
+    "topics": [
+      "cs-file-systems"
+    ],
+    "answer": 85,
+    "page": 22
+  },
+  {
+    "n": 64,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Consider an IP packet with a length of 4,500 bytes that includes a 20-byte IPv4 header and a 40-byte TCP header. The packet is forwarded to an IPv4 router that supports a Maximum Transmission Unit (MTU) of 600 bytes. Assume that the length of the IP header in all the outgoing fragments of this packet is 20 bytes. Assume that the fragmentation offset value stored in the first fragment is 0.\n\nThe fragmentation offset value stored in the third fragment is ________.",
+    "topics": [
+      "cs-fragmentation"
+    ],
+    "answer": 144,
+    "page": 22
+  },
+  {
+    "n": 65,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Consider a simple communication system where multiple nodes are connected by a shared broadcast medium (like Ethernet or wireless). The nodes in the system use the following carrier-sense based medium access protocol. A node that receives a packet to transmit will carrier-sense the medium for 5 units of time. If the node does not detect any other transmission in this duration, it starts transmitting its packet in the next time unit. If the node detects another transmission, it waits until this other transmission finishes, and then begins to carrier-sense for 5 time units again. Once they start to transmit, nodes do not perform any collision detection and continue transmission even if a collision occurs. All transmissions last for 20 units of time. Assume that the transmission signal travels at the speed of 10 meters per unit time in the medium.\n\nAssume that the system has two nodes P and Q, located at a distance $d$ meters from each other. P starts transmitting a packet at time $t=0$ after successfully completing its carrier-sense phase. Node Q has a packet to transmit at time $t=0$ and begins to carrier-sense the medium.\n\nThe maximum distance $d$ (in meters, rounded to the closest integer) that allows Q to successfully avoid a collision between its proposed transmission and P’s ongoing transmission is _____.",
+    "topics": [
+      "cs-medium-access-control"
+    ],
+    "answer": 50,
+    "page": 23
+  }
+]
