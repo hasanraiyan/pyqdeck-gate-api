@@ -3297,6 +3297,271 @@
     "altText": "Phase-locked-loop block diagram with divide-by-20 counter, phase detector, loop filter, VCO and divide-by-1024 counter"
   },
   {
+    "id": "me23_q03",
+    "url": "/static/images/me23_q03.png",
+    "altText": "Pie charts showing distribution of Universities and Colleges across Grades I, II, and III"
+  },
+  {
+    "id": "me23_q05",
+    "url": "/static/images/me23_q05.png",
+    "altText": "Partially filled 4 by 4 symbol puzzle grid with question mark"
+  },
+  {
+    "id": "me23_q10",
+    "url": "/static/images/me23_q10.png",
+    "altText": "Opaque pyramid and candidate shadow projections P, Q, R, and S"
+  },
+  {
+    "id": "me23_q12",
+    "url": "/static/images/me23_q12.png",
+    "altText": "Plot of a function over the interval [-4, 4] with vertex at (0, 2) and roots at -2 and 2"
+  },
+  {
+    "id": "me23_q13",
+    "url": "/static/images/me23_q13.png",
+    "altText": "Cost per unit versus order quantity showing EOQ curves P1, P2, P3, and P4"
+  },
+  {
+    "id": "me23_q14",
+    "url": "/static/images/me23_q14.png",
+    "altText": "Linear programming constraint lines and candidate feasible regions P, Q, R, and S"
+  },
+  {
+    "id": "me23_q15",
+    "url": "/static/images/me23_q15.png",
+    "altText": "Four configurations P1, P2, P3, and P4 of locating pins on a fixture for a cuboidal part"
+  },
+  {
+    "id": "me23_q16",
+    "url": "/static/images/me23_q16.png",
+    "altText": "Cantilever beam of length L and flexural rigidity EI with tip load W"
+  },
+  {
+    "id": "me23_q17_a",
+    "url": "/static/images/me23_q17_a.png",
+    "altText": "Pin jointed rigid bar frame configuration A"
+  },
+  {
+    "id": "me23_q17_b",
+    "url": "/static/images/me23_q17_b.png",
+    "altText": "Pin jointed rigid bar frame configuration B"
+  },
+  {
+    "id": "me23_q17_c",
+    "url": "/static/images/me23_q17_c.png",
+    "altText": "Pin jointed rigid bar frame configuration C"
+  },
+  {
+    "id": "me23_q17_d",
+    "url": "/static/images/me23_q17_d.png",
+    "altText": "Pin jointed rigid bar frame configuration D"
+  },
+  {
+    "id": "me23_q18",
+    "url": "/static/images/me23_q18.png",
+    "altText": "S-N fatigue test curve for steel plotting fatigue strength S against cycles N"
+  },
+  {
+    "id": "me23_q20",
+    "url": "/static/images/me23_q20.png",
+    "altText": "Diverging duct showing isentropic flow from Location 1 to Location 2"
+  },
+  {
+    "id": "me23_q24",
+    "url": "/static/images/me23_q24.png",
+    "altText": "Beam undergoing pure bending moment M and elastic-perfectly plastic stress-strain curve"
+  },
+  {
+    "id": "me23_q24_a",
+    "url": "/static/images/me23_q24_a.png",
+    "altText": "Bending stress distribution option A"
+  },
+  {
+    "id": "me23_q24_b",
+    "url": "/static/images/me23_q24_b.png",
+    "altText": "Bending stress distribution option B"
+  },
+  {
+    "id": "me23_q24_c",
+    "url": "/static/images/me23_q24_c.png",
+    "altText": "Bending stress distribution option C"
+  },
+  {
+    "id": "me23_q24_d",
+    "url": "/static/images/me23_q24_d.png",
+    "altText": "Bending stress distribution option D"
+  },
+  {
+    "id": "me23_q27",
+    "url": "/static/images/me23_q27.png",
+    "altText": "Mohrs circle plots M1, M2, M3, and M4 for plane stress state"
+  },
+  {
+    "id": "me23_q28_a",
+    "url": "/static/images/me23_q28_a.png",
+    "altText": "Temperature profile option A"
+  },
+  {
+    "id": "me23_q28_b",
+    "url": "/static/images/me23_q28_b.png",
+    "altText": "Temperature profile option B"
+  },
+  {
+    "id": "me23_q28_c",
+    "url": "/static/images/me23_q28_c.png",
+    "altText": "Temperature profile option C"
+  },
+  {
+    "id": "me23_q28_d",
+    "url": "/static/images/me23_q28_d.png",
+    "altText": "Temperature profile option D"
+  },
+  {
+    "id": "me23_q30",
+    "url": "/static/images/me23_q30.png",
+    "altText": "Block of mass m connected to two parallel springs of stiffness k on frictionless surface"
+  },
+  {
+    "id": "me23_q31",
+    "url": "/static/images/me23_q31.png",
+    "altText": "Conical region defined in xyz coordinates with height h and base radius r"
+  },
+  {
+    "id": "me23_q34",
+    "url": "/static/images/me23_q34.png",
+    "altText": "Belt brake system with belt wrapped around rotating pulley over angle alpha"
+  },
+  {
+    "id": "me23_q37",
+    "url": "/static/images/me23_q37.png",
+    "altText": "Spherical ball dropped onto immovable rigid block with 30 degree incline"
+  },
+  {
+    "id": "me23_q38",
+    "url": "/static/images/me23_q38.png",
+    "altText": "Wheel rolling without slipping with pinned bar PQ on horizontal plane"
+  },
+  {
+    "id": "me23_q39",
+    "url": "/static/images/me23_q39.png",
+    "altText": "Cantilever beam with uniformly distributed load q and concentrated tip load P"
+  },
+  {
+    "id": "me23_q39_a",
+    "url": "/static/images/me23_q39_a.png",
+    "altText": "Bending moment distributions My and Mz option A"
+  },
+  {
+    "id": "me23_q39_b",
+    "url": "/static/images/me23_q39_b.png",
+    "altText": "Bending moment distributions My and Mz option B"
+  },
+  {
+    "id": "me23_q39_c",
+    "url": "/static/images/me23_q39_c.png",
+    "altText": "Bending moment distributions My and Mz option C"
+  },
+  {
+    "id": "me23_q39_d",
+    "url": "/static/images/me23_q39_d.png",
+    "altText": "Bending moment distributions My and Mz option D"
+  },
+  {
+    "id": "me23_q40",
+    "url": "/static/images/me23_q40.png",
+    "altText": "Thin-walled open-top cylindrical vessel holding liquid of height h"
+  },
+  {
+    "id": "me23_q40_a",
+    "url": "/static/images/me23_q40_a.png",
+    "altText": "Axial and circumferential wall stress distributions option A"
+  },
+  {
+    "id": "me23_q40_b",
+    "url": "/static/images/me23_q40_b.png",
+    "altText": "Axial and circumferential wall stress distributions option B"
+  },
+  {
+    "id": "me23_q40_c",
+    "url": "/static/images/me23_q40_c.png",
+    "altText": "Axial and circumferential wall stress distributions option C"
+  },
+  {
+    "id": "me23_q40_d",
+    "url": "/static/images/me23_q40_d.png",
+    "altText": "Axial and circumferential wall stress distributions option D"
+  },
+  {
+    "id": "me23_q42",
+    "url": "/static/images/me23_q42.png",
+    "altText": "Fully adiabatic piston-cylinder arrangement with stops S1 and S2 under atmospheric pressure P0"
+  },
+  {
+    "id": "me23_q44",
+    "url": "/static/images/me23_q44.png",
+    "altText": "Ideal orthogonal cutting experiment showing shear zone and shear planes PQ and RS"
+  },
+  {
+    "id": "me23_q45",
+    "url": "/static/images/me23_q45.png",
+    "altText": "CNC machine linear axis with stepping motor, rotating lead screw and moving table on nut"
+  },
+  {
+    "id": "me23_q46",
+    "url": "/static/images/me23_q46.png",
+    "altText": "Cylindrical bars P and Q with interface held between rigid supports"
+  },
+  {
+    "id": "me23_q47",
+    "url": "/static/images/me23_q47.png",
+    "altText": "Metal plate of thickness d and centerline temperature TP cooled by fluid stream"
+  },
+  {
+    "id": "me23_q52",
+    "url": "/static/images/me23_q52.png",
+    "altText": "Iron-cementite phase diagram showing austenite cooling through eutectoid line"
+  },
+  {
+    "id": "me23_q53",
+    "url": "/static/images/me23_q53.png",
+    "altText": "High-volume machined part with dimensions D1, D2, and C"
+  },
+  {
+    "id": "me23_q54",
+    "url": "/static/images/me23_q54.png",
+    "altText": "CMM measured points on datum surface SP and surface SQ in 3D coordinates"
+  },
+  {
+    "id": "me23_q55",
+    "url": "/static/images/me23_q55.png",
+    "altText": "Additive manufacturing solid part with stepped square layers of dimensions 3a, 2a, and a"
+  },
+  {
+    "id": "me23_q56",
+    "url": "/static/images/me23_q56.png",
+    "altText": "Optical flat resting on slip gauges A and B on a flat surface"
+  },
+  {
+    "id": "me23_q58",
+    "url": "/static/images/me23_q58.png",
+    "altText": "Linearly tapered symmetric cross-section of length 12 m centered along x axis"
+  },
+  {
+    "id": "me23_q59",
+    "url": "/static/images/me23_q59.png",
+    "altText": "Vertical cylindrical bar suspended from top under gravity g"
+  },
+  {
+    "id": "me23_q64",
+    "url": "/static/images/me23_q64.png",
+    "altText": "Hinged vertical gate retaining two fluid layers of depths 1 m and 2 m"
+  },
+  {
+    "id": "me23_q65",
+    "url": "/static/images/me23_q65.png",
+    "altText": "Hemispherical blast wave front of radius R expanding outward from ground explosion"
+  },
+  {
     "id": "me25_q08",
     "url": "/static/images/me25_q08.png",
     "altText": "Square containing four shapes with a horizontal dashed line above it"

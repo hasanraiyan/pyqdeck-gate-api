@@ -1,0 +1,22 @@
+{
+  "paper": "ME",
+  "year": 2023,
+  "totalQuestions": 65,
+  "totalMarks": 100,
+  "documents": [
+    {
+      "kind": "question_paper",
+      "title": "ME 2023 question paper",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/2023/me_2023.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    },
+    {
+      "kind": "answer_key",
+      "title": "ME 2023 final answer key",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2023/ME_ANS_GATE2023.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    }
+  ],
+  "organisingInstitute": "IIT Kanpur",
+  "durationMinutes": 180
+}
