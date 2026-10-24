@@ -81,6 +81,13 @@ Embedding code fences, math equations, or HTML into a raw text string triggers r
 - Text containing pipe tables (`| col1 | col2 |\n|---|---|...`) auto-converts to `{ "type": "table", "header": [...], "rows": [...] }`.
 - In table cells, prefer readable unicode symbols (e.g. `⊕`, `X̄`, `x²(t)`) or text rather than complex raw LaTeX, so Flutter's `_TableView` renders cleanly.
 
+### 6. Automated Validator Checks (`pnpm gate validate`)
+The content loader (`src/content/load.ts`) actively validates that:
+- **No code fences in text**: Rejects any `text` block containing ````.
+- **No raw HTML in text**: Rejects any `text` block containing `<u>`, `<br>`, `<table>`, etc.
+- **No double-escaped LaTeX**: Rejects any block with `\\\\dots`, `\\\\{`, `\\\\}`.
+- If any question fails these checks, `pnpm gate validate` will halt with an error pointing directly to the question (e.g. `editions/CS-2018 > Q50: text block contains markdown code fences (\`\`\`)`).
+
 ---
 
 ## 4. Diagram & Figure Cropping Best Practices

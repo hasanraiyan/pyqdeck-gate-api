@@ -98,12 +98,14 @@ This fills type, marks and answer from `work/key.json`, validates the whole edit
 
 ```bash
 pnpm gate edition status        # 65/65, marks 100/100, and the type counts must equal the key's
-pnpm gate validate              # 0 errors, 0 warnings
+pnpm gate validate              # 0 errors, 0 warnings (checks schema, assets, topics, and strict block types: code, math, no raw HTML/fences)
 pnpm gate q show <edition> 3 17 # read a few back against the paper
 pnpm gate import --publish --dry-run   # what would be written: only the new edition (and assets) should be listed
 pnpm gate import --publish --edition <folder>   # writes only that edition to Neon and makes it visible
 curl -s "https://api.gate.pyqdeck.in/api/v1/questions?paper=CS&year=2026&limit=1"
 ```
+
+- `pnpm gate validate` strictly verifies typing integrity: it rejects raw markdown code fences (```) or HTML tags (<u>, <br>) inside `text` blocks, and catches double-escaped LaTeX (`\\\\dots`, `\\\\{`). All content must use explicit block objects (`text`, `math`, `code`, `table`, `image`).
 
 `import` without `--publish` leaves new questions as drafts; `pnpm gate publish ed_cs_2026_set_2` shows them later. Importing again is safe (rows are matched by id) and quick: editions, syllabus files and assets that did not change since the last import are skipped (`--dry-run` lists what would be written, `--edition <folder>` limits it, `--force` writes everything). Daily flow: `git pull`, `pnpm gate import --publish`, commit, push. An unfinished edition folder in `content/editions/` is imported like a finished one when no `--edition` is given, so use `--edition <finished folder>` (or keep the unfinished one out) until it is done. Do NOT run `pnpm gate db reset` unless the user asks: it deletes everything.
 

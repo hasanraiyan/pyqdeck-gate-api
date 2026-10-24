@@ -275,6 +275,35 @@ function check(c: Omit<Content, 'issues'> & { issues: Issue[] }) {
         ...(Array.isArray(q.content) ? q.content : []),
         ...(q.options ?? []).flatMap((o) => (Array.isArray(o.content) ? o.content : [])),
       ] as Block[];
+      for (const b of blocksOf) {
+        if (b.type === 'text') {
+          if (b.text.includes('```')) {
+            err(
+              where,
+              'text block contains markdown code fences (```). Use an explicit code block ({ type: "code", language, value }) instead.',
+            );
+          }
+          if (/<\/?(u|br|table|tr|td|th|div|span)[ >/]/i.test(b.text)) {
+            err(
+              where,
+              'text block contains raw HTML tags (e.g. <u>, <br>). Use explicit code/table blocks or markdown bold instead.',
+            );
+          }
+          if (/\\\\(dots|{|})/.test(b.text)) {
+            err(
+              where,
+              'text block contains double-escaped LaTeX (\\\\dots or \\\\{). Use single backslash in LaTeX.',
+            );
+          }
+        } else if (b.type === 'math') {
+          if (/\\\\(dots|{|})/.test(b.value)) {
+            err(
+              where,
+              'math block contains double-escaped LaTeX (\\\\dots or \\\\{). Use single backslash in LaTeX.',
+            );
+          }
+        }
+      }
       for (const a of imageIds(blocksOf)) {
         if (!assetIds.has(a))
           warn(where, `image "${a}" is not in assets.json (fine if it is already in the database)`);

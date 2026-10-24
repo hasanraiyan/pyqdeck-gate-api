@@ -71,6 +71,8 @@ describe('loading', () => {
       qs[1].topics = ['no-such-topic'];
       qs[2].options = { A: 'x', B: 'y' }; // NAT with options
       qs[3].marks = 3; // no rule
+      qs[0].content = 'Some text with ```c int x; ```'; // markdown code fence
+      qs[1].content = 'Some text with <u>primary key</u>'; // raw HTML
       qs.push({ ...qs[0], answer: 'A' }); // number 1 again
     });
 
@@ -82,6 +84,8 @@ describe('loading', () => {
     expect(text).toContain('Q2: topic "no-such-topic" is not in any CS syllabus file');
     expect(text).toContain('Q3: a NAT question has no options');
     expect(text).toContain('Q4: the marking scheme has no rule for NAT of 3 marks');
+    expect(text).toContain('Q1: text block contains markdown code fences (```)');
+    expect(text).toContain('Q2: text block contains raw HTML tags (e.g. <u>, <br>)');
     expect(text).toContain('Q1: question number used twice');
     await rm(dir, { recursive: true });
   });

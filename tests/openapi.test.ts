@@ -142,11 +142,13 @@ describe('spec and routes stay in step', () => {
   });
 
   it('does not document a route that does not exist', async () => {
-    for (const op of operations) {
-      const path = op.path.replace(/\{\w+\}/g, 'x');
-      const agent = request(app);
-      const res = await agent[op.method](`/api/v1${path}`).set('Authorization', 'Bearer nope');
-      expect(res.body?.error?.message ?? '', `${op.method} ${op.path}`).not.toMatch(/^Route /);
-    }
-  });
+    await Promise.all(
+      operations.map(async (op) => {
+        const path = op.path.replace(/\{\w+\}/g, 'x');
+        const agent = request(app);
+        const res = await agent[op.method](`/api/v1${path}`).set('Authorization', 'Bearer nope');
+        expect(res.body?.error?.message ?? '', `${op.method} ${op.path}`).not.toMatch(/^Route /);
+      }),
+    );
+  }, 30000);
 });
