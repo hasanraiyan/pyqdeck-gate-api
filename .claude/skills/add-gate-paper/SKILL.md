@@ -9,8 +9,8 @@ Work in `pyqdeck-gate-api` (the backend repo). The format is in `CONTENT.md`; th
 
 ## 0. Find the files
 
-- Question papers: `https://gate2027.iitm.ac.in/static/doc/download/<YEAR>/QPs/<NAME>.pdf` (CS1, CS2, DA, ...).
-- Answer keys: `https://gate2027.iitm.ac.in/static/doc/download/<YEAR>/Keys/<NAME>_Keys.pdf` for 2026, but `.../download/2025_Key/CS1_Keys.pdf` for 2025 (and 2025 papers are `.../download/2025/CS12025.pdf`). The folder differs by year: always list the download page first.
+- Question papers: `https://gate2027.iitm.ac.in/static/doc/download/<YEAR>/QPs/<NAME>.pdf` (CS1, CS2, DA, ME, ...).
+- Answer keys: `https://gate2027.iitm.ac.in/static/doc/download/<YEAR>/Keys/<NAME>_Keys.pdf` for 2026, but `.../download/2025_Key/CS1_Keys.pdf` for multi-set 2025 (and 2025 multi-set papers are `.../download/2025/CS12025.pdf`). For single-set papers (e.g. ME, IN, BM) there is no set number: `.../download/2025/ME2025.pdf` and `.../download/2025_Key/ME_Keys.pdf`. The folder differs by year: always list the download page first.
 - Not sure of the names? `curl -s https://gate2027.iitm.ac.in/download -A "Mozilla/5.0" | grep -o 'static/doc/download/<YEAR>[^"]*'`. Older years use another pattern (`<year>/cs_<year>.pdf`).
 - Syllabus: `https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/<CODE>_GATE2027_Syllabus.pdf`.
 
@@ -53,6 +53,7 @@ pnpm gate pdf fetch <answer key url>     work/<NAME>_Keys.pdf
 pnpm gate pdf render work/<NAME>.pdf --outdir work/<name> --scale 1.4      # PNG per page
 pnpm gate edition init <PAPER> <YEAR> --session "Set 2"   # only if the paper has sets
 pnpm gate --json pdf text work/<NAME>_Keys.pdf > work/keys_raw.json
+# On PowerShell: ensure work/keys_raw.json starts at '[' and is saved as UTF-8
 python scripts/parse_key.py work/keys_raw.json work/key.json            # prints counts by type and marks: check them
 pnpm gate topics <PAPER>                                                 # valid topic ids
 ```
