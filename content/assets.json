@@ -3297,6 +3297,126 @@
     "altText": "Phase-locked-loop block diagram with divide-by-20 counter, phase detector, loop filter, VCO and divide-by-1024 counter"
   },
   {
+    "id": "me25_q08",
+    "url": "/static/images/me25_q08.png",
+    "altText": "Square containing four shapes with a horizontal dashed line above it"
+  },
+  {
+    "id": "me25_q08_a",
+    "url": "/static/images/me25_q08_a.png",
+    "altText": "Option A: Rotated and reflected shapes"
+  },
+  {
+    "id": "me25_q08_b",
+    "url": "/static/images/me25_q08_b.png",
+    "altText": "Option B: Rotated and reflected shapes"
+  },
+  {
+    "id": "me25_q08_c",
+    "url": "/static/images/me25_q08_c.png",
+    "altText": "Option C: Rotated and reflected shapes"
+  },
+  {
+    "id": "me25_q08_d",
+    "url": "/static/images/me25_q08_d.png",
+    "altText": "Option D: Rotated and reflected shapes"
+  },
+  {
+    "id": "me25_q15",
+    "url": "/static/images/me25_q15.png",
+    "altText": "Spherical block of ice at -7 °C in atmospheric air at 30 °C with gravity acting downwards"
+  },
+  {
+    "id": "me25_q16",
+    "url": "/static/images/me25_q16.png",
+    "altText": "Two identical tanks with bottom hole of diameter d filled with water and engine oil to height h"
+  },
+  {
+    "id": "me25_q18",
+    "url": "/static/images/me25_q18.png",
+    "altText": "Rigid thermally-insulated tank containing air undergoing stirring with a stirrer"
+  },
+  {
+    "id": "me25_q26",
+    "url": "/static/images/me25_q26.png",
+    "altText": "Circular disc of radius r rolling without slipping with angular velocity omega"
+  },
+  {
+    "id": "me25_q27",
+    "url": "/static/images/me25_q27.png",
+    "altText": "Truss structure ABCD with load F = 1000 N at A"
+  },
+  {
+    "id": "me25_q28_a",
+    "url": "/static/images/me25_q28_a.png",
+    "altText": "Mohr's circle option A: point P on positive sigma axis"
+  },
+  {
+    "id": "me25_q28_b",
+    "url": "/static/images/me25_q28_b.png",
+    "altText": "Mohr's circle option B: point -P on negative sigma axis"
+  },
+  {
+    "id": "me25_q28_c",
+    "url": "/static/images/me25_q28_c.png",
+    "altText": "Mohr's circle option C: circle centered at origin between -P and P"
+  },
+  {
+    "id": "me25_q28_d",
+    "url": "/static/images/me25_q28_d.png",
+    "altText": "Mohr's circle option D: circle centered on negative sigma axis between -P and 0"
+  },
+  {
+    "id": "me25_q33",
+    "url": "/static/images/me25_q33.png",
+    "altText": "Concentric circles with inner radius 3 mm and outer radius 5 mm with shaded annulus"
+  },
+  {
+    "id": "me25_q42",
+    "url": "/static/images/me25_q42.png",
+    "altText": "Cantilever beam of length L with spring K above and mass m below the free end"
+  },
+  {
+    "id": "me25_q48",
+    "url": "/static/images/me25_q48.png",
+    "altText": "Cylindrical furnace with bottom surface at 800 K, top surface at 1500 K, curved surface at 500 K"
+  },
+  {
+    "id": "me25_q49",
+    "url": "/static/images/me25_q49.png",
+    "altText": "Pitot tube in wind tunnel connected to U-tube manometer containing mercury"
+  },
+  {
+    "id": "me25_q51",
+    "url": "/static/images/me25_q51.png",
+    "altText": "Water flowing through tube of diameter D=60 mm with uniform surface heat flux 2000 W/m2"
+  },
+  {
+    "id": "me25_q56",
+    "url": "/static/images/me25_q56.png",
+    "altText": "2D state of stress element with normal stresses 350 GPa in X, 150 GPa in Y, shear stress 50 GPa"
+  },
+  {
+    "id": "me25_q57",
+    "url": "/static/images/me25_q57.png",
+    "altText": "Simply supported beam of length 1 m subjected to uniformly distributed clockwise bending moment 1 N m per m"
+  },
+  {
+    "id": "me25_q58",
+    "url": "/static/images/me25_q58.png",
+    "altText": "Bilinear stress-strain curve from 0 to 100 MPa at 0.01 strain, and up to 120 MPa at 0.015 strain"
+  },
+  {
+    "id": "me25_q60",
+    "url": "/static/images/me25_q60.png",
+    "altText": "Offset slider-crank mechanism with crank 30 mm, connecting rod 50 mm, and offset 10 mm"
+  },
+  {
+    "id": "me25_q61",
+    "url": "/static/images/me25_q61.png",
+    "altText": "Two 10 mm plates joined by a transverse fillet weld subjected to 5 kN tensile force"
+  },
+  {
     "id": "me26_q03",
     "url": "/static/images/me26_q03.png",
     "width": 870,

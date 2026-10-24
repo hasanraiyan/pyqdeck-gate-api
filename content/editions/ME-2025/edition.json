@@ -1,0 +1,22 @@
+{
+  "paper": "ME",
+  "year": 2025,
+  "organisingInstitute": "IIT Roorkee",
+  "durationMinutes": 180,
+  "totalQuestions": 65,
+  "totalMarks": 100,
+  "documents": [
+    {
+      "kind": "question_paper",
+      "title": "ME 2025 question paper",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/2025/ME2025.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    },
+    {
+      "kind": "answer_key",
+      "title": "ME 2025 answer key",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/ME_Keys.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    }
+  ]
+}
