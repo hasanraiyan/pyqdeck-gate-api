@@ -44,6 +44,7 @@ pnpm gate q rm CS-2025 7            # remove a question
 pnpm gate asset fig_x image.png     # copy an image into public/images and list it in assets.json
 
 # read the official PDFs (pages from 1)
+pnpm gate pdf upload <file-or-url>  # upload to UploadThing online CDN (alias: push)
 pnpm gate pdf fetch <url>           # download to work/
 pnpm gate pdf info work/cs2025.pdf
 pnpm gate pdf text work/cs2025.pdf --pages 3-5

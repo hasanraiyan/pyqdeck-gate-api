@@ -63,6 +63,11 @@ const schema = z.object({
   EMBEDDING_BASE_URL: z.string().default('https://gen.pollinations.ai/v1'),
   EMBEDDING_MODEL: z.string().default('openai-3-small'),
   EMBEDDING_DIMENSIONS: z.coerce.number().int().positive().default(768),
+  /** UploadThing token for uploading PDFs / assets. */
+  UPLOADTHING_TOKEN: z
+    .string()
+    .optional()
+    .transform((v) => v?.replace(/^['"]|['"]$/g, '').trim()),
 });
 
 const parsed = schema.safeParse(process.env);
