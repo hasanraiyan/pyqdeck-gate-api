@@ -1194,6 +1194,16 @@
     "altText": "Graph with vertices A, B, C, D, E, F and edge weights in minimum spanning tree"
   },
   {
+    "id": "cs2015s2_q07",
+    "url": "/static/images/cs2015s2_q07.png",
+    "altText": "Triangle PQR with sides labeled p, q, r, angle bisector PS, and vertices P, Q, R, S"
+  },
+  {
+    "id": "cs2015s2_q32",
+    "url": "/static/images/cs2015s2_q32.png",
+    "altText": "B+ tree index of order 1 with root node 9, internal nodes 5 and 13 17, and linked leaf nodes"
+  },
+  {
     "id": "cs21s1_q02_a",
     "url": "/static/images/cs21s1_q02_a.png",
     "width": 186,

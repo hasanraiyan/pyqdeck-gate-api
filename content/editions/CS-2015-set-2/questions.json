@@ -1,0 +1,1333 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "We ________________________ our friend’s birthday and we ________________________ how to make it up to him.",
+    "options": {
+      "A": "completely forgot --- don’t just know",
+      "B": "forgot completely --- don’t just know",
+      "C": "completely forgot --- just don’t know",
+      "D": "forgot completely --- just don’t know"
+    },
+    "topics": [
+      "ga-basic-english-grammar-tenses-articles-adjectives-preposition"
+    ],
+    "answer": "C",
+    "page": 27
+  },
+  {
+    "n": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Choose the statement where underlined word is used correctly.",
+    "options": {
+      "A": "The industrialist had a **personnel** jet.",
+      "B": "I write my experience in my **personnel** diary.",
+      "C": "All **personnel** are being given the day off.",
+      "D": "Being religious is a **personnel** aspect."
+    },
+    "topics": [
+      "ga-basic-vocabulary-words-idioms-and-phrases-in-context"
+    ],
+    "answer": "C",
+    "page": 27
+  },
+  {
+    "n": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "A generic term that includes various items of clothing such as a skirt, a pair of trousers and a shirt is",
+    "options": {
+      "A": "fabric",
+      "B": "textile",
+      "C": "fibre",
+      "D": "apparel"
+    },
+    "topics": [
+      "ga-basic-vocabulary-words-idioms-and-phrases-in-context"
+    ],
+    "answer": "D",
+    "page": 28
+  },
+  {
+    "n": 4,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Based on the given statements, select the most appropriate option to solve the given question.",
+      "What will be the total weight of 10 poles each of same weight?",
+      "**Statements:**\n\n(I) One fourth of the weight of a pole is 5 Kg.\n(II) The total weight of these poles is 160 kg more than the total weight of two poles."
+    ],
+    "options": {
+      "A": "Statement I alone is not sufficient.",
+      "B": "Statement II alone is not sufficient.",
+      "C": "Either I or II alone is sufficient.",
+      "D": "Both statements I and II together are not sufficient."
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "C",
+    "page": 28
+  },
+  {
+    "n": 5,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Consider a function $f(x) = 1 - |x|$ on $-1 \\le x \\le 1$. The value of $x$ at which the function attains a maximum, and the maximum value of the function are:",
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "0, -1"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "-1, 0"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "0, 1"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "-1, 2"
+        }
+      ]
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "C",
+    "page": 28
+  },
+  {
+    "n": 6,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Out of the following four sentences, select the most suitable sentence with respect to grammar and usage:",
+    "options": {
+      "A": "Since the report lacked needed information, it was of no use to them.",
+      "B": "The report was useless to them because there were no needed information in it.",
+      "C": "Since the report did not contain the needed information, it was not real useful to them.",
+      "D": "Since the report lacked needed information, it would not had been useful to them."
+    },
+    "topics": [
+      "ga-basic-english-grammar-tenses-articles-adjectives-preposition"
+    ],
+    "answer": "A",
+    "page": 28
+  },
+  {
+    "n": 7,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "In a triangle PQR, PS is the angle bisector of $\\angle\\text{QPR}$ and $\\angle\\text{QPS} = 60^\\circ$. What is the length of PS?",
+      {
+        "type": "image",
+        "assetId": "cs2015s2_q07"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{(q+r)}{qr}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{qr}{(q+r)}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\sqrt{q^2 + r^2}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{(q+r)^2}{qr}"
+        }
+      ]
+    },
+    "topics": [
+      "ga-mensuration-and-geometry"
+    ],
+    "answer": "B",
+    "page": 29
+  },
+  {
+    "n": 8,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "If p, q, r, s are distinct integers such that:",
+      {
+        "type": "math",
+        "display": true,
+        "value": "f(p, q, r, s) = \\max(p, q, r, s)"
+      },
+      {
+        "type": "math",
+        "display": true,
+        "value": "g(p, q, r, s) = \\min(p, q, r, s)"
+      },
+      {
+        "type": "math",
+        "display": true,
+        "value": "h(p, q, r, s) = \\text{remainder of } (p \\times q) / (r \\times s) \\text{ if } (p \\times q) > (r \\times s) \\text{ or remainder of } (r \\times s) / (p \\times q) \\text{ if } (r \\times s) > (p \\times q)"
+      },
+      "Also a function $fgh(p, q, r, s) = f(p, q, r, s) \\times g(p, q, r, s) \\times h(p, q, r, s)$",
+      "Also the same operations are valid with two variable functions of the form $f(p, q)$.",
+      "What is the value of $fg(h(2, 5, 7, 3), 4, 6, 8)$?"
+    ],
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": 8,
+    "page": 29
+  },
+  {
+    "n": 9,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "If the list of letters, P, R, S, T, U is an arithmetic sequence, which of the following are also in arithmetic sequence?",
+      "I. 2P, 2R, 2S, 2T, 2U\nII. P-3, R-3, S-3, T-3, U-3\nIII. P², R², S², T², U²"
+    ],
+    "options": {
+      "A": "I only",
+      "B": "I and II",
+      "C": "II and III",
+      "D": "I and III"
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "B",
+    "page": 30
+  },
+  {
+    "n": 10,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Four branches of a company are located at M, N, O, and P. M is north of N at a distance of 4 km; P is south of O at a distance of 2 km; N is southeast of O by 1 km. What is the distance between M and P in km?",
+    "options": {
+      "A": "5.34",
+      "B": "6.74",
+      "C": "28.5",
+      "D": "45.49"
+    },
+    "topics": [
+      "ga-analytical-aptitude"
+    ],
+    "answer": "A",
+    "page": 30
+  },
+  {
+    "n": 11,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the following two statements.",
+      "S1: If a candidate is known to be corrupt, then he will not be elected\nS2: If a candidate is kind, he will be elected",
+      "Which one of the following statements follows from S1 and S2 as per sound inference rules of logic?"
+    ],
+    "options": {
+      "A": "If a person is known to be corrupt, he is kind",
+      "B": "If a person is not known to be corrupt, he is not kind",
+      "C": "If a person is kind, he is not known to be corrupt",
+      "D": "If a person is not kind, he is not known to be corrupt"
+    },
+    "topics": [
+      "cs-propositional-and-first-order-logic"
+    ],
+    "answer": "C",
+    "page": 30
+  },
+  {
+    "n": 12,
+    "type": "NAT",
+    "marks": 1,
+    "content": "The cardinality of the power set of { 0, 1, 2, ..., 10 } is ___________.",
+    "topics": [
+      "cs-sets-relations-functions-partial-orders-and-lattices"
+    ],
+    "answer": 2048,
+    "page": 31
+  },
+  {
+    "n": 13,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Let $R$ be the relation on the set of positive integers such that $aRb$ if and only if $a$ and $b$ are distinct and have a common divisor other than 1. Which one of the following statements about $R$ is true?",
+    "options": {
+      "A": "$R$ is symmetric and reflexive but not transitive",
+      "B": "$R$ is reflexive but not symmetric and not transitive",
+      "C": "$R$ is transitive but not reflexive and not symmetric",
+      "D": "$R$ is symmetric but not reflexive and not transitive"
+    },
+    "topics": [
+      "cs-sets-relations-functions-partial-orders-and-lattices"
+    ],
+    "answer": "D",
+    "page": 31
+  },
+  {
+    "n": 14,
+    "type": "NAT",
+    "marks": 1,
+    "content": "The number of divisors of 2100 is _______.",
+    "topics": [
+      "cs-combinatorics-counting-recurrence-relations-generating-funct"
+    ],
+    "answer": 36,
+    "page": 31
+  },
+  {
+    "n": 15,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The larger of the two eigenvalues of the matrix $\\begin{bmatrix} 4 & 5 \\\\ 2 & 1 \\end{bmatrix}$ is ___________."
+    ],
+    "topics": [
+      "cs-eigenvalues-and-eigenvectors"
+    ],
+    "answer": 6,
+    "page": 31
+  },
+  {
+    "n": 16,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "An unordered list contains $n$ distinct elements. The number of comparisons to find an element in this list that is neither maximum nor minimum is",
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\Theta(n \\log n)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\Theta(n)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\Theta(\\log n)"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\Theta(1)"
+        }
+      ]
+    },
+    "topics": [
+      "cs-asymptotic-worst-case-time-and-space-complexity",
+      "cs-searching"
+    ],
+    "answer": "D",
+    "page": 32
+  },
+  {
+    "n": 17,
+    "type": "NAT",
+    "marks": 1,
+    "content": "The minimum number of JK flip-flops required to construct a synchronous counter with the count sequence (0,0,1,1,2,2,3,3,0,0,…) is ___________.",
+    "topics": [
+      "cs-design-of-combinational-and-sequential-circuits"
+    ],
+    "answer": 3,
+    "page": 32
+  },
+  {
+    "n": 18,
+    "type": "NAT",
+    "marks": 1,
+    "content": "Assume that for a certain processor, a read request takes 50 nanoseconds on a cache miss and 5 nanoseconds on a cache hit. Suppose while running a program, it was observed that 80% of the processor's read requests result in a cache hit. The average read access time in nanoseconds is ____________.",
+    "topics": [
+      "cs-performance",
+      "cs-cache-memory-mapping"
+    ],
+    "answer": 14,
+    "page": 32
+  },
+  {
+    "n": 19,
+    "type": "NAT",
+    "marks": 1,
+    "content": "A computer system implements a 40-bit virtual address, page size of 8 kilobytes, and a 128-entry translation look-aside buffer (TLB) organized into 32 sets each having four ways. Assume that the TLB tag does not store any process id. The minimum length of the TLB tag in bits is ___________.",
+    "topics": [
+      "cs-memory-management-and-virtual-memory",
+      "cs-cache-memory-mapping"
+    ],
+    "answer": 22,
+    "page": 32
+  },
+  {
+    "n": 20,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the following statements.",
+      "I. The complement of every Turing decidable language is Turing decidable\nII. There exists some language which is in NP but is not Turing decidable\nIII. If L is a language in NP, L is Turing decidable",
+      "Which of the above statements is/are true?"
+    ],
+    "options": {
+      "A": "Only II",
+      "B": "Only III",
+      "C": "Only I and II",
+      "D": "Only I and III"
+    },
+    "topics": [
+      "cs-turing-machines-and-undecidability"
+    ],
+    "answer": "D",
+    "page": 33
+  },
+  {
+    "n": 21,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the following function written in the C programming language.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "void foo(char *a){\n    if ( *a && *a != ' ' ){\n        foo(a+1);\n        putchar(*a);\n    }\n}"
+      },
+      "The output of the above function on input \"ABCD EFGH\" is"
+    ],
+    "options": {
+      "A": "ABCD EFGH",
+      "B": "ABCD",
+      "C": "HGFE DCBA",
+      "D": "DCBA"
+    },
+    "topics": [
+      "cs-programming-in-c",
+      "cs-recursion"
+    ],
+    "answer": "D",
+    "page": 33
+  },
+  {
+    "n": 22,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Consider a complete binary tree where the left and the right subtrees of the root are max-heaps. The lower bound for the number of operations to convert the tree to a heap is",
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\Omega(\\log n)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\Omega(n)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\Omega(n \\log n)"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\Omega(n^2)"
+        }
+      ]
+    },
+    "topics": [
+      "cs-binary-heaps",
+      "cs-asymptotic-worst-case-time-and-space-complexity"
+    ],
+    "answer": "A",
+    "page": 33
+  },
+  {
+    "n": 23,
+    "type": "NAT",
+    "marks": 1,
+    "content": "A binary tree T has 20 leaves. The number of nodes in T having two children is ________.",
+    "topics": [
+      "cs-trees"
+    ],
+    "answer": 19,
+    "page": 34
+  },
+  {
+    "n": 24,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Consider the following C function.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "int fun(int n){\n    int x=1,k;\n    if (n==1) return x;\n    for (k=1; k<n; ++k)\n        x = x + fun(k) * fun(n-k);\n    return x;\n}"
+      },
+      "The return value of `fun(5)` is ________."
+    ],
+    "topics": [
+      "cs-programming-in-c",
+      "cs-recursion"
+    ],
+    "answer": 51,
+    "page": 34
+  },
+  {
+    "n": 25,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "A software requirements specification (SRS) document should avoid discussing which one of the following?",
+    "options": {
+      "A": "User interface issues",
+      "B": "Non-functional requirements",
+      "C": "Design specification",
+      "D": "Interfaces with third party software"
+    },
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": "C",
+    "page": 34
+  },
+  {
+    "n": 26,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Consider two decision problems $Q_1, Q_2$ such that $Q_1$ reduces in polynomial time to 3-SAT and 3-SAT reduces in polynomial time to $Q_2$. Then which one of the following is consistent with the above statement?",
+    "options": {
+      "A": "$Q_1$ is in NP, $Q_2$ is NP hard.",
+      "B": "$Q_2$ is in NP, $Q_1$ is NP hard.",
+      "C": "Both $Q_1$ and $Q_2$ are in NP.",
+      "D": "Both $Q_1$ and $Q_2$ are NP hard."
+    },
+    "topics": [
+      "cs-turing-machines-and-undecidability"
+    ],
+    "answer": "A",
+    "page": 35
+  },
+  {
+    "n": 27,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Match the following:",
+      {
+        "type": "table",
+        "header": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "rows": [
+          [
+            "P.",
+            "Lexical analysis",
+            "1.",
+            "Graph coloring"
+          ],
+          [
+            "Q.",
+            "Parsing",
+            "2.",
+            "DFA minimization"
+          ],
+          [
+            "R.",
+            "Register allocation",
+            "3.",
+            "Post-order traversal"
+          ],
+          [
+            "S.",
+            "Expression evaluation",
+            "4.",
+            "Production tree"
+          ]
+        ]
+      }
+    ],
+    "options": {
+      "A": "P-2, Q-3, R-1, S-4",
+      "B": "P-2, Q-1, R-4, S-3",
+      "C": "P-2, Q-4, R-1, S-3",
+      "D": "P-2, Q-3, R-4, S-1"
+    },
+    "topics": [
+      "cs-lexical-analysis",
+      "cs-parsing"
+    ],
+    "answer": "C",
+    "page": 35
+  },
+  {
+    "n": 28,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "In the context of abstract-syntax-tree (AST) and control-flow-graph (CFG), which one of the following is TRUE?",
+    "options": {
+      "A": "In both AST and CFG, let node $N_2$ be the successor of node $N_1$. In the input program, the code corresponding to $N_2$ is present after the code corresponding to $N_1$",
+      "B": "For any input program, neither AST nor CFG will contain a cycle",
+      "C": "The maximum number of successors of a node in an AST and a CFG depends on the input program",
+      "D": "Each node in AST and CFG corresponds to at most one statement in the input program"
+    },
+    "topics": [
+      "cs-syntax-directed-translation",
+      "cs-local-optimisation"
+    ],
+    "answer": "C",
+    "page": 35
+  },
+  {
+    "n": 29,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Consider the basic COCOMO model where $E$ is the effort applied in person-months, $D$ is the development time in chronological months, $KLOC$ is the estimated number of delivered lines of code (in thousands) and $a_b, b_b, c_b, d_b$ have their usual meanings. The basic COCOMO equations are of the form",
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "E = a_b(KLOC)\\exp(b_b), D = c_b(E)\\exp(d_b)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "D = a_b(KLOC)\\exp(b_b), E = c_b(D)\\exp(d_b)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "E = a_b\\exp(b_b), D = c_b(KLOC)\\exp(d_b)"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "E = a_b\\exp(d_b), D = c_b(KLOC)\\exp(b_b)"
+        }
+      ]
+    },
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": "A",
+    "page": 36
+  },
+  {
+    "n": 30,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "A system has 6 identical resources and $N$ processes competing for them. Each process can request atmost 2 resources. Which one of the following values of $N$ could lead to a deadlock?",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "topics": [
+      "cs-deadlock"
+    ],
+    "answer": "D",
+    "page": 36
+  },
+  {
+    "n": 31,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the following transaction involving two bank accounts x and y .",
+      {
+        "type": "code",
+        "language": "sql",
+        "value": "read(x); x := x - 50; write(x); read(y); y:= y + 50; write(y)"
+      },
+      "The constraint that the sum of the accounts $x$ and $y$ should remain constant is that of"
+    ],
+    "options": {
+      "A": "Atomicity",
+      "B": "Consistency",
+      "C": "Isolation",
+      "D": "Durability"
+    },
+    "topics": [
+      "cs-transactions-and-concurrency-control"
+    ],
+    "answer": "B",
+    "page": 36
+  },
+  {
+    "n": 32,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "With reference to the B+ tree index of order 1 shown below, the minimum number of nodes (including the Root node) that must be fetched in order to satisfy the following query: \"Get all records with a search key greater than or equal to 7 and less than 15\" is ____________.",
+      {
+        "type": "image",
+        "assetId": "cs2015s2_q32"
+      }
+    ],
+    "topics": [
+      "cs-indexing-b-and-b-trees"
+    ],
+    "answer": 5,
+    "page": 37
+  },
+  {
+    "n": 33,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Identify the correct order in which a server process must invoke the function calls `accept`, `bind`, `listen`, and `recv` according to UNIX socket API.",
+    "options": {
+      "A": "listen, accept, bind, recv",
+      "B": "bind, listen, accept, recv",
+      "C": "bind, accept, listen, recv",
+      "D": "accept, listen, bind, recv"
+    },
+    "topics": [
+      "cs-socket-api"
+    ],
+    "answer": "B",
+    "page": 37
+  },
+  {
+    "n": 34,
+    "type": "NAT",
+    "marks": 1,
+    "content": "A link has a transmission speed of $10^6$ bits/sec. It uses data packets of size 1000 bytes each. Assume that the acknowledgment has negligible transmission delay, and that its propagation delay is the same as the data propagation delay. Also assume that the processing delays at nodes are negligible. The efficiency of the stop-and-wait protocol in this setup is exactly 25%. The value of the one-way propagation delay (in milliseconds) is ____________.",
+    "topics": [
+      "cs-flow-control",
+      "cs-performance-metrics"
+    ],
+    "answer": 12,
+    "page": 37
+  },
+  {
+    "n": 35,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following statements is NOT correct about HTTP cookies?",
+    "options": {
+      "A": "A cookie is a piece of code that has the potential to compromise the security of an Internet user",
+      "B": "A cookie gains entry to the user's work area through an HTTP header",
+      "C": "A cookie has an expiry date and time",
+      "D": "Cookies can be used to track the browsing pattern of a user at a particular site"
+    },
+    "topics": [
+      "cs-dns-and-http"
+    ],
+    "answer": "A",
+    "page": 38
+  },
+  {
+    "n": 36,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following routing table at an IP router:",
+      {
+        "type": "table",
+        "header": [
+          "Network No.",
+          "Net Mask",
+          "Next Hop"
+        ],
+        "rows": [
+          [
+            "128.96.170.0",
+            "255.255.254.0",
+            "Interface 0"
+          ],
+          [
+            "128.96.168.0",
+            "255.255.254.0",
+            "Interface 1"
+          ],
+          [
+            "128.96.166.0",
+            "255.255.254.0",
+            "R2"
+          ],
+          [
+            "128.96.164.0",
+            "255.255.252.0",
+            "R3"
+          ],
+          [
+            "0.0.0.0",
+            "Default",
+            "R4"
+          ]
+        ]
+      },
+      "For each IP address in Group I identify the correct choice of the next hop from Group II using the entries from the routing table above.\n\n**Group I**\ni) 128.96.171.92\nii) 128.96.167.151\niii) 128.96.163.151\niv) 128.96.165.121\n\n**Group II**\na) Interface 0\nb) Interface 1\nc) R2\nd) R3\ne) R4"
+    ],
+    "options": {
+      "A": "i-a, ii-c, iii-e, iv-d",
+      "B": "i-a, ii-d, iii-b, iv-e",
+      "C": "i-b, ii-c, iii-d, iv-e",
+      "D": "i-b, ii-c, iii-e, iv-d"
+    },
+    "topics": [
+      "cs-ipv4"
+    ],
+    "answer": "A",
+    "page": 38
+  },
+  {
+    "n": 37,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Host A sends a UDP datagram containing 8880 bytes of user data to host B over an Ethernet LAN. Ethernet frames may carry data up to 1500 bytes (i.e. MTU=1500 bytes). Size of UDP header is 8 bytes and size of IP header is 20 bytes. There is no option field in IP header. How many total number of IP fragments will be transmitted and what will be the contents of offset field in the last fragment?",
+    "options": {
+      "A": "6 and 925",
+      "B": "6 and 7400",
+      "C": "7 and 1110",
+      "D": "7 and 8880"
+    },
+    "topics": [
+      "cs-ipv4"
+    ],
+    "answer": "C",
+    "page": 39
+  },
+  {
+    "n": 38,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Assume that the bandwidth for a TCP connection is 1048560 bits /sec. Let $\\alpha$ be the value of RTT in milliseconds (rounded off to the nearest integer) after which the TCP window scale option is needed. Let $\\beta$ be the maximum possible window size with window scale option. Then the values of $\\alpha$ and $\\beta$ are",
+    "options": {
+      "A": "63 milliseconds, $65535 \\times 2^{14}$",
+      "B": "63 milliseconds, $65535 \\times 2^{16}$",
+      "C": "500 milliseconds, $65535 \\times 2^{14}$",
+      "D": "500 milliseconds, $65535 \\times 2^{16}$"
+    },
+    "topics": [
+      "cs-tcp"
+    ],
+    "answer": "C",
+    "page": 39
+  },
+  {
+    "n": 39,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider a simple checkpointing protocol and the following set of operations in the log.",
+      "(start, T4); (write, T4, y, 2, 3); (start, T1); (commit, T4); (write, T1, z, 5, 7);\n(checkpoint);\n(start, T2); (write, T2, x, 1, 9); (commit, T2); (start, T3), (write, T3, z, 7, 2);",
+      "If a crash happens now and the system tries to recover using both undo and redo operations, what are the contents of the undo list and the redo list?"
+    ],
+    "options": {
+      "A": "Undo: T3, T1; Redo: T2",
+      "B": "Undo: T3, T1; Redo: T2, T4",
+      "C": "Undo: none; Redo: T2, T4, T3, T1",
+      "D": "Undo: T3, T1, T4; Redo: T2"
+    },
+    "topics": [
+      "cs-concurrency-and-synchronization"
+    ],
+    "answer": "A",
+    "page": 39
+  },
+  {
+    "n": 40,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Consider two relations $R_1(A,B)$ with the tuples $(1,5)$, $(3,7)$ and $R_2(A,C) = (1,7)$, $(4,9)$. Assume that $R(A,B,C)$ is the full natural outer join of $R_1$ and $R_2$. Consider the following tuples of the form $(A,B,C)$: $a = (1,5,\\text{null})$, $b = (1,\\text{null},7)$, $c = (3, \\text{null}, 9)$, $d = (4,7,\\text{null})$, $e = (1,5,7)$, $f = (3,7,\\text{null})$, $g = (4,\\text{null},9)$. Which one of the following statements is correct?",
+    "options": {
+      "A": "R contains $a$, $b$, $e$, $f$, $g$ but not $c$, $d$.",
+      "B": "R contains all of $a$, $b$, $c$, $d$, $e$, $f$, $g$.",
+      "C": "R contains $e$, $f$, $g$ but not $a$, $b$.",
+      "D": "R contains $e$ but not $f$, $g$."
+    },
+    "topics": [
+      "cs-relational-algebra"
+    ],
+    "answer": "C",
+    "page": 40
+  },
+  {
+    "n": 41,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Consider six memory partitions of sizes 200 KB, 400 KB, 600 KB, 500 KB, 300 KB and 250 KB, where KB refers to kilobyte. These partitions need to be allotted to four processes of sizes 357 KB, 210 KB, 468 KB and 491 KB in that order. If the best fit algorithm is used, which partitions are NOT allotted to any process?",
+    "options": {
+      "A": "200 KB and 300 KB",
+      "B": "200 KB and 250 KB",
+      "C": "250 KB and 300 KB",
+      "D": "300 KB and 400 KB"
+    },
+    "topics": [
+      "cs-memory-management-and-virtual-memory"
+    ],
+    "answer": "A",
+    "page": 40
+  },
+  {
+    "n": 42,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Consider a typical disk that rotates at 15000 rotations per minute (RPM) and has a transfer rate of $50 \\times 10^6$ bytes/sec. If the average seek time of the disk is twice the average rotational delay and the controller's transfer time is 10 times the disk transfer time, the average time (in milliseconds) to read or write a 512-byte sector of the disk is ________.",
+    "topics": [
+      "cs-file-systems"
+    ],
+    "answer": {
+      "min": 6.1,
+      "max": 6.2
+    },
+    "page": 40
+  },
+  {
+    "n": 43,
+    "type": "NAT",
+    "marks": 2,
+    "content": "A computer system implements 8 kilobyte pages and a 32-bit physical address space. Each page table entry contains a valid bit, a dirty bit, three permission bits, and the translation. If the maximum size of the page table of a process is 24 megabytes, the length of the virtual address supported by the system is ________ bits.",
+    "topics": [
+      "cs-memory-management-and-virtual-memory"
+    ],
+    "answer": 36,
+    "page": 41
+  },
+  {
+    "n": 44,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the intermediate code given below.",
+      {
+        "type": "code",
+        "language": "text",
+        "value": "(1)  i = 1\n(2)  j = 1\n(3)  t1 = 5 * i\n(4)  t2 = t1 + j\n(5)  t3 = 4 * t2\n(6)  t4 = t3\n(7)  a[t4] = -1\n(8)  j = j + 1\n(9)  if j<=5 goto (3)\n(10) i=i+1\n(11) if i<5 goto (2)"
+      },
+      "The number of nodes and edges in the control-flow-graph constructed for the above code, respectively, are"
+    ],
+    "options": {
+      "A": "5 and 7",
+      "B": "6 and 7",
+      "C": "5 and 5",
+      "D": "7 and 8"
+    },
+    "topics": [
+      "cs-intermediate-code-generation"
+    ],
+    "answer": "B",
+    "page": 41
+  },
+  {
+    "n": 45,
+    "type": "NAT",
+    "marks": 2,
+    "content": "The number of states in the minimal deterministic finite automaton corresponding to the regular expression $(0 + 1)^*(10)$ is ________.",
+    "topics": [
+      "cs-regular-expressions-and-finite-automata"
+    ],
+    "answer": 3,
+    "page": 41
+  },
+  {
+    "n": 46,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Which of the following languages is/are regular?",
+      "$$L_1: \\{wxw^R \\mid w, x \\in \\{a, b\\}^* \\text{ and } |w|, |x| > 0\\}, w^R \\text{ is the reverse of string } w$$\n$$L_2: \\{a^n b^m \\mid m \\ne n \\text{ and } m, n \\ge 0\\}$$\n$$L_3: \\{a^p b^q c^r \\mid p, q, r \\ge 0\\}$$"
+    ],
+    "options": {
+      "A": "$L_1$ and $L_3$ only",
+      "B": "$L_2$ only",
+      "C": "$L_2$ and $L_3$ only",
+      "D": "$L_3$ only"
+    },
+    "topics": [
+      "cs-regular-and-context-free-languages-pumping-lemma"
+    ],
+    "answer": "A",
+    "page": 42
+  },
+  {
+    "n": 47,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Given below are some algorithms, and some algorithm design paradigms.",
+      "1. Dijkstra's Shortest Path\n2. Floyd-Warshall algorithm to compute all pairs shortest path\n3. Binary search on a sorted array\n4. Backtracking search on a graph\n\ni. Divide and Conquer\nii. Dynamic Programming\niii. Greedy design\niv. Depth-first search\nv. Breadth-first search",
+      "Match the above algorithms on the left to the corresponding design paradigm they follow."
+    ],
+    "options": {
+      "A": "1-i, 2-iii, 3-i, 4-v.",
+      "B": "1-iii, 2-iii, 3-i, 4-v.",
+      "C": "1-iii, 2-ii, 3-i, 4-iv.",
+      "D": "1-iii, 2-ii, 3-i, 4-v."
+    },
+    "topics": [
+      "cs-algorithm-design-techniques"
+    ],
+    "answer": "C",
+    "page": 42
+  },
+  {
+    "n": 48,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A Young tableau is a 2D array of integers increasing from left to right and from top to bottom. Any unfilled entries are marked with $\\infty$, and hence there cannot be any entry to the right of, or below a $\\infty$. The following Young tableau consists of unique entries.",
+      {
+        "type": "table",
+        "header": [
+          "1",
+          "2",
+          "5",
+          "14"
+        ],
+        "rows": [
+          [
+            "3",
+            "4",
+            "6",
+            "23"
+          ],
+          [
+            "10",
+            "12",
+            "18",
+            "25"
+          ],
+          [
+            "31",
+            "$\\infty$",
+            "$\\infty$",
+            "$\\infty$"
+          ]
+        ]
+      },
+      "When an element is removed from a Young tableau, other elements should be moved into its place so that the resulting table is still a Young tableau (unfilled entries may be filled in with a $\\infty$). The minimum number of entries (other than 1) to be shifted, to remove 1 from the given Young tableau is ________."
+    ],
+    "topics": [
+      "cs-data-structures"
+    ],
+    "answer": 5,
+    "page": 43
+  },
+  {
+    "n": 49,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Suppose you are provided with the following function declaration in the C programming language.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "int partition(int a[], int n);"
+      },
+      "The function treats the first element of `a[]` as a pivot, and rearranges the array so that all elements less than or equal to the pivot is in the left part of the array, and all elements greater than the pivot is in the right part. In addition, it moves the pivot so that the pivot is the last element of the left part. The return value is the number of elements in the left part.\n\nThe following partially given function in the C programming language is used to find the $k^{th}$ smallest element in an array `a[]` of size `n` using the `partition` function. We assume $k \\le n$.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "int kth_smallest(int a[], int n, int k)\n{\n    int left_end = partition(a,n);\n\n    if ( left_end+1 == k ){\n        return a[left_end];\n    }\n\n    if ( left_end+1 > k ){\n        return kth_smallest( __________________ );\n    } else {\n        return kth_smallest( __________________ );\n    }\n}"
+      },
+      "The missing argument lists are respectively"
+    ],
+    "options": {
+      "A": "(a, left_end, k) and (a+left_end+1, n-left_end-1, k-left_end-1)",
+      "B": "(a, left_end, k) and (a, n-left_end-1, k-left_end-1)",
+      "C": "(a+left_end+1, n-left_end-1, k-left_end-1) and (a, left_end, k)",
+      "D": "(a, n-left_end-1, k-left_end-1) and (a, left_end, k)"
+    },
+    "topics": [
+      "cs-programming-in-c",
+      "cs-recursion"
+    ],
+    "answer": "A",
+    "page": 44
+  },
+  {
+    "n": 50,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Which one of the following hash functions on integers will distribute keys most uniformly over 10 buckets numbered 0 to 9 for $i$ ranging from 0 to 2020?",
+    "options": {
+      "A": "$h(i) = i^2 \\bmod 10$",
+      "B": "$h(i) = i^3 \\bmod 10$",
+      "C": "$h(i) = (11 * i^2) \\bmod 10$",
+      "D": "$h(i) = (12 * i) \\bmod 10$"
+    },
+    "topics": [
+      "cs-data-structures"
+    ],
+    "answer": "B",
+    "page": 44
+  },
+  {
+    "n": 51,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The secant method is used to find the root of an equation $f(x) = 0$. It is started from two distinct estimates $x_a$ and $x_b$ for the root. It is an iterative procedure involving linear interpolation to a root. The iteration stops if $f(x_b)$ is very small and then $x_b$ is the solution. The procedure is given below. Observe that there is an expression which is missing and is marked by ?. Which is the suitable expression that is to be put in place of ? so that it follows all steps of the secant method?",
+      {
+        "type": "code",
+        "language": "text",
+        "value": "Secant\nInitialize: xa, xb, ε, N    // ε = convergence indicator\n                             // N = maximum no. of iterations\n    fb = f(xb)\n    i = 0\n    while (i < N and |fb| > ε) do\n        i = i + 1            // update counter\n        xt = ?               // missing expression for\n                             // intermediate value\n        xa = xb              // reset xa\n        xb = xt              // reset xb\n        fb = f(xb)           // function value at new xb\n    end while\n    if |fb| > ε then      // loop is terminated with i=N\n        write \"Non-convergence\"\n    else\n        write \"return xb\"\n    end if"
+      }
+    ],
+    "options": {
+      "A": "$x_b - (f_b - f(x_a)) f_b / (x_b - x_a)$",
+      "B": "$x_a - (f_a - f(x_a)) f_a / (x_b - x_a)$",
+      "C": "$x_b - (x_b - x_a) f_b / (f_b - f(x_a))$",
+      "D": "$x_a - (x_b - x_a) f_a / (f_b - f(x_a))$"
+    },
+    "topics": [
+      "cs-calculus"
+    ],
+    "answer": "C",
+    "page": 45
+  },
+  {
+    "n": 52,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider the C program below.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "#include <stdio.h>\nint *A, stkTop;\n\nint stkFunc(int opcode, int val)\n{\n    static int size=0, stkTop=0;\n\n    switch (opcode) {\n        case -1: size = val; break;\n        case  0: if (stkTop < size) A[stkTop++] = val; break;\n        default: if (stkTop) return A[--stkTop];\n    }\n    return -1;\n}\n\nint main()\n{\n    int B[20]; A = B; stkTop = -1;\n\n    stkFunc (-1, 10);\n    stkFunc ( 0, 5);\n    stkFunc ( 0, 10);\n    printf (\"%d\\n\", stkFunc(1, 0) + stkFunc(1, 0));\n}"
+      },
+      "The value printed by the above program is ________."
+    ],
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": 15,
+    "page": 46
+  },
+  {
+    "n": 53,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider the sequence of machine instructions given below:",
+      {
+        "type": "code",
+        "language": "text",
+        "value": "MUL  R5, R0, R1\nDIV  R6, R2, R3\nADD  R7, R5, R6\nSUB  R8, R7, R4"
+      },
+      "In the above sequence, R0 to R8 are general purpose registers. In the instructions shown, the first register stores the result of the operation performed on the second and the third registers. This sequence of instructions is to be executed in a pipelined instruction processor with the following 4 stages: (1) Instruction Fetch and Decode (IF), (2) Operand Fetch (OF), (3) Perform Operation (PO) and (4) Write back the result (WB). The IF, OF and WB stages take 1 clock cycle each for any instruction. The PO stage takes 1 clock cycle for ADD or SUB instruction, 3 clock cycles for MUL instruction and 5 clock cycles for DIV instruction. The pipelined processor uses operand forwarding from the PO stage to the OF stage. The number of clock cycles taken for the execution of the above sequence of instructions is ________."
+    ],
+    "topics": [
+      "cs-instruction-pipelining-and-pipeline-hazards"
+    ],
+    "answer": 13,
+    "page": 47
+  },
+  {
+    "n": 54,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Consider a processor with byte-addressable memory. Assume that all registers, including Program Counter (PC) and Program Status Word (PSW), are of size 2 bytes. A stack in the main memory is implemented from memory location $(0100)_{16}$ and it grows upward. The stack pointer (SP) points to the top element of the stack. The current value of SP is $(016\\text{E})_{16}$. The CALL instruction is of two words, the first word is the op-code and the second word is the starting address of the subroutine (one word = 2 bytes). The CALL instruction is implemented as follows:\n\n- Store the current value of PC in the stack\n- Store the value of PSW register in the stack\n- Load the starting address of the subroutine in PC\n\nThe content of PC just before the fetch of a CALL instruction is $(5\\text{FA}0)_{16}$. After execution of the CALL instruction, the value of the stack pointer is",
+    "options": {
+      "A": "$(016\\text{A})_{16}$",
+      "B": "$(016\\text{C})_{16}$",
+      "C": "$(0170)_{16}$",
+      "D": "$(0172)_{16}$"
+    },
+    "topics": [
+      "cs-instruction-set-and-addressing-modes"
+    ],
+    "answer": "D",
+    "page": 47
+  },
+  {
+    "n": 55,
+    "type": "NAT",
+    "marks": 2,
+    "content": "The number of min-terms after minimizing the following Boolean expression is ________.\n\n$$[D' + AB' + A'C + AC'D + A'C'D]'$$",
+    "topics": [
+      "cs-boolean-algebra-and-minimization"
+    ],
+    "answer": 1,
+    "page": 48
+  },
+  {
+    "n": 56,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Let $f(x) = x^{-(1/3)}$ and $A$ denote the area of the region bounded by $f(x)$ and the X-axis, when $x$ varies from $-1$ to $1$. Which of the following statements is/are TRUE?\n\nI) $f$ is continuous in $[-1, 1]$\nII) $f$ is not bounded in $[-1, 1]$\nIII) $A$ is nonzero and finite",
+    "options": {
+      "A": "II only",
+      "B": "III only",
+      "C": "II and III only",
+      "D": "I, II and III"
+    },
+    "topics": [
+      "cs-calculus",
+      "cs-limits-continuity-and-differentiability"
+    ],
+    "answer": "C",
+    "page": 48
+  },
+  {
+    "n": 57,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Perform the following operations on the matrix",
+      "$$\\begin{bmatrix} 3 & 4 & 45 \\\\ 7 & 9 & 105 \\\\ 13 & 2 & 195 \\end{bmatrix}$$",
+      "(i) Add the third row to the second row\n(ii) Subtract the third column from the first column.\n\nThe determinant of the resultant matrix is ________."
+    ],
+    "topics": [
+      "cs-lu-decomposition"
+    ],
+    "answer": 0,
+    "page": 48
+  },
+  {
+    "n": 58,
+    "type": "NAT",
+    "marks": 2,
+    "content": "The number of onto functions (surjective functions) from set $X = \\{1, 2, 3, 4\\}$ to set $Y = \\{a, b, c\\}$ is ________.",
+    "topics": [
+      "cs-combinatorics-counting-recurrence-relations-generating-funct",
+      "cs-sets-relations-functions-partial-orders-and-lattices"
+    ],
+    "answer": 36,
+    "page": 48
+  },
+  {
+    "n": 59,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Let $X$ and $Y$ denote the sets containing 2 and 20 distinct objects respectively and $F$ denote the set of all possible functions defined from $X$ to $Y$. Let $f$ be randomly chosen from $F$. The probability of $f$ being one-to-one is ________.",
+    "topics": [
+      "ga-elementary-statistics-and-probability"
+    ],
+    "answer": 0.95,
+    "page": 49
+  },
+  {
+    "n": 60,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the alphabet $\\Sigma = \\{0, 1\\}$, the null/empty string $\\lambda$ and the sets of strings $\\text{X}_0$, $\\text{X}_1$, and $\\text{X}_2$ generated by the corresponding non-terminals of a regular grammar. $\\text{X}_0$, $\\text{X}_1$, and $\\text{X}_2$ are related as follows.\n\n$$\\text{X}_0 = 1\\; \\text{X}_1$$\n$$\\text{X}_1 = 0\\; \\text{X}_1 + 1\\; \\text{X}_2$$\n$$\\text{X}_2 = 0\\; \\text{X}_1 + \\{\\lambda\\}$$",
+      "Which one of the following choices precisely represents the strings in $\\text{X}_0$?"
+    ],
+    "options": {
+      "A": "$10(0^* + (10)^* )1$",
+      "B": "$10(0^* + (10)^* )^* 1$",
+      "C": "$1(0 + 10)^* 1$",
+      "D": "$10(0 + 10)^* 1 + 110(0 + 10)^* 1$"
+    },
+    "topics": [
+      "cs-regular-expressions-and-finite-automata"
+    ],
+    "answer": "C",
+    "page": 49
+  },
+  {
+    "n": 61,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "A graph is self-complementary if it is isomorphic to its complement. For all self-complementary graphs on $n$ vertices, $n$ is",
+    "options": {
+      "A": "A multiple of 4",
+      "B": "Even",
+      "C": "Odd",
+      "D": "Congruent to $0 \\bmod 4$, or, $1 \\bmod 4$."
+    },
+    "topics": [
+      "cs-graphs-connectivity-matching-colouring"
+    ],
+    "answer": "D",
+    "page": 49
+  },
+  {
+    "n": 62,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "In a connected graph, a bridge is an edge whose removal disconnects a graph. Which one of the following statements is true?",
+    "options": {
+      "A": "A tree has no bridges",
+      "B": "A bridge cannot be part of a simple cycle",
+      "C": "Every edge of a clique with size $\\ge 3$ is a bridge (A clique is any complete subgraph of a graph)",
+      "D": "A graph with bridges cannot have a cycle"
+    },
+    "topics": [
+      "cs-graphs-connectivity-matching-colouring"
+    ],
+    "answer": "B",
+    "page": 50
+  },
+  {
+    "n": 63,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Which one of the following well formed formulae is a tautology?",
+    "options": {
+      "A": "$\\forall x \\, \\exists y \\, R(x, y) \\leftrightarrow \\exists y \\, \\forall x \\, R(x, y)$",
+      "B": "$(\\forall x \\, [\\exists y \\, R(x, y) \\to S(x, y)]) \\to \\forall x \\exists y \\, S(x, y)$",
+      "C": "$[\\forall x \\, \\exists y \\, (P(x, y) \\to R(x, y))] \\leftrightarrow [\\forall x \\, \\exists y \\, (\\neg P(x, y) \\lor R(x, y))]$",
+      "D": "$\\forall x \\, \\forall y \\, P(x, y) \\to \\forall x \\, \\forall y \\, P(y, x)$"
+    },
+    "topics": [
+      "cs-propositional-and-first-order-logic"
+    ],
+    "answer": "C",
+    "page": 50
+  },
+  {
+    "n": 64,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Which one of the following assertions concerning code inspection and code walkthrough is true?",
+    "options": {
+      "A": "Code inspection is carried out once the code has been unit tested",
+      "B": "Code inspection and code walkthrough are synonyms",
+      "C": "Adherence to coding standards is checked during code inspection",
+      "D": "Code walkthrough is usually carried out by an independent test team"
+    },
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": "C",
+    "page": 50
+  },
+  {
+    "n": 65,
+    "type": "NAT",
+    "marks": 2,
+    "content": "A half adder is implemented with XOR and AND gates. A full adder is implemented with two half adders and one OR gate. The propagation delay of an XOR gate is twice that of an AND/OR gate. The propagation delay of an AND/OR gate is 1.2 microseconds. A 4-bit ripple-carry binary adder is implemented by using four full adders. The total propagation time of this 4-bit binary adder in microseconds is ________.",
+    "topics": [
+      "cs-design-of-combinational-and-sequential-circuits"
+    ],
+    "answer": 19.2,
+    "page": 51
+  }
+]
