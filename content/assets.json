@@ -1021,6 +1021,21 @@
     "altText": "Contour plot with elevations and locations of villages P, Q, R, S, T"
   },
   {
+    "id": "cs17s2_q15",
+    "url": "/static/images/cs17s2_q15.png",
+    "altText": "Undirected graph with 6 vertices M, N, O, R, Q, P"
+  },
+  {
+    "id": "cs17s2_q21",
+    "url": "/static/images/cs17s2_q21.png",
+    "altText": "Hasse diagram of partial order (X, R)"
+  },
+  {
+    "id": "cs17s2_q65",
+    "url": "/static/images/cs17s2_q65.png",
+    "altText": "Air pressure contour plot with regions P, Q, R, S and scale bar"
+  },
+  {
     "id": "cs18_q09",
     "url": "/static/images/cs18_q09.png",
     "width": 604,
@@ -2223,6 +2238,27 @@
     "width": 750,
     "height": 276,
     "altText": "Three concept hierarchies drawn as vertical chains: Year, Month, Day for time; Country, State, City for location; Item Category, Item Type, Item for product"
+  },
+  {
+    "id": "fig_cs_2014_set_1_q36",
+    "url": "/static/images/fig_cs_2014_set_1_q36.png",
+    "width": 700,
+    "height": 280,
+    "altText": "DFA for Q36"
+  },
+  {
+    "id": "fig_cs_2014_set_1_q38",
+    "url": "/static/images/fig_cs_2014_set_1_q38.png",
+    "width": 720,
+    "height": 420,
+    "altText": "Venn diagrams for Q38"
+  },
+  {
+    "id": "fig_cs_2014_set_1_q45",
+    "url": "/static/images/fig_cs_2014_set_1_q45.png",
+    "width": 640,
+    "height": 440,
+    "altText": "4-to-1 multiplexer for Q45"
   },
   {
     "id": "in21_q02",

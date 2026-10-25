@@ -1,0 +1,1176 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The representation of the value of a 16-bit unsigned integer $X$ in hexadecimal number system is BCA9. The representation of the value of $X$ in octal number system is"
+    ],
+    "options": {
+      "A": "571244",
+      "B": "736251",
+      "C": "571247",
+      "D": "136251"
+    },
+    "topics": [
+      "cs-number-representation-and-arithmetic-fixed-and-floating-poin"
+    ],
+    "answer": "D",
+    "page": 2
+  },
+  {
+    "n": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Match the following:\n\n| | |\n|---|---|\n| (P) `static char var;` | (i) Sequence of memory locations to store addresses |\n| (Q) `m = malloc(10); m = NULL;` | (ii) A variable located in data section of memory |\n| (R) `char *ptr[10];` | (iii) Request to allocate a CPU register to store data |\n| (S) `register int var1;` | (iv) A lost memory which cannot be freed |"
+    ],
+    "options": {
+      "A": "P $\\rightarrow$ (ii), Q $\\rightarrow$ (iv), R $\\rightarrow$ (i), S $\\rightarrow$ (iii)",
+      "B": "P $\\rightarrow$ (ii), Q $\\rightarrow$ (i), R $\\rightarrow$ (iv), S $\\rightarrow$ (iii)",
+      "C": "P $\\rightarrow$ (ii), Q $\\rightarrow$ (iv), R $\\rightarrow$ (iii), S $\\rightarrow$ (i)",
+      "D": "P $\\rightarrow$ (iii), Q $\\rightarrow$ (iv), R $\\rightarrow$ (i), S $\\rightarrow$ (ii)"
+    },
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": "A",
+    "page": 2
+  },
+  {
+    "n": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Match the algorithms with their time complexities:\n\n| Algorithm | Time complexity |\n|---|---|\n| (P) Towers of Hanoi with $n$ disks | (i) $\\Theta(n^2)$ |\n| (Q) Binary search given $n$ sorted numbers | (ii) $\\Theta(n \\log n)$ |\n| (R) Heap sort given $n$ numbers at the worst case | (iii) $\\Theta(2^n)$ |\n| (S) Addition of two $n \\times n$ matrices | (iv) $\\Theta(\\log n)$ |"
+    ],
+    "options": {
+      "A": "P $\\rightarrow$ (iii), Q $\\rightarrow$ (iv), R $\\rightarrow$ (i), S $\\rightarrow$ (ii)",
+      "B": "P $\\rightarrow$ (iv), Q $\\rightarrow$ (iii), R $\\rightarrow$ (i), S $\\rightarrow$ (ii)",
+      "C": "P $\\rightarrow$ (iii), Q $\\rightarrow$ (iv), R $\\rightarrow$ (ii), S $\\rightarrow$ (i)",
+      "D": "P $\\rightarrow$ (iv), Q $\\rightarrow$ (iii), R $\\rightarrow$ (ii), S $\\rightarrow$ (i)"
+    },
+    "topics": [
+      "cs-asymptotic-worst-case-time-and-space-complexity"
+    ],
+    "answer": "C",
+    "page": 2
+  },
+  {
+    "n": 4,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Let $L_1, L_2$ be any two context-free languages and $R$ be any regular language. Then which of the following is/are CORRECT?\n\nI. $L_1 \\cup L_2$ is context-free.\n\nII. $\\overline{L_1}$ is context-free.\n\nIII. $L_1 - R$ is context-free.\n\nIV. $L_1 \\cap L_2$ is context-free."
+    ],
+    "options": {
+      "A": "I, II and IV only",
+      "B": "I and III only",
+      "C": "II and IV only",
+      "D": "I only"
+    },
+    "topics": [
+      "cs-regular-and-context-free-languages-pumping-lemma"
+    ],
+    "answer": "B",
+    "page": 3
+  },
+  {
+    "n": 5,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Match the following according to input (from the left column) to the compiler phase (in the right column) that processes it:\n\n| | |\n|---|---|\n| (P) Syntax tree | (i) Code generator |\n| (Q) Character stream | (ii) Syntax analyzer |\n| (R) Intermediate representation | (iii) Semantic analyzer |\n| (S) Token stream | (iv) Lexical analyzer |"
+    ],
+    "options": {
+      "A": "P $\\rightarrow$ (ii), Q $\\rightarrow$ (iii), R $\\rightarrow$ (iv), S $\\rightarrow$ (i)",
+      "B": "P $\\rightarrow$ (ii), Q $\\rightarrow$ (i), R $\\rightarrow$ (iii), S $\\rightarrow$ (iv)",
+      "C": "P $\\rightarrow$ (iii), Q $\\rightarrow$ (iv), R $\\rightarrow$ (i), S $\\rightarrow$ (ii)",
+      "D": "P $\\rightarrow$ (i), Q $\\rightarrow$ (iv), R $\\rightarrow$ (ii), S $\\rightarrow$ (iii)"
+    },
+    "topics": [
+      "cs-lexical-analysis"
+    ],
+    "answer": "C",
+    "page": 3
+  },
+  {
+    "n": 6,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which of the following statements about parser is/are CORRECT?\n\nI. Canonical LR is more powerful than SLR.\n\nII. SLR is more powerful than LALR.\n\nIII. SLR is more powerful than Canonical LR."
+    ],
+    "options": {
+      "A": "I only",
+      "B": "II only",
+      "C": "III only",
+      "D": "II and III only"
+    },
+    "topics": [
+      "cs-parsing"
+    ],
+    "answer": "A",
+    "page": 3
+  },
+  {
+    "n": 7,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which of the following is/are shared by all the threads in a process?\n\nI. Program counter\n\nII. Stack\n\nIII. Address space\n\nIV. Registers"
+    ],
+    "options": {
+      "A": "I and II only",
+      "B": "III only",
+      "C": "IV only",
+      "D": "III and IV only"
+    },
+    "topics": [
+      "cs-threads"
+    ],
+    "answer": "B",
+    "page": 4
+  },
+  {
+    "n": 8,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "In a file allocation system, which of the following allocation scheme(s) can be used if no external fragmentation is allowed?\n\nI. Contiguous\n\nII. Linked\n\nIII. Indexed"
+    ],
+    "options": {
+      "A": "I and III only",
+      "B": "II only",
+      "C": "III only",
+      "D": "II and III only"
+    },
+    "topics": [
+      "cs-file-systems"
+    ],
+    "answer": "D",
+    "page": 4
+  },
+  {
+    "n": 9,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the following statements about the routing protocols, Routing Information Protocol (RIP) and Open Shortest Path First (OSPF) in an IPv4 network.\n\nI: RIP uses distance vector routing\n\nII: RIP packets are sent using UDP\n\nIII: OSPF packets are sent using TCP\n\nIV: OSPF operation is based on link-state routing\n\nWhich of the statements above are CORRECT?"
+    ],
+    "options": {
+      "A": "I and IV only",
+      "B": "I, II and III only",
+      "C": "I, II and IV only",
+      "D": "II, III and IV only"
+    },
+    "topics": [
+      "cs-routing"
+    ],
+    "answer": "C",
+    "page": 4
+  },
+  {
+    "n": 10,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "If $f(x) = R \\sin\\left(\\frac{\\pi x}{2}\\right) + S$, $f'\\left(\\frac{1}{2}\\right) = \\sqrt{2}$ and $\\int_0^1 f(x)\\,dx = \\frac{2R}{\\pi}$, then the constants $R$ and $S$ are, respectively"
+    ],
+    "options": {
+      "A": "$\\frac{2}{\\pi}$ and $\\frac{16}{\\pi}$",
+      "B": "$\\frac{2}{\\pi}$ and $0$",
+      "C": "$\\frac{4}{\\pi}$ and $0$",
+      "D": "$\\frac{4}{\\pi}$ and $\\frac{16}{\\pi}$"
+    },
+    "topics": [
+      "cs-calculus"
+    ],
+    "answer": "C",
+    "page": 5
+  },
+  {
+    "n": 11,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Let $p, q, r$ denote the statements “It is raining”, “It is cold”, and “It is pleasant”, respectively. Then the statement “It is not raining and it is pleasant, and it is not pleasant only if it is raining and it is cold” is represented by"
+    ],
+    "options": {
+      "A": "$(\\neg p \\land r) \\land (\\neg r \\rightarrow (p \\land q))$",
+      "B": "$(\\neg p \\land r) \\land ((p \\land q) \\rightarrow \\neg r)$",
+      "C": "$(\\neg p \\land r) \\lor ((p \\land q) \\rightarrow \\neg r)$",
+      "D": "$(\\neg p \\land r) \\lor (r \\rightarrow (p \\land q))$"
+    },
+    "topics": [
+      "cs-discrete-mathematics"
+    ],
+    "answer": "A",
+    "page": 5
+  },
+  {
+    "n": 12,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Given the following binary number in 32-bit (single precision) IEEE-754 format:\n\n00111110011011010000000000000000\n\nThe decimal value closest to this floating-point number is"
+    ],
+    "options": {
+      "A": "$1.45 \\times 10^1$",
+      "B": "$1.45 \\times 10^{-1}$",
+      "C": "$2.27 \\times 10^{-1}$",
+      "D": "$2.27 \\times 10^1$"
+    },
+    "topics": [
+      "cs-number-representation-and-arithmetic-fixed-and-floating-poin"
+    ],
+    "answer": "C",
+    "page": 5
+  },
+  {
+    "n": 13,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A circular queue has been implemented using a singly linked list where each node consists of a value and a single pointer pointing to the next node. We maintain exactly two external pointers **FRONT** and **REAR** pointing to the front node and the rear node of the queue, respectively. Which of the following statements is/are CORRECT for such a circular queue, so that insertion and deletion operations can be performed in $O(1)$ time?\n\nI. Next pointer of front node points to the rear node.\nII. Next pointer of rear node points to the front node."
+    ],
+    "options": {
+      "A": "I only",
+      "B": "II only",
+      "C": "Both I and II",
+      "D": "Neither I nor II"
+    },
+    "topics": [
+      "cs-data-structures"
+    ],
+    "answer": "B",
+    "page": 5
+  },
+  {
+    "n": 14,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the following function implemented in C:",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "void printxy(int x, int y) {\n    int *ptr;\n    x = 0;\n    ptr = &x;\n    y = *ptr;\n    *ptr = 1;\n    printf(\"%d,%d\", x, y);\n}"
+      },
+      "The output of invoking `printxy(1, 1)` is"
+    ],
+    "options": {
+      "A": "0,0",
+      "B": "0,1",
+      "C": "1,0",
+      "D": "1,1"
+    },
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": "C",
+    "page": 6
+  },
+  {
+    "n": 15,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The Breadth First Search (BFS) algorithm has been implemented using the queue data structure. Which one of the following is a possible order of visiting the nodes in the graph below?",
+      {
+        "type": "image",
+        "assetId": "cs17s2_q15"
+      }
+    ],
+    "options": {
+      "A": "MNOPQR",
+      "B": "NQMPOR",
+      "C": "QMNROP",
+      "D": "POQNMR"
+    },
+    "topics": [
+      "cs-graph-algorithms"
+    ],
+    "answer": "D",
+    "page": 6
+  },
+  {
+    "n": 16,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Identify the language generated by the following grammar, where $S$ is the start variable.\n\n$$\\begin{aligned} S &\\rightarrow XY \\\\ X &\\rightarrow aX \\mid a \\\\ Y &\\rightarrow aYb \\mid \\epsilon \\end{aligned}$$"
+    ],
+    "options": {
+      "A": "$\\{a^m b^n \\mid m \\ge n, n > 0\\}$",
+      "B": "$\\{a^m b^n \\mid m \\ge n, n \\ge 0\\}$",
+      "C": "$\\{a^m b^n \\mid m > n, n \\ge 0\\}$",
+      "D": "$\\{a^m b^n \\mid m > n, n > 0\\}$"
+    },
+    "topics": [
+      "cs-regular-and-context-free-languages-pumping-lemma"
+    ],
+    "answer": "C",
+    "page": 7
+  },
+  {
+    "n": 17,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "An ER model of a database consists of entity types A and B. These are connected by a relationship R which does not have its own attribute. Under which one of the following conditions, can the relational table for R be merged with that of A?"
+    ],
+    "options": {
+      "A": "Relationship R is one-to-many and the participation of A in R is total.",
+      "B": "Relationship R is one-to-many and the participation of A in R is partial.",
+      "C": "Relationship R is many-to-one and the participation of A in R is total.",
+      "D": "Relationship R is many-to-one and the participation of A in R is partial."
+    },
+    "topics": [
+      "cs-er-model"
+    ],
+    "answer": "C",
+    "page": 7
+  },
+  {
+    "n": 18,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider socket API on a Linux machine that supports connected UDP sockets. A connected UDP socket is a UDP socket on which **connect** function has already been called. Which of the following statements is/are CORRECT?\n\nI. A connected UDP socket can be used to communicate with multiple peers simultaneously.\n\nII. A process can successfully call **connect** function again for an already connected UDP socket."
+    ],
+    "options": {
+      "A": "I only",
+      "B": "II only",
+      "C": "Both I and II",
+      "D": "Neither I nor II"
+    },
+    "topics": [
+      "cs-basics-of-switching-and-performance-metrics"
+    ],
+    "answer": "B",
+    "page": 7
+  },
+  {
+    "n": 19,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Consider the following tables T1 and T2.\n\n| T1 (P) | T1 (Q) |\n|:---:|:---:|\n| 2 | 2 |\n| 3 | 8 |\n| 7 | 3 |\n| 5 | 8 |\n| 6 | 9 |\n| 8 | 5 |\n| 9 | 8 |\n\n| T2 (R) | T2 (S) |\n|:---:|:---:|\n| 2 | 2 |\n| 8 | 3 |\n| 3 | 2 |\n| 9 | 7 |\n| 5 | 7 |\n| 7 | 2 |\n\nIn table T1, **P** is the primary key and **Q** is the foreign key referencing **R** in table T2 with on-delete cascade and on-update cascade. In table T2, **R** is the primary key and **S** is the foreign key referencing **P** in table T1 with on-delete set NULL and on-update cascade. In order to delete record $\\langle 3, 8 \\rangle$ from table T1, the number of additional records that need to be deleted from table T1 is ________."
+    ],
+    "topics": [
+      "cs-integrity-constraints"
+    ],
+    "answer": 0,
+    "page": 8
+  },
+  {
+    "n": 20,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The maximum number of IPv4 router addresses that can be listed in the record route (RR) option field of an IPv4 header is ________."
+    ],
+    "topics": [
+      "cs-ipv4"
+    ],
+    "answer": 9,
+    "page": 8
+  },
+  {
+    "n": 21,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Consider the set $X = \\{a, b, c, d, e\\}$ under the partial ordering\n\n$$R = \\{(a, a), (a, b), (a, c), (a, d), (a, e), (b, b), (b, c), (b, e), (c, c), (c, e), (d, d), (d, e), (e, e)\\}.$$\n\nThe Hasse diagram of the partial order $(X, R)$ is shown below.",
+      {
+        "type": "image",
+        "assetId": "cs17s2_q21"
+      },
+      "The minimum number of ordered pairs that need to be added to $R$ to make $(X, R)$ a lattice is ________."
+    ],
+    "topics": [
+      "cs-discrete-mathematics"
+    ],
+    "answer": {
+      "min": -0.01,
+      "max": 0.01
+    },
+    "page": 9
+  },
+  {
+    "n": 22,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Let\n\n$$P = \\begin{bmatrix} 1 & 1 & -1 \\\\ 2 & -3 & 4 \\\\ 3 & -2 & 3 \\end{bmatrix} \\quad \\text{and} \\quad Q = \\begin{bmatrix} -1 & -2 & -1 \\\\ 6 & 12 & 6 \\\\ 5 & 10 & 5 \\end{bmatrix}$$\n\nbe two matrices. Then the rank of $P + Q$ is ________."
+    ],
+    "topics": [
+      "cs-linear-algebra"
+    ],
+    "answer": 2,
+    "page": 9
+  },
+  {
+    "n": 23,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "$G$ is an undirected graph with $n$ vertices and 25 edges such that each vertex of $G$ has degree at least 3. Then the maximum possible value of $n$ is ________."
+    ],
+    "topics": [
+      "cs-graph-algorithms"
+    ],
+    "answer": 16,
+    "page": 9
+  },
+  {
+    "n": 24,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Consider a quadratic equation $x^2 - 13x + 36 = 0$ with coefficients in a base $b$. The solutions of this equation in the same base $b$ are $x = 5$ and $x = 6$. Then $b = $ ________."
+    ],
+    "topics": [
+      "cs-number-representation-and-arithmetic-fixed-and-floating-poin"
+    ],
+    "answer": 8,
+    "page": 10
+  },
+  {
+    "n": 25,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The minimum possible number of states of a deterministic finite automaton that accepts the regular language $L = \\{w_1 a w_2 \\mid w_1, w_2 \\in \\{a, b\\}^*, |w_1| = 2, |w_2| \\ge 3\\}$ is ________."
+    ],
+    "topics": [
+      "cs-regular-expressions-and-finite-automata"
+    ],
+    "answer": 8,
+    "page": 10
+  },
+  {
+    "n": 26,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "P and Q are considering to apply for a job. The probability that P applies for the job is $\\frac{1}{4}$, the probability that P applies for the job given that Q applies for the job is $\\frac{1}{2}$, and the probability that Q applies for the job given that P applies for the job is $\\frac{1}{3}$. Then the probability that P does not apply for the job given that Q does not apply for the job is"
+    ],
+    "options": {
+      "A": "$\\frac{4}{5}$",
+      "B": "$\\frac{5}{6}$",
+      "C": "$\\frac{7}{8}$",
+      "D": "$\\frac{11}{12}$"
+    },
+    "topics": [
+      "cs-probability-and-statistics"
+    ],
+    "answer": "A",
+    "page": 10
+  },
+  {
+    "n": 27,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "If $w, x, y, z$ are Boolean variables, then which one of the following is INCORRECT?"
+    ],
+    "options": {
+      "A": "$wx + w(x + y) + x(x + y) = x + wy$",
+      "B": "$\\overline{w \\overline{x}(y + \\overline{z})} + \\overline{w}x = \\overline{w} + x + \\overline{y}z$",
+      "C": "$(w\\overline{x}(y + x\\overline{z}) + \\overline{w}\\overline{x})y = x\\overline{y}$",
+      "D": "$(w + y)(wxy + wyz) = wxy + wyz$"
+    },
+    "topics": [
+      "cs-boolean-algebra-and-minimization"
+    ],
+    "answer": "C",
+    "page": 10
+  },
+  {
+    "n": 28,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Given $f(w, x, y, z) = \\Sigma_m(0, 1, 2, 3, 7, 8, 10) + \\Sigma_d(5, 6, 11, 15)$, where $d$ represents the *don't-care* condition in Karnaugh maps. Which of the following is a minimum product-of-sums (POS) form of $f(w, x, y, z)$?"
+    ],
+    "options": {
+      "A": "$f = (\\overline{w} + \\overline{z})(\\overline{x} + z)$",
+      "B": "$f = (\\overline{w} + z)(x + z)$",
+      "C": "$f = (w + z)(\\overline{x} + z)$",
+      "D": "$f = (w + \\overline{z})(\\overline{x} + z)$"
+    },
+    "topics": [
+      "cs-boolean-algebra-and-minimization"
+    ],
+    "answer": "A",
+    "page": 11
+  },
+  {
+    "n": 29,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "In a two-level cache system, the access times of $L_1$ and $L_2$ caches are 1 and 8 clock cycles, respectively. The miss penalty from the $L_2$ cache to main memory is 18 clock cycles. The miss rate of $L_1$ cache is twice that of $L_2$. The average memory access time (AMAT) of this cache system is 2 cycles. The miss rates of $L_1$ and $L_2$ respectively are:"
+    ],
+    "options": {
+      "A": "0.111 and 0.056",
+      "B": "0.056 and 0.111",
+      "C": "0.0892 and 0.1784",
+      "D": "0.1784 and 0.0892"
+    },
+    "topics": [
+      "cs-memory-interfacing-and-hierarchy"
+    ],
+    "answer": "A",
+    "page": 11
+  },
+  {
+    "n": 30,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the recurrence function\n\n$$T(n) = \\begin{cases} 2T(\\sqrt{n}) + 1, & n > 2 \\\\ 2, & 0 < n \\le 2 \\end{cases}$$\n\nThen $T(n)$ in terms of $\\Theta$ notation is"
+    ],
+    "options": {
+      "A": "$\\Theta(\\log \\log n)$",
+      "B": "$\\Theta(\\log n)$",
+      "C": "$\\Theta(\\sqrt{n})$",
+      "D": "$\\Theta(n)$"
+    },
+    "topics": [
+      "cs-asymptotic-worst-case-time-and-space-complexity"
+    ],
+    "answer": "B",
+    "page": 11
+  },
+  {
+    "n": 31,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "For any discrete random variable $X$, with probability mass function\n\n$$P(X = j) = p_j, \\quad p_j \\ge 0, \\quad j \\in \\{0, \\dots, N\\}, \\quad \\text{and} \\quad \\sum_{j=0}^N p_j = 1,$$\n\ndefine the polynomial function $g_x(z) = \\sum_{j=0}^N p_j z^j$. For a certain discrete random variable $Y$, there exists a scalar $\\beta \\in [0, 1]$ such that $g_Y(z) = (1 - \\beta + \\beta z)^N$. The expectation of $Y$ is"
+    ],
+    "options": {
+      "A": "$N\\beta(1 - \\beta)$",
+      "B": "$N\\beta$",
+      "C": "$N(1 - \\beta)$",
+      "D": "Not expressible in terms of $N$ and $\\beta$ alone"
+    },
+    "topics": [
+      "cs-probability-and-statistics"
+    ],
+    "answer": "B",
+    "page": 12
+  },
+  {
+    "n": 32,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following expression grammar $G$:\n\n$$\\begin{aligned} E &\\rightarrow E - T \\mid T \\\\ T &\\rightarrow T + F \\mid F \\\\ F &\\rightarrow (E) \\mid \\text{id} \\end{aligned}$$\n\nWhich of the following grammars is not left recursive, but is equivalent to $G$?"
+    ],
+    "options": {
+      "A": "$E \\rightarrow E - T \\mid T$\n$T \\rightarrow T + F \\mid F$\n$F \\rightarrow (E) \\mid \\text{id}$",
+      "B": "$E \\rightarrow TE'$\n$E' \\rightarrow -TE' \\mid \\epsilon$\n$T \\rightarrow T + F \\mid F$\n$F \\rightarrow (E) \\mid \\text{id}$",
+      "C": "$E \\rightarrow TX$\n$X \\rightarrow -TX \\mid \\epsilon$\n$T \\rightarrow FY$\n$Y \\rightarrow +FY \\mid \\epsilon$\n$F \\rightarrow (E) \\mid \\text{id}$",
+      "D": "$E \\rightarrow TX \\mid (TX)$\n$X \\rightarrow -TX \\mid +TX \\mid \\epsilon$\n$T \\rightarrow \\text{id}$"
+    },
+    "topics": [
+      "cs-parsing"
+    ],
+    "answer": "C",
+    "page": 12
+  },
+  {
+    "n": 33,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A system shares 9 tape drives. The current allocation and maximum requirement of tape drives for three processes are shown below:\n\n| Process | Current Allocation | Maximum Requirement |\n|:---:|:---:|:---:|\n| P1 | 3 | 7 |\n| P2 | 1 | 6 |\n| P3 | 3 | 5 |\n\nWhich of the following best describes current state of the system?"
+    ],
+    "options": {
+      "A": "Safe, Deadlocked",
+      "B": "Safe, Not Deadlocked",
+      "C": "Not Safe, Deadlocked",
+      "D": "Not Safe, Not Deadlocked"
+    },
+    "topics": [
+      "cs-deadlock"
+    ],
+    "answer": "B",
+    "page": 13
+  },
+  {
+    "n": 34,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider a binary code that consists of only four valid codewords as given below:\n\n$$00000, 01011, 10101, 11110$$\n\nLet the minimum Hamming distance of the code be $p$ and the maximum number of erroneous bits that can be corrected by the code be $q$. Then the values of $p$ and $q$ are"
+    ],
+    "options": {
+      "A": "$p=3$ and $q=1$",
+      "B": "$p=3$ and $q=2$",
+      "C": "$p=4$ and $q=1$",
+      "D": "$p=4$ and $q=2$"
+    },
+    "topics": [
+      "cs-data-link-layer"
+    ],
+    "answer": "A",
+    "page": 13
+  },
+  {
+    "n": 35,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider two hosts $X$ and $Y$, connected by a single direct link of rate $10^6$ bits/sec. The distance between the two hosts is $10,000$ km and the propagation speed along the link is $2 \\times 10^8$ m/sec. Host $X$ sends a file of $50,000$ bytes as one large message to host $Y$ continuously. Let the transmission and propagation delays be $p$ milliseconds and $q$ milliseconds, respectively. Then the values of $p$ and $q$ are"
+    ],
+    "options": {
+      "A": "$p=50$ and $q=100$",
+      "B": "$p=50$ and $q=400$",
+      "C": "$p=100$ and $q=50$",
+      "D": "$p=400$ and $q=50$"
+    },
+    "topics": [
+      "cs-basics-of-switching-and-performance-metrics"
+    ],
+    "answer": "D",
+    "page": 13
+  },
+  {
+    "n": 36,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The pre-order traversal of a binary search tree is given by $12, 8, 6, 2, 7, 9, 10, 16, 15, 19, 17, 20$. Then the post-order traversal of this tree is:"
+    ],
+    "options": {
+      "A": "2, 6, 7, 8, 9, 10, 12, 15, 16, 17, 19, 20",
+      "B": "2, 7, 6, 10, 9, 8, 15, 17, 20, 19, 16, 12",
+      "C": "7, 2, 6, 8, 9, 10, 20, 17, 19, 15, 16, 12",
+      "D": "7, 6, 2, 10, 9, 8, 15, 16, 17, 20, 19, 12"
+    },
+    "topics": [
+      "cs-data-structures"
+    ],
+    "answer": "B",
+    "page": 14
+  },
+  {
+    "n": 37,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the C program fragment below which is meant to divide `x` by `y` using repeated subtractions. The variables `x, y, q` and `r` are all `unsigned int`.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "while (r >= y) {\n    r = r - y;\n    q = q + 1;\n}"
+      },
+      "Which of the following conditions on the variables `x, y, q` and `r` before the execution of the fragment will ensure that the loop terminates in a state satisfying the condition `x == (y*q + r)`?"
+    ],
+    "options": {
+      "A": "`(q == r) && (r == 0)`",
+      "B": "`(x > 0) && (r == x) && (y > 0)`",
+      "C": "`(q == 0) && (r == x) && (y > 0)`",
+      "D": "`(q == 0) && (y > 0)`"
+    },
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": "C",
+    "page": 14
+  },
+  {
+    "n": 38,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following C function.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "int fun(int n) {\n    int i, j;\n    for (i = 1; i <= n; i++) {\n        for (j = 1; j < n; j += i) {\n            printf(\"%d %d\", i, j);\n        }\n    }\n}"
+      },
+      "Time complexity of `fun` in terms of $\\Theta$ notation is"
+    ],
+    "options": {
+      "A": "$\\Theta(n\\sqrt{n})$",
+      "B": "$\\Theta(n^2)$",
+      "C": "$\\Theta(n \\log n)$",
+      "D": "$\\Theta(n^2 \\log n)$"
+    },
+    "topics": [
+      "cs-asymptotic-worst-case-time-and-space-complexity"
+    ],
+    "answer": "C",
+    "page": 14
+  },
+  {
+    "n": 39,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Let $\\delta$ denote the transition function and $\\hat{\\delta}$ denote the extended transition function of the $\\epsilon$-NFA whose transition table is given below:\n\n| $\\delta$ | $\\epsilon$ | $a$ | $b$ |\n|:---:|:---:|:---:|:---:|\n| $\\rightarrow q_0$ | $\\{q_2\\}$ | $\\{q_1\\}$ | $\\{q_0\\}$ |\n| $q_1$ | $\\{q_2\\}$ | $\\{q_2\\}$ | $\\{q_3\\}$ |\n| $q_2$ | $\\{q_0\\}$ | $\\emptyset$ | $\\emptyset$ |\n| $q_3$ | $\\emptyset$ | $\\emptyset$ | $\\{q_2\\}$ |\n\nThen $\\hat{\\delta}(q_2, aba)$ is"
+    ],
+    "options": {
+      "A": "$\\emptyset$",
+      "B": "$\\{q_0, q_1, q_3\\}$",
+      "C": "$\\{q_0, q_1, q_2\\}$",
+      "D": "$\\{q_0, q_2, q_3\\}$"
+    },
+    "topics": [
+      "cs-regular-expressions-and-finite-automata"
+    ],
+    "answer": "C",
+    "page": 15
+  },
+  {
+    "n": 40,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following languages.\n\n$$\\begin{aligned} L_1 &= \\{a^p \\mid p \\text{ is a prime number}\\} \\\\ L_2 &= \\{a^n b^m c^{2m} \\mid n \\ge 0, m \\ge 0\\} \\\\ L_3 &= \\{a^n b^n c^{2n} \\mid n \\ge 0\\} \\\\ L_4 &= \\{a^n b^n \\mid n \\ge 1\\} \\end{aligned}$$\n\nWhich of the following are CORRECT?\n\nI. $L_1$ is context-free but not regular.\nII. $L_2$ is not context-free.\nIII. $L_3$ is not context-free but recursive.\nIV. $L_4$ is deterministic context-free."
+    ],
+    "options": {
+      "A": "I, II and IV only",
+      "B": "II and III only",
+      "C": "I and IV only",
+      "D": "III and IV only"
+    },
+    "topics": [
+      "cs-regular-and-context-free-languages-pumping-lemma"
+    ],
+    "answer": "D",
+    "page": 15
+  },
+  {
+    "n": 41,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Let $L(R)$ be the language represented by regular expression $R$. Let $L(G)$ be the language generated by a context free grammar $G$. Let $L(M)$ be the language accepted by a Turing machine $M$. Which of the following decision problems are undecidable?\n\nI. Given a regular expression $R$ and a string $w$, is $w \\in L(R)$?\nII. Given a context-free grammar $G$, is $L(G) = \\emptyset$?\nIII. Given a context-free grammar $G$, is $L(G) = \\Sigma^*$ for some alphabet $\\Sigma$?\nIV. Given a Turing machine $M$ and a string $w$, is $w \\in L(M)$?"
+    ],
+    "options": {
+      "A": "I and IV only",
+      "B": "II and III only",
+      "C": "II, III and IV only",
+      "D": "III and IV only"
+    },
+    "topics": [
+      "cs-turing-machines-and-undecidability"
+    ],
+    "answer": "D",
+    "page": 16
+  },
+  {
+    "n": 42,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The next state table of a 2-bit saturating up-counter is given below:\n\n| $Q_1$ | $Q_0$ | $Q_1^+$ | $Q_0^+$ |\n|:---:|:---:|:---:|:---:|\n| 0 | 0 | 0 | 1 |\n| 0 | 1 | 1 | 0 |\n| 1 | 0 | 1 | 1 |\n| 1 | 1 | 1 | 1 |\n\nThe counter is built as a synchronous sequential circuit using T flip-flops. The expressions for $T_1$ and $T_0$ are"
+    ],
+    "options": {
+      "A": "$T_1 = Q_1 Q_0, \\quad T_0 = \\overline{Q}_1 \\overline{Q}_0$",
+      "B": "$T_1 = \\overline{Q}_1 Q_0, \\quad T_0 = \\overline{Q}_1 + \\overline{Q}_0$",
+      "C": "$T_1 = Q_1 + Q_0, \\quad T_0 = \\overline{Q}_1 + \\overline{Q}_0$",
+      "D": "$T_1 = \\overline{Q}_1 Q_0, \\quad T_0 = Q_1 + Q_0$"
+    },
+    "topics": [
+      "cs-design-of-combinational-and-sequential-circuits"
+    ],
+    "answer": "B",
+    "page": 16
+  },
+  {
+    "n": 43,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider the following snippet of a C program. Assume that `swap (&x, &y)` exchanges the contents of `x` and `y`.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "int main() {\n    int array[] = {3, 5, 1, 4, 6, 2};\n    int done = 0;\n    int i;\n\n    while (done == 0) {\n        done = 1;\n        for (i=0; i<=4; i++) {\n            if (array[i] < array[i+1]) {\n                swap(&array[i], &array[i+1]);\n                done = 0;\n            }\n        }\n        for (i=5; i>=1; i--) {\n            if (array[i] > array[i-1]) {\n                swap(&array[i], &array[i-1]);\n                done = 0;\n            }\n        }\n    }\n    printf(\"%d\", array[3]);\n}"
+      },
+      "The output of the program is ________."
+    ],
+    "topics": [
+      "cs-sorting"
+    ],
+    "answer": 3,
+    "page": 17
+  },
+  {
+    "n": 44,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Two transactions $T_1$ and $T_2$ are given as\n\n$$\\begin{aligned} T_1 &: r_1(X) w_1(X) r_1(Y) w_1(Y) \\\\ T_2 &: r_2(Y) w_2(Y) r_2(Z) w_2(Z) \\end{aligned}$$\n\nwhere $r_i(V)$ denotes a *read* operation by transaction $T_i$ on a variable $V$ and $w_i(V)$ denotes a *write* operation by transaction $T_i$ on a variable $V$. The total number of conflict serializable schedules that can be formed by $T_1$ and $T_2$ is ________."
+    ],
+    "topics": [
+      "cs-transactions-and-concurrency-control"
+    ],
+    "answer": 54,
+    "page": 18
+  },
+  {
+    "n": 45,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The read access times and the hit ratios for different caches in a memory hierarchy are as given below:\n\n| Cache | Read access time (in nanoseconds) | Hit ratio |\n|:---:|:---:|:---:|\n| I-cache | 2 | 0.8 |\n| D-cache | 2 | 0.9 |\n| L2-cache | 8 | 0.9 |\n\nThe read access time of main memory is 90 nanoseconds. Assume that the caches use the referred-word-first read policy and the write back policy. Assume that all the caches are direct mapped caches. Assume that the dirty bit is always 0 for all the blocks in the caches. In execution of a program, 60% of memory reads are for instruction fetch and 40% are for memory operand fetch. The average read access time in nanoseconds (up to 2 decimal places) is ________."
+    ],
+    "topics": [
+      "cs-memory-interfacing-and-hierarchy"
+    ],
+    "answer": 4.72,
+    "page": 18
+  },
+  {
+    "n": 46,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider the following database table named `top_scorer`:\n\n| player | country | goals |\n|:---:|:---:|:---:|\n| Klose | Germany | 16 |\n| Ronaldo | Brazil | 15 |\n| G Müller | Germany | 14 |\n| Fontaine | France | 13 |\n| Pelé | Brazil | 12 |\n| Klinsmann | Germany | 11 |\n| Kocsis | Hungary | 11 |\n| Batistuta | Argentina | 10 |\n| Cubillas | Peru | 10 |\n| Lato | Poland | 10 |\n| Lineker | England | 10 |\n| T Müller | Germany | 10 |\n| Rahn | Germany | 10 |\n\nConsider the following SQL query:",
+      {
+        "type": "code",
+        "language": "sql",
+        "value": "SELECT ta.player FROM top_scorer AS ta\nWHERE ta.goals >ALL (SELECT tb.goals\n                     FROM top_scorer AS tb\n                     WHERE tb.country = 'Spain')\nAND ta.goals >ANY (SELECT tc.goals\n                   FROM top_scorer AS tc\n                   WHERE tc.country = 'Germany')"
+      },
+      "The number of tuples returned by the above SQL query is ________."
+    ],
+    "topics": [
+      "cs-relational-model"
+    ],
+    "answer": 7,
+    "page": 19
+  },
+  {
+    "n": 47,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "If the ordinary generating function of a sequence $\\{a_n\\}_{n=0}^{\\infty}$ is $\\frac{1+z}{(1-z)^3}$, then $a_3 - a_0$ is equal to ________."
+    ],
+    "topics": [
+      "cs-discrete-mathematics"
+    ],
+    "answer": 15,
+    "page": 19
+  },
+  {
+    "n": 48,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "If a random variable $X$ has a Poisson distribution with mean 5, then the expectation $E[(X + 2)^2]$ equals ________."
+    ],
+    "topics": [
+      "cs-probability-and-statistics"
+    ],
+    "answer": 54,
+    "page": 20
+  },
+  {
+    "n": 49,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "In a B+ tree, if the search-key value is 8 bytes long, the block size is 512 bytes and the block pointer size is 2 bytes, then the maximum order of the B+ tree is ________."
+    ],
+    "topics": [
+      "cs-indexing-b-and-b-trees"
+    ],
+    "answer": 52,
+    "page": 20
+  },
+  {
+    "n": 50,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A message is made up entirely of characters from the set $X = \\{P, Q, R, S, T\\}$. The table of probabilities for each of the characters is shown below:\n\n| Character | Probability |\n|:---:|:---:|\n| $P$ | 0.22 |\n| $Q$ | 0.34 |\n| $R$ | 0.17 |\n| $S$ | 0.19 |\n| $T$ | 0.08 |\n| Total | 1.00 |\n\nIf a message of 100 characters over $X$ is encoded using Huffman coding, then the expected length of the encoded message in bits is ________."
+    ],
+    "topics": [
+      "cs-algorithm-design-techniques"
+    ],
+    "answer": 225,
+    "page": 20
+  },
+  {
+    "n": 51,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider the set of processes with arrival time (in milliseconds), CPU burst time (in milliseconds), and priority (0 is the highest priority) shown below. None of the processes have I/O burst time.\n\n| Process | Arrival Time | Burst Time | Priority |\n|:---:|:---:|:---:|:---:|\n| $P_1$ | 0 | 11 | 2 |\n| $P_2$ | 5 | 28 | 0 |\n| $P_3$ | 12 | 2 | 3 |\n| $P_4$ | 2 | 10 | 1 |\n| $P_5$ | 9 | 16 | 4 |\n\nThe average waiting time (in milliseconds) of all the processes using preemptive priority scheduling algorithm is ________."
+    ],
+    "topics": [
+      "cs-cpu-and-i-o-scheduling"
+    ],
+    "answer": 29,
+    "page": 21
+  },
+  {
+    "n": 52,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "If the characteristic polynomial of a $3 \\times 3$ matrix $M$ over $\\mathbb{R}$ (the set of real numbers) is $\\lambda^3 - 4\\lambda^2 + a\\lambda + 30$, $a \\in \\mathbb{R}$, and one eigenvalue of $M$ is 2, then the largest among the absolute values of the eigenvalues of $M$ is ________."
+    ],
+    "topics": [
+      "cs-linear-algebra"
+    ],
+    "answer": 5,
+    "page": 21
+  },
+  {
+    "n": 53,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider a machine with a byte addressable main memory of $2^{32}$ bytes divided into blocks of size 32 bytes. Assume that a direct mapped cache having 512 cache lines is used with this machine. The size of the tag field in bits is ________."
+    ],
+    "topics": [
+      "cs-memory-interfacing-and-hierarchy"
+    ],
+    "answer": 18,
+    "page": 21
+  },
+  {
+    "n": 54,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider the following C Program.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "#include<stdio.h>\nint main() {\n    int m = 10;\n    int n, n1;\n    n = ++m;\n    n1 = m++;\n    n--;\n    --n1;\n    n -= n1;\n    printf(\"%d\", n);\n    return 0;\n}"
+      },
+      "The output of the program is ________."
+    ],
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": 0,
+    "page": 22
+  },
+  {
+    "n": 55,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider the following C Program.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "#include<stdio.h>\n#include<string.h>\nint main() {\n    char* c = \"GATECSIT2017\";\n    char* p = c;\n    printf(\"%d\", (int)strlen(c+2[p]-6[p]-1));\n    return 0;\n}"
+      },
+      "The output of the program is ________."
+    ],
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": 2,
+    "page": 22
+  },
+  {
+    "n": 56,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Choose the option with words that are not synonyms."
+    ],
+    "options": {
+      "A": "aversion, dislike",
+      "B": "luminous, radiant",
+      "C": "plunder, loot",
+      "D": "yielding, resistant"
+    },
+    "topics": [
+      "ga-verbal-aptitude"
+    ],
+    "answer": "D",
+    "page": 23
+  },
+  {
+    "n": 57,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Saturn is ____________ to be seen on a clear night with the naked eye."
+    ],
+    "options": {
+      "A": "enough bright",
+      "B": "bright enough",
+      "C": "as enough bright",
+      "D": "bright as enough"
+    },
+    "topics": [
+      "ga-verbal-aptitude"
+    ],
+    "answer": "B",
+    "page": 23
+  },
+  {
+    "n": 58,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "There are five buildings called V, W, X, Y and Z in a row (not necessarily in that order). V is to the West of W. Z is to the East of X and the West of V. W is to the West of Y. Which is the building in the middle?"
+    ],
+    "options": {
+      "A": "V",
+      "B": "W",
+      "C": "X",
+      "D": "Y"
+    },
+    "topics": [
+      "ga-analytical-aptitude"
+    ],
+    "answer": "A",
+    "page": 23
+  },
+  {
+    "n": 59,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A test has twenty questions worth 100 marks in total. There are two types of questions. Multiple choice questions are worth 3 marks each and essay questions are worth 11 marks each. How many multiple choice questions does the exam have?"
+    ],
+    "options": {
+      "A": "12",
+      "B": "15",
+      "C": "18",
+      "D": "19"
+    },
+    "topics": [
+      "ga-quantitative-aptitude"
+    ],
+    "answer": "B",
+    "page": 23
+  },
+  {
+    "n": 60,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "There are 3 red socks, 4 green socks and 3 blue socks. You choose 2 socks. The probability that they are of the same colour is"
+    ],
+    "options": {
+      "A": "1/5",
+      "B": "7/30",
+      "C": "1/4",
+      "D": "4/15"
+    },
+    "topics": [
+      "ga-quantitative-aptitude"
+    ],
+    "answer": "D",
+    "page": 24
+  },
+  {
+    "n": 61,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "“We lived in a culture that denied any merit to literary works, considering them important only when they were handmaidens to something seemingly more urgent – namely ideology. This was a country where all gestures, even the most private, were interpreted in political terms.”\n\nThe author’s belief that ideology is not as important as literature is revealed by the word:"
+    ],
+    "options": {
+      "A": "‘culture’",
+      "B": "‘seemingly’",
+      "C": "‘urgent’",
+      "D": "‘political’"
+    },
+    "topics": [
+      "ga-verbal-aptitude"
+    ],
+    "answer": "B",
+    "page": 24
+  },
+  {
+    "n": 62,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "There are three boxes. One contains apples, another contains oranges and the last one contains both apples and oranges. All three are known to be incorrectly labelled. If you are permitted to open just one box and then pull out and inspect only one fruit, which box would you open to determine the contents of all three boxes?"
+    ],
+    "options": {
+      "A": "The box labelled ‘Apples’",
+      "B": "The box labelled ‘Apples and Oranges’",
+      "C": "The box labelled ‘Oranges’",
+      "D": "Cannot be determined"
+    },
+    "topics": [
+      "ga-analytical-aptitude"
+    ],
+    "answer": "B",
+    "page": 24
+  },
+  {
+    "n": 63,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "$X$ is a 30 digit number starting with the digit 4 followed by the digit 7. Then the number $X^3$ will have"
+    ],
+    "options": {
+      "A": "90 digits",
+      "B": "91 digits",
+      "C": "92 digits",
+      "D": "93 digits"
+    },
+    "topics": [
+      "ga-quantitative-aptitude"
+    ],
+    "answer": "A",
+    "page": 24
+  },
+  {
+    "n": 64,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The number of roots of $e^x + 0.5x^2 - 2 = 0$ in the range $[-5, 5]$ is"
+    ],
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "2",
+      "D": "3"
+    },
+    "topics": [
+      "ga-quantitative-aptitude"
+    ],
+    "answer": "C",
+    "page": 24
+  },
+  {
+    "n": 65,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "An air pressure contour line joins locations in a region having the same atmospheric pressure. The following is an air pressure contour plot of a geographical region. Contour lines are shown at 0.05 bar intervals in this plot.",
+      {
+        "type": "image",
+        "assetId": "cs17s2_q65"
+      },
+      "If the possibility of a thunderstorm is given by how fast air pressure rises or drops over a region, which of the following regions is most likely to have a thunderstorm?"
+    ],
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    },
+    "topics": [
+      "ga-spatial-aptitude"
+    ],
+    "answer": "C",
+    "page": 25
+  }
+]
