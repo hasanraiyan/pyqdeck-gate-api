@@ -119,20 +119,21 @@ export interface UploadPdfResult {
   size: number;
 }
 
-type UtApiType = typeof import('uploadthing/server');
+type UtApiType = typeof import('uploadthing/server', { with: { 'resolution-mode': 'import' } });
 let utLib: UtApiType | undefined;
 let utClient: InstanceType<UtApiType['UTApi']> | undefined;
 
 async function getUtApi() {
   if (!utClient) {
-    utLib ??= await import('uploadthing/server');
+    const mod = (await import('uploadthing/server')) as UtApiType;
+    utLib = mod;
     const token = process.env.UPLOADTHING_TOKEN?.replace(/^['"]|['"]$/g, '').trim();
     if (!token) {
       throw new Error(
         'UPLOADTHING_TOKEN is not set. Please define UPLOADTHING_TOKEN in your environment or .env file.',
       );
     }
-    utClient = new utLib.UTApi({ token });
+    utClient = new mod.UTApi({ token });
   }
   return { utapi: utClient, UTFile: utLib!.UTFile };
 }
