@@ -930,7 +930,6 @@
     "height": 300,
     "altText": "Digital circuit: the input goes directly to one NAND gate and through a NOT gate to a second NAND gate; the two NAND gates are cross-coupled, and the output is taken at the first NAND gate"
   },
-
   {
     "id": "cs16s1_q21",
     "url": "/static/images/cs16s1_q21.png",
@@ -1163,6 +1162,36 @@
     "width": 981,
     "height": 135,
     "altText": "Schedule D: T2 does RB, WB, RD, WC first; then T1 does RA, RC, WD, WB and commits; T2 commits last"
+  },
+  {
+    "id": "cs2015s1_q08",
+    "url": "/static/images/cs2015s1_q08.png",
+    "altText": "Pie chart of student breakup across departments: Electrical 20%, Computer Science 40%, Civil 30%, Mechanical 10%"
+  },
+  {
+    "id": "cs2015s1_q42",
+    "url": "/static/images/cs2015s1_q42.png",
+    "altText": "Hasse diagram of lattice L with elements p at the bottom, q, r, s in the middle, and t at the top"
+  },
+  {
+    "id": "cs2015s1_q46",
+    "url": "/static/images/cs2015s1_q46.png",
+    "altText": "Control flow graph with basic blocks 1, 2, 3, and 4 and variable definitions"
+  },
+  {
+    "id": "cs2015s1_q49",
+    "url": "/static/images/cs2015s1_q49.png",
+    "altText": "State transition diagrams of DFAs M and N"
+  },
+  {
+    "id": "cs2015s1_q50",
+    "url": "/static/images/cs2015s1_q50.png",
+    "altText": "State transition diagram of NPDA with states q0, q1, and q2"
+  },
+  {
+    "id": "cs2015s1_q63",
+    "url": "/static/images/cs2015s1_q63.png",
+    "altText": "Graph with vertices A, B, C, D, E, F and edge weights in minimum spanning tree"
   },
   {
     "id": "cs21s1_q02_a",

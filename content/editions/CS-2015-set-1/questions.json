@@ -1,0 +1,1726 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Didn’t you buy ____________ when you went shopping?",
+    "options": {
+      "A": "any paper",
+      "B": "much paper",
+      "C": "no paper",
+      "D": "a few paper"
+    },
+    "topics": [
+      "ga-basic-english-grammar-tenses-articles-adjectives-preposition"
+    ],
+    "answer": "A",
+    "page": 2
+  },
+  {
+    "n": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which of the following options is the closest in meaning to the sentence below?\n\nShe enjoyed herself immensely at the party.",
+    "options": {
+      "A": "She had a terrible time at the party",
+      "B": "She had a horrible time at the party",
+      "C": "She had a terrific time at the party",
+      "D": "She had a terrifying time at the party"
+    },
+    "topics": [
+      "ga-basic-vocabulary-words-idioms-and-phrases-in-context"
+    ],
+    "answer": "C",
+    "page": 2
+  },
+  {
+    "n": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following combinations is incorrect?",
+    "options": {
+      "A": "Acquiescence - Submission",
+      "B": "Wheedle - Roundabout",
+      "C": "Flippancy - Lightness",
+      "D": "Profligate - Extravagant"
+    },
+    "topics": [
+      "ga-basic-vocabulary-words-idioms-and-phrases-in-context"
+    ],
+    "answer": "B",
+    "page": 3
+  },
+  {
+    "n": 4,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Based on the given statements, select the most appropriate option to solve the given question.",
+      "If two floors in a certain building are 9 feet apart, how many steps are there in a set of stairs that extends from the first floor to the second floor of the building?",
+      "**Statements:**\n\n(I) Each step is 3/4 foot high.\n(II) Each step is 1 foot wide."
+    ],
+    "options": {
+      "A": "Statement I alone is sufficient, but statement II alone is not sufficient.",
+      "B": "Statement II alone is sufficient, but statement I alone is not sufficient.",
+      "C": "Both statements together are sufficient, but neither statement alone is sufficient.",
+      "D": "Statement I and II together are not sufficient."
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "A",
+    "page": 3
+  },
+  {
+    "n": 5,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Given Set A = {2, 3, 4, 5} and Set B = {11, 12, 13, 14, 15}, two numbers are randomly selected, one from each set. What is the probability that the sum of the two numbers equals 16?",
+    "options": {
+      "A": "0.20",
+      "B": "0.25",
+      "C": "0.30",
+      "D": "0.33"
+    },
+    "topics": [
+      "ga-elementary-statistics-and-probability"
+    ],
+    "answer": "A",
+    "page": 3
+  },
+  {
+    "n": 6,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Select the alternative meaning of the underlined part of the sentence.",
+      "The chain snatchers **took to their heels** when the police party arrived."
+    ],
+    "options": {
+      "A": "took shelter in a thick jungle",
+      "B": "open indiscriminate fire",
+      "C": "took to flight",
+      "D": "unconditionally surrendered"
+    },
+    "topics": [
+      "ga-basic-vocabulary-words-idioms-and-phrases-in-context"
+    ],
+    "answer": "C",
+    "page": 4
+  },
+  {
+    "n": 7,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The given statement is followed by some courses of action. Assuming the statement to be true, decide the correct option.",
+      "**Statement:**\n\nThere has been a significant drop in the water level in the lakes supplying water to the city.",
+      "**Course of action:**\n\n(I) The water supply authority should impose a partial cut in supply to tackle the situation.\n(II) The government should appeal to all the residents through mass media for minimal use of water.\n(III) The government should ban the water supply in lower areas."
+    ],
+    "options": {
+      "A": "Statements I and II follow.",
+      "B": "Statements I and III follow.",
+      "C": "Statements II and III follow.",
+      "D": "All statements follow."
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "A",
+    "page": 4
+  },
+  {
+    "n": 8,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The pie chart below has the breakup of the number of students from different departments in an engineering college for the year 2012. The proportion of male to female students in each department is 5:4. There are 40 males in Electrical Engineering. What is the difference between the numbers of female students in the Civil department and the female students in the Mechanical department?",
+      {
+        "type": "image",
+        "assetId": "cs2015s1_q08"
+      }
+    ],
+    "topics": [
+      "ga-data-interpretation-graphs-plots-maps-and-tables"
+    ],
+    "answer": 32,
+    "page": 5
+  },
+  {
+    "n": 9,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The probabilities that a student passes in Mathematics, Physics and Chemistry are m, p, and c respectively. Of these subjects, the student has 75% chance of passing in at least one, a 50% chance of passing in at least two and a 40% chance of passing in exactly two. Following relations are drawn in m, p, c:",
+      "(I) p + m + c = 27/20\n(II) p + m + c = 13/20\n(III) (p)×(m)×(c) = 1/10"
+    ],
+    "options": {
+      "A": "Only relation I is true.",
+      "B": "Only relation II is true.",
+      "C": "Relations II and III are true.",
+      "D": "Relations I and III are true."
+    },
+    "topics": [
+      "ga-elementary-statistics-and-probability"
+    ],
+    "answer": "D",
+    "page": 5
+  },
+  {
+    "n": 10,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The number of students in a class who have answered correctly, wrongly, or not attempted each question in an exam, are listed in the table below. The marks for each question are also listed. There is no negative or partial marking.",
+      {
+        "type": "table",
+        "header": [
+          "Q No.",
+          "Marks",
+          "Answered Correctly",
+          "Answered Wrongly",
+          "Not Attempted"
+        ],
+        "rows": [
+          [
+            "1",
+            "2",
+            "21",
+            "17",
+            "6"
+          ],
+          [
+            "2",
+            "3",
+            "15",
+            "27",
+            "2"
+          ],
+          [
+            "3",
+            "1",
+            "11",
+            "29",
+            "4"
+          ],
+          [
+            "4",
+            "2",
+            "23",
+            "18",
+            "3"
+          ],
+          [
+            "5",
+            "5",
+            "31",
+            "12",
+            "1"
+          ]
+        ]
+      },
+      "What is the average of the marks obtained by the class in the examination?"
+    ],
+    "options": {
+      "A": "2.290",
+      "B": "2.970",
+      "C": "6.795",
+      "D": "8.795"
+    },
+    "topics": [
+      "ga-data-interpretation-graphs-plots-maps-and-tables"
+    ],
+    "answer": "C",
+    "page": 6
+  },
+  {
+    "n": 11,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "If $g(x) = 1 - x$ and $h(x) = \\frac{x}{x-1}$, then $\\frac{g(h(x))}{h(g(x))}$ is:"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{h(x)}{g(x)}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{-1}{x}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{g(x)}{h(x)}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{x}{(1-x)^2}"
+        }
+      ]
+    },
+    "topics": [
+      "cs-sets-relations-functions-partial-orders-and-lattices"
+    ],
+    "answer": "A",
+    "page": 6
+  },
+  {
+    "n": 12,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "$\\lim_{x \\to \\infty} x^{1/x}$ is"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\infty"
+        }
+      ],
+      "B": "0",
+      "C": "1",
+      "D": "Not defined"
+    },
+    "topics": [
+      "cs-limits-continuity-and-differentiability"
+    ],
+    "answer": "C",
+    "page": 6
+  },
+  {
+    "n": 13,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Match the following:",
+      {
+        "type": "table",
+        "header": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "rows": [
+          [
+            "(P)",
+            "Prim’s algorithm for minimum spanning tree",
+            "(i)",
+            "Backtracking"
+          ],
+          [
+            "(Q)",
+            "Floyd-Warshall algorithm for all pairs shortest paths",
+            "(ii)",
+            "Greedy method"
+          ],
+          [
+            "(R)",
+            "Mergesort",
+            "(iii)",
+            "Dynamic programming"
+          ],
+          [
+            "(S)",
+            "Hamiltonian circuit",
+            "(iv)",
+            "Divide and conquer"
+          ]
+        ]
+      }
+    ],
+    "options": {
+      "A": "P-iii, Q-ii, R-iv, S-i",
+      "B": "P-i, Q-ii, R-iv, S-iii",
+      "C": "P-ii, Q-iii, R-iv, S-i",
+      "D": "P-ii, Q-i, R-iii, S-iv"
+    },
+    "topics": [
+      "cs-algorithm-design-techniques"
+    ],
+    "answer": "C",
+    "page": 7
+  },
+  {
+    "n": 14,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which one of the following is the recurrence equation for the worst case time complexity of the Quicksort algorithm for sorting $n$ ($n \\ge 2$) numbers? In the recurrence equations given in the options below, $c$ is a constant."
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "T(n) = 2T(n/2) + cn"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "T(n) = T(n - 1) + T(1) + cn"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "T(n) = 2T(n - 1) + cn"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "T(n) = T(n/2) + cn"
+        }
+      ]
+    },
+    "topics": [
+      "cs-sorting",
+      "cs-asymptotic-worst-case-time-and-space-complexity"
+    ],
+    "answer": "B",
+    "page": 7
+  },
+  {
+    "n": 15,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The height of a tree is the length of the longest root-to-leaf path in it. The maximum and minimum number of nodes in a binary tree of height 5 are"
+    ],
+    "options": {
+      "A": "63 and 6, respectively",
+      "B": "64 and 5, respectively",
+      "C": "32 and 6, respectively",
+      "D": "31 and 5, respectively"
+    },
+    "topics": [
+      "cs-trees"
+    ],
+    "answer": "A",
+    "page": 7
+  },
+  {
+    "n": 16,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Match the following:",
+      {
+        "type": "table",
+        "header": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "rows": [
+          [
+            "(P)",
+            "Condition coverage",
+            "(i)",
+            "Black-box testing"
+          ],
+          [
+            "(Q)",
+            "Equivalence class partitioning",
+            "(ii)",
+            "System testing"
+          ],
+          [
+            "(R)",
+            "Volume testing",
+            "(iii)",
+            "White-box testing"
+          ],
+          [
+            "(S)",
+            "Alpha testing",
+            "(iv)",
+            "Performance testing"
+          ]
+        ]
+      }
+    ],
+    "options": {
+      "A": "P-ii, Q-iii, R-i, S-iv",
+      "B": "P-iii, Q-iv, R-ii, S-i",
+      "C": "P-iii, Q-i, R-iv, S-ii",
+      "D": "P-iii, Q-i, R-ii, S-iv"
+    },
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": "C",
+    "page": 8
+  },
+  {
+    "n": 17,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which of the following is/are correct inorder traversal sequence(s) of binary search tree(s)?",
+      "I. 3, 5, 7, 8, 15, 19, 25\nII. 5, 8, 9, 12, 10, 15, 25\nIII. 2, 7, 10, 8, 14, 16, 20\nIV. 4, 6, 7, 9, 18, 20, 25"
+    ],
+    "options": {
+      "A": "I and IV only",
+      "B": "II and III only",
+      "C": "II and IV only",
+      "D": "II only"
+    },
+    "topics": [
+      "cs-binary-search-trees"
+    ],
+    "answer": "A",
+    "page": 8
+  },
+  {
+    "n": 18,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which one of the following is TRUE at any valid state in shift-reduce parsing?"
+    ],
+    "options": {
+      "A": "Viable prefixes appear only at the bottom of the stack and not inside",
+      "B": "Viable prefixes appear only at the top of the stack and not inside",
+      "C": "The stack contains only a set of viable prefixes",
+      "D": "The stack never contains viable prefixes"
+    },
+    "topics": [
+      "cs-parsing"
+    ],
+    "answer": "C",
+    "page": 8
+  },
+  {
+    "n": 19,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which one of the following is NOT equivalent to $p \\leftrightarrow q$?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "(\\neg p \\vee q) \\wedge (p \\vee \\neg q)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "(\\neg p \\vee q) \\wedge (q \\rightarrow p)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "(\\neg p \\wedge q) \\vee (p \\wedge \\neg q)"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "(\\neg p \\wedge \\neg q) \\vee (p \\wedge q)"
+        }
+      ]
+    },
+    "topics": [
+      "cs-propositional-and-first-order-logic"
+    ],
+    "answer": "C",
+    "page": 9
+  },
+  {
+    "n": 20,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "For a set $A$, the power set of $A$ is denoted by $2^A$. If $A = \\{5, \\{6\\}, \\{7\\}\\}$, which of the following options are TRUE?",
+      {
+        "type": "table",
+        "header": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "rows": [
+          [
+            "I. $\\emptyset \\in 2^A$",
+            "II. $\\emptyset \\subseteq 2^A$",
+            "III. $\\{5, \\{6\\}\\} \\in 2^A$",
+            "IV. $\\{5, \\{6\\}\\} \\subseteq 2^A$"
+          ]
+        ]
+      }
+    ],
+    "options": {
+      "A": "I and III only",
+      "B": "II and III only",
+      "C": "I, II and III only",
+      "D": "I, II and IV only"
+    },
+    "topics": [
+      "cs-sets-relations-functions-partial-orders-and-lattices"
+    ],
+    "answer": "C",
+    "page": 9
+  },
+  {
+    "n": 21,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider a 4-bit Johnson counter with an initial value of 0000. The counting sequence of this counter is"
+    ],
+    "options": {
+      "A": "0, 1, 3, 7, 15, 14, 12, 8, 0",
+      "B": "0, 1, 3, 5, 7, 9, 11, 13, 15, 0",
+      "C": "0, 2, 4, 6, 8, 10, 12, 14, 0",
+      "D": "0, 8, 12, 14, 15, 7, 3, 1, 0"
+    },
+    "topics": [
+      "cs-design-of-combinational-and-sequential-circuits"
+    ],
+    "answer": "D",
+    "page": 9
+  },
+  {
+    "n": 22,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "For computers based on three-address instruction formats, each address field can be used to specify which of the following:",
+      "(S1) A memory operand\n(S2) A processor register\n(S3) An implied accumulator register"
+    ],
+    "options": {
+      "A": "Either S1 or S2",
+      "B": "Either S2 or S3",
+      "C": "Only S2 and S3",
+      "D": "All of S1, S2 and S3"
+    },
+    "topics": [
+      "cs-instruction-set-and-addressing-modes"
+    ],
+    "answer": "A",
+    "page": 9
+  },
+  {
+    "n": 23,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Suppose two hosts use a TCP connection to transfer a large file. Which of the following statements is/are FALSE with respect to the TCP connection?",
+      "I. If the sequence number of a segment is $m$, then the sequence number of the subsequent segment is always $m+1$.\nII. If the estimated round trip time at any given point of time is $t$ sec, the value of the retransmission timeout is always set to greater than or equal to $t$ sec.\nIII. The size of the advertised window never changes during the course of the TCP connection.\nIV. The number of unacknowledged bytes at the sender is always less than or equal to the advertised window."
+    ],
+    "options": {
+      "A": "III only",
+      "B": "I and III only",
+      "C": "I and IV only",
+      "D": "II and IV only"
+    },
+    "topics": [
+      "cs-tcp",
+      "cs-flow-control"
+    ],
+    "answer": "B",
+    "page": 10
+  },
+  {
+    "n": 24,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Suppose that everyone in a group of $N$ people wants to communicate secretly with the $N-1$ others using symmetric key cryptographic system. The communication between any two persons should not be decodable by the others in the group. The number of keys required in the system as a whole to satisfy the confidentiality requirement is"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "2N"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "N(N-1)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "N(N-1)/2"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "(N-1)^2"
+        }
+      ]
+    },
+    "topics": [
+      "cs-combinatorics-counting-recurrence-relations-generating-funct"
+    ],
+    "answer": "C",
+    "page": 10
+  },
+  {
+    "n": 25,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which of the following statements is/are FALSE?",
+      "I. XML overcomes the limitations in HTML to support a structured way of organizing content.\nII. XML specification is not case sensitive while HTML specification is case sensitive.\nIII. XML supports user defined tags while HTML uses pre-defined tags.\nIV. XML tags need not be closed while HTML tags must be closed."
+    ],
+    "options": {
+      "A": "II only",
+      "B": "I only",
+      "C": "II and IV only",
+      "D": "III and IV only"
+    },
+    "topics": [
+      "cs-dns-and-http"
+    ],
+    "answer": "C",
+    "page": 10
+  },
+  {
+    "n": 26,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which one of the following fields of an IP header is NOT modified by a typical IP router?"
+    ],
+    "options": {
+      "A": "Checksum",
+      "B": "Source address",
+      "C": "Time to Live (TTL)",
+      "D": "Length"
+    },
+    "topics": [
+      "cs-ipv4"
+    ],
+    "answer": "B",
+    "page": 11
+  },
+  {
+    "n": 27,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "In one of the pairs of protocols given below, both the protocols can use multiple TCP connections between the same client and the server. Which one is that?"
+    ],
+    "options": {
+      "A": "HTTP, FTP",
+      "B": "HTTP, TELNET",
+      "C": "FTP, SMTP",
+      "D": "HTTP, SMTP"
+    },
+    "topics": [
+      "cs-dns-and-http"
+    ],
+    "answer": "A",
+    "page": 11
+  },
+  {
+    "n": 28,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "For any two languages $L_1$ and $L_2$ such that $L_1$ is context-free and $L_2$ is recursively enumerable but not recursive, which of the following is/are necessarily true?",
+      "I. $\\overline{L}_1$ (complement of $L_1$) is recursive\nII. $\\overline{L}_2$ (complement of $L_2$) is recursive\nIII. $\\overline{L}_1$ is context-free\nIV. $\\overline{L}_1 \\cup L_2$ is recursively enumerable"
+    ],
+    "options": {
+      "A": "I only",
+      "B": "III only",
+      "C": "III and IV only",
+      "D": "I and IV only"
+    },
+    "topics": [
+      "cs-regular-and-context-free-languages-pumping-lemma",
+      "cs-turing-machines-and-undecidability"
+    ],
+    "answer": "D",
+    "page": 11
+  },
+  {
+    "n": 29,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Consider a system with byte-addressable memory, 32-bit logical addresses, 4 kilobyte page size and page table entries of 4 bytes each. The size of the page table in the system in megabytes is _______."
+    ],
+    "topics": [
+      "cs-memory-management-and-virtual-memory"
+    ],
+    "answer": 4,
+    "page": 11
+  },
+  {
+    "n": 30,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The following two functions `P1` and `P2` that share a variable `B` with an initial value of 2 execute concurrently.",
+      "**Function P1:**",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "P1() {\n    C = B - 1;\n    B = 2 * C;\n}"
+      },
+      "**Function P2:**",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "P2() {\n    D = 2 * B;\n    B = D - 1;\n}"
+      },
+      "The number of distinct values that B can possibly take after the execution is _____________."
+    ],
+    "topics": [
+      "cs-concurrency-and-synchronization"
+    ],
+    "answer": 3,
+    "page": 12
+  },
+  {
+    "n": 31,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "SELECT operation in SQL is equivalent to"
+    ],
+    "options": {
+      "A": "the selection operation in relational algebra",
+      "B": "the selection operation in relational algebra, except that SELECT in SQL retains duplicates",
+      "C": "the projection operation in relational algebra",
+      "D": "the projection operation in relational algebra, except that SELECT in SQL retains duplicates"
+    },
+    "topics": [
+      "cs-sql",
+      "cs-relational-algebra"
+    ],
+    "answer": "D",
+    "page": 12
+  },
+  {
+    "n": 32,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A file is organized so that the ordering of data records is the same as or close to the ordering of data entries in some index. Then that index is called"
+    ],
+    "options": {
+      "A": "Dense",
+      "B": "Sparse",
+      "C": "Clustered",
+      "D": "Unclustered"
+    },
+    "topics": [
+      "cs-indexing-b-and-b-trees"
+    ],
+    "answer": "C",
+    "page": 12
+  },
+  {
+    "n": 33,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "In the LU decomposition of the matrix $\\begin{bmatrix} 2 & 2 \\\\ 4 & 9 \\end{bmatrix}$, if the diagonal elements of $U$ are both 1, then the lower diagonal entry $l_{22}$ of $L$ is ________."
+    ],
+    "topics": [
+      "cs-lu-decomposition"
+    ],
+    "answer": 5,
+    "page": 13
+  },
+  {
+    "n": 34,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The output of the following C program is ___________.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "void f1(int a, int b) {\n    int c;\n    c = a; a = b; b = c;\n}\nvoid f2(int *a, int *b) {\n    int c;\n    c = *a; *a = *b; *b = c;\n}\nint main() {\n    int a = 4, b = 5, c = 6;\n    f1(a, b);\n    f2(&b, &c);\n    printf(\"%d\", c - a - b);\n}"
+      }
+    ],
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": -5,
+    "page": 13
+  },
+  {
+    "n": 35,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "What are the worst-case complexities of insertion and deletion of a key in a binary search tree?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\theta(\\log n)"
+        },
+        " for both insertion and deletion"
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\theta(n)"
+        },
+        " for both insertion and deletion"
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\theta(n)"
+        },
+        " for insertion and ",
+        {
+          "type": "math",
+          "value": "\\theta(\\log n)"
+        },
+        " for deletion"
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\theta(\\log n)"
+        },
+        " for insertion and ",
+        {
+          "type": "math",
+          "value": "\\theta(n)"
+        },
+        " for deletion"
+      ]
+    },
+    "topics": [
+      "cs-binary-search-trees",
+      "cs-asymptotic-worst-case-time-and-space-complexity"
+    ],
+    "answer": "B",
+    "page": 13
+  },
+  {
+    "n": 36,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Suppose that the stop-and-wait protocol is used on a link with a bit rate of 64 kilobits per second and 20 milliseconds propagation delay. Assume that the transmission time for the acknowledgement and the processing time at nodes are negligible. Then the minimum frame size in bytes to achieve a link utilization of at least 50% is ____________."
+    ],
+    "topics": [
+      "cs-flow-control",
+      "cs-data-link-layer"
+    ],
+    "answer": 160,
+    "page": 14
+  },
+  {
+    "n": 37,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider a max heap, represented by the array: 40, 30, 20, 10, 15, 16, 17, 8, 4.",
+      {
+        "type": "table",
+        "header": [
+          "Array Index",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "rows": [
+          [
+            "Value",
+            "40",
+            "30",
+            "20",
+            "10",
+            "15",
+            "16",
+            "17",
+            "8",
+            "4"
+          ]
+        ]
+      },
+      "Now consider that a value 35 is inserted into this heap. After insertion, the new heap is"
+    ],
+    "options": {
+      "A": "40, 30, 20, 10, 15, 16, 17, 8, 4, 35",
+      "B": "40, 35, 20, 10, 30, 16, 17, 8, 4, 15",
+      "C": "40, 30, 20, 10, 35, 16, 17, 8, 4, 15",
+      "D": "40, 35, 20, 10, 15, 16, 17, 8, 4, 30"
+    },
+    "topics": [
+      "cs-binary-heaps"
+    ],
+    "answer": "B",
+    "page": 14
+  },
+  {
+    "n": 38,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider the following C program segment.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "while (first <= last)\n{\n    if (array[middle] < search)\n        first = middle + 1;\n    else if (array[middle] == search)\n        found = TRUE;\n    else\n        last = middle - 1;\n    middle = (first + last) / 2;\n}\nif (first > last)\n    notPresent = TRUE;"
+      },
+      "The cyclomatic complexity of the program segment is _________."
+    ],
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": 5,
+    "page": 14
+  },
+  {
+    "n": 39,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider a LAN with four nodes $S_1, S_2, S_3$ and $S_4$. Time is divided into fixed-size slots, and a node can begin its transmission only at the beginning of a slot. A collision is said to have occurred if more than one node transmit in the same slot. The probabilities of generation of a frame in a time slot by $S_1, S_2, S_3$ and $S_4$ are 0.1, 0.2, 0.3 and 0.4, respectively. The probability of sending a frame in the first slot without any collision by any of these four stations is ____________."
+    ],
+    "topics": [
+      "cs-medium-access-control"
+    ],
+    "answer": {
+      "min": 0.4,
+      "max": 0.46
+    },
+    "page": 15
+  },
+  {
+    "n": 40,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The binary operator $\\ne$ is defined by the following truth table.",
+      {
+        "type": "table",
+        "header": [
+          "p",
+          "q",
+          "p ≠ q"
+        ],
+        "rows": [
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "0",
+            "1"
+          ],
+          [
+            "1",
+            "1",
+            "0"
+          ]
+        ]
+      },
+      "Which one of the following is true about the binary operator $\\ne$?"
+    ],
+    "options": {
+      "A": "Both commutative and associative",
+      "B": "Commutative but not associative",
+      "C": "Not commutative but associative",
+      "D": "Neither commutative nor associative"
+    },
+    "topics": [
+      "cs-boolean-algebra-and-minimization",
+      "cs-propositional-and-first-order-logic"
+    ],
+    "answer": "A",
+    "page": 15
+  },
+  {
+    "n": 41,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "$$\\sum_{x=1}^{99} \\frac{1}{x(x+1)} = \\text{___________}.$$"
+    ],
+    "topics": [
+      "cs-calculus",
+      "cs-combinatorics-counting-recurrence-relations-generating-funct"
+    ],
+    "answer": 0.99,
+    "page": 15
+  },
+  {
+    "n": 42,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Suppose $\\mathcal{L} = \\{p, q, r, s, t\\}$ is a lattice represented by the following Hasse diagram:",
+      {
+        "type": "image",
+        "assetId": "cs2015s1_q42"
+      },
+      "For any $x, y \\in \\mathcal{L}$, not necessarily distinct, $x \\vee y$ and $x \\wedge y$ are join and meet of $x, y$, respectively. Let $\\mathcal{L}^3 = \\{(x, y, z) : x, y, z \\in \\mathcal{L}\\}$ be the set of all ordered triplets of the elements of $\\mathcal{L}$. Let $p_r$ be the probability that an element $(x, y, z) \\in \\mathcal{L}^3$ chosen equiprobably satisfies $x \\vee (y \\wedge z) = (x \\vee y) \\wedge (x \\vee z)$. Then"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "p_r = 0"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "p_r = 1"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "0 < p_r \\le \\frac{1}{5}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{5} < p_r < 1"
+        }
+      ]
+    },
+    "topics": [
+      "cs-sets-relations-functions-partial-orders-and-lattices"
+    ],
+    "answer": "D",
+    "page": 16
+  },
+  {
+    "n": 43,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the operations",
+      {
+        "type": "math",
+        "display": true,
+        "value": "f(X,Y,Z) = X'YZ + XY' + Y'Z' \\quad \\text{and} \\quad g(X,Y,Z) = X'YZ + X'YZ' + XY"
+      },
+      "Which one of the following is correct?"
+    ],
+    "options": {
+      "A": "Both {f} and {g} are functionally complete",
+      "B": "Only {f} is functionally complete",
+      "C": "Only {g} is functionally complete",
+      "D": "Neither {f} nor {g} is functionally complete"
+    },
+    "topics": [
+      "cs-boolean-algebra-and-minimization"
+    ],
+    "answer": "B",
+    "page": 16
+  },
+  {
+    "n": 44,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Let $G$ be a connected planar graph with 10 vertices. If the number of edges on each face is three, then the number of edges in $G$ is ___________."
+    ],
+    "topics": [
+      "cs-graphs-connectivity-matching-colouring"
+    ],
+    "answer": 24,
+    "page": 16
+  },
+  {
+    "n": 45,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Let $a_n$ represent the number of bit strings of length $n$ containing two consecutive 1s. What is the recurrence relation for $a_n$?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "a_{n-2} + a_{n-1} + 2^{n-2}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "a_{n-2} + 2a_{n-1} + 2^{n-2}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "2a_{n-2} + a_{n-1} + 2^{n-2}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "2a_{n-2} + 2a_{n-1} + 2^{n-2}"
+        }
+      ]
+    },
+    "topics": [
+      "cs-combinatorics-counting-recurrence-relations-generating-funct"
+    ],
+    "answer": "A",
+    "page": 17
+  },
+  {
+    "n": 46,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A variable $x$ is said to be live at a statement $S_i$ in a program if the following three conditions hold simultaneously:",
+      "i. There exists a statement $S_j$ that uses $x$\nii. There is a path from $S_i$ to $S_j$ in the flow graph corresponding to the program\niii. The path has no intervening assignment to $x$ including at $S_i$ and $S_j$",
+      {
+        "type": "image",
+        "assetId": "cs2015s1_q46"
+      },
+      "The variables which are live both at the statement in basic block 2 and at the statement in basic block 3 of the above control flow graph are"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "p, s, u"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "r, s, u"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "r, u"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "q, v"
+        }
+      ]
+    },
+    "topics": [
+      "cs-data-flow-analyses"
+    ],
+    "answer": "C",
+    "page": 17
+  },
+  {
+    "n": 47,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The least number of temporary variables required to create a three-address code in static single assignment form for the expression $q + r/3 + s - t * 5 + u * v/w$ is _____________."
+    ],
+    "topics": [
+      "cs-intermediate-code-generation"
+    ],
+    "answer": 8,
+    "page": 18
+  },
+  {
+    "n": 48,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider an Entity-Relationship (ER) model in which entity sets $E_1$ and $E_2$ are connected by an $m:n$ relationship $R_{12}$. $E_1$ and $E_3$ are connected by a $1:n$ ($1$ on the side of $E_1$ and $n$ on the side of $E_3$) relationship $R_{13}$.",
+      "$E_1$ has two single-valued attributes $a_{11}$ and $a_{12}$ of which $a_{11}$ is the key attribute. $E_2$ has two single-valued attributes $a_{21}$ and $a_{22}$ of which $a_{21}$ is the key attribute. $E_3$ has two single-valued attributes $a_{31}$ and $a_{32}$ of which $a_{31}$ is the key attribute. The relationships do not have any attributes.",
+      "If a relational model is derived from the above ER model, then the minimum number of relations that would be generated if all the relations are in 3NF is ________."
+    ],
+    "topics": [
+      "cs-er-model",
+      "cs-normal-forms"
+    ],
+    "answer": 4,
+    "page": 18
+  },
+  {
+    "n": 49,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "image",
+        "assetId": "cs2015s1_q49"
+      },
+      "Consider the DFAs M and N given above. The number of states in a minimal DFA that accepts the language $\\text{L(M)} \\cap \\text{L(N)}$ is ______________."
+    ],
+    "topics": [
+      "cs-regular-expressions-and-finite-automata"
+    ],
+    "answer": 1,
+    "page": 18
+  },
+  {
+    "n": 50,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the NPDA $\\langle Q = \\{q_0, q_1, q_2\\}, \\Sigma = \\{0, 1\\}, \\Gamma = \\{0, 1, \\bot\\}, \\delta, q_0, \\bot, F = \\{q_2\\} \\rangle$, where (as per usual convention) $Q$ is the set of states, $\\Sigma$ is the input alphabet, $\\Gamma$ is the stack alphabet, $\\delta$ is the state transition function, $q_0$ is the initial state, $\\bot$ is the initial stack symbol, and $F$ is the set of accepting states. The state transition is as follows:",
+      {
+        "type": "image",
+        "assetId": "cs2015s1_q50"
+      },
+      "Which one of the following sequences must follow the string 101100 so that the overall string is accepted by the automaton?"
+    ],
+    "options": {
+      "A": "10110",
+      "B": "10010",
+      "C": "01010",
+      "D": "01001"
+    },
+    "topics": [
+      "cs-context-free-grammars-and-push-down-automata"
+    ],
+    "answer": "B",
+    "page": 19
+  },
+  {
+    "n": 51,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Let $G = (V, E)$ be a simple undirected graph, and $s$ be a particular vertex in it called the source. For $x \\in V$, let $d(x)$ denote the shortest distance in $G$ from $s$ to $x$. A breadth first search (BFS) is performed starting at $s$. Let $T$ be the resultant BFS tree. If $(u, v)$ is an edge of $G$ that is not in $T$, then which one of the following CANNOT be the value of $d(u) - d(v)$?"
+    ],
+    "options": {
+      "A": "-1",
+      "B": "0",
+      "C": "1",
+      "D": "2"
+    },
+    "topics": [
+      "cs-graph-algorithms"
+    ],
+    "answer": "D",
+    "page": 19
+  },
+  {
+    "n": 52,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider a uniprocessor system executing three tasks $T_1$, $T_2$ and $T_3$, each of which is composed of an infinite sequence of jobs (or instances) which arrive periodically at intervals of 3, 7 and 20 milliseconds, respectively. The priority of each task is the inverse of its period, and the available tasks are scheduled in order of priority, with the highest priority task scheduled first. Each instance of $T_1$, $T_2$ and $T_3$ requires an execution time of 1, 2 and 4 milliseconds, respectively. Given that all tasks initially arrive at the beginning of the $1^{\\text{st}}$ millisecond and task preemptions are allowed, the first instance of $T_3$ completes its execution at the end of _____________ milliseconds."
+    ],
+    "topics": [
+      "cs-cpu-and-i-o-scheduling"
+    ],
+    "answer": 12,
+    "page": 20
+  },
+  {
+    "n": 53,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A positive edge-triggered D flip-flop is connected to a positive edge-triggered JK flip-flop as follows. The $Q$ output of the D flip-flop is connected to both the J and K inputs of the JK flip-flop, while the $Q$ output of the JK flip-flop is connected to the input of the D flip-flop. Initially, the output of the D flip-flop is set to logic one and the output of the JK flip-flop is cleared. Which one of the following is the bit sequence (including the initial state) generated at the $Q$ output of the JK flip-flop when the flip-flops are connected to a free-running common clock? Assume that $\\text{J} = \\text{K} = 1$ is the toggle mode and $\\text{J} = \\text{K} = 0$ is the state-holding mode of the JK flip-flop. Both the flip-flops have non-zero propagation delays."
+    ],
+    "options": {
+      "A": "0110110...",
+      "B": "0100100...",
+      "C": "011101110...",
+      "D": "011001100..."
+    },
+    "topics": [
+      "cs-design-of-combinational-and-sequential-circuits"
+    ],
+    "answer": "A",
+    "page": 20
+  },
+  {
+    "n": 54,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider a disk pack with a seek time of 4 milliseconds and rotational speed of 10000 rotations per minute (RPM). It has 600 sectors per track and each sector can store 512 bytes of data. Consider a file stored in the disk. The file contains 2000 sectors. Assume that every sector access necessitates a seek, and the average rotational latency for accessing each sector is half of the time for one complete rotation. The total time (in milliseconds) needed to read the entire file is ____________."
+    ],
+    "topics": [
+      "cs-file-systems",
+      "cs-memory-interfacing-and-hierarchy"
+    ],
+    "answer": 14020,
+    "page": 20
+  },
+  {
+    "n": 55,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider a non-pipelined processor with a clock rate of 2.5 gigahertz and average cycles per instruction of four. The same processor is upgraded to a pipelined processor with five stages; but due to the internal pipeline delay, the clock speed is reduced to 2 gigahertz. Assume that there are no stalls in the pipeline. The speed up achieved in this pipelined processor is ____________."
+    ],
+    "topics": [
+      "cs-instruction-pipelining-and-pipeline-hazards",
+      "cs-performance"
+    ],
+    "answer": 3.2,
+    "page": 21
+  },
+  {
+    "n": 56,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Suppose the following disk request sequence (track numbers) for a disk with 100 tracks is given: 45, 20, 90, 10, 50, 60, 80, 25, 70. Assume that the initial position of the R/W head is on track 50. The additional distance that will be traversed by the R/W head when the Shortest Seek Time First (SSTF) algorithm is used compared to the SCAN (Elevator) algorithm (assuming that SCAN algorithm moves towards 100 when it starts execution) is ____________ tracks."
+    ],
+    "topics": [
+      "cs-file-systems"
+    ],
+    "answer": 10,
+    "page": 21
+  },
+  {
+    "n": 57,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider a main memory with five page frames and the following sequence of page references: 3, 8, 2, 3, 9, 1, 6, 3, 8, 9, 3, 6, 2, 1, 3. Which one of the following is true with respect to page replacement policies First In First Out (FIFO) and Least Recently Used (LRU)?"
+    ],
+    "options": {
+      "A": "Both incur the same number of page faults",
+      "B": "FIFO incurs 2 more page faults than LRU",
+      "C": "LRU incurs 2 more page faults than FIFO",
+      "D": "FIFO incurs 1 more page faults than LRU"
+    },
+    "topics": [
+      "cs-memory-management-and-virtual-memory"
+    ],
+    "answer": "A",
+    "page": 21
+  },
+  {
+    "n": 58,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "$$\\int_{1/\\pi}^{2/\\pi} \\frac{\\cos(1/x)}{x^2}\\,dx = \\text{_____________}.$$"
+    ],
+    "topics": [
+      "cs-integration",
+      "cs-calculus"
+    ],
+    "answer": -1,
+    "page": 21
+  },
+  {
+    "n": 59,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following $2 \\times 2$ matrix $A$ where two elements are unknown and are marked by $a$ and $b$. The eigenvalues of this matrix are -1 and 7. What are the values of $a$ and $b$?",
+      {
+        "type": "math",
+        "display": true,
+        "value": "A = \\begin{pmatrix} 1 & 4 \\\\ b & a \\end{pmatrix}"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "a = 6, b = 4"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "a = 4, b = 6"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "a = 3, b = 5"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "a = 5, b = 3"
+        }
+      ]
+    },
+    "topics": [
+      "cs-eigenvalues-and-eigenvectors"
+    ],
+    "answer": "D",
+    "page": 22
+  },
+  {
+    "n": 60,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "An algorithm performs $(\\log N)^{1/2}$ find operations, $N$ insert operations, $(\\log N)^{1/2}$ delete operations, and $(\\log N)^{1/2}$ decrease-key operations on a set of data items with keys drawn from a linearly ordered set. For a delete operation, a pointer is provided to the record that must be deleted. For the decrease-key operation, a pointer is provided to the record that has its key decreased. Which one of the following data structures is the most suited for the algorithm to use, if the goal is to achieve the best total asymptotic complexity considering all the operations?"
+    ],
+    "options": {
+      "A": "Unsorted array",
+      "B": "Min-heap",
+      "C": "Sorted array",
+      "D": "Sorted doubly linked list"
+    },
+    "topics": [
+      "cs-data-structures",
+      "cs-asymptotic-worst-case-time-and-space-complexity"
+    ],
+    "answer": "A",
+    "page": 22
+  },
+  {
+    "n": 61,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider the following relations:",
+      "**Student:**",
+      {
+        "type": "table",
+        "header": [
+          "Roll_No",
+          "Student_Name"
+        ],
+        "rows": [
+          [
+            "1",
+            "Raj"
+          ],
+          [
+            "2",
+            "Rohit"
+          ],
+          [
+            "3",
+            "Raj"
+          ]
+        ]
+      },
+      "**Performance:**",
+      {
+        "type": "table",
+        "header": [
+          "Roll_No",
+          "Course",
+          "Marks"
+        ],
+        "rows": [
+          [
+            "1",
+            "Math",
+            "80"
+          ],
+          [
+            "1",
+            "English",
+            "70"
+          ],
+          [
+            "2",
+            "Math",
+            "75"
+          ],
+          [
+            "3",
+            "English",
+            "80"
+          ],
+          [
+            "2",
+            "Physics",
+            "65"
+          ],
+          [
+            "3",
+            "Math",
+            "80"
+          ]
+        ]
+      },
+      "Consider the following SQL query.",
+      {
+        "type": "code",
+        "language": "sql",
+        "value": "SELECT S.Student_Name, sum(P.Marks)\nFROM Student S, Performance P\nWHERE S.Roll_No = P.Roll_No\nGROUP BY S.Student_Name"
+      },
+      "The number of rows that will be returned by the SQL query is ___________."
+    ],
+    "topics": [
+      "cs-sql"
+    ],
+    "answer": 2,
+    "page": 23
+  },
+  {
+    "n": 62,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "What is the output of the following C code? Assume that the address of x is 2000 (in decimal) and an integer requires four bytes of memory.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "int main () {\n    unsigned int x[4][3] = \n        {{1,2,3},{4,5,6},{7,8,9},{10,11,12}};\n    printf(\"%u, %u, %u\", x+3, *(x+3), *(x+2)+3);\n}"
+      }
+    ],
+    "options": {
+      "A": "2036, 2036, 2036",
+      "B": "2012, 4, 2204",
+      "C": "2036, 10, 10",
+      "D": "2012, 4, 6"
+    },
+    "topics": [
+      "cs-programming-in-c",
+      "cs-arrays"
+    ],
+    "answer": "A",
+    "page": 23
+  },
+  {
+    "n": 63,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The graph shown below has 8 edges with distinct integer edge weights. The minimum spanning tree (MST) is of weight 36 and contains the edges: {(A, C), (B, C), (B, E), (E, F), (D, F)}. The edge weights of only those edges which are in the MST are given in the figure shown below. The minimum possible sum of weights of all 8 edges of this graph is ___________.",
+      {
+        "type": "image",
+        "assetId": "cs2015s1_q63"
+      }
+    ],
+    "topics": [
+      "cs-graph-algorithms"
+    ],
+    "answer": 69,
+    "page": 24
+  },
+  {
+    "n": 64,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following C function.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "int fun1(int n){\n    int i,j,k,p,q=0;\n    for (i=1; i<n; ++i) {\n        p=0;\n        for (j=n; j>1; j=j/2)\n            ++p;\n        for (k=1; k<p; k=k*2)\n            ++q;\n    }\n    return q;\n}"
+      },
+      "Which one of the following most closely approximates the return value of the function `fun1`?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "n^3"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "n(\\log n)^2"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "n\\log n"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "n\\log(\\log n)"
+        }
+      ]
+    },
+    "topics": [
+      "cs-asymptotic-worst-case-time-and-space-complexity",
+      "cs-programming-in-c"
+    ],
+    "answer": "D",
+    "page": 24
+  },
+  {
+    "n": 65,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following pseudo code, where $x$ and $y$ are positive integers.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "begin\n    q := 0\n    r := x\n    while r >= y do\n    begin\n        r := r - y\n        q := q + 1\n    end\nend"
+      },
+      "The post condition that needs to be satisfied after the program terminates is"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\{r = qx + y \\wedge r < y\\}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\{x = qy + r \\wedge r < y\\}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\{y = qx + r \\wedge 0 < r < y\\}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\{q + 1 < r - y \\wedge y > 0\\}"
+        }
+      ]
+    },
+    "topics": [
+      "cs-programming-in-c",
+      "cs-algorithm-design-techniques"
+    ],
+    "answer": "B",
+    "page": 25
+  }
+]
