@@ -930,46 +930,7 @@
     "height": 300,
     "altText": "Digital circuit: the input goes directly to one NAND gate and through a NOT gate to a second NAND gate; the two NAND gates are cross-coupled, and the output is taken at the first NAND gate"
   },
-  {
-    "id": "cs14s1_q13",
-    "url": "/static/images/cs14s1_q13.png",
-    "altText": "Directed graph with nodes P, Q, R, S and edges P to Q, P to R, S to Q and S to R"
-  },
-  {
-    "id": "cs14s1_q16",
-    "url": "/static/images/cs14s1_q16.png",
-    "altText": "DFA: q0 loops on 0,1 and goes to q1 on 1; q1 goes to q2 on 0,1; q2 loops on 1 and goes to accepting state q3 on 0,1"
-  },
-  {
-    "id": "cs14s1_q36",
-    "url": "/static/images/cs14s1_q36.png",
-    "altText": "DFA with two states: the start state loops on 0 and goes to the accepting state on 1; the accepting state loops on 1 and goes back to the start state on 0"
-  },
-  {
-    "id": "cs14s1_q38_a",
-    "url": "/static/images/cs14s1_q38_a.png",
-    "altText": "Option A: circle P containing a smaller circle NPC, inside a larger circle labelled NP"
-  },
-  {
-    "id": "cs14s1_q38_b",
-    "url": "/static/images/cs14s1_q38_b.png",
-    "altText": "Option B: overlapping circles P and NP, with an arrow labelled NPC pointing into the intersection"
-  },
-  {
-    "id": "cs14s1_q38_c",
-    "url": "/static/images/cs14s1_q38_c.png",
-    "altText": "Option C: circle NPC inside a larger circle, labelled P=NP beside it"
-  },
-  {
-    "id": "cs14s1_q38_d",
-    "url": "/static/images/cs14s1_q38_d.png",
-    "altText": "Option D: one circle labelled P=NP=NPC"
-  },
-  {
-    "id": "cs14s1_q45",
-    "url": "/static/images/cs14s1_q45.png",
-    "altText": "4-to-1 multiplexer: data inputs 0, 1, R, R-bar; select lines S1=P and S0=Q; output F"
-  },
+
   {
     "id": "cs16s1_q21",
     "url": "/static/images/cs16s1_q21.png",
