@@ -74,7 +74,7 @@ describe('renderQuestionText', () => {
 describe('search before the index exists', () => {
   it('answers 503, not an empty list', async () => {
     const before = calls.query;
-    const res = await get('/search?q=anything here');
+    const res = await get('/search?q=anything here&mode=semantic');
     expect(res.status).toBe(503);
     expect(res.body.error.message).toMatch(/prepared/);
     expect(calls.query).toBe(before); // no provider call is spent on a search that cannot run
@@ -113,7 +113,9 @@ describe('sync and search', () => {
         'select id, content from questions order by id limit 1 offset 3',
       )
     ).rows[0]!;
-    const res = await get(`/search?q=${encodeURIComponent(renderQuestionText(q.content))}`);
+    const res = await get(
+      `/search?q=${encodeURIComponent(renderQuestionText(q.content))}&mode=semantic`,
+    );
     expect(res.status).toBe(200);
     expect(res.body.data[0].id).toBe(q.id);
     expect(res.body.meta.total).toBeGreaterThan(0);
@@ -139,7 +141,7 @@ describe('sync and search', () => {
 
   it('embeds the same query once, even when asked at the same time', async () => {
     const before = calls.query;
-    const url = '/search?q=unique%20shared%20phrase';
+    const url = '/search?q=unique%20shared%20phrase&mode=semantic';
     await Promise.all(Array.from({ length: 5 }, () => get(url)));
     await get(url);
     expect(calls.query - before).toBe(1);
@@ -147,7 +149,7 @@ describe('sync and search', () => {
 
   it('answers 503 when the provider is down', async () => {
     down = true;
-    const res = await get('/search?q=a%20fresh%20uncached%20query');
+    const res = await get('/search?q=a%20fresh%20uncached%20query&mode=semantic');
     down = false;
     expect(res.status).toBe(503);
   });
@@ -164,7 +166,7 @@ describe('sync and search', () => {
 
   it('answers 503, not an empty list, when no published question has a vector', async () => {
     await db.query(`update questions set status = 'draft'`);
-    const res = await get('/search?q=nothing is published now');
+    const res = await get('/search?q=nothing is published now&mode=semantic');
     await db.query(`update questions set status = 'published'`);
     expect(res.status).toBe(503);
   });

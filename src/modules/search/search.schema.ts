@@ -7,6 +7,7 @@ export const MAX_QUERY = 200;
 /** Query of `GET /search`: the question filters plus the text to look for. */
 export const searchQuery = z
   .object({
+    mode: z.enum(['semantic', 'fuzzy']).default('fuzzy'),
     q: z
       .string()
       .transform((s) => s.trim().replace(/\s+/g, ' '))

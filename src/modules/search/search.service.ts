@@ -1,8 +1,10 @@
+import Fuse from 'fuse.js';
 import { AppError } from '@/common/errors/app-error';
 import { ContentRepository, type QuestionFilter } from '@/modules/content/content.repository';
 import { questionJson } from '@/modules/content/content.service';
 import { makeCache, makeDedupe } from '@/modules/search/cache';
 import { EmbeddingError, type Embedder } from '@/modules/search/embeddings';
+import { renderQuestionText } from '@/modules/search/renderQuestionText';
 import { SearchRepository } from '@/modules/search/search.repository';
 
 const HOUR = 60 * 60 * 1000;
@@ -49,7 +51,15 @@ export class SearchService {
   }
 
   /** `query` is already trimmed and has single spaces. */
-  async questions(query: string, filter: QuestionFilter, page: number, limit: number) {
+  async questions(
+    query: string,
+    filter: QuestionFilter,
+    page: number,
+    limit: number,
+    mode: 'semantic' | 'fuzzy' = 'fuzzy',
+  ) {
+    if (mode === 'fuzzy') return this.fuzzyQuestions(query, filter, page, limit);
+
     const ready = this.currentIndex();
     // An index that was built is almost always still there, so its check runs alongside the
     // embedding. An unbuilt one must answer 503 first: the provider call is not free.
@@ -70,6 +80,23 @@ export class SearchService {
     scored.sort((a, b) => b.score - a.score || (a.id < b.id ? -1 : 1));
     const total = scored.length;
     const ids = scored.slice((page - 1) * limit, page * limit).map((s) => s.id);
+    return {
+      items: await this.load(ids),
+      meta: { page, limit, total, totalPages: Math.max(1, Math.ceil(total / limit)) },
+    };
+  }
+
+  /** Fuzzy text search over published question wording; it does not need the vector index. */
+  private async fuzzyQuestions(query: string, filter: QuestionFilter, page: number, limit: number) {
+    const candidateIds = await this.search.candidates(filter);
+    const rows = await this.content.questionsByIds(candidateIds);
+    const fuse = new Fuse(
+      rows.map((row) => ({ id: row.id, text: renderQuestionText(row.content) })),
+      { keys: ['text'], includeScore: true, threshold: 0.4, ignoreLocation: true },
+    );
+    const matches = fuse.search(query).sort((a, b) => a.score! - b.score!);
+    const total = matches.length;
+    const ids = matches.slice((page - 1) * limit, page * limit).map((match) => match.item.id);
     return {
       items: await this.load(ids),
       meta: { page, limit, total, totalPages: Math.max(1, Math.ceil(total / limit)) },

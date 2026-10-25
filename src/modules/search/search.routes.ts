@@ -41,7 +41,7 @@ export function createSearchRouter(
   const router = Router();
   router.use(cacheControl(httpMaxAgeSeconds));
 
-  // Each search costs an embedding call, so it has its own, smaller limit.
+  // Search has its own, smaller rate limit to protect the question index.
   const searchLimiter = limiter({
     windowMs: env.RATE_LIMIT_WINDOW_MS,
     limit: env.SEARCH_RATE_LIMIT_MAX,
@@ -50,12 +50,13 @@ export function createSearchRouter(
 
   router.get('/search', searchLimiter, validate({ query: searchQuery }), async (req, res) => {
     const { query } = checked<unknown, z.infer<typeof searchQuery>>(res);
-    const { q, page, limit, paper, topic, expand, ...rest } = query;
+    const { q, mode, page, limit, paper, topic, expand, ...rest } = query;
     const result = await service.questions(
       q,
       { ...rest, papers: paper, topics: topic },
       page,
       limit,
+      mode,
     );
     const extra = wantsAssets(expand)
       ? { assets: publicAssets(req, await contentService.assetsOf(result.items)) }
