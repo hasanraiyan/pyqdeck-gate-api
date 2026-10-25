@@ -1204,6 +1204,21 @@
     "altText": "B+ tree index of order 1 with root node 9, internal nodes 5 and 13 17, and linked leaf nodes"
   },
   {
+    "id": "cs2015s3_q08",
+    "url": "/static/images/cs2015s3_q08.png",
+    "altText": "Exports and imports bar chart from 2000 to 2007"
+  },
+  {
+    "id": "cs2015s3_q09",
+    "url": "/static/images/cs2015s3_q09.png",
+    "altText": "Plot of piecewise linear function with thick line along positive y-axis and downward line into the fourth quadrant"
+  },
+  {
+    "id": "cs2015s3_q58",
+    "url": "/static/images/cs2015s3_q58.png",
+    "altText": "Program-X code, Control Flow Diagram of Program-Y, and Control Flow Diagram of Program-Z"
+  },
+  {
     "id": "cs21s1_q02_a",
     "url": "/static/images/cs21s1_q02_a.png",
     "width": 186,
