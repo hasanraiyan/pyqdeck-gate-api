@@ -931,6 +931,21 @@
     "altText": "Digital circuit: the input goes directly to one NAND gate and through a NOT gate to a second NAND gate; the two NAND gates are cross-coupled, and the output is taken at the first NAND gate"
   },
   {
+    "id": "cs17s1_q21",
+    "url": "/static/images/cs17s1_q21.png",
+    "altText": "4-variable Karnaugh map with inputs ba and dc"
+  },
+  {
+    "id": "cs17s1_q33",
+    "url": "/static/images/cs17s1_q33.png",
+    "altText": "Circuit of T and D flip-flops with interconnected outputs and shared clock"
+  },
+  {
+    "id": "cs17s1_q65",
+    "url": "/static/images/cs17s1_q65.png",
+    "altText": "Contour plot with elevations and locations of villages P, Q, R, S, T"
+  },
+  {
     "id": "cs18_q09",
     "url": "/static/images/cs18_q09.png",
     "width": 604,
