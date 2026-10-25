@@ -26,7 +26,7 @@ import { syncEmbeddings } from '@/modules/search/sync';
 import { formatMetrics, readMetrics } from '@/cli/metrics';
 import { AppConfigRepository } from '@/modules/app-config/app-config.repository';
 import { policyVersion } from '@/modules/app-config/app-config.schema';
-import { downloadPdf, parsePages, pdfImage, pdfInfo, pdfText } from '@/cli/pdf';
+import { downloadPdf, parsePages, pdfImage, pdfInfo, pdfText, uploadPdf } from '@/cli/pdf';
 
 /**
  * `pnpm gate ...`: one tool for loading content into PYQDeck Gate. Every
@@ -327,6 +327,17 @@ program
 const pdf = program
   .command('pdf')
   .description('read the official PDFs (pages are numbered from 1)');
+pdf
+  .command('upload <file-or-url>')
+  .alias('push')
+  .option('--name <filename>', 'override the file name stored online')
+  .description('upload a PDF to UploadThing (online storage) and print its URL')
+  .action(
+    run(async (fileOrUrl: string, o: { name?: string }) => {
+      const r = await uploadPdf(fileOrUrl, { name: o.name });
+      print(r, 'Uploaded: ' + r.ufsUrl + ' (' + r.size + ' bytes, key: ' + r.key + ')');
+    }),
+  );
 pdf
   .command('fetch <url> [out]')
   .description('download a PDF (default: work/<name>.pdf)')

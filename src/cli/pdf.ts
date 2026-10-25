@@ -106,3 +106,88 @@ export async function pdfImage(file: string, o: ImageOptions) {
   await writeFile(o.out, pixmap.asPNG());
   return { file: o.out, width, height };
 }
+
+export interface UploadPdfOptions {
+  name?: string;
+}
+
+export interface UploadPdfResult {
+  key: string;
+  url: string;
+  ufsUrl: string;
+  name: string;
+  size: number;
+}
+
+type UtApiType = typeof import('uploadthing/server');
+let utLib: UtApiType | undefined;
+let utClient: InstanceType<UtApiType['UTApi']> | undefined;
+
+async function getUtApi() {
+  if (!utClient) {
+    utLib ??= await import('uploadthing/server');
+    const token = process.env.UPLOADTHING_TOKEN?.replace(/^['"]|['"]$/g, '').trim();
+    if (!token) {
+      throw new Error(
+        'UPLOADTHING_TOKEN is not set. Please define UPLOADTHING_TOKEN in your environment or .env file.',
+      );
+    }
+    utClient = new utLib.UTApi({ token });
+  }
+  return { utapi: utClient, UTFile: utLib!.UTFile };
+}
+
+/** Uploads a PDF from a local path or remote URL to UploadThing online storage. */
+export async function uploadPdf(
+  fileOrUrl: string,
+  options?: UploadPdfOptions,
+): Promise<UploadPdfResult> {
+  const { utapi, UTFile } = await getUtApi();
+  const isUrl = /^https?:\/\//i.test(fileOrUrl);
+
+  if (isUrl) {
+    const filename =
+      options?.name ??
+      (path.basename(new URL(fileOrUrl).pathname) || 'document.pdf');
+    const [res] = await utapi.uploadFilesFromUrl([
+      {
+        url: fileOrUrl,
+        name: filename,
+      },
+    ]);
+    if (res?.error) {
+      throw new Error(`Upload failed: ${res.error.message}`);
+    }
+    if (!res?.data) {
+      throw new Error('Upload failed: no data returned from UploadThing');
+    }
+    return {
+      key: res.data.key,
+      url: res.data.ufsUrl ?? res.data.url,
+      ufsUrl: res.data.ufsUrl,
+      name: res.data.name,
+      size: res.data.size,
+    };
+  }
+
+  const resolved = path.resolve(fileOrUrl);
+  const buffer = await readFile(resolved);
+  const filename = options?.name ?? path.basename(resolved);
+  const file = new UTFile([buffer], filename, { type: 'application/pdf' });
+  const [res] = await utapi.uploadFiles([file]);
+
+  if (res?.error) {
+    throw new Error(`Upload failed: ${res.error.message}`);
+  }
+  if (!res?.data) {
+    throw new Error('Upload failed: no data returned from UploadThing');
+  }
+
+  return {
+    key: res.data.key,
+    url: res.data.ufsUrl ?? res.data.url,
+    ufsUrl: res.data.ufsUrl,
+    name: res.data.name,
+    size: res.data.size,
+  };
+}
