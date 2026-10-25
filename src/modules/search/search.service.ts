@@ -91,8 +91,21 @@ export class SearchService {
     const candidateIds = await this.search.candidates(filter);
     const rows = await this.content.questionsByIds(candidateIds);
     const fuse = new Fuse(
-      rows.map((row) => ({ id: row.id, text: renderQuestionText(row.content) })),
-      { keys: ['text'], includeScore: true, threshold: 0.4, ignoreLocation: true },
+      rows.map((row) => ({
+        id: row.id,
+        text: renderQuestionText(row.content),
+        topics: row.topics,
+      })),
+      {
+        keys: [
+          { name: 'text', weight: 0.75 },
+          { name: 'topics.name', weight: 0.18 },
+          { name: 'topics.subject', weight: 0.07 },
+        ],
+        includeScore: true,
+        threshold: 0.4,
+        ignoreLocation: true,
+      },
     );
     const matches = fuse.search(query).sort((a, b) => a.score! - b.score!);
     const total = matches.length;
