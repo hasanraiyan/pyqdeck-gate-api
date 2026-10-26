@@ -931,6 +931,126 @@
     "altText": "Digital circuit: the input goes directly to one NAND gate and through a NOT gate to a second NAND gate; the two NAND gates are cross-coupled, and the output is taken at the first NAND gate"
   },
   {
+    "id": "cs11_q13_a",
+    "url": "/static/images/cs11_q13_a.png",
+    "altText": "XNOR logic circuit option A"
+  },
+  {
+    "id": "cs11_q13_b",
+    "url": "/static/images/cs11_q13_b.png",
+    "altText": "XNOR logic circuit option B"
+  },
+  {
+    "id": "cs11_q13_c",
+    "url": "/static/images/cs11_q13_c.png",
+    "altText": "XNOR logic circuit option C"
+  },
+  {
+    "id": "cs11_q13_d",
+    "url": "/static/images/cs11_q13_d.png",
+    "altText": "XNOR logic circuit option D"
+  },
+  {
+    "id": "cs11_q17",
+    "url": "/static/images/cs11_q17.png",
+    "altText": "Undirected graphs K4 and Q3"
+  },
+  {
+    "id": "cs11_q23_a",
+    "url": "/static/images/cs11_q23_a.png",
+    "altText": "Binary tree max-heap option A"
+  },
+  {
+    "id": "cs11_q23_b",
+    "url": "/static/images/cs11_q23_b.png",
+    "altText": "Binary tree max-heap option B"
+  },
+  {
+    "id": "cs11_q23_c",
+    "url": "/static/images/cs11_q23_c.png",
+    "altText": "Binary tree max-heap option C"
+  },
+  {
+    "id": "cs11_q23_d",
+    "url": "/static/images/cs11_q23_d.png",
+    "altText": "Binary tree max-heap option D"
+  },
+  {
+    "id": "cs11_q26_a",
+    "url": "/static/images/cs11_q26_a.png",
+    "altText": "Expression parse tree option A"
+  },
+  {
+    "id": "cs11_q26_b",
+    "url": "/static/images/cs11_q26_b.png",
+    "altText": "Expression parse tree option B"
+  },
+  {
+    "id": "cs11_q26_c",
+    "url": "/static/images/cs11_q26_c.png",
+    "altText": "Expression parse tree option C"
+  },
+  {
+    "id": "cs11_q26_d",
+    "url": "/static/images/cs11_q26_d.png",
+    "altText": "Expression parse tree option D"
+  },
+  {
+    "id": "cs11_q36",
+    "url": "/static/images/cs11_q36.png",
+    "altText": "Expression tree for load-store evaluation"
+  },
+  {
+    "id": "cs11_q40",
+    "url": "/static/images/cs11_q40.png",
+    "altText": "Pipeline stages and register delay specifications"
+  },
+  {
+    "id": "cs11_q45_a",
+    "url": "/static/images/cs11_q45_a.png",
+    "altText": "Candidate minimal DFA option A"
+  },
+  {
+    "id": "cs11_q45_b",
+    "url": "/static/images/cs11_q45_b.png",
+    "altText": "Candidate minimal DFA option B"
+  },
+  {
+    "id": "cs11_q45_c",
+    "url": "/static/images/cs11_q45_c.png",
+    "altText": "Candidate minimal DFA option C"
+  },
+  {
+    "id": "cs11_q45_d",
+    "url": "/static/images/cs11_q45_d.png",
+    "altText": "Candidate minimal DFA option D"
+  },
+  {
+    "id": "cs11_q45_q",
+    "url": "/static/images/cs11_q45_q.png",
+    "altText": "Base deterministic finite automaton D"
+  },
+  {
+    "id": "cs11_q50",
+    "url": "/static/images/cs11_q50.png",
+    "altText": "Three D-type flip-flops counter circuit diagram"
+  },
+  {
+    "id": "cs11_q52",
+    "url": "/static/images/cs11_q52.png",
+    "altText": "Network topology with five nodes N1 to N5"
+  },
+  {
+    "id": "cs11_q54",
+    "url": "/static/images/cs11_q54.png",
+    "altText": "Sample graph structure for n = 4"
+  },
+  {
+    "id": "cs11_q62",
+    "url": "/static/images/cs11_q62.png",
+    "altText": "Microbes toxicity versus potency scatter plot"
+  },
+  {
     "id": "cs12_q12",
     "url": "/static/images/cs12_q12.png",
     "altText": "State transition diagram of NFA"

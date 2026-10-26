@@ -1,0 +1,1394 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "In a compiler, keywords of a language are recognized during"
+    ],
+    "options": {
+      "A": "parsing of the program",
+      "B": "the code generation",
+      "C": "the lexical analysis of the program",
+      "D": "dataflow analysis"
+    },
+    "topics": [
+      "cs-lexical-analysis"
+    ],
+    "answer": "C",
+    "page": 2
+  },
+  {
+    "n": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A layer-4 firewall (a device that can look at all protocol headers up to the transport layer) CANNOT"
+    ],
+    "options": {
+      "A": "block entire HTTP traffic during 9:00PM and 5:00AM",
+      "B": "block all ICMP traffic",
+      "C": "stop incoming traffic from a specific IP address but allow outgoing traffic to the same IP address",
+      "D": "block TCP traffic from a specific user on a multi-user system during 9:00PM and 5:00AM"
+    },
+    "topics": [
+      "cs-principles-of-layering"
+    ],
+    "answer": "D",
+    "page": 2
+  },
+  {
+    "n": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "If two fair coins are flipped and at least one of the outcomes is known to be a head, what is the probability that both outcomes are heads?"
+    ],
+    "options": {
+      "A": "1/3",
+      "B": "1/4",
+      "C": "1/2",
+      "D": "2/3"
+    },
+    "topics": [
+      "cs-probability-and-statistics"
+    ],
+    "answer": "A",
+    "page": 2
+  },
+  {
+    "n": 4,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider different activities related to email.\n\n- **m1:** Send an email from a mail client to a mail server\n- **m2:** Download an email from mailbox server to a mail client\n- **m3:** Checking email in a web browser\n\nWhich is the application level protocol used in each activity?"
+    ],
+    "options": {
+      "A": "m1: HTTP, m2: SMTP, m3: POP",
+      "B": "m1: SMTP, m2: FTP, m3: HTTP",
+      "C": "m1: SMTP, m2: POP, m3: HTTP",
+      "D": "m1: POP, m2: SMTP, m3: IMAP"
+    },
+    "topics": [
+      "cs-dns-and-http"
+    ],
+    "answer": "C",
+    "page": 2
+  },
+  {
+    "n": 5,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A company needs to develop a strategy for software product development for which it has a choice of two programming languages L1 and L2. The number of lines of code (LOC) developed using L2 is estimated to be twice the LOC developed with L1. The product will have to be maintained for five years. Various parameters for the company are given in the table below.\n\n| Parameter | Language L1 | Language L2 |\n| :--- | :--- | :--- |\n| Man years needed for development | LOC / 10000 | LOC / 10000 |\n| Development Cost per man year | ₹ 10,00,000 | ₹ 7,50,000 |\n| Maintenance time | 5 years | 5 years |\n| Cost of maintenance per year | ₹ 1,00,000 | ₹ 50,000 |\n\nTotal cost of the project includes cost of development and maintenance. What is the LOC for L1 for which the cost of the project using L1 is equal to the cost of the project using L2?"
+    ],
+    "options": {
+      "A": "4000",
+      "B": "5000",
+      "C": "4333",
+      "D": "4667"
+    },
+    "topics": [
+      "cs-algorithm-design-techniques"
+    ],
+    "answer": "B",
+    "page": 2
+  },
+  {
+    "n": 6,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Let the time taken to switch between user and kernel modes of execution be $t_1$ while the time taken to switch between two processes be $t_2$. Which of the following is TRUE?"
+    ],
+    "options": {
+      "A": "$t_1 > t_2$",
+      "B": "$t_1 = t_2$",
+      "C": "$t_1 < t_2$",
+      "D": "nothing can be said about the relation between $t_1$ and $t_2$"
+    },
+    "topics": [
+      "cs-processes",
+      "cs-system-calls"
+    ],
+    "answer": "C",
+    "page": 2
+  },
+  {
+    "n": 7,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A company needs to develop digital signal processing software for one of its newest inventions. The software is expected to have 40000 lines of code. The company needs to determine the effort in person-months needed to develop this software using the basic COCOMO model. The multiplicative factor for this model is given as 2.8 for the software development on embedded systems, while the exponentiation factor is given as 1.20. What is the estimated effort in person-months?"
+    ],
+    "options": {
+      "A": "234.25",
+      "B": "932.50",
+      "C": "287.80",
+      "D": "122.40"
+    },
+    "topics": [
+      "cs-algorithm-design-techniques"
+    ],
+    "answer": "A",
+    "page": 3
+  },
+  {
+    "n": 8,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which of the following pairs have DIFFERENT expressive power?"
+    ],
+    "options": {
+      "A": "Deterministic finite automata (DFA) and Non-deterministic finite automata (NFA)",
+      "B": "Deterministic push down automata (DPDA) and Non-deterministic push down automata (NPDA)",
+      "C": "Deterministic single-tape Turing machine and Non-deterministic single-tape Turing machine",
+      "D": "Single-tape Turing machine and multi-tape Turing machine"
+    },
+    "topics": [
+      "cs-context-free-grammars-and-push-down-automata",
+      "cs-regular-expressions-and-finite-automata"
+    ],
+    "answer": "B",
+    "page": 3
+  },
+  {
+    "n": 9,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "HTML (HyperText Markup Language) has language elements which permit certain actions other than describing the structure of the web document. Which one of the following actions is NOT supported by pure HTML (without any server or client side scripting) pages?"
+    ],
+    "options": {
+      "A": "Embed web objects from different sites into the same page",
+      "B": "Refresh the page automatically after a specified interval",
+      "C": "Automatically redirect to another page upon download",
+      "D": "Display the client time as part of the page"
+    },
+    "topics": [
+      "cs-dns-and-http"
+    ],
+    "answer": "D",
+    "page": 3
+  },
+  {
+    "n": 10,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which one of the following is NOT desired in a good Software Requirement Specifications (SRS) document?"
+    ],
+    "options": {
+      "A": "Functional Requirements",
+      "B": "Non-Functional Requirements",
+      "C": "Goals of Implementation",
+      "D": "Algorithms for Software Implementation"
+    },
+    "topics": [
+      "cs-principles-of-layering"
+    ],
+    "answer": "D",
+    "page": 3
+  },
+  {
+    "n": 11,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A computer handles several interrupt sources of which the following are relevant for this question:\n\n- Interrupt from CPU temperature sensor (raises interrupt if CPU temperature is too high)\n- Interrupt from Mouse (raises interrupt if the mouse is moved or a button is pressed)\n- Interrupt from Keyboard (raises interrupt when a key is pressed or released)\n- Interrupt from Hard Disk (raises interrupt when a disk read is completed)\n\nWhich one of these will be handled at the HIGHEST priority?"
+    ],
+    "options": {
+      "A": "Interrupt from Hard Disk",
+      "B": "Interrupt from Mouse",
+      "C": "Interrupt from Keyboard",
+      "D": "Interrupt from CPU temperature sensor"
+    },
+    "topics": [
+      "cs-i-o-interface-interrupt-and-dma"
+    ],
+    "answer": "D",
+    "page": 3
+  },
+  {
+    "n": 12,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider a relational table with a single record for each registered student with the following attributes:\n\n1. `Registration_Num`: Unique registration number of each registered student\n2. `UID`: Unique identity number, unique at the national level for each citizen\n3. `BankAccount_Num`: Unique account number at the bank. A student can have multiple accounts or joint accounts. This attribute stores the primary account number.\n4. `Name`: Name of the student\n5. `Hostel_Room`: Room number of the hostel\n\nWhich of the following options is INCORRECT?"
+    ],
+    "options": {
+      "A": "`BankAccount_Num` is a candidate key",
+      "B": "`Registration_Num` can be a primary key",
+      "C": "`UID` is a candidate key if all students are from the same country",
+      "D": "If $S$ is a superkey such that $S \\cap \\text{UID}$ is NULL then $S \\cup \\text{UID}$ is also a superkey"
+    },
+    "topics": [
+      "cs-integrity-constraints",
+      "cs-relational-model"
+    ],
+    "answer": "A",
+    "page": 4
+  },
+  {
+    "n": 13,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which one of the following circuits is NOT equivalent to a 2-input XNOR (exclusive NOR) gate?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "cs11_q13_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "cs11_q13_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "cs11_q13_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "cs11_q13_d"
+        }
+      ]
+    },
+    "topics": [
+      "cs-design-of-combinational-and-sequential-circuits",
+      "cs-boolean-algebra-and-minimization"
+    ],
+    "answer": "D",
+    "page": 4
+  },
+  {
+    "n": 14,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The simplified SOP (Sum of Product) form of the Boolean expression\n\n$$(P + \\bar{Q} + R) \\cdot (\\bar{P} + \\bar{Q} + R) \\cdot (P + \\bar{Q} + \\bar{R})$$\n\nis:"
+    ],
+    "options": {
+      "A": "$(\\bar{P} \\cdot Q + R)$",
+      "B": "$(P + \\bar{Q} \\cdot R)$",
+      "C": "$(P \\cdot \\bar{Q} + R)$",
+      "D": "$(P \\cdot Q + R)$"
+    },
+    "topics": [
+      "cs-boolean-algebra-and-minimization"
+    ],
+    "answer": "B",
+    "page": 4
+  },
+  {
+    "n": 15,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The minimum number of D flip-flops needed to design a mod-258 counter is:"
+    ],
+    "options": {
+      "A": "9",
+      "B": "8",
+      "C": "512",
+      "D": "258"
+    },
+    "topics": [
+      "cs-design-of-combinational-and-sequential-circuits"
+    ],
+    "answer": "A",
+    "page": 4
+  },
+  {
+    "n": 16,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A thread is usually defined as a 'light weight process' because an operating system (OS) maintains smaller data structures for a thread than for a process. In relation to this, which of the following is TRUE?"
+    ],
+    "options": {
+      "A": "On per-thread basis, the OS maintains only CPU register state",
+      "B": "The OS does not maintain a separate stack for each thread",
+      "C": "On per-thread basis, the OS does not maintain virtual memory state",
+      "D": "On per-thread basis, the OS maintains only scheduling and accounting information"
+    },
+    "topics": [
+      "cs-threads"
+    ],
+    "answer": "C",
+    "page": 4
+  },
+  {
+    "n": 17,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "$K_4$ and $Q_3$ are graphs with the following structures.",
+      {
+        "type": "image",
+        "assetId": "cs11_q17"
+      },
+      "Which one of the following statements is TRUE in relation to these graphs?"
+    ],
+    "options": {
+      "A": "$K_4$ is planar while $Q_3$ is not",
+      "B": "Both $K_4$ and $Q_3$ are planar",
+      "C": "$Q_3$ is planar while $K_4$ is not",
+      "D": "Neither $K_4$ nor $Q_3$ is planar"
+    },
+    "topics": [
+      "cs-discrete-mathematics",
+      "cs-graph-algorithms"
+    ],
+    "answer": "B",
+    "page": 5
+  },
+  {
+    "n": 18,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "If the difference between the expectation of the square of a random variable $(E[X^2])$ and the square of the expectation of the random variable $((E[X])^2)$ is denoted by $R$, then:"
+    ],
+    "options": {
+      "A": "$R = 0$",
+      "B": "$R < 0$",
+      "C": "$R \\ge 0$",
+      "D": "$R > 0$"
+    },
+    "topics": [
+      "cs-probability-and-statistics"
+    ],
+    "answer": "C",
+    "page": 5
+  },
+  {
+    "n": 19,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The lexical analysis for a modern computer language such as Java needs the power of which one of the following machine models in a necessary and sufficient sense?"
+    ],
+    "options": {
+      "A": "Finite state automata",
+      "B": "Deterministic pushdown automata",
+      "C": "Non-deterministic pushdown automata",
+      "D": "Turing machine"
+    },
+    "topics": [
+      "cs-lexical-analysis",
+      "cs-regular-expressions-and-finite-automata"
+    ],
+    "answer": "A",
+    "page": 5
+  },
+  {
+    "n": 20,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Let the page fault service time be 10 ms in a computer with average memory access time being 20 ns. If one page fault is generated for every $10^6$ memory accesses, what is the effective access time for the memory?"
+    ],
+    "options": {
+      "A": "21 ns",
+      "B": "30 ns",
+      "C": "23 ns",
+      "D": "35 ns"
+    },
+    "topics": [
+      "cs-memory-management-and-virtual-memory"
+    ],
+    "answer": "B",
+    "page": 5
+  },
+  {
+    "n": 21,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider a hypothetical processor with an instruction of type `LW R1, 20(R2)`, which during execution reads a 32-bit word from memory and stores it in a 32-bit register R1. The effective address of the memory location is obtained by the addition of a constant 20 and the contents of register R2. Which of the following best reflects the addressing mode implemented by this instruction for the operand in memory?"
+    ],
+    "options": {
+      "A": "Immediate Addressing",
+      "B": "Register Addressing",
+      "C": "Register Indirect Scaled Addressing",
+      "D": "Base Indexed Addressing"
+    },
+    "topics": [
+      "cs-instruction-set-and-addressing-modes"
+    ],
+    "answer": "D",
+    "page": 5
+  },
+  {
+    "n": 22,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "What does the following fragment of C program print?",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "char c[] = \"GATE2011\";\nchar *p = c;\nprintf(\"%s\", p + p[3] - p[1]);"
+      }
+    ],
+    "options": {
+      "A": "GATE2011",
+      "B": "E2011",
+      "C": "2011",
+      "D": "011"
+    },
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": "C",
+    "page": 5
+  },
+  {
+    "n": 23,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A max-heap is a heap where the value of each parent is greater than or equal to the value of its children. Which of the following is a max-heap?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "cs11_q23_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "cs11_q23_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "cs11_q23_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "cs11_q23_d"
+        }
+      ]
+    },
+    "topics": [
+      "cs-data-structures"
+    ],
+    "answer": "B",
+    "page": 6
+  },
+  {
+    "n": 24,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Let $P$ be a regular language and $Q$ be a context-free language such that $Q \\subseteq P$. (For example, let $P$ be the language represented by the regular expression $p^*q^*$ and $Q$ be $\\{p^n q^n \\mid n \\in \\mathbb{N}\\}$). Then which of the following is ALWAYS regular?"
+    ],
+    "options": {
+      "A": "$P \\cap Q$",
+      "B": "$P - Q$",
+      "C": "$\\Sigma^* - P$",
+      "D": "$\\Sigma^* - Q$"
+    },
+    "topics": [
+      "cs-regular-and-context-free-languages-pumping-lemma"
+    ],
+    "answer": "C",
+    "page": 6
+  },
+  {
+    "n": 25,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "An algorithm to find the length of the longest monotonically increasing sequence of numbers in an array $A[0:n-1]$ is given below.\n\nLet $L_i$ denote the length of the longest monotonically increasing sequence starting at index $i$ in the array.\n\nInitialize $L_{n-1} = 1$.\n\nFor all $i$ such that $0 \\le i \\le n - 2$:\n\n$$L_i = \\begin{cases} 1 + L_{i+1} & \\text{if } A[i] < A[i+1] \\\\ 1 & \\text{otherwise} \\end{cases}$$\n\nFinally the length of the longest monotonically increasing sequence is $\\max(L_0, L_1, \\dots, L_{n-1})$.\n\nWhich of the following statements is TRUE?"
+    ],
+    "options": {
+      "A": "The algorithm uses dynamic programming paradigm",
+      "B": "The algorithm has a linear complexity and uses branch and bound paradigm",
+      "C": "The algorithm has a non-linear polynomial complexity and uses branch and bound paradigm",
+      "D": "The algorithm uses divide and conquer paradigm."
+    },
+    "topics": [
+      "cs-algorithm-design-techniques"
+    ],
+    "answer": "A",
+    "page": 6
+  },
+  {
+    "n": 26,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the languages $L_1, L_2$ and $L_3$ as given below:\n\n$$L_1 = \\{0^p 1^q \\mid p, q \\in \\mathbb{N}\\}$$\n\n$$L_2 = \\{0^p 1^q \\mid p, q \\in \\mathbb{N} \\text{ and } p = q\\}$$\n\n$$L_3 = \\{0^p 1^q 0^r \\mid p, q, r \\in \\mathbb{N} \\text{ and } p = q = r\\}$$\n\nWhich of the following statements is NOT TRUE?"
+    ],
+    "options": {
+      "A": "Push Down Automata (PDA) can be used to recognize $L_1$ and $L_2$",
+      "B": "$L_1$ is a regular language",
+      "C": "All the three languages are context free",
+      "D": "Turing machines can be used to recognize all the languages"
+    },
+    "topics": [
+      "cs-context-free-grammars-and-push-down-automata",
+      "cs-regular-and-context-free-languages-pumping-lemma"
+    ],
+    "answer": "C",
+    "page": 7
+  },
+  {
+    "n": 27,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider two binary operators '$\\uparrow$' and '$\\downarrow$' with the precedence of operator $\\downarrow$ being lower than that of the operator $\\uparrow$. Operator $\\uparrow$ is right associative while operator $\\downarrow$ is left associative. Which one of the following represents the parse tree for expression $(7 \\downarrow 3 \\uparrow 4 \\uparrow 3 \\downarrow 2)$?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "cs11_q26_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "cs11_q26_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "cs11_q26_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "cs11_q26_d"
+        }
+      ]
+    },
+    "topics": [
+      "cs-parsing"
+    ],
+    "answer": "B",
+    "page": 7
+  },
+  {
+    "n": 28,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "On a non-pipelined sequential processor, a program segment, which is a part of the interrupt service routine, is given to transfer 500 bytes from an I/O device to memory.\n\nInitialize the address register\nInitialize the count to 500\nLOOP: Load a byte from device\n      Store in memory at address given by address register\n      Increment the address register\n      Decrement the count\n      If count != 0 go to LOOP\n\nAssume that each statement in this program is equivalent to a machine instruction which takes one clock cycle to execute if it is a non-load/store instruction. The load-store instructions take two clock cycles to execute.\n\nThe designer of the system also has an alternate approach of using the DMA controller to implement the same transfer. The DMA controller requires 20 clock cycles for initialization and other overheads. Each DMA transfer cycle takes two clock cycles to transfer one byte of data from the device to the memory.\n\nWhat is the approximate speedup when the DMA controller based design is used in place of the interrupt driven program based input-output?"
+    ],
+    "options": {
+      "A": "3.4",
+      "B": "4.4",
+      "C": "5.1",
+      "D": "6.7"
+    },
+    "topics": [
+      "cs-i-o-interface-interrupt-and-dma"
+    ],
+    "answer": "A",
+    "page": 8
+  },
+  {
+    "n": 29,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "We are given a set of $n$ distinct elements and an unlabeled binary tree with $n$ nodes. In how many ways can we populate the tree with the given set so that it becomes a binary search tree?"
+    ],
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "$n!$",
+      "D": "$\\frac{1}{n+1} \\binom{2n}{n}$"
+    },
+    "topics": [
+      "cs-data-structures"
+    ],
+    "answer": "B",
+    "page": 8
+  },
+  {
+    "n": 30,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Which one of the following options is CORRECT given three positive integers $x, y$ and $z$, and a predicate:\n\n$$P(x) = \\neg(x = 1) \\land \\forall y (\\exists z (x = y * z) \\implies (y = x) \\lor (y = 1))$$"
+    ],
+    "options": {
+      "A": "$P(x)$ being true means that $x$ is a prime number",
+      "B": "$P(x)$ being true means that $x$ is a number other than 1",
+      "C": "$P(x)$ is always true irrespective of the value of $x$",
+      "D": "$P(x)$ being true means that $x$ has exactly two factors other than 1 and $x$"
+    },
+    "topics": [
+      "cs-discrete-mathematics"
+    ],
+    "answer": "A",
+    "page": 8
+  },
+  {
+    "n": 31,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Given $i = \\sqrt{-1}$, what will be the evaluation of the definite integral:\n\n$$\\int_0^{\\pi/2} \\frac{\\cos x + i \\sin x}{\\cos x - i \\sin x} \\, dx$$"
+    ],
+    "options": {
+      "A": "0",
+      "B": "2",
+      "C": "$-i$",
+      "D": "$i$"
+    },
+    "topics": [
+      "cs-calculus"
+    ],
+    "answer": "D",
+    "page": 8
+  },
+  {
+    "n": 32,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider a database table $T$ containing two columns $X$ and $Y$ each of type integer. After the creation of the table, one record $(X=1, Y=1)$ is inserted in the table.\n\nLet $MX$ and $MY$ denote the respective maximum values of $X$ and $Y$ among all records in the table at any point in time. Using $MX$ and $MY$, new records are inserted in the table 128 times with $X$ and $Y$ values being $MX+1, 2*MY+1$ respectively. It may be noted that each time after the insertion, values of $MX$ and $MY$ change.\n\nWhat will be the output of the following SQL query after the steps mentioned above are carried out?",
+      {
+        "type": "code",
+        "language": "sql",
+        "value": "SELECT Y FROM T WHERE X=7;"
+      }
+    ],
+    "options": {
+      "A": "127",
+      "B": "255",
+      "C": "129",
+      "D": "257"
+    },
+    "topics": [
+      "cs-relational-model"
+    ],
+    "answer": "A",
+    "page": 9
+  },
+  {
+    "n": 33,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider a finite sequence of random values $X = [x_1, x_2, \\dots, x_n]$. Let $\\mu_x$ be the mean and $\\sigma_x$ be the standard deviation of $X$. Let another finite sequence $Y$ of equal length be derived from this as $y_i = a \\cdot x_i + b$, where $a$ and $b$ are positive constants. Let $\\mu_y$ be the mean and $\\sigma_y$ be the standard deviation of this sequence. Which one of the following statements is INCORRECT?"
+    ],
+    "options": {
+      "A": "Index position of mode of $X$ in $X$ is the same as the index position of mode of $Y$ in $Y$.",
+      "B": "Index position of median of $X$ in $X$ is the same as the index position of median of $Y$ in $Y$.",
+      "C": "$\\mu_y = a \\mu_x + b$",
+      "D": "$\\sigma_y = a \\sigma_x + b$"
+    },
+    "topics": [
+      "cs-probability-and-statistics"
+    ],
+    "answer": "D",
+    "page": 9
+  },
+  {
+    "n": 34,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A deck of 5 cards (each carrying a distinct number from 1 to 5) is shuffled thoroughly. Two cards are then removed one at a time from the deck. What is the probability that the two cards are selected with the number on the first card being one higher than the number on the second card?"
+    ],
+    "options": {
+      "A": "1/5",
+      "B": "4/25",
+      "C": "1/4",
+      "D": "2/5"
+    },
+    "topics": [
+      "cs-probability-and-statistics"
+    ],
+    "answer": "A",
+    "page": 9
+  },
+  {
+    "n": 35,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following table of arrival time and burst time for three processes P0, P1 and P2.\n\n| Process | Arrival Time | Burst Time |\n| :--- | :---: | :---: |\n| P0 | 0 ms | 9 ms |\n| P1 | 1 ms | 4 ms |\n| P2 | 2 ms | 9 ms |\n\nThe pre-emptive shortest job first scheduling algorithm is used. Scheduling is carried out only at arrival or completion of processes. What is the average waiting time for the three processes?"
+    ],
+    "options": {
+      "A": "5.0 ms",
+      "B": "4.33 ms",
+      "C": "6.33 ms",
+      "D": "7.33 ms"
+    },
+    "topics": [
+      "cs-cpu-and-i-o-scheduling"
+    ],
+    "answer": "A",
+    "page": 9
+  },
+  {
+    "n": 36,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider evaluating the following expression tree on a machine with load-store architecture in which memory can be accessed only through load and store instructions. The variables $a, b, c, d$ and $e$ are initially stored in memory. The binary operators used in this expression tree can be evaluated by the machine only when the operands are in registers. The instructions produce result only in a register. If no intermediate results can be stored in memory, what is the minimum number of registers needed to evaluate this expression?",
+      {
+        "type": "image",
+        "assetId": "cs11_q36"
+      }
+    ],
+    "options": {
+      "A": "2",
+      "B": "9",
+      "C": "5",
+      "D": "3"
+    },
+    "topics": [
+      "cs-instruction-set-and-addressing-modes",
+      "cs-intermediate-code-generation"
+    ],
+    "answer": "D",
+    "page": 10
+  },
+  {
+    "n": 37,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Which of the given options provides the increasing order of asymptotic complexity of functions $f_1, f_2, f_3$ and $f_4$?\n\n$$f_1(n) = 2^n, \\quad f_2(n) = n^{3/2}, \\quad f_3(n) = n \\log_2 n, \\quad f_4(n) = n^{\\log_2 n}$$"
+    ],
+    "options": {
+      "A": "$f_3, f_2, f_4, f_1$",
+      "B": "$f_3, f_2, f_1, f_4$",
+      "C": "$f_2, f_3, f_4, f_1$",
+      "D": "$f_2, f_3, f_1, f_4$"
+    },
+    "topics": [
+      "cs-asymptotic-worst-case-time-and-space-complexity"
+    ],
+    "answer": "A",
+    "page": 10
+  },
+  {
+    "n": 38,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Four matrices $M_1, M_2, M_3$ and $M_4$ of dimensions $p \\times q, q \\times r, r \\times s$ and $s \\times t$ respectively can be multiplied in several ways with different number of total scalar multiplications. For example when multiplied as $((M_1 \\times M_2) \\times (M_3 \\times M_4))$, the total number of scalar multiplications is $pqr + rst + prt$. When multiplied as $(((M_1 \\times M_2) \\times M_3) \\times M_4)$, the total number of scalar multiplications is $pqr + prs + pst$.\n\nIf $p=10, q=100, r=20, s=5,$ and $t=80$, then the minimum number of scalar multiplications needed is:"
+    ],
+    "options": {
+      "A": "248000",
+      "B": "44000",
+      "C": "19000",
+      "D": "25000"
+    },
+    "topics": [
+      "cs-algorithm-design-techniques"
+    ],
+    "answer": "C",
+    "page": 10
+  },
+  {
+    "n": 39,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider a relational table $r$ with sufficient number of records, having attributes $A_1, A_2, \\dots, A_n$ and let $1 \\le p \\le n$. Two queries Q1 and Q2 are given below:\n\n- **Q1:** $\\Pi_{A_1, \\dots, A_n}(\\sigma_{A_p = c}(r))$ where $c$ is a constant\n- **Q2:** $\\Pi_{A_1, \\dots, A_n}(\\sigma_{c_1 \\le A_p \\le c_2}(r))$ where $c_1$ and $c_2$ are constants\n\nThe database can be configured to do ordered indexing on $A_p$ or hashing on $A_p$. Which of the following statements is TRUE?"
+    ],
+    "options": {
+      "A": "Ordered indexing will always outperform hashing for both queries",
+      "B": "Hashing will always outperform ordered indexing for both queries",
+      "C": "Hashing will outperform ordered indexing on Q1, but not on Q2",
+      "D": "Hashing will outperform ordered indexing on Q2, but not on Q1"
+    },
+    "topics": [
+      "cs-indexing-b-and-b-trees",
+      "cs-hashing"
+    ],
+    "answer": "C",
+    "page": 10
+  },
+  {
+    "n": 40,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the matrix as given below:\n\n$$\\begin{pmatrix} 1 & 2 & 3 \\\\ 0 & 4 & 7 \\\\ 0 & 0 & 3 \\end{pmatrix}$$\n\nWhich one of the following options provides the CORRECT values of the eigenvalues of the matrix?"
+    ],
+    "options": {
+      "A": "1, 4, 3",
+      "B": "3, 7, 3",
+      "C": "7, 3, 2",
+      "D": "1, 2, 3"
+    },
+    "topics": [
+      "cs-linear-algebra"
+    ],
+    "answer": "A",
+    "page": 11
+  },
+  {
+    "n": 41,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider an instruction pipeline with four stages (S1, S2, S3 and S4) each with combinational circuit only. The pipeline registers are required between each stage and at the end of the last stage. Delays for the stages and for the pipeline registers are as given in the figure.",
+      {
+        "type": "image",
+        "assetId": "cs11_q40"
+      },
+      "What is the approximate speed up of the pipeline in steady state under ideal conditions when compared to the corresponding non-pipeline implementation?"
+    ],
+    "options": {
+      "A": "4.0",
+      "B": "2.5",
+      "C": "1.1",
+      "D": "3.0"
+    },
+    "topics": [
+      "cs-instruction-pipelining-and-pipeline-hazards"
+    ],
+    "answer": "B",
+    "page": 11
+  },
+  {
+    "n": 42,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Definition of a language $L$ with alphabet $\\{a\\}$ is given as following:\n\n$$L = \\{a^{k \\cdot n} \\mid k > 0, \\text{ and } n \\text{ is a positive integer constant}\\}$$\n\nWhat is the minimum number of states needed in a DFA to recognize $L$?"
+    ],
+    "options": {
+      "A": "$k+1$",
+      "B": "$n+1$",
+      "C": "$2^n$",
+      "D": "$2^{k \\cdot n}$"
+    },
+    "topics": [
+      "cs-regular-expressions-and-finite-automata"
+    ],
+    "answer": "B",
+    "page": 11
+  },
+  {
+    "n": 43,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "An 8KB direct-mapped write-back cache is organized as multiple blocks, each of size 32-bytes. The processor generates 32-bit addresses. The cache controller maintains the tag information for each cache block comprising of the following:\n\n- 1 Valid bit\n- 1 Modified bit\n- As many bits as the minimum needed to identify the memory block mapped in the cache.\n\nWhat is the total size of memory needed at the cache controller to store meta-data (tags) for the cache?"
+    ],
+    "options": {
+      "A": "4864 bits",
+      "B": "6144 bits",
+      "C": "6656 bits",
+      "D": "5376 bits"
+    },
+    "topics": [
+      "cs-memory-interfacing-and-hierarchy"
+    ],
+    "answer": "D",
+    "page": 11
+  },
+  {
+    "n": 44,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "An application loads 100 libraries at startup. Loading each library requires exactly one disk access. The seek time of the disk to a random location is given as 10 ms. Rotational speed of disk is 6000 rpm. If all 100 libraries are loaded from random locations on the disk, how long does it take to load all libraries? (The time to transfer data from the disk block once the head has been positioned at the start of the block may be neglected.)"
+    ],
+    "options": {
+      "A": "0.50 s",
+      "B": "1.50 s",
+      "C": "1.25 s",
+      "D": "1.00 s"
+    },
+    "topics": [
+      "cs-file-systems"
+    ],
+    "answer": "B",
+    "page": 11
+  },
+  {
+    "n": 45,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A deterministic finite automaton (DFA) $D$ with alphabet $\\Sigma = \\{a, b\\}$ is given below.",
+      {
+        "type": "image",
+        "assetId": "cs11_q45_q"
+      },
+      "Which of the following finite state machines is a valid minimal DFA which accepts the same language as $D$?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "cs11_q45_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "cs11_q45_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "cs11_q45_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "cs11_q45_d"
+        }
+      ]
+    },
+    "topics": [
+      "cs-regular-expressions-and-finite-automata"
+    ],
+    "answer": "A",
+    "page": 12
+  },
+  {
+    "n": 46,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Database table by name `Loan_Records` is given below:\n\n| Borrower | Bank_Manager | Loan_Amount |\n| :--- | :--- | :---: |\n| Ramesh | Sunderajan | 10000.00 |\n| Suresh | Ramgopal | 5000.00 |\n| Mahesh | Sunderajan | 7000.00 |\n\nWhat is the output of the following SQL query?",
+      {
+        "type": "code",
+        "language": "sql",
+        "value": "SELECT count(*)\nFROM (\n  (SELECT Borrower, Bank_Manager FROM Loan_Records) AS S\n  NATURAL JOIN\n  (SELECT Bank_Manager, Loan_Amount FROM Loan_Records) AS T\n);"
+      }
+    ],
+    "options": {
+      "A": "3",
+      "B": "9",
+      "C": "5",
+      "D": "6"
+    },
+    "topics": [
+      "cs-relational-model"
+    ],
+    "answer": "C",
+    "page": 12
+  },
+  {
+    "n": 47,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The following is the comment written for a C function:\n\n/* This function computes the roots of a quadratic equation\n   a*x^2 + b*x + c = 0. The function stores two real roots\n   in *root1 and *root2 and returns the status of validity\n   of roots. It handles four different kinds of cases.\n   (i)   When coefficient a is zero irrespective of discriminant\n   (ii)  When discriminant is positive\n   (iii) When discriminant is zero\n   (iv)  When discriminant is negative.\n   Only in case (ii) and (iii), the stored roots are valid.\n   Otherwise 0 is stored in the roots. The function returns\n   0 when the roots are valid and -1 otherwise.\n   The function also ensures root1 >= root2.\n   int get_QuadRoots(float a, float b, float c, float *root1, float *root2);\n*/\n\nA software test engineer is assigned the job of doing black box testing. He comes up with the following test cases, many of which are redundant:\n\n| Test Case | a | b | c | root1 | root2 | Return Value |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| T1 | 0.0 | 0.0 | 7.0 | 0.0 | 0.0 | -1 |\n| T2 | 0.0 | 1.0 | 3.0 | 0.0 | 0.0 | -1 |\n| T3 | 1.0 | 2.0 | 1.0 | -1.0 | -1.0 | 0 |\n| T4 | 4.0 | -12.0 | 9.0 | 1.5 | 1.5 | 0 |\n| T5 | 1.0 | -2.0 | -3.0 | 3.0 | -1.0 | 0 |\n| T6 | 1.0 | 1.0 | 4.0 | 0.0 | 0.0 | -1 |\n\nWhich one of the following options provide the set of non-redundant tests using equivalence class partitioning approach from input perspective for black box testing?"
+    ],
+    "options": {
+      "A": "T1, T2, T3, T6",
+      "B": "T1, T3, T4, T5",
+      "C": "T2, T4, T5, T6",
+      "D": "T2, T3, T4, T5"
+    },
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": "C",
+    "page": 13
+  },
+  {
+    "n": 48,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "**Common Data for Questions 48 and 49:**\n\nConsider the following recursive C function that takes two arguments.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "unsigned int foo(unsigned int n, unsigned int r) {\n  if (n > 0) return ((n % r) + foo(n / r, r));\n  else return 0;\n}"
+      },
+      "What is the return value of the function `foo` when it is called as `foo(345, 10)`?"
+    ],
+    "options": {
+      "A": "345",
+      "B": "12",
+      "C": "5",
+      "D": "3"
+    },
+    "topics": [
+      "cs-programming-in-c",
+      "cs-recursion"
+    ],
+    "answer": "B",
+    "page": 14
+  },
+  {
+    "n": 49,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "**Common Data for Questions 48 and 49:**\n\nConsider the following recursive C function that takes two arguments.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "unsigned int foo(unsigned int n, unsigned int r) {\n  if (n > 0) return ((n % r) + foo(n / r, r));\n  else return 0;\n}"
+      },
+      "What is the return value of the function `foo` when it is called as `foo(513, 2)`?"
+    ],
+    "options": {
+      "A": "9",
+      "B": "8",
+      "C": "5",
+      "D": "2"
+    },
+    "topics": [
+      "cs-programming-in-c",
+      "cs-recursion"
+    ],
+    "answer": "D",
+    "page": 14
+  },
+  {
+    "n": 50,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "**Common Data for Questions 50 and 51:**\n\nConsider the following circuit involving three D-type flip-flops used in a certain type of counter configuration.",
+      {
+        "type": "image",
+        "assetId": "cs11_q50"
+      },
+      "If at some instance prior to the occurrence of the clock edge, $P, Q$ and $R$ have a value 0, 1 and 0 respectively, what shall be the value of $PQR$ after the clock edge?"
+    ],
+    "options": {
+      "A": "000",
+      "B": "001",
+      "C": "010",
+      "D": "011"
+    },
+    "topics": [
+      "cs-design-of-combinational-and-sequential-circuits"
+    ],
+    "answer": "D",
+    "page": 14
+  },
+  {
+    "n": 51,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "**Common Data for Questions 50 and 51:**\n\nConsider the circuit involving three D-type flip-flops used in a certain type of counter configuration (as given in Question 50).\n\nIf all the flip-flops were reset to 0 at power on, what is the total number of distinct outputs (states) represented by $PQR$ generated by the counter?"
+    ],
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+    },
+    "topics": [
+      "cs-design-of-combinational-and-sequential-circuits"
+    ],
+    "answer": "B",
+    "page": 14
+  },
+  {
+    "n": 52,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "**Statement for Linked Answer Questions 52 and 53:**\n\nConsider a network with five nodes, N1 to N5, as shown below.",
+      {
+        "type": "image",
+        "assetId": "cs11_q52"
+      },
+      "The network uses a Distance Vector Routing protocol. Once the routes have stabilized, the distance vectors at different nodes are as following:\n\n- N1: (0, 1, 7, 8, 4)\n- N2: (1, 0, 6, 7, 3)\n- N3: (7, 6, 0, 2, 6)\n- N4: (8, 7, 2, 0, 4)\n- N5: (4, 3, 6, 4, 0)\n\nEach distance vector is the distance of the best known path at that instance to nodes, N1 to N5, where the distance to itself is 0. Also, all links are symmetric and the cost is identical in both directions. In each round, all nodes exchange their distance vectors with their respective neighbors. Then all nodes update their distance vectors. In between two rounds, any change in cost of a link will cause the two incident nodes to change only that entry in their distance vectors.\n\nThe cost of link N2-N3 reduces to 2 (in both directions). After the next round of updates, what will be the new distance vector at node N3?"
+    ],
+    "options": {
+      "A": "(3, 2, 0, 2, 5)",
+      "B": "(3, 2, 0, 2, 6)",
+      "C": "(7, 2, 0, 2, 5)",
+      "D": "(7, 2, 0, 2, 6)"
+    },
+    "topics": [
+      "cs-routing"
+    ],
+    "answer": "A",
+    "page": 15
+  },
+  {
+    "n": 53,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "**Statement for Linked Answer Questions 52 and 53:**\n\nRefer to the network with five nodes in Question 52.\n\nAfter the update in Question 52, the link N1-N2 goes down. N2 will reflect this change immediately in its distance vector as cost $\\infty$. After the NEXT ROUND of update, what will be the cost to N1 in the distance vector of N3?"
+    ],
+    "options": {
+      "A": "3",
+      "B": "9",
+      "C": "10",
+      "D": "$\\infty$"
+    },
+    "topics": [
+      "cs-routing"
+    ],
+    "answer": "C",
+    "page": 15
+  },
+  {
+    "n": 54,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "**Statement for Linked Answer Questions 54 and 55:**\n\nAn undirected graph $G(V, E)$ contains $n$ ($n > 2$) nodes named $v_1, v_2, \\dots, v_n$. Two nodes $v_i, v_j$ are connected if and only if $0 < |i - j| \\le 2$. Each edge $(v_i, v_j)$ is assigned a weight $i + j$. A sample graph with $n = 4$ is shown below.",
+      {
+        "type": "image",
+        "assetId": "cs11_q54"
+      },
+      "What will be the cost of the minimum spanning tree (MST) of such a graph with $n$ nodes?"
+    ],
+    "options": {
+      "A": "$\\frac{1}{12}(11n^2 - 5n)$",
+      "B": "$n^2 - n + 1$",
+      "C": "$6n - 11$",
+      "D": "$2n + 1$"
+    },
+    "topics": [
+      "cs-graph-algorithms"
+    ],
+    "answer": "B",
+    "page": 15
+  },
+  {
+    "n": 55,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "**Statement for Linked Answer Questions 54 and 55:**\n\nRefer to the undirected graph $G(V, E)$ defined in Question 54.\n\nThe length of the path from $v_1$ to $v_n$ in the MST of previous question with $n = 10$ is:"
+    ],
+    "options": {
+      "A": "11",
+      "B": "25",
+      "C": "31",
+      "D": "41"
+    },
+    "topics": [
+      "cs-graph-algorithms"
+    ],
+    "answer": "C",
+    "page": 15
+  },
+  {
+    "n": 56,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which of the following options is the closest in the meaning to the word below:\n\n**Inexplicable**"
+    ],
+    "options": {
+      "A": "Incomprehensible",
+      "B": "Indelible",
+      "C": "Inextricable",
+      "D": "Infallible"
+    },
+    "topics": [
+      "ga-verbal-aptitude"
+    ],
+    "answer": "A",
+    "page": 16
+  },
+  {
+    "n": 57,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "If $\\log (P) = (1/2) \\log (Q) = (1/3) \\log (R)$, then which of the following options is TRUE?"
+    ],
+    "options": {
+      "A": "$P^2 = Q^3 R^2$",
+      "B": "$Q^2 = PR$",
+      "C": "$Q^2 = R^3 P$",
+      "D": "$R = P^2 Q^2$"
+    },
+    "topics": [
+      "ga-quantitative-aptitude"
+    ],
+    "answer": "B",
+    "page": 16
+  },
+  {
+    "n": 58,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Choose the most appropriate word(s) from the options given below to complete the following sentence:\n\nI contemplated ________ Singapore for my vacation but decided against it."
+    ],
+    "options": {
+      "A": "to visit",
+      "B": "having to visit",
+      "C": "visiting",
+      "D": "for a visit"
+    },
+    "topics": [
+      "ga-verbal-aptitude"
+    ],
+    "answer": "C",
+    "page": 16
+  },
+  {
+    "n": 59,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Choose the most appropriate word from the options given below to complete the following sentence:\n\nIf you are trying to make a strong impression on your audience, you cannot do so by being understated, tentative or ________."
+    ],
+    "options": {
+      "A": "hyperbolic",
+      "B": "restrained",
+      "C": "argumentative",
+      "D": "indifferent"
+    },
+    "topics": [
+      "ga-verbal-aptitude"
+    ],
+    "answer": "B",
+    "page": 16
+  },
+  {
+    "n": 60,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Choose the word from the options given below that is most nearly opposite in meaning to the given word:\n\n**Amalgamate**"
+    ],
+    "options": {
+      "A": "merge",
+      "B": "split",
+      "C": "collect",
+      "D": "separate"
+    },
+    "topics": [
+      "ga-verbal-aptitude"
+    ],
+    "answer": "D",
+    "page": 16
+  },
+  {
+    "n": 61,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Few school curricula include a unit on how to deal with bereavement and grief, and yet all students at some point in their lives suffer from losses through death and parting.\n\nBased on the above passage which topic would not be included in a unit on bereavement?"
+    ],
+    "options": {
+      "A": "how to write a letter of condolence",
+      "B": "what emotional stages are passed through in the healing process",
+      "C": "what the leading causes of death are",
+      "D": "how to give support to a grieving friend"
+    },
+    "topics": [
+      "ga-verbal-aptitude"
+    ],
+    "answer": "C",
+    "page": 16
+  },
+  {
+    "n": 62,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "P, Q, R and S are four types of dangerous microbes recently found in a human habitat. The area of each circle with its diameter printed in brackets represents the growth of a single microbe surviving human immunity system within 24 hours of entering the body. The danger to human beings varies proportionately with the toxicity, potency and growth attributed to a microbe shown in the figure below:",
+      {
+        "type": "image",
+        "assetId": "cs11_q62"
+      },
+      "A pharmaceutical company is contemplating the development of a vaccine against the most dangerous microbe. Which microbe should the company target in its first attempt?"
+    ],
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    },
+    "topics": [
+      "ga-analytical-aptitude"
+    ],
+    "answer": "D",
+    "page": 17
+  },
+  {
+    "n": 63,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The variable cost ($V$) of manufacturing a product varies according to the equation $V = 4q$, where $q$ is the quantity produced. The fixed cost ($F$) of production of same product reduces with $q$ according to the equation $F = 100/q$. How many units should be produced to minimize the total cost ($V + F$)?"
+    ],
+    "options": {
+      "A": "5",
+      "B": "4",
+      "C": "7",
+      "D": "6"
+    },
+    "topics": [
+      "ga-quantitative-aptitude"
+    ],
+    "answer": "A",
+    "page": 17
+  },
+  {
+    "n": 64,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A transporter receives the same number of orders each day. Currently, he has some pending orders (backlog) to be shipped. If he uses 7 trucks, then at the end of the 4th day he can clear all the orders. Alternatively, if he uses only 3 trucks, then all the orders are cleared at the end of the 10th day. What is the minimum number of trucks required so that there will be no pending order at the end of the 5th day?"
+    ],
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "7"
+    },
+    "topics": [
+      "ga-analytical-aptitude"
+    ],
+    "answer": "C",
+    "page": 17
+  },
+  {
+    "n": 65,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A container originally contains 10 litres of pure spirit. From this container 1 litre of spirit is replaced with 1 litre of water. Subsequently, 1 litre of the mixture is again replaced with 1 litre of water and this process is repeated one more time. How much spirit is now left in the container?"
+    ],
+    "options": {
+      "A": "7.58 litres",
+      "B": "7.84 litres",
+      "C": "7 litres",
+      "D": "7.29 litres"
+    },
+    "topics": [
+      "ga-quantitative-aptitude"
+    ],
+    "answer": "D",
+    "page": 17
+  }
+]
