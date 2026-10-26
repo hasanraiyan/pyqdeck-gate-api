@@ -931,6 +931,76 @@
     "altText": "Digital circuit: the input goes directly to one NAND gate and through a NOT gate to a second NAND gate; the two NAND gates are cross-coupled, and the output is taken at the first NAND gate"
   },
   {
+    "id": "cs07_q05",
+    "url": "/static/images/cs07_q05.png",
+    "width": 190,
+    "height": 106,
+    "altText": "Directed acyclic graph with vertices 1 through 6"
+  },
+  {
+    "id": "cs07_q26",
+    "url": "/static/images/cs07_q26.png",
+    "width": 610,
+    "height": 400,
+    "altText": "Poset diagrams for partition options A, B, C, D"
+  },
+  {
+    "id": "cs07_q36",
+    "url": "/static/images/cs07_q36.png",
+    "width": 435,
+    "height": 246,
+    "altText": "4-bit binary counter circuit diagram with logic gate connections"
+  },
+  {
+    "id": "cs07_q74",
+    "url": "/static/images/cs07_q74.png",
+    "width": 460,
+    "height": 160,
+    "altText": "Finite state automaton with states q0, q1, q2, q3"
+  },
+  {
+    "id": "cs08_q05",
+    "url": "/static/images/cs08_q05.png",
+    "width": 230,
+    "height": 180,
+    "altText": "4-variable Karnaugh map for inputs ab and cd"
+  },
+  {
+    "id": "cs08_q08",
+    "url": "/static/images/cs08_q08.png",
+    "width": 485,
+    "height": 185,
+    "altText": "Logic circuit diagram of AND gate and OR gate for inputs f1, f2, f3 and output f"
+  },
+  {
+    "id": "cs08_q19",
+    "url": "/static/images/cs08_q19.png",
+    "width": 350,
+    "height": 165,
+    "altText": "Undirected graph with vertices M, N, O, P, Q, R for breadth-first search"
+  },
+  {
+    "id": "cs08_q45",
+    "url": "/static/images/cs08_q45.png",
+    "width": 600,
+    "height": 212,
+    "altText": "Directed weighted graph with negative edge weights between vertices a through h for Dijkstra's algorithm"
+  },
+  {
+    "id": "cs08_q52",
+    "url": "/static/images/cs08_q52.png",
+    "width": 662,
+    "height": 558,
+    "altText": "Four nondeterministic finite automata P, Q, R, S to match with regular expressions"
+  },
+  {
+    "id": "cs08_q82",
+    "url": "/static/images/cs08_q82.png",
+    "width": 720,
+    "height": 137,
+    "altText": "Entity-Relationship diagram with entities M, P, weak entity N, and relationships R1 and R2"
+  },
+  {
     "id": "cs09_q32",
     "url": "/static/images/cs09_q32.png",
     "width": 456,
