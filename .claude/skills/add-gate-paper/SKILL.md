@@ -48,10 +48,15 @@ When adding a syllabus (or when adding a new paper for the first time):
 
 ## 1. Set up
 
+> [!IMPORTANT]
+> **Always run the full ingestion render command before starting any task**:
+> Before adding questions or inspecting the paper, **ALWAYS** render with `--ocr`, `--detect`, `--crop`, and `--folder-per-page`. This generates per-page directories containing the rendered `page.png`, native `text.txt`, Tesseract `ocr.txt`, YOLO `detections.json`, annotated `page_detected.png`, and auto-cropped candidate diagrams `crop-*.png`.
+
 ```bash
 pnpm gate pdf fetch <question paper url> work/<NAME>.pdf
 pnpm gate pdf fetch <answer key url>     work/<NAME>_Keys.pdf
-pnpm gate pdf render work/<NAME>.pdf --outdir work/<name> --scale 1.4      # PNG per page
+# ALWAYS use --ocr --detect --crop --folder-per-page before starting:
+pnpm gate pdf render work/<NAME>.pdf --ocr --detect --crop --folder-per-page --outdir work/<name>
 pnpm gate edition init <PAPER> <YEAR> --session "Set 2"   # only if the paper has sets
 pnpm gate --json pdf text work/<NAME>_Keys.pdf > work/keys_raw.json
 # On PowerShell: ensure work/keys_raw.json starts at '[' and is saved as UTF-8
@@ -69,7 +74,7 @@ The first 10 questions are General Aptitude (topics `ga-...`, shared by every pa
 
 ## 2. Read the paper, two pages at a time
 
-Read the page PNGs (`work/<name>/page-NN.png`) with the Read tool, two at a time. Text extraction (`pdf text`) is not enough: math, tables, code and figures need the picture. For each question write an entry in `work/bNN.json` with only: `n`, `content`, `options` (MCQ/MSQ), `topics`, `page`.
+Read the page folders (`work/<name>/page-NN/page.png`, `text.txt`, `ocr.txt`, and detections) with the Read tool, two at a time. Text extraction (`pdf text`) is not enough: math, tables, code and figures need the picture. For each question write an entry in `work/bNN.json` with only: `n`, `content`, `options` (MCQ/MSQ), `topics`, `page`.
 
 - `content`: a flat list of strings and block objects (or a string if purely plain text). **Always prefer explicit block objects (`text`, `math`, `code`, `table`, `image`)**:
   - **Code**: NEVER embed markdown fences (````c ... ````) inside a text string; the normalizer does not parse markdown code fences into code blocks. Always use `{ "type": "code", "language": "c"|"sql"|"python", "value": "..." }`.
