@@ -1,0 +1,1965 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which of the following options is the closest in meaning to the phrase underlined in the sentence below?",
+      "It is fascinating to see life forms **cope with** varied environmental conditions."
+    ],
+    "options": {
+      "A": "adopt to",
+      "B": "adapt to",
+      "C": "adept in",
+      "D": "accept with"
+    },
+    "topics": [
+      "ga-basic-vocabulary-words-idioms-and-phrases-in-context"
+    ],
+    "answer": "B",
+    "page": 6
+  },
+  {
+    "n": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Choose the most appropriate word from the options given below to complete the following sentence.",
+      "He could not understand the judges awarding her the first prize, because he thought that her performance was quite __________."
+    ],
+    "options": {
+      "A": "superb",
+      "B": "medium",
+      "C": "mediocre",
+      "D": "exhilarating"
+    },
+    "topics": [
+      "ga-basic-vocabulary-words-idioms-and-phrases-in-context"
+    ],
+    "answer": "C",
+    "page": 6
+  },
+  {
+    "n": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "In a press meet on the recent scam, the minister said, \"The buck stops here\". What did the minister convey by the statement?",
+    "options": {
+      "A": "He wants all the money",
+      "B": "He will return the money",
+      "C": "He will assume final responsibility",
+      "D": "He will resist all enquiries"
+    },
+    "topics": [
+      "ga-basic-vocabulary-words-idioms-and-phrases-in-context"
+    ],
+    "answer": "C",
+    "page": 6
+  },
+  {
+    "n": 4,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "If ",
+      {
+        "type": "math",
+        "value": "\\left(z + \\frac{1}{z}\\right)^2 = 98"
+      },
+      ", compute ",
+      {
+        "type": "math",
+        "value": "\\left(z^2 + \\frac{1}{z^2}\\right)"
+      },
+      "."
+    ],
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": 96,
+    "page": 6
+  },
+  {
+    "n": 5,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The roots of ",
+      {
+        "type": "math",
+        "value": "ax^2 + bx + c = 0"
+      },
+      " are real and positive. ",
+      {
+        "type": "math",
+        "value": "a, b"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "c"
+      },
+      " are real. Then ",
+      {
+        "type": "math",
+        "value": "ax^2 + b|x| + c = 0"
+      },
+      " has"
+    ],
+    "options": {
+      "A": "no roots",
+      "B": "2 real roots",
+      "C": "3 real roots",
+      "D": "4 real roots"
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "D",
+    "page": 6
+  },
+  {
+    "n": 6,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The Palghat Gap (or Palakkad Gap), a region about 30 km wide in the southern part of the Western Ghats in India, is lower than the hilly terrain to its north and south. The exact reasons for the formation of this gap are not clear. It results in the neighbouring regions of Tamil Nadu getting more rainfall from the South West monsoon and the neighbouring regions of Kerala having higher summer temperatures.",
+      "What can be inferred from this passage?"
+    ],
+    "options": {
+      "A": "The Palghat gap is caused by high rainfall and high temperatures in southern Tamil Nadu and Kerala",
+      "B": "The regions in Tamil Nadu and Kerala that are near the Palghat Gap are low-lying",
+      "C": "The low terrain of the Palghat Gap has a significant impact on weather patterns in neighbouring parts of Tamil Nadu and Kerala",
+      "D": "Higher summer temperatures result in higher rainfall near the Palghat Gap area"
+    },
+    "topics": [
+      "ga-reading-and-comprehension"
+    ],
+    "answer": "C",
+    "page": 6
+  },
+  {
+    "n": 7,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Geneticists say that they are very close to confirming the genetic roots of psychiatric illnesses such as depression and schizophrenia, and consequently, that doctors will be able to eradicate these diseases through early identification and gene therapy.",
+      "On which of the following assumptions does the statement above rely?"
+    ],
+    "options": {
+      "A": "Strategies are now available for eliminating psychiatric illnesses",
+      "B": "Certain psychiatric illnesses have a genetic basis",
+      "C": "All human diseases can be traced back to genes and how they are expressed",
+      "D": "In the future, genetics will become the only relevant field for identifying psychiatric illnesses"
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "B",
+    "page": 7
+  },
+  {
+    "n": 8,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Round-trip tickets to a tourist destination are eligible for a discount of 10% on the total fare. In addition, groups of 4 or more get a discount of 5% on the total fare. If the one way single person fare is Rs 100, a group of 5 tourists purchasing round-trip tickets will be charged Rs _________.",
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": 850,
+    "page": 7
+  },
+  {
+    "n": 9,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "In a survey, 300 respondents were asked whether they own a vehicle or not. If yes, they were further asked to mention whether they own a car or scooter or both. Their responses are tabulated below. What percent of respondents do not own a scooter?",
+      "| | Men | Women |\n|---|---|---|\n| Own vehicle: Car | 40 | 34 |\n| Own vehicle: Scooter | 30 | 20 |\n| Own vehicle: Both | 60 | 46 |\n| Do not own vehicle | 20 | 50 |"
+    ],
+    "topics": [
+      "ga-data-interpretation-graphs-plots-maps-and-tables"
+    ],
+    "answer": 48,
+    "page": 7
+  },
+  {
+    "n": 10,
+    "type": "NAT",
+    "marks": 2,
+    "content": "When a point inside of a tetrahedron (a solid with four triangular surfaces) is connected by straight lines to its corners, how many (new) internal planes are created with these lines? _________",
+    "topics": [
+      "ga-paper-folding-cutting-and-patterns-in-2-and-3-dimensions"
+    ],
+    "answer": 6,
+    "page": 7
+  },
+  {
+    "n": 11,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the statement",
+      "“Not all that glitters is gold”",
+      "Predicate ",
+      {
+        "type": "math",
+        "value": "glitters(x)"
+      },
+      " is true if ",
+      {
+        "type": "math",
+        "value": "x"
+      },
+      " glitters and predicate ",
+      {
+        "type": "math",
+        "value": "gold(x)"
+      },
+      " is true if ",
+      {
+        "type": "math",
+        "value": "x"
+      },
+      " is gold. Which one of the following logical formulae represents the above statement?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\forall x: glitters(x) \\Rightarrow \\neg gold(x)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\forall x: gold(x) \\Rightarrow glitters(x)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\exists x: gold(x) \\wedge \\neg glitters(x)"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\exists x: glitters(x) \\wedge \\neg gold(x)"
+        }
+      ]
+    },
+    "topics": [
+      "cs-propositional-and-first-order-logic"
+    ],
+    "answer": "D",
+    "page": 8
+  },
+  {
+    "n": 12,
+    "type": "NAT",
+    "marks": 1,
+    "content": "Suppose you break a stick of unit length at a point chosen uniformly at random. Then the expected length of the shorter stick is ________.",
+    "topics": [
+      "cs-uniform-normal-exponential-poisson-and-binomial-distribution"
+    ],
+    "answer": {
+      "min": 0.24,
+      "max": 0.27
+    },
+    "page": 8
+  },
+  {
+    "n": 13,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Let ",
+      {
+        "type": "math",
+        "value": "G = (V, E)"
+      },
+      " be a directed graph where ",
+      {
+        "type": "math",
+        "value": "V"
+      },
+      " is the set of vertices and ",
+      {
+        "type": "math",
+        "value": "E"
+      },
+      " the set of edges. Then which one of the following graphs has the same strongly connected components as ",
+      {
+        "type": "math",
+        "value": "G"
+      },
+      "?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "G_1 = (V, E_1) \\text{ where } E_1 = \\{(u, v) \\mid (u, v) \\notin E\\}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "G_2 = (V, E_2) \\text{ where } E_2 = \\{(u, v) \\mid (v, u) \\in E\\}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "G_3 = (V, E_3) \\text{ where } E_3 = \\{(u, v) \\mid \\text{there is a path of length } \\le 2 \\text{ from } u \\text{ to } v \\text{ in } E\\}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "G_4 = (V_4, E) \\text{ where } V_4 \\text{ is the set of vertices in } G \\text{ which are not isolated}"
+        }
+      ]
+    },
+    "topics": [
+      "cs-graphs-connectivity-matching-colouring"
+    ],
+    "answer": "B",
+    "page": 8
+  },
+  {
+    "n": 14,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Consider the following system of equations:",
+      {
+        "type": "math",
+        "value": "\\begin{aligned} 3x + 2y &= 1 \\\\ 4x + 7z &= 1 \\\\ x + y + z &= 3 \\\\ x - 2y + 7z &= 0 \\end{aligned}",
+        "display": true
+      },
+      "The number of solutions for this system is _______________"
+    ],
+    "topics": [
+      "cs-system-of-linear-equations"
+    ],
+    "answer": 1,
+    "page": 8
+  },
+  {
+    "n": 15,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The value of the dot product of the eigenvectors corresponding to any pair of different eigenvalues of a ",
+      {
+        "type": "math",
+        "value": "4\\text{-by-}4"
+      },
+      " symmetric positive definite matrix is ______________________."
+    ],
+    "topics": [
+      "cs-eigenvalues-and-eigenvectors"
+    ],
+    "answer": 0,
+    "page": 8
+  },
+  {
+    "n": 16,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Let the function",
+      {
+        "type": "math",
+        "value": "f(\\theta) = \\begin{vmatrix} \\sin\\theta & \\cos\\theta & \\tan\\theta \\\\ \\sin(\\pi/6) & \\cos(\\pi/6) & \\tan(\\pi/6) \\\\ \\sin(\\pi/3) & \\cos(\\pi/3) & \\tan(\\pi/3) \\end{vmatrix}",
+        "display": true
+      },
+      "where ",
+      {
+        "type": "math",
+        "value": "\\theta \\in \\left[\\frac{\\pi}{6}, \\frac{\\pi}{3}\\right]"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "f'(\\theta)"
+      },
+      " denote the derivative of ",
+      {
+        "type": "math",
+        "value": "f"
+      },
+      " with respect to ",
+      {
+        "type": "math",
+        "value": "\\theta"
+      },
+      ". Which of the following statements is/are **TRUE**?",
+      "(I) There exists ",
+      {
+        "type": "math",
+        "value": "\\theta \\in \\left(\\frac{\\pi}{6}, \\frac{\\pi}{3}\\right)"
+      },
+      " such that ",
+      {
+        "type": "math",
+        "value": "f'(\\theta) = 0"
+      },
+      ".\n(II) There exists ",
+      {
+        "type": "math",
+        "value": "\\theta \\in \\left(\\frac{\\pi}{6}, \\frac{\\pi}{3}\\right)"
+      },
+      " such that ",
+      {
+        "type": "math",
+        "value": "f'(\\theta) \\neq 0"
+      },
+      "."
+    ],
+    "options": {
+      "A": "I only",
+      "B": "II only",
+      "C": "Both I and II",
+      "D": "Neither I nor II"
+    },
+    "topics": [
+      "cs-mean-value-theorem"
+    ],
+    "answer": "C",
+    "page": 9
+  },
+  {
+    "n": 17,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the following Boolean expression for ",
+      {
+        "type": "math",
+        "value": "F"
+      },
+      ":",
+      {
+        "type": "math",
+        "value": "F(P, Q, R, S) = PQ + \\bar{P}QR + \\bar{P}Q\\bar{R}S",
+        "display": true
+      },
+      "The minimal sum-of-products form of ",
+      {
+        "type": "math",
+        "value": "F"
+      },
+      " is"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "PQ + QR + QS"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "P + Q + R + S"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\bar{P} + \\bar{Q} + \\bar{R} + \\bar{S}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\bar{P}R + \\bar{P}\\bar{R}S + P"
+        }
+      ]
+    },
+    "topics": [
+      "cs-boolean-algebra-and-minimization"
+    ],
+    "answer": "A",
+    "page": 9
+  },
+  {
+    "n": 18,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The base (or radix) of the number system such that the following equation holds is ______________.",
+      {
+        "type": "math",
+        "value": "\\frac{312}{20} = 13.1",
+        "display": true
+      }
+    ],
+    "topics": [
+      "cs-number-representation-and-arithmetic-fixed-and-floating-poin"
+    ],
+    "answer": 5,
+    "page": 9
+  },
+  {
+    "n": 19,
+    "type": "NAT",
+    "marks": 1,
+    "content": "A machine has a 32-bit architecture, with 1-word long instructions. It has 64 registers, each of which is 32 bits long. It needs to support 45 instructions, which have an immediate operand in addition to two register operands. Assuming that the immediate operand is an unsigned integer, the maximum value of the immediate operand is _____________.",
+    "topics": [
+      "cs-instruction-set-and-addressing-modes"
+    ],
+    "answer": 16383,
+    "page": 9
+  },
+  {
+    "n": 20,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the following program in C language:",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "#include <stdio.h>\n\nmain()\n{\n  int i;\n  int *pi = &i;\n\n  scanf(\"%d\", pi);\n  printf(\"%d\\n\", i+5);\n}"
+      },
+      "Which one of the following statements is **TRUE**?"
+    ],
+    "options": {
+      "A": "Compilation fails.",
+      "B": "Execution results in a run-time error.",
+      "C": "On execution, the value printed is 5 more than the address of variable i.",
+      "D": "On execution, the value printed is 5 more than the integer value entered."
+    },
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": "D",
+    "page": 9
+  },
+  {
+    "n": 21,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Let ",
+      {
+        "type": "math",
+        "value": "G"
+      },
+      " be a graph with ",
+      {
+        "type": "math",
+        "value": "n"
+      },
+      " vertices and ",
+      {
+        "type": "math",
+        "value": "m"
+      },
+      " edges. What is the tightest upper bound on the running time of Depth First Search on ",
+      {
+        "type": "math",
+        "value": "G"
+      },
+      ", when ",
+      {
+        "type": "math",
+        "value": "G"
+      },
+      " is represented as an adjacency matrix?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\Theta(n)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\Theta(n + m)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\Theta(n^2)"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\Theta(m^2)"
+        }
+      ]
+    },
+    "topics": [
+      "cs-asymptotic-worst-case-time-and-space-complexity",
+      "cs-graph-traversals"
+    ],
+    "answer": "C",
+    "page": 10
+  },
+  {
+    "n": 22,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Consider a rooted ",
+      {
+        "type": "math",
+        "value": "n"
+      },
+      " node binary tree represented using pointers. The best upper bound on the time required to determine the number of subtrees having exactly 4 nodes is ",
+      {
+        "type": "math",
+        "value": "O(n^a \\log^b n)"
+      },
+      ". Then the value of ",
+      {
+        "type": "math",
+        "value": "a + 10b"
+      },
+      " is _____________."
+    ],
+    "topics": [
+      "cs-trees",
+      "cs-asymptotic-worst-case-time-and-space-complexity"
+    ],
+    "answer": 1,
+    "page": 10
+  },
+  {
+    "n": 23,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the directed graph given below.",
+      {
+        "type": "image",
+        "assetId": "cs14s1_q23"
+      },
+      "Which one of the following is **TRUE**?"
+    ],
+    "options": {
+      "A": "The graph does not have any topological ordering.",
+      "B": "Both PQRS and SRQP are topological orderings.",
+      "C": "Both PSRQ and SPRQ are topological orderings.",
+      "D": "PSRQ is the only topological ordering."
+    },
+    "topics": [
+      "cs-graphs-connectivity-matching-colouring"
+    ],
+    "answer": "C",
+    "page": 10
+  },
+  {
+    "n": 24,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Let ",
+      {
+        "type": "math",
+        "value": "P"
+      },
+      " be a quicksort program to sort numbers in ascending order using the first element as the pivot. Let ",
+      {
+        "type": "math",
+        "value": "t_1"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "t_2"
+      },
+      " be the number of comparisons made by ",
+      {
+        "type": "math",
+        "value": "P"
+      },
+      " for the inputs [1 2 3 4 5] and [4 1 5 3 2] respectively. Which one of the following holds?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "t_1 = 5"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "t_1 < t_2"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "t_1 > t_2"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "t_1 = t_2"
+        }
+      ]
+    },
+    "topics": [
+      "cs-sorting"
+    ],
+    "answer": "C",
+    "page": 10
+  },
+  {
+    "n": 25,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following is **TRUE**?",
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\text{The language } L = \\{a^n b^n \\mid n \\ge 0\\} \\text{ is regular.}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\text{The language } L = \\{a^n \\mid n \\text{ is prime}\\} \\text{ is regular.}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\text{The language } L = \\{w \\mid w \\text{ has } 3k + 1 \\text{ } b\\text{'s for some } k \\in \\mathbb{N} \\text{ with } \\Sigma = \\{a, b\\}\\} \\text{ is regular.}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\text{The language } L = \\{ww \\mid w \\in \\Sigma^* \\text{ with } \\Sigma = \\{0, 1\\}\\} \\text{ is regular.}"
+        }
+      ]
+    },
+    "topics": [
+      "cs-regular-expressions-and-finite-automata"
+    ],
+    "answer": "C",
+    "page": 10
+  },
+  {
+    "n": 26,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the finite automaton in the following figure.",
+      {
+        "type": "image",
+        "assetId": "cs14s1_q26"
+      },
+      "What is the set of reachable states for the input string 0011?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\{q_0, q_1, q_2\\}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\{q_0, q_1\\}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\{q_0, q_1, q_2, q_3\\}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\{q_3\\}"
+        }
+      ]
+    },
+    "topics": [
+      "cs-regular-expressions-and-finite-automata"
+    ],
+    "answer": "A",
+    "page": 11
+  },
+  {
+    "n": 27,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following is **FALSE**?",
+    "options": {
+      "A": "A basic block is a sequence of instructions where control enters the sequence at the beginning and exits at the end.",
+      "B": "Available expression analysis can be used for common subexpression elimination.",
+      "C": "Live variable analysis can be used for dead code elimination.",
+      "D": [
+        {
+          "type": "math",
+          "value": "x = 4 * 5 \\Rightarrow x = 20 \\text{ is an example of common subexpression elimination.}"
+        }
+      ]
+    },
+    "topics": [
+      "cs-local-optimisation",
+      "cs-common-sub-expression-elimination"
+    ],
+    "answer": "D",
+    "page": 11
+  },
+  {
+    "n": 28,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Match the following:",
+      "| Group 1 | Group 2 |\n|---|---|\n| 1) Waterfall model | a) Specifications can be developed incrementally |\n| 2) Evolutionary model | b) Requirements compromises are inevitable |\n| 3) Component-based software engineering | c) Explicit recognition of risk |\n| 4) Spiral development | d) Inflexible partitioning of the project into stages |"
+    ],
+    "options": {
+      "A": "1-a, 2-b, 3-c, 4-d",
+      "B": "1-d, 2-a, 3-b, 4-c",
+      "C": "1-d, 2-b, 3-a, 4-c",
+      "D": "1-c, 2-a, 3-b, 4-d"
+    },
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": "B",
+    "page": 11
+  },
+  {
+    "n": 29,
+    "type": "NAT",
+    "marks": 1,
+    "content": "Suppose a disk has 201 cylinders, numbered from 0 to 200. At some time the disk arm is at cylinder 100, and there is a queue of disk access requests for cylinders 30, 85, 90, 100, 105, 110, 135 and 145. If Shortest-Seek Time First (SSTF) is being used for scheduling the disk access, the request for cylinder 90 is serviced after servicing ____________ number of requests.",
+    "topics": [
+      "cs-file-systems"
+    ],
+    "answer": 3,
+    "page": 12
+  },
+  {
+    "n": 30,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following is **FALSE**?",
+    "options": {
+      "A": "User level threads are not scheduled by the kernel.",
+      "B": "When a user level thread is blocked, all other threads of its process are blocked.",
+      "C": "Context switching between user level threads is faster than context switching between kernel level threads.",
+      "D": "Kernel level threads cannot share the code segment."
+    },
+    "topics": [
+      "cs-threads"
+    ],
+    "answer": "D",
+    "page": 12
+  },
+  {
+    "n": 31,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the relation scheme ",
+      {
+        "type": "math",
+        "value": "R = (E, F, G, H, I, J, K, L, M, N)"
+      },
+      " and the set of functional dependencies ",
+      {
+        "type": "math",
+        "value": "\\{\\{E, F\\} \\rightarrow \\{G\\}, \\{F\\} \\rightarrow \\{I, J\\}, \\{E, H\\} \\rightarrow \\{K, L\\}, \\{K\\} \\rightarrow \\{M\\}, \\{L\\} \\rightarrow \\{N\\}\\}"
+      },
+      " on ",
+      {
+        "type": "math",
+        "value": "R"
+      },
+      ". What is the key for ",
+      {
+        "type": "math",
+        "value": "R"
+      },
+      "?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\{E, F\\}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\{E, F, H\\}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\{E, F, H, K, L\\}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\{E\\}"
+        }
+      ]
+    },
+    "topics": [
+      "cs-normal-forms",
+      "cs-integrity-constraints"
+    ],
+    "answer": "B",
+    "page": 12
+  },
+  {
+    "n": 32,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Given the following statements:",
+      "**S1:** A foreign key declaration can always be replaced by an equivalent check assertion in SQL.",
+      "**S2:** Given the table `R(a, b, c)` where `a` and `b` together form the primary key, the following is a valid table definition.",
+      {
+        "type": "code",
+        "language": "sql",
+        "value": "CREATE TABLE S (\n  a INTEGER,\n  d INTEGER,\n  e INTEGER,\n  PRIMARY KEY (d),\n  FOREIGN KEY (a) references R\n)"
+      },
+      "Which one of the following statements is **CORRECT**?"
+    ],
+    "options": {
+      "A": "S1 is TRUE and S2 is FALSE.",
+      "B": "Both S1 and S2 are TRUE.",
+      "C": "S1 is FALSE and S2 is TRUE.",
+      "D": "Both S1 and S2 are FALSE."
+    },
+    "topics": [
+      "cs-sql",
+      "cs-integrity-constraints"
+    ],
+    "answer": "D",
+    "page": 12
+  },
+  {
+    "n": 33,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the following three statements about link state and distance vector routing protocols, for a large network with 500 network nodes and 4000 links.",
+      "[S1] The computational overhead in link state protocols is higher than in distance vector protocols.\n[S2] A distance vector protocol (with split horizon) avoids persistent routing loops, but not a link state protocol.\n[S3] After a topology change, a link state protocol will converge faster than a distance vector protocol.",
+      "Which one of the following is correct about S1, S2, and S3 ?"
+    ],
+    "options": {
+      "A": "S1, S2, and S3 are all true.",
+      "B": "S1, S2, and S3 are all false.",
+      "C": "S1 and S2 are true, but S3 is false.",
+      "D": "S1 and S3 are true, but S2 is false."
+    },
+    "topics": [
+      "cs-link-state-routing",
+      "cs-distance-vector-routing"
+    ],
+    "answer": "D",
+    "page": 13
+  },
+  {
+    "n": 34,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which of the following are used to generate a message digest by the network security protocols?",
+      "(P) RSA\n(Q) SHA-1\n(R) DES\n(S) MD5"
+    ],
+    "options": {
+      "A": "P and R only",
+      "B": "Q and R only",
+      "C": "Q and S only",
+      "D": "R and S only"
+    },
+    "topics": [
+      "cs-principles-of-layering"
+    ],
+    "answer": "C",
+    "page": 13
+  },
+  {
+    "n": 35,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Identify the correct order in which the following actions take place in an interaction between a web browser and a web server.",
+      "1. The web browser requests a webpage using HTTP.\n2. The web browser establishes a TCP connection with the web server.\n3. The web server sends the requested webpage using HTTP.\n4. The web browser resolves the domain name using DNS."
+    ],
+    "options": {
+      "A": "4,2,1,3",
+      "B": "1,2,3,4",
+      "C": "4,1,2,3",
+      "D": "2,4,1,3"
+    },
+    "topics": [
+      "cs-dns-and-http",
+      "cs-tcp"
+    ],
+    "answer": "A",
+    "page": 13
+  },
+  {
+    "n": 36,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider a token ring network with a length of 2 km having 10 stations including a monitoring station. The propagation speed of the signal is ",
+      {
+        "type": "math",
+        "value": "2 \\times 10^8 \\text{ m/s}"
+      },
+      " and the token transmission time is ignored. If each station is allowed to hold the token for ",
+      {
+        "type": "math",
+        "value": "2\\text{ }\\mu\\text{sec}"
+      },
+      ", the minimum time for which the monitoring station should wait (**in ",
+      {
+        "type": "math",
+        "value": "\\mu\\text{sec}"
+      },
+      "**) before assuming that the token is lost is ________."
+    ],
+    "topics": [
+      "cs-medium-access-control"
+    ],
+    "answer": {
+      "min": 28,
+      "max": 30
+    },
+    "page": 13
+  },
+  {
+    "n": 37,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Let the size of congestion window of a TCP connection be 32 KB when a timeout occurs. The round trip time of the connection is 100 msec and the maximum segment size used is 2 KB. The time taken (**in msec**) by the TCP connection to get back to 32 KB congestion window is ________.",
+    "topics": [
+      "cs-congestion-control"
+    ],
+    "answer": {
+      "min": 1100,
+      "max": 1300
+    },
+    "page": 13
+  },
+  {
+    "n": 38,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Consider a selective repeat sliding window protocol that uses a frame size of 1 KB to send data on a 1.5 Mbps link with a one-way latency of 50 msec. To achieve a link utilization of 60%, the minimum number of bits required to represent the sequence number field is ________.",
+    "topics": [
+      "cs-flow-control"
+    ],
+    "answer": 5,
+    "page": 13
+  },
+  {
+    "n": 39,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following four schedules due to three transactions (indicated by the subscript) using *read* and *write* on a data item ",
+      {
+        "type": "math",
+        "value": "x"
+      },
+      ", denoted by ",
+      {
+        "type": "math",
+        "value": "r(x)"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "w(x)"
+      },
+      " respectively. Which one of them is conflict serializable?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "r_1(x); r_2(x); w_1(x); r_3(x); w_2(x)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "r_2(x); r_1(x); w_2(x); r_3(x); w_1(x)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "r_3(x); r_2(x); r_1(x); w_2(x); w_1(x)"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "r_2(x); w_2(x); r_3(x); r_1(x); w_1(x)"
+        }
+      ]
+    },
+    "topics": [
+      "cs-transactions-and-concurrency-control"
+    ],
+    "answer": "D",
+    "page": 14
+  },
+  {
+    "n": 40,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Given the following two statements:",
+      "**S1:** Every table with two single-valued attributes is in 1NF, 2NF, 3NF and BCNF.\n**S2:** ",
+      {
+        "type": "math",
+        "value": "\\text{AB}\\rightarrow\\text{C}, \\text{D}\\rightarrow\\text{E}, \\text{E}\\rightarrow\\text{C}"
+      },
+      " is a minimal cover for the set of functional dependencies ",
+      {
+        "type": "math",
+        "value": "\\text{AB}\\rightarrow\\text{C}, \\text{D}\\rightarrow\\text{E}, \\text{AB}\\rightarrow\\text{E}, \\text{E}\\rightarrow\\text{C}"
+      },
+      ".",
+      "Which one of the following is **CORRECT**?"
+    ],
+    "options": {
+      "A": "S1 is TRUE and S2 is FALSE.",
+      "B": "Both S1 and S2 are TRUE.",
+      "C": "S1 is FALSE and S2 is TRUE.",
+      "D": "Both S1 and S2 are FALSE."
+    },
+    "topics": [
+      "cs-normal-forms"
+    ],
+    "answer": "A",
+    "page": 14
+  },
+  {
+    "n": 41,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "An operating system uses the *Banker's algorithm* for deadlock avoidance when managing the allocation of three resource types X, Y, and Z to three processes P0, P1, and P2. The table given below presents the current system state. Here, the *Allocation* matrix shows the current number of resources of each type allocated to each process and the *Max* matrix shows the maximum number of resources of each type required by each process during its execution.",
+      "| Process | Allocation X | Allocation Y | Allocation Z | Max X | Max Y | Max Z |\n|---|---|---|---|---|---|---|\n| P0 | 0 | 0 | 1 | 8 | 4 | 3 |\n| P1 | 3 | 2 | 0 | 6 | 2 | 0 |\n| P2 | 2 | 1 | 1 | 3 | 3 | 3 |",
+      "There are 3 units of type X, 2 units of type Y and 2 units of type Z still available. The system is currently in a **safe** state. Consider the following independent requests for additional resources in the current state:\n\nREQ1: P0 requests 0 units of X, 0 units of Y and 2 units of Z\nREQ2: P1 requests 2 units of X, 0 units of Y and 0 units of Z\n\nWhich one of the following is **TRUE**?"
+    ],
+    "options": {
+      "A": "Only REQ1 can be permitted.",
+      "B": "Only REQ2 can be permitted.",
+      "C": "Both REQ1 and REQ2 can be permitted.",
+      "D": "Neither REQ1 nor REQ2 can be permitted."
+    },
+    "topics": [
+      "cs-deadlock"
+    ],
+    "answer": "B",
+    "page": 15
+  },
+  {
+    "n": 42,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider the following set of processes that need to be scheduled on a single CPU. All the times are given in milliseconds.",
+      "| Process Name | Arrival Time | Execution Time |\n|---|---|---|\n| A | 0 | 6 |\n| B | 3 | 2 |\n| C | 5 | 4 |\n| D | 7 | 6 |\n| E | 10 | 3 |",
+      "Using the *shortest remaining time first* scheduling algorithm, the average process turnaround time (**in msec**) is _______________."
+    ],
+    "topics": [
+      "cs-cpu-and-i-o-scheduling"
+    ],
+    "answer": 7.2,
+    "page": 15
+  },
+  {
+    "n": 43,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Assume that there are 3 page frames which are initially empty. If the page reference string is 1, 2, 3, 4, 2, 1, 5, 3, 2, 4, 6, the number of page faults using the *optimal replacement policy* is ____________.",
+    "topics": [
+      "cs-memory-management-and-virtual-memory"
+    ],
+    "answer": 7,
+    "page": 15
+  },
+  {
+    "n": 44,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A canonical set of items is given below",
+      {
+        "type": "math",
+        "value": "\\begin{aligned} S &\\rightarrow L \\text{ .} > R \\\\ Q &\\rightarrow R\\text{ .} \\end{aligned}",
+        "display": true
+      },
+      "On input symbol < the set has"
+    ],
+    "options": {
+      "A": "a shift-reduce conflict and a reduce-reduce conflict.",
+      "B": "a shift-reduce conflict but not a reduce-reduce conflict.",
+      "C": "a reduce-reduce conflict but not a shift-reduce conflict.",
+      "D": "neither a shift-reduce nor a reduce-reduce conflict."
+    },
+    "topics": [
+      "cs-parsing"
+    ],
+    "answer": "D",
+    "page": 15
+  },
+  {
+    "n": 45,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Let ",
+      {
+        "type": "math",
+        "value": "L"
+      },
+      " be a language and ",
+      {
+        "type": "math",
+        "value": "\\bar{L}"
+      },
+      " be its complement. Which one of the following is NOT a viable possibility?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\text{Neither } L \\text{ nor } \\bar{L} \\text{ is recursively enumerable (r.e.).}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\text{One of } L \\text{ and } \\bar{L} \\text{ is r.e. but not recursive; the other is not r.e.}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\text{Both } L \\text{ and } \\bar{L} \\text{ are r.e. but not recursive.}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\text{Both } L \\text{ and } \\bar{L} \\text{ are recursive.}"
+        }
+      ]
+    },
+    "topics": [
+      "cs-turing-machines-and-undecidability"
+    ],
+    "answer": "C",
+    "page": 16
+  },
+  {
+    "n": 46,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Which of the regular expressions given below represent the following DFA?",
+      {
+        "type": "image",
+        "assetId": "cs14s1_q46"
+      },
+      "I) ",
+      {
+        "type": "math",
+        "value": "0^*1(1+00^*1)^*"
+      },
+      "\nII) ",
+      {
+        "type": "math",
+        "value": "0^*1^*1+11^*0^*1"
+      },
+      "\nIII) ",
+      {
+        "type": "math",
+        "value": "(0+1)^*1"
+      }
+    ],
+    "options": {
+      "A": "I and II only",
+      "B": "I and III only",
+      "C": "II and III only",
+      "D": "I, II, and III"
+    },
+    "topics": [
+      "cs-regular-expressions-and-finite-automata"
+    ],
+    "answer": "B",
+    "page": 16
+  },
+  {
+    "n": 47,
+    "type": "NAT",
+    "marks": 2,
+    "content": "There are 5 bags labeled 1 to 5. All the coins in a given bag have the same weight. Some bags have coins of weight 10 gm, others have coins of weight 11 gm. I pick 1, 2, 4, 8, 16 coins respectively from bags 1 to 5. Their total weight comes out to 323 gm. Then the product of the labels of the bags having 11 gm coins is ________.",
+    "topics": [
+      "cs-combinatorics-counting-recurrence-relations-generating-funct"
+    ],
+    "answer": 12,
+    "page": 16
+  },
+  {
+    "n": 48,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Suppose a polynomial time algorithm is discovered that correctly computes the largest clique in a given graph. In this scenario, which one of the following represents the correct Venn diagram of the complexity classes P, NP and NP Complete (NPC)?",
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "cs14s1_q48_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "cs14s1_q48_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "cs14s1_q48_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "cs14s1_q48_d"
+        }
+      ]
+    },
+    "topics": [
+      "cs-asymptotic-worst-case-time-and-space-complexity"
+    ],
+    "answer": "D",
+    "page": 17
+  },
+  {
+    "n": 49,
+    "type": "NAT",
+    "marks": 2,
+    "content": "The minimum number of comparisons required to find the minimum and the maximum of 100 numbers is ________.",
+    "topics": [
+      "cs-searching",
+      "cs-asymptotic-worst-case-time-and-space-complexity"
+    ],
+    "answer": {
+      "min": 147.1,
+      "max": 148.1
+    },
+    "page": 17
+  },
+  {
+    "n": 50,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider a hash table with 9 slots. The hash function is ",
+      {
+        "type": "math",
+        "value": "h(k) = k \\bmod 9"
+      },
+      ". The collisions are resolved by chaining. The following 9 keys are inserted in the order: 5, 28, 19, 15, 20, 33, 12, 17, 10. The maximum, minimum, and average chain lengths in the hash table, respectively, are"
+    ],
+    "options": {
+      "A": "3, 0, and 1",
+      "B": "3, 3, and 3",
+      "C": "4, 0, and 1",
+      "D": "3, 0, and 2"
+    },
+    "topics": [
+      "cs-hashing"
+    ],
+    "answer": "A",
+    "page": 17
+  },
+  {
+    "n": 51,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following C function in which `size` is the number of elements in the array `E`:",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "int MyX(int *E, unsigned int size)\n{\n  int Y = 0;\n  int Z;\n  int i, j, k;\n\n  for(i = 0; i < size; i++)\n    Y = Y + E[i];\n\n  for(i = 0; i < size; i++)\n    for(j = i; j < size; j++)\n    {\n      Z = 0;\n      for(k = i; k <= j; k++)\n        Z = Z + E[k];\n      if (Z > Y)\n        Y = Z;\n    }\n  return Y;\n}"
+      },
+      "The value returned by the function `MyX` is the"
+    ],
+    "options": {
+      "A": "maximum possible sum of elements in any sub-array of array E.",
+      "B": "maximum element in any sub-array of array E.",
+      "C": "sum of the maximum elements in all possible sub-arrays of array E.",
+      "D": "the sum of all the elements in the array E."
+    },
+    "topics": [
+      "cs-programming-in-c",
+      "cs-arrays"
+    ],
+    "answer": "A",
+    "page": 18
+  },
+  {
+    "n": 52,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following pseudo code. What is the total number of multiplications to be performed?",
+      {
+        "type": "pseudocode",
+        "value": "D = 2\nfor i = 1 to n do\n  for j = i to n do\n    for k = j + 1 to n do\n      D = D * 3"
+      }
+    ],
+    "options": {
+      "A": "Half of the product of the 3 consecutive integers.",
+      "B": "One-third of the product of the 3 consecutive integers.",
+      "C": "One-sixth of the product of the 3 consecutive integers.",
+      "D": "None of the above."
+    },
+    "topics": [
+      "cs-asymptotic-worst-case-time-and-space-complexity"
+    ],
+    "answer": "C",
+    "page": 18
+  },
+  {
+    "n": 53,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Consider a 6-stage instruction pipeline, where all stages are perfectly balanced. Assume that there is no cycle-time overhead of pipelining. When an application is executing on this 6-stage pipeline, the speedup achieved with respect to non-pipelined execution if 25% of the instructions incur 2 pipeline stall cycles is ____________.",
+    "topics": [
+      "cs-instruction-pipelining-and-pipeline-hazards"
+    ],
+    "answer": 4,
+    "page": 18
+  },
+  {
+    "n": 54,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "An access sequence of cache block addresses is of length N and contains n unique block addresses. The number of unique block addresses between two consecutive accesses to the same block address is bounded above by k. What is the miss ratio if the access sequence is passed through a cache of associativity ",
+      {
+        "type": "math",
+        "value": "A \\ge k"
+      },
+      " exercising least-recently-used replacement policy?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "n/N"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "1/N"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "1/A"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "k/n"
+        }
+      ]
+    },
+    "topics": [
+      "cs-performance",
+      "cs-cache-memory-mapping"
+    ],
+    "answer": "A",
+    "page": 19
+  },
+  {
+    "n": 55,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the 4-to-1 multiplexer with two select lines ",
+      {
+        "type": "math",
+        "value": "S_1"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "S_0"
+      },
+      " given below.",
+      {
+        "type": "image",
+        "assetId": "cs14s1_q55"
+      },
+      "The minimal sum-of-products form of the Boolean expression for the output ",
+      {
+        "type": "math",
+        "value": "F"
+      },
+      " of the multiplexer is"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\bar{P}Q + Q\\bar{R} + P\\bar{Q}R"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\bar{P}Q + \\bar{P}Q\\bar{R} + PQ\\bar{R} + P\\bar{Q}R"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\bar{P}QR + \\bar{P}Q\\bar{R} + Q\\bar{R} + P\\bar{Q}R"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "PQ\\bar{R}"
+        }
+      ]
+    },
+    "topics": [
+      "cs-design-of-combinational-and-sequential-circuits"
+    ],
+    "answer": "A",
+    "page": 19
+  },
+  {
+    "n": 56,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The function ",
+      {
+        "type": "math",
+        "value": "f(x) = x \\sin x"
+      },
+      " satisfies the following equation: ",
+      {
+        "type": "math",
+        "value": "f''(x) + f(x) + t\\cos x = 0"
+      },
+      ". The value of ",
+      {
+        "type": "math",
+        "value": "t"
+      },
+      " is ________."
+    ],
+    "topics": [
+      "cs-limits-continuity-and-differentiability"
+    ],
+    "answer": -2,
+    "page": 19
+  },
+  {
+    "n": 57,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A function ",
+      {
+        "type": "math",
+        "value": "f(x)"
+      },
+      " is continuous in the interval [0, 2]. It is known that ",
+      {
+        "type": "math",
+        "value": "f(0) = f(2) = -1"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "f(1) = 1"
+      },
+      ". Which one of the following statements must be true?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\text{There exists a } y \\text{ in the interval } (0, 1) \\text{ such that } f(y) = f(y + 1)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\text{For every } y \\text{ in the interval } (0, 1), f(y) = f(2 - y)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\text{The maximum value of the function in the interval } (0, 2) \\text{ is } 1"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\text{There exists a } y \\text{ in the interval } (0, 1) \\text{ such that } f(y) = -f(2 - y)"
+        }
+      ]
+    },
+    "topics": [
+      "cs-mean-value-theorem",
+      "cs-limits-continuity-and-differentiability"
+    ],
+    "answer": "A",
+    "page": 19
+  },
+  {
+    "n": 58,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Four fair six-sided dice are rolled. The probability that the sum of the results being 22 is ",
+      {
+        "type": "math",
+        "value": "X / 1296"
+      },
+      ". The value of ",
+      {
+        "type": "math",
+        "value": "X"
+      },
+      " is __________."
+    ],
+    "topics": [
+      "cs-uniform-normal-exponential-poisson-and-binomial-distribution",
+      "cs-combinatorics-counting-recurrence-relations-generating-funct"
+    ],
+    "answer": 10,
+    "page": 19
+  },
+  {
+    "n": 59,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A pennant is a sequence of numbers, each number being 1 or 2. An ",
+      {
+        "type": "math",
+        "value": "n"
+      },
+      "-pennant is a sequence of numbers with sum equal to ",
+      {
+        "type": "math",
+        "value": "n"
+      },
+      ". For example, (1, 1, 2) is a 4-pennant. The set of all possible 1-pennants is {(1)}, the set of all possible 2-pennants is {(2), (1, 1)} and the set of all 3-pennants is {(2, 1), (1, 1, 1), (1, 2)}. Note that the pennant (1, 2) is not the same as the pennant (2, 1). The number of 10-pennants is ______________."
+    ],
+    "topics": [
+      "cs-combinatorics-counting-recurrence-relations-generating-funct"
+    ],
+    "answer": {
+      "min": 88.9,
+      "max": 89.1
+    },
+    "page": 20
+  },
+  {
+    "n": 60,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Let ",
+      {
+        "type": "math",
+        "value": "S"
+      },
+      " denote the set of all functions ",
+      {
+        "type": "math",
+        "value": "f: \\{0, 1\\}^4 \\rightarrow \\{0, 1\\}"
+      },
+      ". Denote by ",
+      {
+        "type": "math",
+        "value": "N"
+      },
+      " the number of functions from ",
+      {
+        "type": "math",
+        "value": "S"
+      },
+      " to the set ",
+      {
+        "type": "math",
+        "value": "\\{0, 1\\}"
+      },
+      ". The value of ",
+      {
+        "type": "math",
+        "value": "\\log_2 \\log_2 N"
+      },
+      " is _______."
+    ],
+    "topics": [
+      "cs-sets-relations-functions-partial-orders-and-lattices"
+    ],
+    "answer": 16,
+    "page": 20
+  },
+  {
+    "n": 61,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider an undirected graph ",
+      {
+        "type": "math",
+        "value": "G"
+      },
+      " where self-loops are not allowed. The vertex set of ",
+      {
+        "type": "math",
+        "value": "G"
+      },
+      " is ",
+      {
+        "type": "math",
+        "value": "\\{(i, j): 1 \\le i \\le 12, 1 \\le j \\le 12\\}"
+      },
+      ". There is an edge between ",
+      {
+        "type": "math",
+        "value": "(a, b)"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "(c, d)"
+      },
+      " if ",
+      {
+        "type": "math",
+        "value": "|a - c| \\le 1"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "|b - d| \\le 1"
+      },
+      ". The number of edges in this graph is ____________."
+    ],
+    "topics": [
+      "cs-graphs-connectivity-matching-colouring"
+    ],
+    "answer": 506,
+    "page": 20
+  },
+  {
+    "n": 62,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "An ordered ",
+      {
+        "type": "math",
+        "value": "n"
+      },
+      "-tuple ",
+      {
+        "type": "math",
+        "value": "(d_1, d_2, \\dots, d_n)"
+      },
+      " with ",
+      {
+        "type": "math",
+        "value": "d_1 \\ge d_2 \\ge \\dots \\ge d_n"
+      },
+      " is called *graphic* if there exists a simple undirected graph with ",
+      {
+        "type": "math",
+        "value": "n"
+      },
+      " vertices having degrees ",
+      {
+        "type": "math",
+        "value": "d_1, d_2, \\dots, d_n"
+      },
+      " respectively. Which of the following 6-tuples is NOT graphic?"
+    ],
+    "options": {
+      "A": "(1, 1, 1, 1, 1, 1)",
+      "B": "(2, 2, 2, 2, 2, 2)",
+      "C": "(3, 3, 3, 1, 0, 0)",
+      "D": "(3, 2, 1, 1, 1, 0)"
+    },
+    "topics": [
+      "cs-graphs-connectivity-matching-colouring"
+    ],
+    "answer": "C",
+    "page": 20
+  },
+  {
+    "n": 63,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Which one of the following propositional logic formulas is **TRUE** when exactly two of ",
+      {
+        "type": "math",
+        "value": "p, q,"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "r"
+      },
+      " are **TRUE**?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "((p \\leftrightarrow q) \\wedge r) \\vee (p \\wedge q \\wedge \\sim r)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "(\\sim (p \\leftrightarrow q) \\wedge r) \\vee (p \\wedge q \\wedge \\sim r)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "((p \\rightarrow q) \\wedge r) \\vee (p \\wedge q \\wedge \\sim r)"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "(\\sim (p \\leftrightarrow q) \\wedge r) \\wedge (p \\wedge q \\wedge \\sim r)"
+        }
+      ]
+    },
+    "topics": [
+      "cs-propositional-and-first-order-logic"
+    ],
+    "answer": "B",
+    "page": 20
+  },
+  {
+    "n": 64,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Given the following schema:",
+      {
+        "type": "code",
+        "language": "sql",
+        "value": "employees(emp-id, first-name, last-name, hire-date, dept-id, salary)\ndepartments(dept-id, dept-name, manager-id, location-id)"
+      },
+      "You want to display the last names and hire dates of all latest hires in their respective departments in the location ID 1700. You issue the following query:",
+      {
+        "type": "code",
+        "language": "sql",
+        "value": "SELECT last-name, hire-date\nFROM employees\nWHERE (dept-id, hire-date) IN\n  (SELECT dept-id, MAX(hire-date)\n   FROM employees JOIN departments USING(dept-id)\n   WHERE location-id = 1700\n   GROUP BY dept-id);"
+      },
+      "What is the outcome?"
+    ],
+    "options": {
+      "A": "It executes but does not give the correct result.",
+      "B": "It executes and gives the correct result.",
+      "C": "It generates an error because of pairwise comparison.",
+      "D": "It generates an error because the GROUP BY clause cannot be used with table joins in a sub-query."
+    },
+    "topics": [
+      "cs-sql"
+    ],
+    "answer": "B",
+    "page": 21
+  },
+  {
+    "n": 65,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider two processors ",
+      {
+        "type": "math",
+        "value": "P_1"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "P_2"
+      },
+      " executing the same instruction set. Assume that under identical conditions, for the same input, a program running on ",
+      {
+        "type": "math",
+        "value": "P_2"
+      },
+      " takes 25% less time but incurs 20% more CPI (clock cycles per instruction) as compared to the program running on ",
+      {
+        "type": "math",
+        "value": "P_1"
+      },
+      ". If the clock frequency of ",
+      {
+        "type": "math",
+        "value": "P_1"
+      },
+      " is 1GHz, then the clock frequency of ",
+      {
+        "type": "math",
+        "value": "P_2"
+      },
+      " (in GHz) is __________."
+    ],
+    "topics": [
+      "cs-performance"
+    ],
+    "answer": 1.6,
+    "page": 21
+  }
+]

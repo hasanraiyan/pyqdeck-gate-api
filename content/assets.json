@@ -931,6 +931,86 @@
     "altText": "Digital circuit: the input goes directly to one NAND gate and through a NOT gate to a second NAND gate; the two NAND gates are cross-coupled, and the output is taken at the first NAND gate"
   },
   {
+    "id": "cs14s1_q23",
+    "url": "/static/images/cs14s1_q23.png",
+    "altText": "Directed graph with four vertices P, Q, R, S and directed edges"
+  },
+  {
+    "id": "cs14s1_q26",
+    "url": "/static/images/cs14s1_q26.png",
+    "altText": "Finite automaton with states q0, q1, q2, and accepting state q3"
+  },
+  {
+    "id": "cs14s1_q46",
+    "url": "/static/images/cs14s1_q46.png",
+    "altText": "DFA with start state and accepting state"
+  },
+  {
+    "id": "cs14s1_q48_a",
+    "url": "/static/images/cs14s1_q48_a.png",
+    "altText": "Venn diagram with P inside NP and NPC inside P"
+  },
+  {
+    "id": "cs14s1_q48_b",
+    "url": "/static/images/cs14s1_q48_b.png",
+    "altText": "Venn diagram with intersecting P and NP circles, and NPC in the intersection"
+  },
+  {
+    "id": "cs14s1_q48_c",
+    "url": "/static/images/cs14s1_q48_c.png",
+    "altText": "Venn diagram with P=NP circle containing NPC"
+  },
+  {
+    "id": "cs14s1_q48_d",
+    "url": "/static/images/cs14s1_q48_d.png",
+    "altText": "Venn diagram with single circle for P=NP=NPC"
+  },
+  {
+    "id": "cs14s1_q55",
+    "url": "/static/images/cs14s1_q55.png",
+    "altText": "4-to-1 Multiplexer with inputs 0, 1, R, not R and select lines P, Q"
+  },
+  {
+    "id": "cs14s2_q09",
+    "url": "/static/images/cs14s2_q09.png",
+    "altText": "Line graph of Ratio of male to female students from 2008 to 2012"
+  },
+  {
+    "id": "cs14s2_q35",
+    "url": "/static/images/cs14s2_q35.png",
+    "altText": "Network diagram from sender S in LAN L1 across ISP1 and ISP2 to LAN L2 and receiver R"
+  },
+  {
+    "id": "cs14s2_q36",
+    "url": "/static/images/cs14s2_q36.png",
+    "altText": "Store and forward network with host A, routers R1 and R2, and host B"
+  },
+  {
+    "id": "cs14s2_q49",
+    "url": "/static/images/cs14s2_q49.png",
+    "altText": "Expression tree with plus and minus operators and eight leaves each taking 0 or 1"
+  },
+  {
+    "id": "cs14s2_q62",
+    "url": "/static/images/cs14s2_q62.png",
+    "altText": "Weighted graph with triangle subgraphs and edge weights 1 and 2"
+  },
+  {
+    "id": "cs14s3_q22",
+    "url": "/static/images/cs14s3_q22.png",
+    "altText": "Rooted tree with root P"
+  },
+  {
+    "id": "cs14s3_q23",
+    "url": "/static/images/cs14s3_q23.png",
+    "altText": "Graph of connected grid networks"
+  },
+  {
+    "id": "cs14s3_q55",
+    "url": "/static/images/cs14s3_q55.png",
+    "altText": "Synchronous sequential circuit built using JK flip-flops"
+  },
+  {
     "id": "cs16s1_q21",
     "url": "/static/images/cs16s1_q21.png",
     "altText": "Directed acyclic graph with vertices a, b, c, d, e, f"

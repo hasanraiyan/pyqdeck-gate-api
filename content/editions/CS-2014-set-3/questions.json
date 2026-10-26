@@ -1,0 +1,1170 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "While trying to collect an envelope from under the table, Mr. X fell down and was losing consciousness.",
+      "Which one of the underlined parts of the sentence is NOT appropriate?",
+      "1. I: While trying to collect\n2. II: from under the table\n3. III: Mr. X fell down\n4. IV: was losing consciousness"
+    ],
+    "options": {
+      "A": "I",
+      "B": "II",
+      "C": "III",
+      "D": "IV"
+    },
+    "topics": [
+      "ga-basic-english-grammar-tenses-articles-adjectives-preposition"
+    ],
+    "answer": "D",
+    "page": 51
+  },
+  {
+    "n": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "If she _______________ how to calibrate the instrument, she _______________ done the experiment.",
+    "options": {
+      "A": "knows, will have",
+      "B": "knew, had",
+      "C": "had known, could have",
+      "D": "should have known, would have"
+    },
+    "topics": [
+      "ga-basic-english-grammar-tenses-articles-adjectives-preposition"
+    ],
+    "answer": "C",
+    "page": 51
+  },
+  {
+    "n": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Choose the word that is opposite in meaning to the word \"coherent\".",
+    "options": {
+      "A": "sticky",
+      "B": "well-connected",
+      "C": "rambling",
+      "D": "friendly"
+    },
+    "topics": [
+      "ga-basic-vocabulary-words-idioms-and-phrases-in-context"
+    ],
+    "answer": "C",
+    "page": 51
+  },
+  {
+    "n": 4,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which number does not belong in the series below?\n\n2, 5, 10, 17, 26, 37, 50, 64",
+    "options": {
+      "A": "17",
+      "B": "37",
+      "C": "64",
+      "D": "26"
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "C",
+    "page": 51
+  },
+  {
+    "n": 5,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The table below has question-wise data on the performance of students in an examination. The marks for each question are also listed. There is no negative or partial marking in the examination.",
+      "| Q No. | Marks | Answered Correctly | Answered Wrongly | Not Attempted |\n| :--- | :--- | :--- | :--- | :--- |\n| 1 | 2 | 21 | 17 | 6 |\n| 2 | 3 | 15 | 27 | 2 |\n| 3 | 2 | 23 | 18 | 3 |",
+      "What is the average of the marks obtained by the class in the examination?"
+    ],
+    "options": {
+      "A": "1.34",
+      "B": "1.74",
+      "C": "3.02",
+      "D": "3.91"
+    },
+    "topics": [
+      "ga-data-interpretation-graphs-plots-maps-and-tables"
+    ],
+    "answer": "C",
+    "page": 51
+  },
+  {
+    "n": 6,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "A dance programme is scheduled for 10.00 a.m. Some students are participating in the programme and they need to come an hour earlier than the start of the event. These students should be accompanied by a parent. Other students and parents should come in time for the programme. The instruction you think that is appropriate for this is",
+    "options": {
+      "A": "Students should come at 9.00 a.m. and parents should come at 10.00 a.m.",
+      "B": "Participating students should come at 9.00 a.m. accompanied by a parent, and other parents and students should come by 10.00 a.m.",
+      "C": "Students who are not participating should come by 10.00 a.m. and they should not bring their parents. Participating students should come at 9.00 a.m.",
+      "D": "Participating students should come before 9.00 a.m. Parents who accompany them should come at 9.00 a.m. All others should come at 10.00 a.m."
+    },
+    "topics": [
+      "ga-reading-and-comprehension"
+    ],
+    "answer": "B",
+    "page": 51
+  },
+  {
+    "n": 7,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "By the beginning of the 20th century, several hypotheses were being proposed, suggesting a paradigm shift in our understanding of the universe. However, the clinching evidence was provided by experimental measurements of the position of a star which was directly behind our sun.",
+      "Which of the following inference(s) may be drawn from the above passage?",
+      "(i) Our understanding of the universe changes based on the positions of stars\n(ii) Paradigm shifts usually occur at the beginning of centuries\n(iii) Stars are important objects in the universe\n(iv) Experimental evidence was important in confirming this paradigm shift"
+    ],
+    "options": {
+      "A": "(i), (ii) and (iv)",
+      "B": "(iii) only",
+      "C": "(i) and (iv)",
+      "D": "(iv) only"
+    },
+    "topics": [
+      "ga-reading-and-comprehension"
+    ],
+    "answer": "D",
+    "page": 52
+  },
+  {
+    "n": 8,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "The Gross Domestic Product (GDP) in Rupees grew at 7% during 2012-2013. For international comparison, the GDP is compared in US Dollars (USD) after conversion based on the market exchange rate. During the period 2012-2013 the exchange rate for the USD increased from Rs. 50/ USD to Rs. 60/ USD. India’s GDP in USD during the period 2012-2013",
+    "options": {
+      "A": "increased by 5 %",
+      "B": "decreased by 13%",
+      "C": "decreased by 20%",
+      "D": "decreased by 11%"
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "D",
+    "page": 52
+  },
+  {
+    "n": 9,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The ratio of male to female students in a college for five years is plotted in the following line graph. If the number of female students in 2011 and 2012 is equal, what is the ratio of male students in 2012 to male students in 2011?",
+      {
+        "type": "image",
+        "assetId": "cs14s2_q09"
+      }
+    ],
+    "options": {
+      "A": "1:1",
+      "B": "2:1",
+      "C": "1.5:1",
+      "D": "2.5:1"
+    },
+    "topics": [
+      "ga-data-interpretation-graphs-plots-maps-and-tables"
+    ],
+    "answer": "C",
+    "page": 52
+  },
+  {
+    "n": 10,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Consider the equation: $(7526)_8 - (Y)_8 = (4364)_8$, where $(X)_N$ stands for $X$ to the base $N$. Find $Y$.",
+    "options": {
+      "A": "1634",
+      "B": "1737",
+      "C": "3142",
+      "D": "3162"
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "C",
+    "page": 52
+  },
+  {
+    "n": 11,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the following statements:",
+      "P: Good mobile phones are not cheap\nQ: Cheap mobile phones are not good",
+      "L: P implies Q\nM: Q implies P\nN: P is equivalent to Q",
+      "Which one of the following about L, M, and N is CORRECT?"
+    ],
+    "options": {
+      "A": "Only L is TRUE.",
+      "B": "Only M is TRUE.",
+      "C": "Only N is TRUE.",
+      "D": "L, M and N are TRUE."
+    },
+    "topics": [
+      "cs-propositional-and-first-order-logic"
+    ],
+    "answer": "D",
+    "page": 53
+  },
+  {
+    "n": 12,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Let $X$ and $Y$ be finite sets and $f: X \\to Y$ be a function. Which one of the following statements is TRUE?",
+    "options": {
+      "A": "For any subsets $A$ and $B$ of $X$, $|f(A \\cup B)| = |f(A)| + |f(B)|$",
+      "B": "For any subsets $A$ and $B$ of $X$, $f(A \\cap B) = f(A) \\cap f(B)$",
+      "C": "For any subsets $A$ and $B$ of $X$, $|f(A \\cap B)| = \\min \\{|f(A)|, |f(B)|\\}$",
+      "D": "For any subsets $S$ and $T$ of $Y$, $f^{-1}(S \\cap T) = f^{-1}(S) \\cap f^{-1}(T)$"
+    },
+    "topics": [
+      "cs-sets-relations-functions-partial-orders-and-lattices"
+    ],
+    "answer": "D",
+    "page": 53
+  },
+  {
+    "n": 13,
+    "type": "NAT",
+    "marks": 1,
+    "content": "Let $G$ be a group with 15 elements. Let $L$ be a subgroup of $G$. It is known that $L \\neq G$ and that the size of $L$ is at least 4. The size of $L$ is ________.",
+    "options": {},
+    "topics": [
+      "cs-monoids-groups"
+    ],
+    "answer": 5,
+    "page": 53
+  },
+  {
+    "n": 14,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following statements is TRUE about every $n \\times n$ matrix with only real eigenvalues?",
+    "options": {
+      "A": "If the trace of the matrix is positive and the determinant of the matrix is negative, at least one of its eigenvalues is negative.",
+      "B": "If the trace of the matrix is positive, all its eigenvalues are positive.",
+      "C": "If the determinant of the matrix is positive, all its eigenvalues are positive.",
+      "D": "If the product of the trace and determinant of the matrix is positive, all its eigenvalues are positive."
+    },
+    "topics": [
+      "cs-eigenvalues-and-eigenvectors"
+    ],
+    "answer": "A",
+    "page": 53
+  },
+  {
+    "n": 15,
+    "type": "NAT",
+    "marks": 1,
+    "content": "If $V_1$ and $V_2$ are 4-dimensional subspaces of a 6-dimensional vector space $V$, then the smallest possible dimension of $V_1 \\cap V_2$ is ________.",
+    "options": {},
+    "topics": [
+      "cs-matrices"
+    ],
+    "answer": 2,
+    "page": 54
+  },
+  {
+    "n": 16,
+    "type": "NAT",
+    "marks": 1,
+    "content": "If $\\int_0^{2\\pi} |x \\sin x| \\, dx = k\\pi$, then the value of $k$ is equal to ________.",
+    "options": {},
+    "topics": [
+      "cs-calculus"
+    ],
+    "answer": 4,
+    "page": 54
+  },
+  {
+    "n": 17,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the following minterm expression for $F$:",
+      "$$F(P, Q, R, S) = \\sum (0, 2, 5, 7, 8, 10, 13, 15)$$",
+      "The minterms 2, 7, 8 and 13 are 'do not care' terms. The minimal sum-of-products form for $F$ is"
+    ],
+    "options": {
+      "A": "$Q \\overline{S} + \\overline{Q} S$",
+      "B": "$\\overline{Q} \\, \\overline{S} + Q S$",
+      "C": "$\\overline{Q} \\, \\overline{R} \\, \\overline{S} + \\overline{Q} R \\overline{S} + Q \\overline{R} S + Q R S$",
+      "D": "$\\overline{P} \\, \\overline{Q} \\, \\overline{S} + \\overline{P} Q S + P Q S + P \\overline{Q} \\, \\overline{S}$"
+    },
+    "topics": [
+      "cs-boolean-algebra-and-minimization"
+    ],
+    "answer": "B",
+    "page": 54
+  },
+  {
+    "n": 18,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the following combinational function block involving four Boolean variables $x, y, a, b$ where $x, a, b$ are inputs and $y$ is the output.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "f (x, y, a, b)\n{\n      if (x is 1) y = a;\n      else y = b;\n}"
+      },
+      "Which one of the following digital logic blocks is the most suitable for implementing this function?"
+    ],
+    "options": {
+      "A": "Full adder",
+      "B": "Priority encoder",
+      "C": "Multiplexor",
+      "D": "Flip-flop"
+    },
+    "topics": [
+      "cs-design-of-combinational-and-sequential-circuits"
+    ],
+    "answer": "C",
+    "page": 54
+  },
+  {
+    "n": 19,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the following processors (ns stands for nanoseconds). Assume that the pipeline registers have zero latency.",
+      "P1: Four-stage pipeline with stage latencies 1 ns, 2 ns, 2 ns, 1 ns.\nP2: Four-stage pipeline with stage latencies 1 ns, 1.5 ns, 1.5 ns, 1.5 ns.\nP3: Five-stage pipeline with stage latencies 0.5 ns, 1 ns, 1 ns, 0.6 ns, 1 ns.\nP4: Five-stage pipeline with stage latencies 0.5 ns, 0.5 ns, 1 ns, 1 ns, 1.1 ns.",
+      "Which processor has the highest peak clock frequency?"
+    ],
+    "options": {
+      "A": "P1",
+      "B": "P2",
+      "C": "P3",
+      "D": "P4"
+    },
+    "topics": [
+      "cs-instruction-pipelining-and-pipeline-hazards"
+    ],
+    "answer": "C",
+    "page": 54
+  },
+  {
+    "n": 20,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Let A be a square matrix of size $n \\times n$. Consider the following pseudocode. What is the expected output?",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "C = 100;\nfor i = 1 to n do\n    for j = 1 to n do\n    {\n        Temp = A[i][j] + C;\n        A[i][j] = A[j][i];\n        A[j][i] = Temp - C;\n    }\nfor i = 1 to n do\n    for j = 1 to n do\n        output (A[i][j]);"
+      }
+    ],
+    "options": {
+      "A": "The matrix A itself",
+      "B": "Transpose of the matrix A",
+      "C": "Adding 100 to the upper diagonal elements and subtracting 100 from lower diagonal elements of A",
+      "D": "None of the above"
+    },
+    "topics": [
+      "cs-arrays"
+    ],
+    "answer": "A",
+    "page": 55
+  },
+  {
+    "n": 21,
+    "type": "NAT",
+    "marks": 1,
+    "content": "The minimum number of arithmetic operations required to evaluate the polynomial $P(X) = X^5 + 4X^3 + 6X + 5$ for a given value of $X$, using only one temporary variable is ________.",
+    "options": {},
+    "topics": [
+      "cs-algorithm-design-techniques"
+    ],
+    "answer": 7,
+    "page": 55
+  },
+  {
+    "n": 22,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the following rooted tree with the vertex labeled P as the root:",
+      {
+        "type": "image",
+        "assetId": "cs14s3_q22"
+      },
+      "The order in which the nodes are visited during an in-order traversal of the tree is"
+    ],
+    "options": {
+      "A": "SQPTRWUV",
+      "B": "SQPTUWRV",
+      "C": "SQPTWUVR",
+      "D": "SQPTRUWV"
+    },
+    "topics": [
+      "cs-trees"
+    ],
+    "answer": "A",
+    "page": 55
+  },
+  {
+    "n": 23,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Suppose depth first search is executed on the graph below starting at some unknown vertex. Assume that a recursive call to visit a vertex is made only after first checking that the vertex has not been visited earlier. Then the maximum possible recursion depth (including the initial call) is ________.",
+      {
+        "type": "image",
+        "assetId": "cs14s3_q23"
+      }
+    ],
+    "options": {},
+    "topics": [
+      "cs-graph-traversals"
+    ],
+    "answer": 19,
+    "page": 56
+  },
+  {
+    "n": 24,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "You have an array of $n$ elements. Suppose you implement quicksort by always choosing the central element of the array as the pivot. Then the tightest upper bound for the worst case performance is",
+    "options": {
+      "A": "$O(n^2)$",
+      "B": "$O(n \\log n)$",
+      "C": "$\\Theta(n \\log n)$",
+      "D": "$O(n^3)$"
+    },
+    "topics": [
+      "cs-asymptotic-worst-case-time-and-space-complexity"
+    ],
+    "answer": "A",
+    "page": 56
+  },
+  {
+    "n": 25,
+    "type": "NAT",
+    "marks": 1,
+    "content": "The length of the shortest string NOT in the language (over $\\Sigma = \\{a, b\\}$) of the following regular expression is ________.\n\n$$a^*b^*(ba)^*a^*$$",
+    "options": {},
+    "topics": [
+      "cs-regular-expressions-and-finite-automata"
+    ],
+    "answer": 3,
+    "page": 56
+  },
+  {
+    "n": 26,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Let $\\Sigma$ be a finite non-empty alphabet and let $2^{\\Sigma^*}$ be the power set of $\\Sigma^*$. Which one of the following is TRUE?",
+    "options": {
+      "A": "Both $2^{\\Sigma^*}$ and $\\Sigma^*$ are countable",
+      "B": "$2^{\\Sigma^*}$ is countable and $\\Sigma^*$ is uncountable",
+      "C": "$2^{\\Sigma^*}$ is uncountable and $\\Sigma^*$ is countable",
+      "D": "Both $2^{\\Sigma^*}$ and $\\Sigma^*$ are uncountable"
+    },
+    "topics": [
+      "cs-sets-relations-functions-partial-orders-and-lattices"
+    ],
+    "answer": "C",
+    "page": 56
+  },
+  {
+    "n": 27,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "One of the purposes of using intermediate code in compilers is to",
+    "options": {
+      "A": "make parsing and semantic analysis simpler.",
+      "B": "improve error recovery and error reporting.",
+      "C": "increase the chances of reusing the machine-independent code optimizer in other compilers.",
+      "D": "improve the register allocation."
+    },
+    "topics": [
+      "cs-intermediate-code-generation"
+    ],
+    "answer": "C",
+    "page": 56
+  },
+  {
+    "n": 28,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which of the following statements are CORRECT?",
+      "1) Static allocation of all data areas by a compiler makes it impossible to implement recursion.\n2) Automatic garbage collection is essential to implement recursion.\n3) Dynamic allocation of activation records is essential to implement recursion.\n4) Both heap and stack are essential to implement recursion."
+    ],
+    "options": {
+      "A": "1 and 2 only",
+      "B": "2 and 3 only",
+      "C": "3 and 4 only",
+      "D": "1 and 3 only"
+    },
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": "D",
+    "page": 57
+  },
+  {
+    "n": 29,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "In the context of modular software design, which one of the following combinations is desirable?",
+    "options": {
+      "A": "High cohesion and high coupling",
+      "B": "High cohesion and low coupling",
+      "C": "Low cohesion and high coupling",
+      "D": "Low cohesion and low coupling"
+    },
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": "B",
+    "page": 57
+  },
+  {
+    "n": 30,
+    "type": "NAT",
+    "marks": 1,
+    "content": "A system uses 3 page frames for storing process pages in main memory. It uses the Least Recently Used (LRU) page replacement policy. Assume that all the page frames are initially empty. What is the total number of page faults that will occur while processing the page reference string given below?\n\n4, 7, 6, 1, 7, 6, 1, 2, 7, 2",
+    "options": {},
+    "topics": [
+      "cs-memory-management-and-virtual-memory"
+    ],
+    "answer": 6,
+    "page": 57
+  },
+  {
+    "n": 31,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "What is the optimized version of the relation algebra expression $\\pi_{A_1}(\\pi_{A_2}(\\sigma_{F_1}(\\sigma_{F_2}(r))))$, where $A_1, A_2$ are sets of attributes in $r$ with $A_1 \\subset A_2$ and $F_1, F_2$ are Boolean expressions based on the attributes in $r$?",
+    "options": {
+      "A": "$\\pi_{A_1}(\\sigma_{(F_1 \\wedge F_2)}(r))$",
+      "B": "$\\pi_{A_1}(\\sigma_{(F_1 \\vee F_2)}(r))$",
+      "C": "$\\pi_{A_2}(\\sigma_{(F_1 \\wedge F_2)}(r))$",
+      "D": "$\\pi_{A_2}(\\sigma_{(F_1 \\vee F_2)}(r))$"
+    },
+    "topics": [
+      "cs-relational-algebra"
+    ],
+    "answer": "A",
+    "page": 57
+  },
+  {
+    "n": 32,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "A prime attribute of a relation scheme $R$ is an attribute that appears",
+    "options": {
+      "A": "in all candidate keys of $R$.",
+      "B": "in some candidate key of $R$.",
+      "C": "in a foreign key of $R$.",
+      "D": "only in the primary key of $R$."
+    },
+    "topics": [
+      "cs-integrity-constraints"
+    ],
+    "answer": "B",
+    "page": 57
+  },
+  {
+    "n": 33,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "In the following pairs of OSI protocol layer/sub-layer and its functionality, the INCORRECT pair is",
+    "options": {
+      "A": "Network layer and Routing",
+      "B": "Data Link Layer and Bit synchronization",
+      "C": "Transport layer and End-to-end process communication",
+      "D": "Medium Access Control sub-layer and Channel sharing"
+    },
+    "topics": [
+      "cs-data-link-layer"
+    ],
+    "answer": "B",
+    "page": 58
+  },
+  {
+    "n": 34,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "A bit-stuffing based framing protocol uses an 8-bit delimiter pattern of 01111110. If the output bit-string after stuffing is 01111100101, then the input bit-string is",
+    "options": {
+      "A": "0111110100",
+      "B": "0111110101",
+      "C": "0111111101",
+      "D": "0111111111"
+    },
+    "topics": [
+      "cs-data-link-layer"
+    ],
+    "answer": "B",
+    "page": 58
+  },
+  {
+    "n": 35,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Host A (on TCP/IP v4 network A) sends an IP datagram D to host B (also on TCP/IP v4 network B). Assume that no error occurred during the transmission of D. When D reaches B, which of the following IP header field(s) may be different from that of the original datagram D?",
+      "(i) TTL\n(ii) Checksum\n(iii) Fragment Offset"
+    ],
+    "options": {
+      "A": "(i) only",
+      "B": "(i) and (ii) only",
+      "C": "(ii) and (iii) only",
+      "D": "(i), (ii) and (iii)"
+    },
+    "topics": [
+      "cs-ipv4"
+    ],
+    "answer": "D",
+    "page": 58
+  },
+  {
+    "n": 36,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "An IP router implementing Classless Inter-domain Routing (CIDR) receives a packet with address 131.23.151.76. The router’s routing table has the following entries:",
+      "| Prefix | Output Interface Identifier |\n| :--- | :--- |\n| 131.16.0.0/12 | 3 |\n| 131.28.0.0/14 | 5 |\n| 131.19.0.0/16 | 2 |\n| 131.22.0.0/15 | 1 |",
+      "The identifier of the output interface on which this packet will be forwarded is ________."
+    ],
+    "options": {},
+    "topics": [
+      "cs-cidr-notation"
+    ],
+    "answer": 1,
+    "page": 58
+  },
+  {
+    "n": 37,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Every host in an IPv4 network has a 1-second resolution real-time clock with battery backup. Each host needs to generate up to 1000 unique identifiers per second. Assume that each host has a globally unique IPv4 address. Design a 50-bit globally unique ID for this purpose. After what period (in seconds) will the identifiers generated by a host wrap around?",
+    "options": {},
+    "topics": [
+      "cs-ipv4"
+    ],
+    "answer": 256,
+    "page": 59
+  },
+  {
+    "n": 38,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "An IP router with a Maximum Transmission Unit (MTU) of 1500 bytes has received an IP packet of size 4404 bytes with an IP header of length 20 bytes. The values of the relevant fields in the header of the third IP fragment generated by the router for this packet are",
+    "options": {
+      "A": "MF bit: 0, Datagram Length: 1444; Offset: 370",
+      "B": "MF bit: 1, Datagram Length: 1424; Offset: 185",
+      "C": "MF bit: 1, Datagram Length: 1500; Offset: 370",
+      "D": "MF bit: 0, Datagram Length: 1424; Offset: 2960"
+    },
+    "topics": [
+      "cs-ipv4"
+    ],
+    "answer": "A",
+    "page": 59
+  },
+  {
+    "n": 39,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the transactions T1, T2, and T3 and the schedules S1 and S2 given below.",
+      "T1: r1(X); r1(Z); w1(X); w1(Z)\nT2: r2(Y); r2(Z); w2(Z)\nT3: r3(Y); r3(X); w3(Y)",
+      "S1: r1(X); r3(Y); r3(X); r2(Y); r2(Z); w3(Y); w2(Z); r1(Z); w1(X); w1(Z)\nS2: r1(X); r3(Y); r2(Y); r3(X); r1(Z); r2(Z); w3(Y); w1(X); w2(Z); w1(Z)",
+      "Which one of the following statements about the schedules is TRUE?"
+    ],
+    "options": {
+      "A": "Only S1 is conflict-serializable.",
+      "B": "Only S2 is conflict-serializable.",
+      "C": "Both S1 and S2 are conflict-serializable.",
+      "D": "Neither S1 nor S2 is conflict-serializable."
+    },
+    "topics": [
+      "cs-transactions-and-concurrency-control"
+    ],
+    "answer": "A",
+    "page": 59
+  },
+  {
+    "n": 40,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the relational schema given below, where eId of the relation dependent is a foreign key referring to empId of the relation employee. Assume that every employee has at least one associated dependent in the dependent relation.",
+      "employee (empId, empName, empAge)\ndependent(depId, eId, depName, depAge)",
+      "Consider the following relational algebra query:",
+      "$$\\Pi_{\\text{empId}}(\\text{employee}) - \\Pi_{\\text{empId}}(\\text{employee} \\bowtie_{(\\text{empId} = \\text{eId}) \\wedge (\\text{empAge} \\le \\text{depAge})} \\text{dependent})$$",
+      "The above query evaluates to the set of empIds of employees whose age is greater than that of"
+    ],
+    "options": {
+      "A": "some dependent.",
+      "B": "all dependents.",
+      "C": "some of his/her dependents.",
+      "D": "all of his/her dependents."
+    },
+    "topics": [
+      "cs-relational-algebra"
+    ],
+    "answer": "D",
+    "page": 59
+  },
+  {
+    "n": 41,
+    "type": "NAT",
+    "marks": 2,
+    "content": "A system contains three programs and each requires three tape units for its operation. The minimum number of tape units which the system must have such that deadlocks never arise is ________.",
+    "options": {},
+    "topics": [
+      "cs-deadlock"
+    ],
+    "answer": 7,
+    "page": 60
+  },
+  {
+    "n": 42,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "An operating system uses shortest remaining time first scheduling algorithm for pre-emptive scheduling of processes. Consider the following set of processes with their arrival times and CPU burst times (in milliseconds):",
+      "| Process | Arrival Time | Burst Time |\n| :--- | :--- | :--- |\n| P1 | 0 | 12 |\n| P2 | 2 | 4 |\n| P3 | 3 | 6 |\n| P4 | 8 | 5 |",
+      "The average waiting time (in milliseconds) of the processes is ________."
+    ],
+    "options": {},
+    "topics": [
+      "cs-cpu-and-i-o-scheduling"
+    ],
+    "answer": 5.5,
+    "page": 60
+  },
+  {
+    "n": 43,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Consider a paging hardware with a TLB. Assume that the entire page table and all the pages are in the physical memory. It takes 10 milliseconds to search the TLB and 80 milliseconds to access the physical memory. If the TLB hit ratio is 0.6, the effective memory access time (in milliseconds) is ________.",
+    "options": {},
+    "topics": [
+      "cs-memory-management-and-virtual-memory"
+    ],
+    "answer": 122,
+    "page": 60
+  },
+  {
+    "n": 44,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the basic block given below.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "a = b + c\nc = a + d\nd = b + c\ne = d - b\na = e + b"
+      },
+      "The minimum number of nodes and edges present in the DAG representation of the above basic block respectively are"
+    ],
+    "options": {
+      "A": "6 and 6",
+      "B": "8 and 10",
+      "C": "9 and 12",
+      "D": "4 and 4"
+    },
+    "topics": [
+      "cs-local-optimisation"
+    ],
+    "answer": "A",
+    "page": 60
+  },
+  {
+    "n": 45,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Which one of the following problems is undecidable?",
+    "options": {
+      "A": "Deciding if a given context-free grammar is ambiguous.",
+      "B": "Deciding if a given string is generated by a given context-free grammar.",
+      "C": "Deciding if the language generated by a given context-free grammar is empty.",
+      "D": "Deciding if the language generated by a given context-free grammar is finite."
+    },
+    "topics": [
+      "cs-turing-machines-and-undecidability"
+    ],
+    "answer": "A",
+    "page": 60
+  },
+  {
+    "n": 46,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following languages over the alphabet $\\Sigma = \\{0, 1, c\\}$:",
+      "$$L_1 = \\{0^n 1^n \\mid n \\ge 0\\}$$\n$$L_2 = \\{w c w^R \\mid w \\in \\{0, 1\\}^*\\}$$\n$$L_3 = \\{w w^R \\mid w \\in \\{0, 1\\}^*\\}$$",
+      "Here, $w^R$ is the reverse of the string $w$. Which of these languages are deterministic Context-free languages?"
+    ],
+    "options": {
+      "A": "None of the languages",
+      "B": "Only $L_1$",
+      "C": "Only $L_1$ and $L_2$",
+      "D": "All the three languages"
+    },
+    "topics": [
+      "cs-context-free-grammars-and-push-down-automata"
+    ],
+    "answer": "C",
+    "page": 61
+  },
+  {
+    "n": 47,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Suppose you want to move from 0 to 100 on the number line. In each step, you either move right by a unit distance or you take a shortcut. A shortcut is simply a pre-specified pair of integers $i, j$ with $i < j$. Given a shortcut $i, j$ if you are at position $i$ on the number line, you may directly move to $j$. Suppose $T(k)$ denotes the smallest number of steps needed to move from $k$ to 100. Suppose further that there is at most 1 shortcut involving any number, and in particular from 9 there is a shortcut to 15. Let $y$ and $z$ be such that $T(9) = 1 + \\min(T(y), T(z))$. Then the value of the product $yz$ is ________.",
+    "options": {},
+    "topics": [
+      "cs-algorithm-design-techniques"
+    ],
+    "answer": 150,
+    "page": 61
+  },
+  {
+    "n": 48,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the decision problem 2CNFSAT defined as follows:",
+      "$$\\{\\Phi \\mid \\Phi \\text{ is a satisfiable propositional formula in CNF with at most two literals per clause}\\}$$",
+      "For example, $\\Phi = (x_1 \\vee x_2) \\wedge (x_1 \\vee \\overline{x_3}) \\wedge (x_2 \\vee x_4)$ is a Boolean formula and it is in 2CNFSAT.",
+      "The decision problem 2CNFSAT is"
+    ],
+    "options": {
+      "A": "NP-Complete.",
+      "B": "solvable in polynomial time by reduction to directed graph reachability.",
+      "C": "solvable in constant time since any input instance is satisfiable.",
+      "D": "NP-hard, but not NP-complete."
+    },
+    "topics": [
+      "cs-asymptotic-worst-case-time-and-space-complexity"
+    ],
+    "answer": "B",
+    "page": 61
+  },
+  {
+    "n": 49,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Suppose we have a balanced binary search tree $T$ holding $n$ numbers. We are given two numbers $L$ and $H$ and wish to sum up all the numbers in $T$ that lie between $L$ and $H$. Suppose there are $m$ such numbers in $T$. If the tightest upper bound on the time to compute the sum is $O(n^a \\log^b n + m^c \\log^d n)$, the value of $a + 10b + 100c + 1000d$ is ________.",
+    "options": {},
+    "topics": [
+      "cs-binary-search-trees"
+    ],
+    "answer": 110,
+    "page": 61
+  },
+  {
+    "n": 50,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Consider a hash table with 100 slots. Collisions are resolved using chaining. Assuming simple uniform hashing, what is the probability that the first 3 slots are unfilled after the first 3 insertions?",
+    "options": {
+      "A": "$(97 \\times 97 \\times 97)/100^3$",
+      "B": "$(99 \\times 98 \\times 97)/100^3$",
+      "C": "$(97 \\times 96 \\times 95)/100^3$",
+      "D": "$(97 \\times 96 \\times 95)/(3! \\times 100^3)$"
+    },
+    "topics": [
+      "cs-algorithm-design-techniques"
+    ],
+    "answer": "A",
+    "page": 62
+  },
+  {
+    "n": 51,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the pseudocode given below. The function DoSomething() takes as argument a pointer to the root of an arbitrary tree represented by the leftMostChild-rightSibling representation. Each node of the tree is of type treeNode.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "typedef struct treeNode* treeptr;\n\nstruct treeNode\n{\n       treeptr leftMostChild, rightSibling;\n};\n\nint DoSomething (treeptr tree)\n{\n   int value=0;\n   if (tree != NULL) {\n     if (tree->leftMostChild == NULL)\n         value = 1;\n     else\n         value =  DoSomething(tree->leftMostChild);\n     value = value + DoSomething(tree->rightSibling);\n   }\n   return(value);\n}"
+      },
+      "When the pointer to the root of a tree is passed as the argument to DoSomething, the value returned by the function corresponds to the"
+    ],
+    "options": {
+      "A": "number of internal nodes in the tree.",
+      "B": "height of the tree.",
+      "C": "number of nodes without a right sibling in the tree.",
+      "D": "number of leaf nodes in the tree."
+    },
+    "topics": [
+      "cs-trees"
+    ],
+    "answer": "D",
+    "page": 62
+  },
+  {
+    "n": 52,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the C function given below. Assume that the array listA contains n (> 0) elements, sorted in ascending order.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "int ProcessArray(int *listA, int x, int n)\n{\n  int i, j, k;\n  i = 0;\n  j = n-1;\n  do {\n       k = (i+j)/2;\n       if (x <= listA[k])\n           j = k-1;\n       if (listA[k] <= x)\n           i = k+1;\n      }while (i <= j);\n\n  if (listA[k] == x)\n      return(k);\n  else\n      return -1;\n}"
+      },
+      "Which one of the following statements about the function ProcessArray is CORRECT?"
+    ],
+    "options": {
+      "A": "It will run into an infinite loop when x is not in listA.",
+      "B": "It is an implementation of binary search.",
+      "C": "It will always find the maximum element in listA.",
+      "D": "It will return -1 even when x is present in listA."
+    },
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": "B",
+    "page": 63
+  },
+  {
+    "n": 53,
+    "type": "NAT",
+    "marks": 2,
+    "content": "An instruction pipeline has five stages, namely, instruction fetch (IF), instruction decode and register fetch (ID/RF), instruction execution (EX), memory access (MEM), and register writeback (WB) with stage latencies 1 ns, 2.2 ns, 2 ns, 1 ns, and 0.75 ns, respectively (ns stands for nanoseconds). To gain in terms of frequency, the designers have decided to split the ID/RF stage into three stages (ID, RF1, RF2) each of latency 2.2/3 ns. Also, the EX stage is split into two stages (EX1, EX2) each of latency 1 ns. The new design has a total of eight pipeline stages. A program has 20% branch instructions which execute in the EX stage and produce the next instruction pointer at the end of the EX stage in the old design and at the end of the EX2 stage in the new design. The IF stage stalls after fetching a branch instruction until the next instruction pointer is computed. All instructions other than the branch instruction have an average CPI of one in both the designs. The execution times of this program on the old and the new design are P and Q nanoseconds, respectively. The value of P/Q is ________.",
+    "options": {},
+    "topics": [
+      "cs-instruction-pipelining-and-pipeline-hazards"
+    ],
+    "answer": {
+      "min": 1.5,
+      "max": 1.6
+    },
+    "page": 63
+  },
+  {
+    "n": 54,
+    "type": "NAT",
+    "marks": 2,
+    "content": "The memory access time is 1 nanosecond for a read operation with a hit in cache, 5 nanoseconds for a read operation with a miss in cache, 2 nanoseconds for a write operation with a hit in cache and 10 nanoseconds for a write operation with a miss in cache. Execution of a sequence of instructions involves 100 instruction fetch operations, 60 memory operand read operations and 40 memory operand write operations. The cache hit-ratio is 0.9. The average memory access time (in nanoseconds) in executing the sequence of instructions is ________.",
+    "options": {},
+    "topics": [
+      "cs-cache-memory-mapping"
+    ],
+    "answer": 1.68,
+    "page": 63
+  },
+  {
+    "n": 55,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "image",
+        "assetId": "cs14s3_q55"
+      },
+      "The above synchronous sequential circuit built using JK flip-flops is initialized with $Q_2 Q_1 Q_0 = 000$. The state sequence for this circuit for the next 3 clock cycles is"
+    ],
+    "options": {
+      "A": "001, 010, 011",
+      "B": "111, 110, 101",
+      "C": "100, 110, 111",
+      "D": "100, 011, 001"
+    },
+    "topics": [
+      "cs-design-of-combinational-and-sequential-circuits"
+    ],
+    "answer": "C",
+    "page": 64
+  },
+  {
+    "n": 56,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "With respect to the numerical evaluation of the definite integral, $K = \\int_a^b x^2 \\, dx$, where $a$ and $b$ are given, which of the following statements is/are TRUE?",
+      "I) The value of $K$ obtained using the trapezoidal rule is always greater than or equal to the exact value of the definite integral.\nII) The value of $K$ obtained using the Simpson's rule is always equal to the exact value of the definite integral."
+    ],
+    "options": {
+      "A": "I only",
+      "B": "II only",
+      "C": "Both I and II",
+      "D": "Neither I nor II"
+    },
+    "topics": [
+      "cs-calculus"
+    ],
+    "answer": "C",
+    "page": 64
+  },
+  {
+    "n": 57,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The value of the integral given below is",
+      "$$\\int_0^\\pi x^2 \\cos x \\, dx$$"
+    ],
+    "options": {
+      "A": "$-2\\pi$",
+      "B": "$\\pi$",
+      "C": "$-\\pi$",
+      "D": "$2\\pi$"
+    },
+    "topics": [
+      "cs-calculus"
+    ],
+    "answer": "A",
+    "page": 64
+  },
+  {
+    "n": 58,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Let $S$ be a sample space and two mutually exclusive events $A$ and $B$ be such that $A \\cup B = S$. If $P(\\cdot)$ denotes the probability of the event, the maximum value of $P(A)P(B)$ is ________.",
+    "options": {},
+    "topics": [
+      "cs-probability-and-statistics"
+    ],
+    "answer": 0.25,
+    "page": 64
+  },
+  {
+    "n": 59,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the set of all functions $f: \\{0, 1, \\dots, 2014\\} \\to \\{0, 1, \\dots, 2014\\}$ such that $f(f(i)) = i$, for all $0 \\le i \\le 2014$. Consider the following statements:",
+      "P. For each such function it must be the case that for every $i$, $f(i) = i$.\nQ. For each such function it must be the case that for some $i$, $f(i) = i$.\nR. Each such function must be onto.",
+      "Which one of the following is CORRECT?"
+    ],
+    "options": {
+      "A": "P, Q and R are true",
+      "B": "Only Q and R are true",
+      "C": "Only P and Q are true",
+      "D": "Only R is true"
+    },
+    "topics": [
+      "cs-sets-relations-functions-partial-orders-and-lattices"
+    ],
+    "answer": "B",
+    "page": 65
+  },
+  {
+    "n": 60,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "There are two elements $x, y$ in a group $(G, *)$ such that every element in the group can be written as a product of some number of $x$'s and $y$'s in some order. It is known that",
+      "$$x * x = y * y = x * y * x * y = y * x * y * x = e$$",
+      "where $e$ is the identity element. The maximum number of elements in such a group is ________."
+    ],
+    "options": {},
+    "topics": [
+      "cs-monoids-groups"
+    ],
+    "answer": 4,
+    "page": 65
+  },
+  {
+    "n": 61,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "If $G$ is a forest with $n$ vertices and $k$ connected components, how many edges does $G$ have?",
+    "options": {
+      "A": "$\\lceil n/k \\rceil$",
+      "B": "$\\lfloor n/k \\rfloor$",
+      "C": "$n - k$",
+      "D": "$n - k + 1$"
+    },
+    "topics": [
+      "cs-graphs-connectivity-matching-colouring"
+    ],
+    "answer": "C",
+    "page": 65
+  },
+  {
+    "n": 62,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Let $\\delta$ denote the minimum degree of a vertex in a graph. For all planar graphs on $n$ vertices with $\\delta \\ge 3$, which one of the following is TRUE?",
+    "options": {
+      "A": "In any planar embedding, the number of faces is at least $\\frac{n}{2} + 2$",
+      "B": "In any planar embedding, the number of faces is less than $\\frac{n}{2} + 2$",
+      "C": "There is a planar embedding in which the number of faces is less than $\\frac{n}{2} + 2$",
+      "D": "There is a planar embedding in which the number of faces is at most $\\frac{n}{\\delta + 1}$"
+    },
+    "topics": [
+      "cs-graphs-connectivity-matching-colouring"
+    ],
+    "answer": "A",
+    "page": 65
+  },
+  {
+    "n": 63,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "The CORRECT formula for the sentence, \"not all rainy days are cold\" is",
+    "options": {
+      "A": "$\\forall d (\\text{Rainy}(d) \\wedge \\sim\\!\\text{Cold}(d))$",
+      "B": "$\\forall d (\\sim\\!\\text{Rainy}(d) \\to \\text{Cold}(d))$",
+      "C": "$\\exists d (\\sim\\!\\text{Rainy}(d) \\to \\text{Cold}(d))$",
+      "D": "$\\exists d (\\text{Rainy}(d) \\wedge \\sim\\!\\text{Cold}(d))$"
+    },
+    "topics": [
+      "cs-propositional-and-first-order-logic"
+    ],
+    "answer": "D",
+    "page": 66
+  },
+  {
+    "n": 64,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following relational schema:",
+      "employee(empId, empName, empDept)\ncustomer(custId, custName, salesRepId, rating)",
+      "salesRepId is a foreign key referring to empId of the employee relation. Assume that each employee makes a sale to at least one customer. What does the following query return?",
+      {
+        "type": "code",
+        "language": "sql",
+        "value": "SELECT empName \nFROM employee E \nWHERE NOT EXISTS (SELECT custId \n                  FROM customer C \n                  WHERE C.salesRepId = E.empId  \n                  AND C.rating <> 'GOOD');"
+      }
+    ],
+    "options": {
+      "A": "Names of all the employees with at least one of their customers having a 'GOOD' rating.",
+      "B": "Names of all the employees with at most one of their customers having a 'GOOD' rating.",
+      "C": "Names of all the employees with none of their customers having a 'GOOD' rating.",
+      "D": "Names of all the employees with all their customers having a 'GOOD' rating."
+    },
+    "topics": [
+      "cs-sql"
+    ],
+    "answer": "D",
+    "page": 66
+  },
+  {
+    "n": 65,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Let $\\oplus$ denote the Exclusive OR (XOR) operation. Let '1' and '0' denote the binary constants. Consider the following Boolean expression for $F$ over two variables $P$ and $Q$:",
+      "$$F(P, Q) = ((1 \\oplus P) \\oplus (P \\oplus Q)) \\oplus ((P \\oplus Q) \\oplus (Q \\oplus 0))$$",
+      "The equivalent expression for $F$ is"
+    ],
+    "options": {
+      "A": "$P + Q$",
+      "B": "$\\overline{P + Q}$",
+      "C": "$P \\oplus Q$",
+      "D": "$\\overline{P \\oplus Q}$"
+    },
+    "topics": [
+      "cs-boolean-algebra-and-minimization"
+    ],
+    "answer": "D",
+    "page": 66
+  }
+]

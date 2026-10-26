@@ -1,0 +1,1631 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Choose the most appropriate phrase from the options given below to complete the following sentence.",
+      "India is a post-colonial country because"
+    ],
+    "options": {
+      "A": "it was a former British colony",
+      "B": "Indian Information Technology professionals have colonized the world",
+      "C": "India does not follow any colonial practices",
+      "D": "India has helped other countries gain freedom"
+    },
+    "topics": [
+      "ga-basic-vocabulary-words-idioms-and-phrases-in-context"
+    ],
+    "answer": "A",
+    "page": 28
+  },
+  {
+    "n": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Who ___________ was coming to see us this evening?",
+    "options": {
+      "A": "you said",
+      "B": "did you say",
+      "C": "did you say that",
+      "D": "had you said"
+    },
+    "topics": [
+      "ga-basic-english-grammar-tenses-articles-adjectives-preposition"
+    ],
+    "answer": "B",
+    "page": 28
+  },
+  {
+    "n": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Match the columns.",
+      "| Column 1 | Column 2 |\n|---|---|\n| 1) eradicate | P) misrepresent |\n| 2) distort | Q) soak completely |\n| 3) saturate | R) use |\n| 4) utilize | S) destroy utterly |"
+    ],
+    "options": {
+      "A": "1:S, 2:P, 3:Q, 4:R",
+      "B": "1:P, 2:Q, 3:R, 4:S",
+      "C": "1:Q, 2:R, 3:S, 4:P",
+      "D": "1:S, 2:P, 3:R, 4:Q"
+    },
+    "topics": [
+      "ga-basic-vocabulary-words-idioms-and-phrases-in-context"
+    ],
+    "answer": "A",
+    "page": 28
+  },
+  {
+    "n": 4,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "What is the average of all multiples of 10 from 2 to 198?",
+    "options": {
+      "A": "90",
+      "B": "100",
+      "C": "110",
+      "D": "120"
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "B",
+    "page": 28
+  },
+  {
+    "n": 5,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The value of ",
+      {
+        "type": "math",
+        "value": "\\sqrt{12 + \\sqrt{12 + \\sqrt{12 + \\cdots}}}"
+      },
+      " is"
+    ],
+    "options": {
+      "A": "3.464",
+      "B": "3.932",
+      "C": "4.000",
+      "D": "4.444"
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "C",
+    "page": 28
+  },
+  {
+    "n": 6,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The old city of Koenigsberg, which had a German majority population before World War 2, is now called Kaliningrad. After the events of the war, Kaliningrad is now a Russian territory and has a predominantly Russian population. It is bordered by the Baltic Sea on the north and the countries of Poland to the south and west and Lithuania to the east respectively. Which of the statements below can be inferred from this passage?"
+    ],
+    "options": {
+      "A": "Kaliningrad was historically Russian in its ethnic make up",
+      "B": "Kaliningrad is a part of Russia despite it not being contiguous with the rest of Russia",
+      "C": "Koenigsberg was renamed Kaliningrad, as that was its original Russian name",
+      "D": "Poland and Lithuania are on the route from Kaliningrad to the rest of Russia"
+    },
+    "topics": [
+      "ga-reading-and-comprehension"
+    ],
+    "answer": "B",
+    "page": 28
+  },
+  {
+    "n": 7,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The number of people diagnosed with dengue fever (contracted from the bite of a mosquito) in north India is twice the number diagnosed last year. Municipal authorities have concluded that measures to control the mosquito population have failed in this region.",
+      "Which one of the following statements, if true, does not contradict this conclusion?"
+    ],
+    "options": {
+      "A": "A high proportion of the affected population has returned from neighbouring countries where dengue is prevalent",
+      "B": "More cases of dengue are now reported because of an increase in the Municipal Office's administrative efficiency",
+      "C": "Many more cases of dengue are being diagnosed this year since the introduction of a new and effective diagnostic test",
+      "D": "The number of people with malarial fever (also contracted from mosquito bites) has increased this year"
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "D",
+    "page": 29
+  },
+  {
+    "n": 8,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "If ",
+      {
+        "type": "math",
+        "value": "x"
+      },
+      " is real and ",
+      {
+        "type": "math",
+        "value": "|x^2 - 2x + 3| = 11"
+      },
+      ", then possible values of ",
+      {
+        "type": "math",
+        "value": "|-x^3 + x^2 - x|"
+      },
+      " include"
+    ],
+    "options": {
+      "A": "2, 4",
+      "B": "2, 14",
+      "C": "4, 52",
+      "D": "14, 52"
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "D",
+    "page": 29
+  },
+  {
+    "n": 9,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The ratio of male to female students in a college for five years is plotted in the following line graph. If the number of female students doubled in 2009, by what percent did the number of male students increase in 2009?",
+      {
+        "type": "image",
+        "assetId": "cs14s2_q09"
+      }
+    ],
+    "topics": [
+      "ga-data-interpretation-graphs-plots-maps-and-tables"
+    ],
+    "answer": 140,
+    "page": 29
+  },
+  {
+    "n": 10,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "At what time between 6 a.m. and 7 a.m. will the minute hand and hour hand of a clock make an angle closest to 60°?",
+    "options": {
+      "A": "6: 22 a. m.",
+      "B": "6: 27 a. m.",
+      "C": "6: 38 a. m.",
+      "D": "6: 45 a. m."
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "A",
+    "page": 29
+  },
+  {
+    "n": 11,
+    "type": "NAT",
+    "marks": 1,
+    "content": "The security system at an IT office is composed of 10 computers of which exactly four are working. To check whether the system is functional, the officials inspect four of the computers picked at random (without replacement). The system is deemed functional if at least three of the four computers inspected are working. Let the probability that the system is deemed functional be denoted by p. Then 100p = ____________.",
+    "topics": [
+      "cs-uniform-normal-exponential-poisson-and-binomial-distribution"
+    ],
+    "answer": {
+      "min": 11.85,
+      "max": 11.95
+    },
+    "page": 30
+  },
+  {
+    "n": 12,
+    "type": "NAT",
+    "marks": 1,
+    "content": "Each of the nine words in the sentence \"The quick brown fox jumps over the lazy dog\" is written on a separate piece of paper. These nine pieces of paper are kept in a box. One of the pieces is drawn at random from the box. The expected length of the word drawn is ______________. (The answer should be rounded to one decimal place.)",
+    "topics": [
+      "cs-random-variables"
+    ],
+    "answer": {
+      "min": 3.8,
+      "max": 3.9
+    },
+    "page": 30
+  },
+  {
+    "n": 13,
+    "type": "NAT",
+    "marks": 1,
+    "content": "The maximum number of edges in a bipartite graph on 12 vertices is ___________________.",
+    "topics": [
+      "cs-graphs-connectivity-matching-colouring"
+    ],
+    "answer": 36,
+    "page": 30
+  },
+  {
+    "n": 14,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "If the matrix ",
+      {
+        "type": "math",
+        "value": "A"
+      },
+      " is such that",
+      {
+        "type": "math",
+        "value": "A = \\begin{bmatrix} 2 \\\\ -4 \\\\ 7 \\end{bmatrix} \\begin{bmatrix} 1 & 9 & 5 \\end{bmatrix}",
+        "display": true
+      },
+      "then the determinant of ",
+      {
+        "type": "math",
+        "value": "A"
+      },
+      " is equal to ________."
+    ],
+    "topics": [
+      "cs-determinants"
+    ],
+    "answer": 0,
+    "page": 30
+  },
+  {
+    "n": 15,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A non-zero polynomial ",
+      {
+        "type": "math",
+        "value": "f(x)"
+      },
+      " of degree 3 has roots at ",
+      {
+        "type": "math",
+        "value": "x = 1, x = 2"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "x = 3"
+      },
+      ". Which one of the following must be **TRUE**?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "f(0)f(4) < 0"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "f(0)f(4) > 0"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "f(0) + f(4) > 0"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "f(0) + f(4) < 0"
+        }
+      ]
+    },
+    "topics": [
+      "cs-calculus"
+    ],
+    "answer": "A",
+    "page": 30
+  },
+  {
+    "n": 16,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The dual of a Boolean function ",
+      {
+        "type": "math",
+        "value": "F(x_1, x_2, \\dots, x_n, +, \\cdot, ')"
+      },
+      ", written as ",
+      {
+        "type": "math",
+        "value": "F^D"
+      },
+      ", is the same expression as that of ",
+      {
+        "type": "math",
+        "value": "F"
+      },
+      " with ",
+      {
+        "type": "math",
+        "value": "+"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "\\cdot"
+      },
+      " swapped. ",
+      {
+        "type": "math",
+        "value": "F"
+      },
+      " is said to be self-dual if ",
+      {
+        "type": "math",
+        "value": "F = F^D"
+      },
+      ". The number of self-dual functions with ",
+      {
+        "type": "math",
+        "value": "n"
+      },
+      " Boolean variables is"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "2^n"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "2^{n-1}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "2^{2^n}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "2^{2^{n-1}}"
+        }
+      ]
+    },
+    "topics": [
+      "cs-boolean-algebra-and-minimization"
+    ],
+    "answer": "D",
+    "page": 30
+  },
+  {
+    "n": 17,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Let ",
+      {
+        "type": "math",
+        "value": "k = 2^n"
+      },
+      ". A circuit is built by giving the output of an ",
+      {
+        "type": "math",
+        "value": "n"
+      },
+      "-bit binary counter as input to an ",
+      {
+        "type": "math",
+        "value": "n\\text{-to-}2^n"
+      },
+      " bit decoder. This circuit is equivalent to a"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "k\\text{-bit binary up counter.}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "k\\text{-bit binary down counter.}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "k\\text{-bit ring counter.}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "k\\text{-bit Johnson counter.}"
+        }
+      ]
+    },
+    "topics": [
+      "cs-design-of-combinational-and-sequential-circuits"
+    ],
+    "answer": "C",
+    "page": 31
+  },
+  {
+    "n": 18,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Consider the equation ",
+      {
+        "type": "math",
+        "value": "(123)_5 = (x8)_y"
+      },
+      " with ",
+      {
+        "type": "math",
+        "value": "x"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "y"
+      },
+      " as unknown. The number of possible solutions is ________."
+    ],
+    "topics": [
+      "cs-number-representation-and-arithmetic-fixed-and-floating-poin"
+    ],
+    "answer": 3,
+    "page": 31
+  },
+  {
+    "n": 19,
+    "type": "NAT",
+    "marks": 1,
+    "content": "A 4-way set-associative cache memory unit with a capacity of 16 KB is built using a block size of 8 words. The word length is 32 bits. The size of the physical address space is 4 GB. The number of bits for the TAG field is _________",
+    "topics": [
+      "cs-cache-memory-mapping"
+    ],
+    "answer": 20,
+    "page": 31
+  },
+  {
+    "n": 20,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Consider the function func shown below:",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "int func(int num) {\n  int count = 0;\n  while (num) {\n    count++;\n    num>>= 1;\n  }\n  return (count);\n}"
+      },
+      "The value returned by func(435) is ______________."
+    ],
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": 9,
+    "page": 31
+  },
+  {
+    "n": 21,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Suppose `n` and `p` are `unsigned int` variables in a C program. We wish to set `p` to ",
+      {
+        "type": "math",
+        "value": "^n\\text{C}_3"
+      },
+      ". If `n` is large, which one of the following statements is most likely to set `p` correctly?"
+    ],
+    "options": {
+      "A": "p = n * (n-1) * (n-2) / 6;",
+      "B": "p = n * (n-1) / 2 * (n-2) / 3;",
+      "C": "p = n * (n-1) / 3 * (n-2) / 2;",
+      "D": "p = n * (n-1) * (n-2) / 6.0;"
+    },
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": "B",
+    "page": 31
+  },
+  {
+    "n": 22,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "A priority queue is implemented as a Max-Heap. Initially, it has 5 elements. The level-order traversal of the heap is: 10, 8, 5, 3, 2. Two new elements 1 and 7 are inserted into the heap in that order. The level-order traversal of the heap after the insertion of the elements is:",
+    "options": {
+      "A": "10, 8, 7, 3, 2, 1, 5",
+      "B": "10, 8, 7, 2, 3, 1, 5",
+      "C": "10, 8, 7, 1, 2, 3, 5",
+      "D": "10, 8, 7, 5, 3, 2, 1"
+    },
+    "topics": [
+      "cs-binary-heaps"
+    ],
+    "answer": "A",
+    "page": 32
+  },
+  {
+    "n": 23,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which one of the following correctly determines the solution of the recurrence relation with ",
+      {
+        "type": "math",
+        "value": "T(1) = 1"
+      },
+      "?",
+      {
+        "type": "math",
+        "value": "T(n) = 2T\\left(\\frac{n}{2}\\right) + \\log n",
+        "display": true
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\Theta(n)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\Theta(n \\log n)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\Theta(n^2)"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\Theta(\\log n)"
+        }
+      ]
+    },
+    "topics": [
+      "cs-asymptotic-worst-case-time-and-space-complexity",
+      "cs-combinatorics-counting-recurrence-relations-generating-funct"
+    ],
+    "answer": "A",
+    "page": 32
+  },
+  {
+    "n": 24,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Consider the tree arcs of a BFS traversal from a source node W in an unweighted, connected, undirected graph. The tree T formed by the tree arcs is a data structure for computing",
+    "options": {
+      "A": "the shortest path between every pair of vertices.",
+      "B": "the shortest path from W to every vertex in the graph.",
+      "C": "the shortest paths from W to only those nodes that are leaves of T.",
+      "D": "the longest path in the graph."
+    },
+    "topics": [
+      "cs-graph-traversals"
+    ],
+    "answer": "B",
+    "page": 32
+  },
+  {
+    "n": 25,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "If ",
+      {
+        "type": "math",
+        "value": "L_1 = \\{a^n \\mid n \\ge 0\\}"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "L_2 = \\{b^n \\mid n \\ge 0\\}"
+      },
+      ", consider",
+      "(I) ",
+      {
+        "type": "math",
+        "value": "L_1 \\cdot L_2"
+      },
+      " is a regular language\n(II) ",
+      {
+        "type": "math",
+        "value": "L_1 \\cdot L_2 = \\{a^n b^n \\mid n \\ge 0\\}"
+      },
+      "\n\nWhich one of the following is **CORRECT**?"
+    ],
+    "options": {
+      "A": "Only (I)",
+      "B": "Only (II)",
+      "C": "Both (I) and (II)",
+      "D": "Neither (I) nor (II)"
+    },
+    "topics": [
+      "cs-regular-expressions-and-finite-automata"
+    ],
+    "answer": "A",
+    "page": 32
+  },
+  {
+    "n": 26,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Let ",
+      {
+        "type": "math",
+        "value": "A \\le_m B"
+      },
+      " denotes that language A is mapping reducible (also known as many-to-one reducible) to language B. Which one of the following is **FALSE**?"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\text{If } A \\le_m B \\text{ and B is recursive then A is recursive.}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\text{If } A \\le_m B \\text{ and A is undecidable then B is undecidable.}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\text{If } A \\le_m B \\text{ and B is recursively enumerable then A is recursively enumerable.}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\text{If } A \\le_m B \\text{ and B is not recursively enumerable then A is not recursively enumerable.}"
+        }
+      ]
+    },
+    "topics": [
+      "cs-turing-machines-and-undecidability"
+    ],
+    "answer": "D",
+    "page": 32
+  },
+  {
+    "n": 27,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the grammar defined by the following production rules, with two operators * and +",
+      {
+        "type": "math",
+        "value": "\\begin{aligned} S &\\rightarrow T * P \\\\ T &\\rightarrow U \\mid T * U \\\\ P &\\rightarrow Q + P \\mid Q \\\\ Q &\\rightarrow Id \\\\ U &\\rightarrow Id \\end{aligned}",
+        "display": true
+      },
+      "Which one of the following is TRUE?"
+    ],
+    "options": {
+      "A": "+ is left associative, while * is right associative",
+      "B": "+ is right associative, while * is left associative",
+      "C": "Both + and * are right associative",
+      "D": "Both + and * are left associative"
+    },
+    "topics": [
+      "cs-parsing"
+    ],
+    "answer": "B",
+    "page": 33
+  },
+  {
+    "n": 28,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following is **NOT** performed during compilation?",
+    "options": {
+      "A": "Dynamic memory allocation",
+      "B": "Type checking",
+      "C": "Symbol table management",
+      "D": "Inline expansion"
+    },
+    "topics": [
+      "cs-runtime-environments"
+    ],
+    "answer": "A",
+    "page": 33
+  },
+  {
+    "n": 29,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following is TRUE?",
+    "options": {
+      "A": "The requirements document also describes how the requirements that are listed in the document are implemented efficiently.",
+      "B": "Consistency and completeness of functional requirements are always achieved in practice.",
+      "C": "Prototyping is a method of requirements validation.",
+      "D": "Requirements review is carried out to find the errors in system design."
+    },
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": "C",
+    "page": 33
+  },
+  {
+    "n": 30,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "A FAT (file allocation table) based file system is being used and the total overhead of each entry in the FAT is 4 bytes in size. Given a ",
+      {
+        "type": "math",
+        "value": "100 \\times 10^6"
+      },
+      " bytes disk on which the file system is stored and data block size is ",
+      {
+        "type": "math",
+        "value": "10^3"
+      },
+      " bytes, the maximum size of a file that can be stored on this disk in units of ",
+      {
+        "type": "math",
+        "value": "10^6"
+      },
+      " bytes is ______________."
+    ],
+    "topics": [
+      "cs-file-systems"
+    ],
+    "answer": {
+      "min": 99.55,
+      "max": 99.65
+    },
+    "page": 33
+  },
+  {
+    "n": 31,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The maximum number of superkeys for the relation schema ",
+      {
+        "type": "math",
+        "value": "R(E, F, G, H)"
+      },
+      " with ",
+      {
+        "type": "math",
+        "value": "E"
+      },
+      " as the key is __________."
+    ],
+    "topics": [
+      "cs-integrity-constraints",
+      "cs-normal-forms"
+    ],
+    "answer": 8,
+    "page": 33
+  },
+  {
+    "n": 32,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Given an instance of the STUDENTS relation as shown below:",
+      "| StudentID | StudentName | StudentEmail | StudentAge | CPI |\n|---|---|---|---|---|\n| 2345 | Shankar | shankar@math | X | 9.4 |\n| 1287 | Swati | swati@ee | 19 | 9.5 |\n| 7853 | Shankar | shankar@cse | 19 | 9.4 |\n| 9876 | Swati | swati@mech | 18 | 9.3 |\n| 8765 | Ganesh | ganesh@civil | 19 | 8.7 |",
+      "For (*StudentName, StudentAge*) to be a key for this instance, the value X should NOT be equal to _____________."
+    ],
+    "topics": [
+      "cs-integrity-constraints"
+    ],
+    "answer": 19,
+    "page": 34
+  },
+  {
+    "n": 33,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following is TRUE about the interior gateway routing protocols – Routing Information Protocol (RIP) and Open Shortest Path First (OSPF)?",
+    "options": {
+      "A": "RIP uses distance vector routing and OSPF uses link state routing",
+      "B": "OSPF uses distance vector routing and RIP uses link state routing",
+      "C": "Both RIP and OSPF use link state routing",
+      "D": "Both RIP and OSPF use distance vector routing"
+    },
+    "topics": [
+      "cs-routing",
+      "cs-distance-vector-routing",
+      "cs-link-state-routing"
+    ],
+    "answer": "A",
+    "page": 34
+  },
+  {
+    "n": 34,
+    "type": "MCQ",
+    "marks": 1,
+    "content": "Which one of the following socket API functions converts an unconnected active TCP socket into a passive socket?",
+    "options": {
+      "A": "connect",
+      "B": "bind",
+      "C": "listen",
+      "D": "accept"
+    },
+    "topics": [
+      "cs-socket-api"
+    ],
+    "answer": "C",
+    "page": 34
+  },
+  {
+    "n": 35,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "In the diagram shown below, L1 is an Ethernet LAN and L2 is a Token-Ring LAN. An IP packet originates from sender S and traverses to R, as shown. The links within each ISP and across the two ISPs, are all point-to-point optical links. The initial value of the TTL field is 32. The maximum possible value of the TTL field when R receives the datagram is _____________.",
+      {
+        "type": "image",
+        "assetId": "cs14s2_q35"
+      }
+    ],
+    "topics": [
+      "cs-ipv4"
+    ],
+    "answer": 26,
+    "page": 34
+  },
+  {
+    "n": 36,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the store and forward packet switched network given below. Assume that the bandwidth of each link is ",
+      {
+        "type": "math",
+        "value": "10^6\\text{ bytes / sec}"
+      },
+      ". A user on host A sends a file of size ",
+      {
+        "type": "math",
+        "value": "10^3\\text{ bytes}"
+      },
+      " to host B through routers R1 and R2 in three different ways. In the first case a single packet containing the complete file is transmitted from A to B. In the second case, the file is split into 10 equal parts, and these packets are transmitted from A to B. In the third case, the file is split into 20 equal parts and these packets are sent from A to B. Each packet contains 100 bytes of header information along with the user data. Consider only transmission time and ignore processing, queuing and propagation delays. Also assume that there are no errors during transmission. Let T1, T2 and T3 be the times taken to transmit the file in the first, second and third case respectively. Which one of the following is CORRECT?",
+      {
+        "type": "image",
+        "assetId": "cs14s2_q36"
+      }
+    ],
+    "options": {
+      "A": "T1 < T2 < T3",
+      "B": "T1 > T2 > T3",
+      "C": "T2 = T3, T3 < T1",
+      "D": "T1 = T3, T3 > T2"
+    },
+    "topics": [
+      "cs-packet-switching"
+    ],
+    "answer": "D",
+    "page": 35
+  },
+  {
+    "n": 37,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "An IP machine Q has a path to another IP machine H via three IP routers R1, R2, and R3.",
+      "Q—R1—R2—R3—H",
+      "H acts as an HTTP server, and Q connects to H via HTTP and downloads a file. Session layer encryption is used, with DES as the shared key encryption protocol. Consider the following four pieces of information:\n\n[I1] The URL of the file downloaded by Q\n[I2] The TCP port numbers at Q and H\n[I3] The IP addresses of Q and H\n[I4] The link layer addresses of Q and H\n\nWhich of I1, I2, I3, and I4 can an intruder learn through sniffing at R2 alone?"
+    ],
+    "options": {
+      "A": "Only I1 and I2",
+      "B": "Only I1",
+      "C": "Only I2 and I3",
+      "D": "Only I3 and I4"
+    },
+    "topics": [
+      "cs-principles-of-layering"
+    ],
+    "answer": "C",
+    "page": 35
+  },
+  {
+    "n": 38,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A graphical HTML browser resident at a network client machine ",
+      {
+        "type": "math",
+        "value": "Q"
+      },
+      " accesses a static HTML webpage from a HTTP server ",
+      {
+        "type": "math",
+        "value": "S"
+      },
+      ". The static HTML page has exactly one static embedded image which is also at ",
+      {
+        "type": "math",
+        "value": "S"
+      },
+      ". Assuming no caching, which one of the following is correct about the HTML webpage loading (including the embedded image)?"
+    ],
+    "options": {
+      "A": "Q needs to send at least 2 HTTP requests to S, each necessarily in a separate TCP connection to server S",
+      "B": "Q needs to send at least 2 HTTP requests to S, but a single TCP connection to server S is sufficient",
+      "C": "A single HTTP request from Q to S is sufficient, and a single TCP connection between Q and S is necessary for this",
+      "D": "A single HTTP request from Q to S is sufficient, and this is possible without any TCP connection between Q and S"
+    },
+    "topics": [
+      "cs-dns-and-http",
+      "cs-tcp"
+    ],
+    "answer": "B",
+    "page": 36
+  },
+  {
+    "n": 39,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following schedule **S** of transactions T1, T2, T3, T4:",
+      "| T1 | T2 | T3 | T4 |\n|---|---|---|---|\n| | Reads(X) | | |\n| | | Writes(X) | |\n| | | Commit | |\n| Writes(X) | | | |\n| Commit | | | |\n| | Writes(Y) | | |\n| | Reads(Z) | | |\n| | Commit | | |\n| | | | Reads(X) |\n| | | | Reads(Y) |\n| | | | Commit |",
+      "Which one of the following statements is CORRECT?"
+    ],
+    "options": {
+      "A": "S is conflict-serializable but not recoverable",
+      "B": "S is not conflict-serializable but is recoverable",
+      "C": "S is both conflict-serializable and recoverable",
+      "D": "S is neither conflict-serializable nor is it recoverable"
+    },
+    "topics": [
+      "cs-transactions-and-concurrency-control"
+    ],
+    "answer": "C",
+    "page": 36
+  },
+  {
+    "n": 40,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider a join (relation algebra) between relations ",
+      {
+        "type": "math",
+        "value": "r(R)"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "s(S)"
+      },
+      " using the nested loop method. There are 3 buffers each of size equal to disk block size, out of which one buffer is reserved for intermediate results. Assuming ",
+      {
+        "type": "math",
+        "value": "\\text{size}(r(R)) < \\text{size}(s(S))"
+      },
+      ", the join will have fewer number of disk block accesses if"
+    ],
+    "options": {
+      "A": "relation r(R) is in the outer loop.",
+      "B": "relation s(S) is in the outer loop.",
+      "C": "join selection factor between r(R) and s(S) is more than 0.5.",
+      "D": "join selection factor between r(R) and s(S) is less than 0.5."
+    },
+    "topics": [
+      "cs-relational-algebra"
+    ],
+    "answer": "A",
+    "page": 37
+  },
+  {
+    "n": 41,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the procedure below for the *Producer-Consumer* problem which uses semaphores:",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "semaphore n = 0;\nsemaphore s = 1;\nvoid producer()\n{\n  while(true)\n  {\n    produce();\n    semWait(s);\n    addToBuffer();\n    semSignal(s);\n    semSignal(n);\n  }\n}\n\nvoid consumer()\n{\n  while(true)\n  {\n    semWait(s);\n    semWait(n);\n    removeFromBuffer();\n    semSignal(s);\n    consume();\n  }\n}"
+      },
+      "Which one of the following is TRUE?"
+    ],
+    "options": {
+      "A": "The producer will be able to add an item to the buffer, but the consumer can never consume it.",
+      "B": "The consumer will remove no more than one item from the buffer.",
+      "C": "Deadlock occurs if the consumer succeeds in acquiring semaphore s when the buffer is empty.",
+      "D": "The starting value for the semaphore n must be 1 and not 0 for deadlock-free operation."
+    },
+    "topics": [
+      "cs-concurrency-and-synchronization",
+      "cs-deadlock"
+    ],
+    "answer": "C",
+    "page": 37
+  },
+  {
+    "n": 42,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Three processes A, B and C each execute a loop of 100 iterations. In each iteration of the loop, a process performs a single computation that requires ",
+      {
+        "type": "math",
+        "value": "t_c"
+      },
+      " CPU milliseconds and then initiates a single I/O operation that lasts for ",
+      {
+        "type": "math",
+        "value": "t_{io}"
+      },
+      " milliseconds. It is assumed that the computer where the processes execute has sufficient number of I/O devices and the OS of the computer assigns different I/O devices to each process. Also, the scheduling overhead of the OS is negligible. The processes have the following characteristics:\n\n| Process id | tc | tio |\n|---|---|---|\n| A | 100 ms | 500 ms |\n| B | 350 ms | 500 ms |\n| C | 200 ms | 500 ms |\n\nThe processes A, B, and C are started at times 0, 5 and 10 milliseconds respectively, in a pure time sharing system (round robin scheduling) that uses a time slice of 50 milliseconds. The time in milliseconds at which process C would *complete* its first I/O operation is _____________."
+    ],
+    "topics": [
+      "cs-cpu-and-i-o-scheduling"
+    ],
+    "answer": 1000,
+    "page": 38
+  },
+  {
+    "n": 43,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "A computer has twenty physical page frames which contain pages numbered 101 through 120. Now a program accesses the pages numbered 1, 2, ..., 100 in that order, and repeats the access sequence THRICE. Which one of the following page replacement policies experiences the same number of page faults as the optimal page replacement policy for this program?",
+    "options": {
+      "A": "Least-recently-used",
+      "B": "First-in-first-out",
+      "C": "Last-in-first-out",
+      "D": "Most-recently-used"
+    },
+    "topics": [
+      "cs-memory-management-and-virtual-memory"
+    ],
+    "answer": "D",
+    "page": 38
+  },
+  {
+    "n": 44,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "For a C program accessing `X[i][j][k]`, the following intermediate code is generated by a compiler. Assume that the size of an `integer` is 32 bits and the size of a `character` is 8 bits.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "t0 = i * 1024\nt1 = j * 32\nt2 = k * 4\nt3 = t1 + t0\nt4 = t3 + t2\nt5 = X[t4]"
+      },
+      "Which one of the following statements about the source code for the C program is **CORRECT**?"
+    ],
+    "options": {
+      "A": "X is declared as \"int X[32][32][8]\".",
+      "B": "X is declared as \"int X[4][1024][32]\".",
+      "C": "X is declared as \"char X[4][32][8]\".",
+      "D": "X is declared as \"char X[32][16][2]\"."
+    },
+    "topics": [
+      "cs-intermediate-code-generation",
+      "cs-arrays"
+    ],
+    "answer": "A",
+    "page": 38
+  },
+  {
+    "n": 45,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Let ",
+      {
+        "type": "math",
+        "value": "\\langle M \\rangle"
+      },
+      " be the encoding of a Turing machine as a string over ",
+      {
+        "type": "math",
+        "value": "\\Sigma = \\{0, 1\\}"
+      },
+      ". Let ",
+      {
+        "type": "math",
+        "value": "L = \\{\\langle M \\rangle \\mid M \\text{ is a Turing machine that accepts a string of length } 2014 \\}"
+      },
+      ". Then, ",
+      {
+        "type": "math",
+        "value": "L"
+      },
+      " is"
+    ],
+    "options": {
+      "A": "decidable and recursively enumerable",
+      "B": "undecidable but recursively enumerable",
+      "C": "undecidable and not recursively enumerable",
+      "D": "decidable but not recursively enumerable"
+    },
+    "topics": [
+      "cs-turing-machines-and-undecidability"
+    ],
+    "answer": "B",
+    "page": 39
+  },
+  {
+    "n": 46,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Let ",
+      {
+        "type": "math",
+        "value": "L_1 = \\{w \\in \\{0,1\\}^* \\mid w \\text{ has at least as many occurrences of } (110)\\text{'s as } (011)\\text{'s}\\}"
+      },
+      ". Let ",
+      {
+        "type": "math",
+        "value": "L_2 = \\{w \\in \\{0,1\\}^* \\mid w \\text{ has at least as many occurrences of } (000)\\text{'s as } (111)\\text{'s}\\}"
+      },
+      ". Which one of the following is TRUE?"
+    ],
+    "options": {
+      "A": "L1 is regular but not L2",
+      "B": "L2 is regular but not L1",
+      "C": "Both L1 and L2 are regular",
+      "D": "Neither L1 nor L2 are regular"
+    },
+    "topics": [
+      "cs-regular-expressions-and-finite-automata"
+    ],
+    "answer": "A",
+    "page": 39
+  },
+  {
+    "n": 47,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Consider two strings A = \"qpqrr\" and B = \"pqprqrp\". Let x be the length of the longest common subsequence (not necessarily contiguous) between A and B and let y be the number of such longest common subsequences between A and B. Then x + 10y = ____.",
+    "topics": [
+      "cs-algorithm-design-techniques"
+    ],
+    "answer": 34,
+    "page": 39
+  },
+  {
+    "n": 48,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Suppose P, Q, R, S, T are sorted sequences having lengths 20, 24, 30, 35, 50 respectively. They are to be merged into a single sequence by merging together two sequences at a time. The number of comparisons that will be needed in the worst case by the optimal algorithm for doing this is ____.",
+    "topics": [
+      "cs-algorithm-design-techniques",
+      "cs-sorting"
+    ],
+    "answer": 358,
+    "page": 39
+  },
+  {
+    "n": 49,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider the expression tree shown. Each leaf represents a numerical value, which can either be 0 or 1. Over all possible choices of the values at the leaves, the maximum possible value of the expression represented by the tree is ___.",
+      {
+        "type": "image",
+        "assetId": "cs14s2_q49"
+      }
+    ],
+    "topics": [
+      "cs-trees"
+    ],
+    "answer": 6,
+    "page": 40
+  },
+  {
+    "n": 50,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Consider the following function",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "double f(double x){\n  if( abs(x*x - 3) < 0.01) return x;\n  else return f(x/2 + 1.5/x);\n}"
+      },
+      "Give a value q (to 2 decimals) such that f(q) will return q: _______."
+    ],
+    "topics": [
+      "cs-recursion",
+      "cs-calculus"
+    ],
+    "answer": {
+      "min": 1.72,
+      "max": 1.74
+    },
+    "page": 40
+  },
+  {
+    "n": 51,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Suppose a stack implementation supports an instruction REVERSE, which reverses the order of elements on the stack, in addition to the PUSH and POP instructions. Which one of the following statements is TRUE with respect to this modified stack?",
+    "options": {
+      "A": "A queue cannot be implemented using this stack.",
+      "B": "A queue can be implemented where ENQUEUE takes a single instruction and DEQUEUE takes a sequence of two instructions.",
+      "C": "A queue can be implemented where ENQUEUE takes a sequence of three instructions and DEQUEUE takes a single instruction.",
+      "D": "A queue can be implemented where both ENQUEUE and DEQUEUE take a single instruction each."
+    },
+    "topics": [
+      "cs-stacks",
+      "cs-queues"
+    ],
+    "answer": "C",
+    "page": 40
+  },
+  {
+    "n": 52,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the C function given below.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "int f(int j)\n{\n  static int i = 50;\n  int k;\n  if (i == j)\n  {\n    printf(\"something\");\n    k = f(i);\n    return 0;\n  }\n  else return 0;\n}"
+      },
+      "Which one of the following is TRUE?"
+    ],
+    "options": {
+      "A": "The function returns 0 for all values of j.",
+      "B": "The function prints the string something for all values of j.",
+      "C": "The function returns 0 when j = 50.",
+      "D": "The function will exhaust the runtime stack or run into an infinite loop when j = 50."
+    },
+    "topics": [
+      "cs-programming-in-c",
+      "cs-recursion"
+    ],
+    "answer": "D",
+    "page": 41
+  },
+  {
+    "n": 53,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "In designing a computer's cache system, the cache block (or cache line) size is an important parameter. Which one of the following statements is correct in this context?",
+    "options": {
+      "A": "A smaller block size implies better spatial locality",
+      "B": "A smaller block size implies a smaller cache tag and hence lower cache tag overhead",
+      "C": "A smaller block size implies a larger cache tag and hence lower cache hit time",
+      "D": "A smaller block size incurs a lower cache miss penalty"
+    },
+    "topics": [
+      "cs-cache-memory-mapping",
+      "cs-performance"
+    ],
+    "answer": "D",
+    "page": 41
+  },
+  {
+    "n": 54,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "If the associativity of a processor cache is doubled while keeping the capacity and block size unchanged, which one of the following is guaranteed to be NOT affected?",
+    "options": {
+      "A": "Width of tag comparator",
+      "B": "Width of set index decoder",
+      "C": "Width of way selection multiplexor",
+      "D": "Width of processor to main memory data bus"
+    },
+    "topics": [
+      "cs-cache-memory-mapping"
+    ],
+    "answer": "D",
+    "page": 41
+  },
+  {
+    "n": 55,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The value of a *float* type variable is represented using the single-precision 32-bit floating point format of IEEE-754 standard that uses 1 bit for sign, 8 bits for biased exponent and 23 bits for mantissa. A *float* type variable ",
+      {
+        "type": "math",
+        "value": "X"
+      },
+      " is assigned the decimal value of ",
+      {
+        "type": "math",
+        "value": "-14.25"
+      },
+      ". The representation of ",
+      {
+        "type": "math",
+        "value": "X"
+      },
+      " in hexadecimal notation is"
+    ],
+    "options": {
+      "A": "C1640000H",
+      "B": "416C0000H",
+      "C": "41640000H",
+      "D": "C16C0000H"
+    },
+    "topics": [
+      "cs-number-representation-and-arithmetic-fixed-and-floating-poin"
+    ],
+    "answer": "A",
+    "page": 41
+  },
+  {
+    "n": 56,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "In the Newton-Raphson method, an initial guess of ",
+      {
+        "type": "math",
+        "value": "x_0 = 2"
+      },
+      " is made and the sequence ",
+      {
+        "type": "math",
+        "value": "x_0, x_1, x_2 \\dots"
+      },
+      " is obtained for the function",
+      {
+        "type": "math",
+        "value": "0.75x^3 - 2x^2 - 2x + 4 = 0",
+        "display": true
+      },
+      "Consider the statements\n(I) ",
+      {
+        "type": "math",
+        "value": "x_3 = 0"
+      },
+      ".\n(II) The method converges to a solution in a finite number of iterations.\n\nWhich of the following is TRUE?"
+    ],
+    "options": {
+      "A": "Only I",
+      "B": "Only II",
+      "C": "Both I and II",
+      "D": "Neither I nor II"
+    },
+    "topics": [
+      "cs-calculus"
+    ],
+    "answer": "A",
+    "page": 42
+  },
+  {
+    "n": 57,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The product of the non-zero eigenvalues of the matrix",
+      {
+        "type": "math",
+        "value": "\\begin{bmatrix} 1 & 0 & 0 & 0 & 1 \\\\ 0 & 1 & 1 & 1 & 0 \\\\ 0 & 1 & 1 & 1 & 0 \\\\ 0 & 1 & 1 & 1 & 0 \\\\ 1 & 0 & 0 & 0 & 1 \\end{bmatrix}",
+        "display": true
+      },
+      "is _______."
+    ],
+    "topics": [
+      "cs-eigenvalues-and-eigenvectors"
+    ],
+    "answer": 6,
+    "page": 42
+  },
+  {
+    "n": 58,
+    "type": "NAT",
+    "marks": 2,
+    "content": "The probability that a given positive integer lying between 1 and 100 (both inclusive) is NOT divisible by 2, 3 or 5 is _______.",
+    "topics": [
+      "cs-uniform-normal-exponential-poisson-and-binomial-distribution",
+      "cs-combinatorics-counting-recurrence-relations-generating-funct"
+    ],
+    "answer": {
+      "min": 0.259,
+      "max": 0.261
+    },
+    "page": 42
+  },
+  {
+    "n": 59,
+    "type": "NAT",
+    "marks": 2,
+    "content": "The number of distinct positive integral factors of 2014 is _________________________.",
+    "topics": [
+      "cs-combinatorics-counting-recurrence-relations-generating-funct"
+    ],
+    "answer": 8,
+    "page": 42
+  },
+  {
+    "n": 60,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following relation on subsets of the set ",
+      {
+        "type": "math",
+        "value": "S"
+      },
+      " of integers between 1 and 2014. For two distinct subsets ",
+      {
+        "type": "math",
+        "value": "U"
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "V"
+      },
+      " of ",
+      {
+        "type": "math",
+        "value": "S"
+      },
+      " we say ",
+      {
+        "type": "math",
+        "value": "U < V"
+      },
+      " if the minimum element in the symmetric difference of the two sets is in ",
+      {
+        "type": "math",
+        "value": "U"
+      },
+      ".\n\nConsider the following two statements:\n**S1:** There is a subset of ",
+      {
+        "type": "math",
+        "value": "S"
+      },
+      " that is larger than every other subset.\n**S2:** There is a subset of ",
+      {
+        "type": "math",
+        "value": "S"
+      },
+      " that is smaller than every other subset.\n\nWhich one of the following is CORRECT?"
+    ],
+    "options": {
+      "A": "Both S1 and S2 are true",
+      "B": "S1 is true and S2 is false",
+      "C": "S2 is true and S1 is false",
+      "D": "Neither S1 nor S2 is true"
+    },
+    "topics": [
+      "cs-sets-relations-functions-partial-orders-and-lattices"
+    ],
+    "answer": "A",
+    "page": 42
+  },
+  {
+    "n": 61,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A cycle on ",
+      {
+        "type": "math",
+        "value": "n"
+      },
+      " vertices is isomorphic to its complement. The value of ",
+      {
+        "type": "math",
+        "value": "n"
+      },
+      " is ______."
+    ],
+    "topics": [
+      "cs-graphs-connectivity-matching-colouring"
+    ],
+    "answer": 5,
+    "page": 43
+  },
+  {
+    "n": 62,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The number of distinct minimum spanning trees for the weighted graph below is ______",
+      {
+        "type": "image",
+        "assetId": "cs14s2_q62"
+      }
+    ],
+    "topics": [
+      "cs-minimum-spanning-trees"
+    ],
+    "answer": 6,
+    "page": 43
+  },
+  {
+    "n": 63,
+    "type": "MCQ",
+    "marks": 2,
+    "content": "Which one of the following Boolean expressions is NOT a tautology?",
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "((a \\rightarrow b) \\wedge (b \\rightarrow c)) \\rightarrow (a \\rightarrow c)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "(a \\leftrightarrow c) \\rightarrow (\\sim b \\rightarrow (a \\wedge c))"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "(a \\wedge b \\wedge c) \\rightarrow (c \\vee a)"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "a \\rightarrow (b \\rightarrow a)"
+        }
+      ]
+    },
+    "topics": [
+      "cs-propositional-and-first-order-logic"
+    ],
+    "answer": "B",
+    "page": 43
+  },
+  {
+    "n": 64,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "SQL allows duplicate tuples in relations, and correspondingly defines the multiplicity of tuples in the result of joins. Which one of the following queries always gives the same answer as the nested query shown below:",
+      {
+        "type": "code",
+        "language": "sql",
+        "value": "select * from R where a in (select S.a from S)"
+      }
+    ],
+    "options": {
+      "A": "select R.* from R, S where R.a=S.a",
+      "B": "select distinct R.* from R,S where R.a=S.a",
+      "C": "select R.* from R,(select distinct a from S) as S1 where R.a=S1.a",
+      "D": "select R.* from R,S where R.a=S.a and is unique R"
+    },
+    "topics": [
+      "cs-sql"
+    ],
+    "answer": "C",
+    "page": 43
+  },
+  {
+    "n": 65,
+    "type": "NAT",
+    "marks": 2,
+    "content": "Consider a main memory system that consists of 8 memory modules attached to the system bus, which is one word wide. When a write request is made, the bus is occupied for 100 nanoseconds (ns) by the data, address, and control signals. During the same 100 ns, and for 500 ns thereafter, the addressed memory module executes one cycle accepting and storing the data. The (internal) operation of different memory modules may overlap in time, but only one request can be on the bus at any time. The maximum number of stores (of one word each) that can be initiated in 1 millisecond is ____________.",
+    "topics": [
+      "cs-memory-interfacing-and-hierarchy",
+      "cs-performance"
+    ],
+    "answer": 10000,
+    "page": 44
+  }
+]

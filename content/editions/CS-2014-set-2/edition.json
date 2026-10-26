@@ -1,0 +1,21 @@
+{
+  "paper": "CS",
+  "year": 2014,
+  "session": "Set 2",
+  "organisingInstitute": "IIT Kharagpur",
+  "durationMinutes": 180,
+  "totalQuestions": 65,
+  "totalMarks": 100,
+  "documents": [
+    {
+      "kind": "question_paper",
+      "title": "CS 2014 Set 2 question paper",
+      "officialUrl": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3QpUZoyWmgkLKfpuyOQJHU5Cs6wntWhGFjRo9"
+    },
+    {
+      "kind": "answer_key",
+      "title": "CS 2014 Set 2 official answer key",
+      "officialUrl": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3QpUZoyWmgkLKfpuyOQJHU5Cs6wntWhGFjRo9"
+    }
+  ]
+}
