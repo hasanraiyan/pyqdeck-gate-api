@@ -241,3 +241,16 @@ When the user provides a local PDF file instead of a download link:
      ```powershell
      pnpm lint; pnpm typecheck; pnpm test
      ```
+
+---
+
+## 12. Scanned Bitmap PDFs & Marginal Layout Handling (e.g. GATE 2011)
+
+1. **Scanned Older Papers**:
+   - Papers before 2012 may be pure scanned bitmap PDFs with 0 selectable text.
+   - Use Tesseract OCR (`C:\Program Files\Tesseract-OCR\tesseract.exe`) via `pytesseract` and `pymupdf` (`fitz`).
+2. **Two-Column vs Marginal Layout OCR Bug**:
+   - Older GATE booklets often place question numbers in a dedicated left margin column (`Q.1`, `Q.2`, etc.) and the question content on the right.
+   - Default Tesseract layout analysis (`--psm 3`) treats this as two separate vertical columns, extracting all question numbers together at the top of the page followed by all bodies below.
+   - **Fix**: Run Tesseract with `--psm 6` (assume a single uniform block of text). This forces horizontal line-by-line reading order, accurately keeping `Q.N` aligned with its question body and options.
+
