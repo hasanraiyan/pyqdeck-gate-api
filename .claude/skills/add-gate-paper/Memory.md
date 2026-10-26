@@ -153,4 +153,91 @@ The content loader (`src/content/load.ts`) actively validates that:
 1. **Embedded Answer Keys**:
    - For older papers like 2018, 2019, 2020, the official answer keys are often attached as the final pages of the official question paper PDF itself.
 2. **Syllabus `fromYear` Range**:
-   - When adding an earlier year (e.g. 2018 or 2025), ensure `fromYear` in `content/syllabus/<PAPER>/2027.json` is updated to include that year (e.g. `"fromYear": 2021` or `2018`). This ensures syllabus topic hits query accurately includes all available past questions.
+   - When adding an earlier year (e.g. 2013, 2018 or 2025), ensure `fromYear` in `content/syllabus/<PAPER>/2027.json` is updated to include that year (e.g. `"fromYear": 2013`). This ensures syllabus topic hits query accurately includes all available past questions.
+
+---
+
+## 7. Offline Pre-2014 Exams vs Multi-Set Online Exams
+
+1. **Pre-2014 Offline Exams (2013 and earlier)**:
+   - Paper-and-pencil OMR exams were single-session with 4 Question Booklet Codes (e.g., Code A, Code B, Code C, Code D).
+   - **Crucial**: The booklet codes are **not** separate sets with different questions; they contain the **exact same 65 questions**, simply permuted/shuffled to prevent cheating.
+   - The edition slug must be single-session: `<PAPER>-<YEAR>` (e.g. `CS-2013`, NOT `CS-2013-set-1`).
+   - Use **Booklet Code A** as the canonical standard question sequence (Q.1 to Q.65).
+   - In 2013 and older papers, all 65 questions are **MCQ** (carrying 1 mark or 2 marks, each with negative marking). Numerical Answer Type (NAT) and Multiple Select Questions (MSQ) did not exist before 2014.
+2. **Online Multi-Set Exams (2014 onwards)**:
+   - Multi-session computer-based tests where each set is an entirely different paper with different questions.
+   - Folder naming: `<PAPER>-<YEAR>-set-<N>` (e.g., `CS-2014-set-1`, `CS-2014-set-2`, `CS-2014-set-3`).
+   - Introduces NAT questions (no options, no negative marks).
+
+---
+
+## 8. Local PDF Upload to Cloud
+
+When the user provides a local PDF file instead of a download link:
+1. Upload it directly using the built-in CLI command:
+   ```bash
+   pnpm gate pdf upload <path/to/local.pdf>
+   ```
+2. This uploads the file to the UploadThing CDN and returns a URL (e.g., `https://z09dgra413.ufs.sh/f/...`).
+3. Use this URL in `edition.json` for both `question_paper` and `answer_key` entries in `documents`.
+
+---
+
+## 9. Discontinued & Evolving Syllabus Topics
+
+1. **Discontinued Subjects (e.g., Software Engineering, Web Technologies)**:
+   - Older papers (such as 2013–2016) frequently contain questions from subjects later dropped from the GATE syllabus (e.g., Software Engineering cohesion/coupling, Web technologies XML/BPMN).
+   - Map them to the closest active syllabus topic:
+     - Software Engineering / OOP -> `cs-programming-in-c`
+     - Web technologies / XML / RPC -> `cs-principles-of-layering`
+2. **General Aptitude (GA) Taxonomy Alignment**:
+   - In recent syllabus versions (e.g., CS 2027), General Aptitude has 4 broad valid topic IDs:
+     - `ga-verbal-aptitude` (for grammar, vocabulary, reading comprehension, analogies)
+     - `ga-quantitative-aptitude` (for numerical computation, arithmetic series, probability, algebra)
+     - `ga-analytical-aptitude` (for logic and reasoning)
+     - `ga-spatial-aptitude` (for geometry and folding)
+   - Always extract and verify topic IDs against `content/syllabus/<PAPER>/2027.json`.
+
+---
+
+## 10. Question Content & Options Schema Gotchas
+
+1. **Content Array Format**:
+   - In batch question files, `content` is an array that accepts:
+     - Plain strings: Automatically converted to `text`, `table`, and inline/display `math` blocks via `parseTextToBlocks`.
+     - Explicit code blocks: `{ "type": "code", "language": "c"|"sql", "value": "..." }`.
+     - Explicit image blocks: `{ "type": "image", "assetId": "..." }`.
+   - **Important**: If writing an explicit text block object directly, the property is `text` (`{ "type": "text", "text": "..." }`), NOT `value`.
+2. **Options Format**:
+   - Options can be a clean key-value object:
+     ```json
+     "options": {
+       "A": "Option text or $math$",
+       "B": "Option B text"
+     }
+     ```
+   - For options containing code snippets or multiple blocks:
+     ```json
+     "options": {
+       "A": [{ "type": "code", "language": "c", "value": "..." }]
+     }
+     ```
+   - If using an array representation for options, the schema requires `label` (`{ "label": "A", "content": ... }`), NOT `id`.
+
+---
+
+## 11. Environment & Scripting Nuances
+
+1. **Windows Python Console Encoding**:
+   - Printing math symbols (⊕, ¬, ≤, dots, em-dashes) to Windows stdout raises `UnicodeEncodeError: 'charmap' codec can't encode character...`.
+   - Always add at the very start of any Python helper script:
+     ```python
+     import sys
+     sys.stdout.reconfigure(encoding='utf-8')
+     ```
+2. **Windows PowerShell Chaining**:
+   - In PowerShell 5, `&&` is unsupported and causes parser errors. Chaining must use `;`:
+     ```powershell
+     pnpm lint; pnpm typecheck; pnpm test
+     ```

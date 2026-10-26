@@ -13,6 +13,7 @@ Work in `pyqdeck-gate-api` (the backend repo). The format is in `CONTENT.md`; th
 - Answer keys: `https://gate2027.iitm.ac.in/static/doc/download/<YEAR>/Keys/<NAME>_Keys.pdf` for 2026, but `.../download/2025_Key/CS1_Keys.pdf` for multi-set 2025 (and 2025 multi-set papers are `.../download/2025/CS12025.pdf`). For single-set papers (e.g. ME, IN, BM) there is no set number: `.../download/2025/ME2025.pdf` and `.../download/2025_Key/ME_Keys.pdf`. The folder differs by year: always list the download page first.
 - Not sure of the names? `curl -s https://gate2027.iitm.ac.in/download -A "Mozilla/5.0" | grep -o 'static/doc/download/<YEAR>[^"]*'`. Older years use another pattern (`<year>/cs_<year>.pdf`).
 - Syllabus: `https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/<CODE>_GATE2027_Syllabus.pdf`.
+- Local PDF files: If a local PDF is provided by the user, upload it to cloud via `pnpm gate pdf upload <path/to/pdf>` and use the returned CDN URL in `edition.json`.
 
 ## Adding a syllabus (new paper or new syllabus version)
 
@@ -57,6 +58,8 @@ pnpm gate --json pdf text work/<NAME>_Keys.pdf > work/keys_raw.json
 python scripts/parse_key.py work/keys_raw.json work/key.json            # prints counts by type and marks: check them
 pnpm gate topics <PAPER>                                                 # valid topic ids
 ```
+
+- **Single-session vs Multi-set**: For 2014+ online multi-set papers, each set is a different paper (`--session "Set N"`). For pre-2014 offline papers (e.g. 2013), booklet codes (A, B, C, D) contain the same questions scrambled: initialize without `--session` (slug `<PAPER>-<YEAR>`, e.g. `CS-2013`) and use Booklet Code A as the canonical sequence.
 
 Then fill `content/editions/<PAPER>-<YEAR>[-set-N]/edition.json`: `organisingInstitute` (the paper footer says it), `totalQuestions` 65, `totalMarks` 100 (check against the key), and both `documents` (official URLs, `sourcePageUrl` https://gate2027.iitm.ac.in/download). The folder and ids come from the session: "Set 2" gives `CS-2026-set-2`, `ed_cs_2026_set_2`, `q_cs_2026_set_2_07`.
 
