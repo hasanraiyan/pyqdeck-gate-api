@@ -402,21 +402,49 @@ program
 
 program
   .command('asset <id> <file>')
-  .description('copy an image into public/images and list it in assets.json')
+  .description('copy an image into public/images, upload to UploadThing, and list it in assets.json')
   .option('--alt <text>', 'description for screen readers')
   .option('--width <px>', 'width in pixels')
   .option('--height <px>', 'height in pixels')
+  .option('--no-upload', 'skip uploading to UploadThing and keep local static URL')
   .action(
-    run(async (id: string, file: string, o: { alt?: string; width?: string; height?: string }) => {
-      const entry = await addAsset(root(), path.resolve('public'), id, file, {
-        altText: o.alt,
-        width: o.width ? Number(o.width) : undefined,
-        height: o.height ? Number(o.height) : undefined,
+    run(
+      async (
+        id: string,
+        file: string,
+        o: { alt?: string; width?: string; height?: string; upload?: boolean },
+      ) => {
+        const entry = await addAsset(root(), path.resolve('public'), id, file, {
+          altText: o.alt,
+          width: o.width ? Number(o.width) : undefined,
+          height: o.height ? Number(o.height) : undefined,
+          upload: o.upload,
+        });
+        print(
+          entry,
+          `Added ${entry.id} -> ${entry.url}. Use it in a question as { "type": "image", "assetId": "${entry.id}" }.`,
+        );
+      },
+    ),
+  );
+
+program
+  .command('assets:upload')
+  .alias('asset:upload-all')
+  .description('upload all remaining local static images to UploadThing and sync with database')
+  .action(
+    run(async () => {
+      const { spawn } = await import('node:child_process');
+      await new Promise<void>((resolve, reject) => {
+        const child = spawn('npx', ['tsx', 'scripts/upload_existing_assets.ts'], {
+          stdio: 'inherit',
+          shell: true,
+        });
+        child.on('close', (code) => {
+          if (code === 0) resolve();
+          else reject(new Error(`Upload process exited with code ${code}`));
+        });
       });
-      print(
-        entry,
-        `Added ${entry.id} -> ${entry.url}. Use it in a question as { "type": "image", "assetId": "${entry.id}" }.`,
-      );
     }),
   );
 

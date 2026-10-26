@@ -9,6 +9,7 @@ import {
   type LoadedEdition,
 } from '@/content/load';
 import { questionsFile, type TopicNode } from '@/content/schema';
+import { uploadAssetImage } from '@/cli/uploadthing';
 
 /** The file operations behind the `gate` commands. No printing and no database here. */
 
@@ -255,21 +256,47 @@ export async function showQuestions(root: string, ref: string, numbers: number[]
   return list.map((n) => describeQuestion(e, n));
 }
 
-/** Copies an image into the API's public folder and lists it in assets.json. */
+export interface AddAssetOptions {
+  width?: number;
+  height?: number;
+  altText?: string;
+  upload?: boolean;
+}
+
+/** Copies an image into the API's public folder, optionally uploads to UploadThing, and lists it in assets.json. */
 export async function addAsset(
   root: string,
   publicDir: string,
   id: string,
   file: string,
-  info: { width?: number; height?: number; altText?: string },
+  info: AddAssetOptions = {},
 ) {
   const ext = path.extname(file) || '.png';
   const name = `${id}${ext}`;
   await mkdir(path.join(publicDir, 'images'), { recursive: true });
   await copyFile(file, path.join(publicDir, 'images', name));
+
+  let url = `/static/images/${name}`;
+  const shouldUpload =
+    info.upload !== false &&
+    process.env.NODE_ENV !== 'test' &&
+    Boolean(process.env.UPLOADTHING_TOKEN?.replace(/^['"]|['"]$/g, '').trim());
+
+  if (shouldUpload) {
+    try {
+      const uploaded = await uploadAssetImage(file, name);
+      url = uploaded.ufsUrl || uploaded.url;
+    } catch (err) {
+      console.error(
+        `Warning: UploadThing upload failed (${err instanceof Error ? err.message : err}), falling back to local static URL.`,
+      );
+    }
+  }
+
+  const { upload: _, ...restInfo } = info;
   const assetsPath = path.join(root, 'assets.json');
   const assets = (await readJson(assetsPath).catch(() => [])) as { id: string }[];
-  const entry = { id, url: `/static/images/${name}`, ...info };
+  const entry = { id, url, ...restInfo };
   await writeJson(
     assetsPath,
     [...assets.filter((a) => a.id !== id), entry].sort((a, b) => a.id.localeCompare(b.id)),
