@@ -1,0 +1,1379 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the following logical inferences.\n\n**I1:**\n- If it rains then the cricket match will not be played.\n- The cricket match was played.\n- **Inference:** There was no rain.\n\n**I2:**\n- If it rains then the cricket match will not be played.\n- It did not rain.\n- **Inference:** The cricket match was played.\n\nWhich of the following is TRUE?"
+    ],
+    "options": {
+      "A": "Both I1 and I2 are correct inferences",
+      "B": "I1 is correct but I2 is not a correct inference",
+      "C": "I1 is not correct but I2 is a correct inference",
+      "D": "Both I1 and I2 are not correct inferences"
+    },
+    "topics": [
+      "cs-propositional-and-first-order-logic"
+    ],
+    "answer": "B",
+    "page": 2
+  },
+  {
+    "n": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which of the following is TRUE?"
+    ],
+    "options": {
+      "A": "Every relation in 3NF is also in BCNF",
+      "B": "A relation $R$ is in 3NF if every non-prime attribute of $R$ is fully functionally dependent on every key of $R$",
+      "C": "Every relation in BCNF is also in 3NF",
+      "D": "No relation can be in both BCNF and 3NF"
+    },
+    "topics": [
+      "cs-normal-forms"
+    ],
+    "answer": "C",
+    "page": 2
+  },
+  {
+    "n": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "What will be the output of the following C program segment?",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "char inChar = 'A';\nswitch (inChar) {\ncase 'A': printf(\"Choice A\\n\");\ncase 'B':\ncase 'C': printf(\"Choice B\");\ncase 'D':\ncase 'E':\ndefault: printf(\" No Choice\");\n}"
+      }
+    ],
+    "options": {
+      "A": "No Choice",
+      "B": "Choice A",
+      "C": "Choice A\nChoice B No Choice",
+      "D": "Program gives no output as it is erroneous"
+    },
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": "C",
+    "page": 2
+  },
+  {
+    "n": 4,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Assuming $P \\neq NP$, which of the following is TRUE?"
+    ],
+    "options": {
+      "A": "NP-complete = NP",
+      "B": "NP-complete $\\cap$ P = $\\emptyset$",
+      "C": "NP-hard = NP",
+      "D": "P = NP-complete"
+    },
+    "topics": [
+      "cs-turing-machines-and-undecidability"
+    ],
+    "answer": "B",
+    "page": 2
+  },
+  {
+    "n": 5,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The worst case running time to search for an element in a balanced binary search tree with $n 2^n$ elements is"
+    ],
+    "options": {
+      "A": "$\\Theta (n \\log n)$",
+      "B": "$\\Theta (n 2^n)$",
+      "C": "$\\Theta (n)$",
+      "D": "$\\Theta (\\log n)$"
+    },
+    "topics": [
+      "cs-binary-search-trees",
+      "cs-asymptotic-worst-case-time-and-space-complexity"
+    ],
+    "answer": "C",
+    "page": 2
+  },
+  {
+    "n": 6,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The truth table\n\n| $X$ | $Y$ | $f(X, Y)$ |\n| :---: | :---: | :---: |\n| 0 | 0 | 0 |\n| 0 | 1 | 0 |\n| 1 | 0 | 1 |\n| 1 | 1 | 1 |\n\nrepresents the Boolean function"
+    ],
+    "options": {
+      "A": "$X$",
+      "B": "$X + Y$",
+      "C": "$X \\oplus Y$",
+      "D": "$Y$"
+    },
+    "topics": [
+      "cs-design-of-combinational-and-sequential-circuits"
+    ],
+    "answer": "A",
+    "page": 3
+  },
+  {
+    "n": 7,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The decimal value 0.5 in IEEE single precision floating point representation has"
+    ],
+    "options": {
+      "A": "fraction bits of $000\\dots000$ and exponent value of 0",
+      "B": "fraction bits of $000\\dots000$ and exponent value of $-1$",
+      "C": "fraction bits of $100\\dots000$ and exponent value of 0",
+      "D": "no exact representation"
+    },
+    "topics": [
+      "cs-number-representation-and-arithmetic-fixed-and-floating-poin"
+    ],
+    "answer": "B",
+    "page": 3
+  },
+  {
+    "n": 8,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A process executes the code",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "fork();\nfork();\nfork();"
+      },
+      "The total number of child processes created is"
+    ],
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "7",
+      "D": "8"
+    },
+    "topics": [
+      "cs-system-calls",
+      "cs-processes"
+    ],
+    "answer": "C",
+    "page": 3
+  },
+  {
+    "n": 9,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the function $f(x) = \\sin(x)$ in the interval $x \\in [\\pi/4, 7\\pi/4]$. The number and location(s) of the local minima of this function are"
+    ],
+    "options": {
+      "A": "One, at $\\pi/2$",
+      "B": "One, at $3\\pi/2$",
+      "C": "Two, at $\\pi/2$ and $3\\pi/2$",
+      "D": "Two, at $\\pi/4$ and $3\\pi/2$"
+    },
+    "topics": [
+      "cs-maxima-and-minima"
+    ],
+    "answer": "D",
+    "page": 3
+  },
+  {
+    "n": 10,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The protocol data unit (PDU) for the application layer in the Internet stack is"
+    ],
+    "options": {
+      "A": "Segment",
+      "B": "Datagram",
+      "C": "Message",
+      "D": "Frame"
+    },
+    "topics": [
+      "cs-principles-of-layering"
+    ],
+    "answer": "C",
+    "page": 3
+  },
+  {
+    "n": 11,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Let $A$ be the $2 \\times 2$ matrix with elements $a_{11} = a_{12} = a_{21} = +1$ and $a_{22} = -1$. Then the eigenvalues of the matrix $A^{19}$ are"
+    ],
+    "options": {
+      "A": "1024 and $-1024$",
+      "B": "$1024\\sqrt{2}$ and $-1024\\sqrt{2}$",
+      "C": "$4\\sqrt{2}$ and $-4\\sqrt{2}$",
+      "D": "$512\\sqrt{2}$ and $-512\\sqrt{2}$"
+    },
+    "topics": [
+      "cs-eigenvalues-and-eigenvectors"
+    ],
+    "answer": "D",
+    "page": 3
+  },
+  {
+    "n": 12,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "What is the complement of the language accepted by the NFA shown below? Assume $\\Sigma = \\{a\\}$ and $\\epsilon$ is the empty string.",
+      {
+        "type": "image",
+        "assetId": "cs12_q12"
+      }
+    ],
+    "options": {
+      "A": "$\\emptyset$",
+      "B": "$\\{\\epsilon\\}$",
+      "C": "$a^*$",
+      "D": "$\\{a, \\epsilon\\}$"
+    },
+    "topics": [
+      "cs-regular-expressions-and-finite-automata"
+    ],
+    "answer": "B",
+    "page": 3
+  },
+  {
+    "n": 13,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "What is the correct translation of the following statement into mathematical logic?\n\n“Some real numbers are rational”"
+    ],
+    "options": {
+      "A": "$\\exists x (\\text{real}(x) \\lor \\text{rational}(x))$",
+      "B": "$\\forall x (\\text{real}(x) \\to \\text{rational}(x))$",
+      "C": "$\\exists x (\\text{real}(x) \\land \\text{rational}(x))$",
+      "D": "$\\exists x (\\text{rational}(x) \\to \\text{real}(x))$"
+    },
+    "topics": [
+      "cs-propositional-and-first-order-logic"
+    ],
+    "answer": "C",
+    "page": 4
+  },
+  {
+    "n": 14,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Given the basic ER and relational models, which of the following is INCORRECT?"
+    ],
+    "options": {
+      "A": "An attribute of an entity can have more than one value",
+      "B": "An attribute of an entity can be composite",
+      "C": "In a row of a relational table, an attribute can have more than one value",
+      "D": "In a row of a relational table, an attribute can have exactly one value or a NULL value"
+    },
+    "topics": [
+      "cs-er-model"
+    ],
+    "answer": "C",
+    "page": 4
+  },
+  {
+    "n": 15,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which of the following statements are TRUE about an SQL query?\n\n- **P:** An SQL query can contain a `HAVING` clause even if it does not have a `GROUP BY` clause\n- **Q:** An SQL query can contain a `HAVING` clause only if it has a `GROUP BY` clause\n- **R:** All attributes used in the `GROUP BY` clause must appear in the `SELECT` clause\n- **S:** Not all attributes used in the `GROUP BY` clause need to appear in the `SELECT` clause"
+    ],
+    "options": {
+      "A": "P and R",
+      "B": "P and S",
+      "C": "Q and R",
+      "D": "Q and S"
+    },
+    "topics": [
+      "cs-sql"
+    ],
+    "answer": "C",
+    "page": 4
+  },
+  {
+    "n": 16,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The recurrence relation capturing the optimal execution time of the Towers of Hanoi problem with $n$ discs is"
+    ],
+    "options": {
+      "A": "$T(n) = 2T(n - 2) + 2$",
+      "B": "$T(n) = 2T(n - 1) + n$",
+      "C": "$T(n) = 2T(n/2) + 1$",
+      "D": "$T(n) = 2T(n - 1) + 1$"
+    },
+    "topics": [
+      "cs-combinatorics-counting-recurrence-relations-generating-funct",
+      "cs-recursion"
+    ],
+    "answer": "D",
+    "page": 4
+  },
+  {
+    "n": 17,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Let $G$ be a simple undirected planar graph on 10 vertices with 15 edges. If $G$ is a connected graph, then the number of bounded faces in any embedding of $G$ on the plane is equal to"
+    ],
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+    },
+    "topics": [
+      "cs-graphs-connectivity-matching-colouring"
+    ],
+    "answer": "D",
+    "page": 4
+  },
+  {
+    "n": 18,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Let $W(n)$ and $A(n)$ denote respectively, the worst case and average case running time of an algorithm executed on an input of size $n$. Which of the following is ALWAYS TRUE?"
+    ],
+    "options": {
+      "A": "$A(n) = \\Omega (W(n))$",
+      "B": "$A(n) = \\Theta (W(n))$",
+      "C": "$A(n) = O (W(n))$",
+      "D": "$A(n) = o (W(n))$"
+    },
+    "topics": [
+      "cs-asymptotic-worst-case-time-and-space-complexity"
+    ],
+    "answer": "C",
+    "page": 4
+  },
+  {
+    "n": 19,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The amount of ROM needed to implement a 4 bit multiplier is"
+    ],
+    "options": {
+      "A": "64 bits",
+      "B": "128 bits",
+      "C": "1 Kbits",
+      "D": "2 Kbits"
+    },
+    "topics": [
+      "cs-design-of-combinational-and-sequential-circuits"
+    ],
+    "answer": "D",
+    "page": 4
+  },
+  {
+    "n": 20,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Register renaming is done in pipelined processors"
+    ],
+    "options": {
+      "A": "as an alternative to register allocation at compile time",
+      "B": "for efficient access to function parameters and local variables",
+      "C": "to handle certain kinds of hazards",
+      "D": "as part of address translation"
+    },
+    "topics": [
+      "cs-instruction-pipelining-and-pipeline-hazards"
+    ],
+    "answer": "C",
+    "page": 4
+  },
+  {
+    "n": 21,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider a random variable $X$ that takes values $+1$ and $-1$ with probability 0.5 each. The values of the cumulative distribution function $F(x)$ at $x = -1$ and $+1$ are"
+    ],
+    "options": {
+      "A": "0 and 0.5",
+      "B": "0 and 1",
+      "C": "0.5 and 1",
+      "D": "0.25 and 0.75"
+    },
+    "topics": [
+      "cs-random-variables"
+    ],
+    "answer": "C",
+    "page": 4
+  },
+  {
+    "n": 22,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which of the following transport layer protocols is used to support electronic mail?"
+    ],
+    "options": {
+      "A": "SMTP",
+      "B": "IP",
+      "C": "TCP",
+      "D": "UDP"
+    },
+    "topics": [
+      "cs-principles-of-layering",
+      "cs-dns-and-http"
+    ],
+    "answer": "C",
+    "page": 5
+  },
+  {
+    "n": 23,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "In the IPv4 addressing format, the number of networks allowed under Class C addresses is"
+    ],
+    "options": {
+      "A": "$2^{14}$",
+      "B": "$2^7$",
+      "C": "$2^{21}$",
+      "D": "$2^{24}$"
+    },
+    "topics": [
+      "cs-cidr-notation"
+    ],
+    "answer": "C",
+    "page": 5
+  },
+  {
+    "n": 24,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which of the following problems are decidable?\n\n1. Does a given program ever produce an output?\n2. If $L$ is a context-free language, then, is $L$ also context-free?\n3. If $L$ is a regular language, then, is $L$ also regular?\n4. If $L$ is a recursive language, then, is $L$ also recursive?"
+    ],
+    "options": {
+      "A": "1, 2, 3, 4",
+      "B": "1, 2",
+      "C": "2, 3, 4",
+      "D": "3, 4"
+    },
+    "topics": [
+      "cs-turing-machines-and-undecidability"
+    ],
+    "answer": "D",
+    "page": 5
+  },
+  {
+    "n": 25,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Given the language $L = \\{ab, aa, baa\\}$, which of the following strings are in $L^*$?\n\n1. $abaabaaabaa$\n2. $aaaabaaaa$\n3. $baaaaabaaaab$\n4. $baaaaabaa$"
+    ],
+    "options": {
+      "A": "1, 2 and 3",
+      "B": "2, 3 and 4",
+      "C": "1, 2 and 4",
+      "D": "1, 3 and 4"
+    },
+    "topics": [
+      "cs-regular-expressions-and-finite-automata"
+    ],
+    "answer": "C",
+    "page": 5
+  },
+  {
+    "n": 26,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Which of the following graphs is isomorphic to the graph shown below?",
+      {
+        "type": "image",
+        "assetId": "cs12_q26_q"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "cs12_q26_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "cs12_q26_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "cs12_q26_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "cs12_q26_d"
+        }
+      ]
+    },
+    "topics": [
+      "cs-graphs"
+    ],
+    "answer": "B",
+    "page": 6
+  },
+  {
+    "n": 27,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following transactions with data items $P$ and $Q$ initialized to zero:",
+      {
+        "type": "code",
+        "language": "text",
+        "value": "T1: read(P);\n    read(Q);\n    if P = 0 then Q := Q + 1;\n    write(Q).\n\nT2: read(Q);\n    read(P);\n    if Q = 0 then P := P + 1;\n    write(P)."
+      },
+      "Any non-serial interleaving of $T1$ and $T2$ for concurrent execution leads to"
+    ],
+    "options": {
+      "A": "a serializable schedule",
+      "B": "a schedule that is not conflict serializable",
+      "C": "a conflict serializable schedule",
+      "D": "a schedule for which a precedence graph cannot be drawn"
+    },
+    "topics": [
+      "cs-transactions-and-concurrency-control"
+    ],
+    "answer": "B",
+    "page": 6
+  },
+  {
+    "n": 28,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The bisection method is applied to compute a zero of the function $f(x) = x^4 - x^3 - x^2 - 4$ in the interval $[1, 9]$. The method converges to a solution after _____ iterations."
+    ],
+    "options": {
+      "A": "1",
+      "B": "3",
+      "C": "5",
+      "D": "7"
+    },
+    "topics": [
+      "cs-limits-continuity-and-differentiability"
+    ],
+    "answer": "B",
+    "page": 6
+  },
+  {
+    "n": 29,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Let $G$ be a weighted graph with edge weights greater than one and $G'$ be the graph constructed by squaring the weights of edges in $G$. Let $T$ and $T'$ be the minimum spanning trees of $G$ and $G'$, respectively, with total weights $t$ and $t'$. Which of the following statements is TRUE?"
+    ],
+    "options": {
+      "A": "$T' = T$ with total weight $t' = t^2$",
+      "B": "$T' = T$ with total weight $t' < t^2$",
+      "C": "$T' \\neq T$ but total weight $t' = t^2$",
+      "D": "None of the above"
+    },
+    "topics": [
+      "cs-minimum-spanning-trees"
+    ],
+    "answer": "B",
+    "page": 6
+  },
+  {
+    "n": 30,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "What is the minimal form of the Karnaugh map shown below? Assume that $X$ denotes a don’t care term.",
+      {
+        "type": "image",
+        "assetId": "cs12_q30"
+      }
+    ],
+    "options": {
+      "A": "$\\bar{b}\\bar{d}$",
+      "B": "$\\bar{b}\\bar{d} + \\bar{b}\\bar{c}$",
+      "C": "$\\bar{b}\\bar{d} + a\\bar{b}\\bar{c}d$",
+      "D": "$\\bar{b}\\bar{d} + \\bar{b}\\bar{c} + \\bar{c}\\bar{d}$"
+    },
+    "topics": [
+      "cs-karnaugh-map"
+    ],
+    "answer": "B",
+    "page": 7
+  },
+  {
+    "n": 31,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the 3 processes, $P_1$, $P_2$ and $P_3$ shown in the table.\n\n| Process | Arrival time | Time Units Required |\n| :--- | :---: | :---: |\n| $P_1$ | 0 | 5 |\n| $P_2$ | 1 | 7 |\n| $P_3$ | 3 | 4 |\n\nThe completion order of the 3 processes under the policies FCFS and RR2 (round robin scheduling with CPU quantum of 2 time units) are"
+    ],
+    "options": {
+      "A": "FCFS: $P_1, P_2, P_3$ | RR2: $P_1, P_2, P_3$",
+      "B": "FCFS: $P_1, P_3, P_2$ | RR2: $P_1, P_3, P_2$",
+      "C": "FCFS: $P_1, P_2, P_3$ | RR2: $P_1, P_3, P_2$",
+      "D": "FCFS: $P_1, P_3, P_2$ | RR2: $P_1, P_2, P_3$"
+    },
+    "topics": [
+      "cs-cpu-and-i-o-scheduling"
+    ],
+    "answer": "C",
+    "page": 7
+  },
+  {
+    "n": 32,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "`Fetch_And_Add(X, i)` is an atomic Read-Modify-Write instruction that reads the value of memory location $X$, increments it by the value $i$, and returns the old value of $X$. It is used in the pseudocode shown below to implement a busy-wait lock. $L$ is an unsigned integer shared variable initialized to 0. The value of 0 corresponds to lock being available, while any non-zero value corresponds to the lock being not available.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "AcquireLock(L) {\n    while (Fetch_And_Add(L, 1))\n        L = 1;\n}\n\nReleaseLock(L) {\n    L = 0;\n}"
+      },
+      "This implementation"
+    ],
+    "options": {
+      "A": "fails as $L$ can overflow",
+      "B": "fails as $L$ can take on a non-zero value when the lock is actually available",
+      "C": "works correctly but may starve some processes",
+      "D": "works correctly without starvation"
+    },
+    "topics": [
+      "cs-concurrency-and-synchronization"
+    ],
+    "answer": "B",
+    "page": 7
+  },
+  {
+    "n": 33,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Suppose a fair six-sided die is rolled once. If the value on the die is 1, 2, or 3, the die is rolled a second time. What is the probability that the sum total of values that turn up is at least 6?"
+    ],
+    "options": {
+      "A": "10/21",
+      "B": "5/12",
+      "C": "2/3",
+      "D": "1/6"
+    },
+    "topics": [
+      "cs-conditional-probability-and-bayes-theorem"
+    ],
+    "answer": "B",
+    "page": 7
+  },
+  {
+    "n": 34,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "An Internet Service Provider (ISP) has the following chunk of CIDR-based IP addresses available with it: `245.248.128.0/20`. The ISP wants to give half of this chunk of addresses to Organization A, and a quarter to Organization B, while retaining the remaining with itself. Which of the following is a valid allocation of addresses to A and B?"
+    ],
+    "options": {
+      "A": "245.248.136.0/21 and 245.248.128.0/22",
+      "B": "245.248.128.0/21 and 245.248.128.0/22",
+      "C": "245.248.132.0/22 and 245.248.132.0/21",
+      "D": "245.248.136.0/24 and 245.248.132.0/21"
+    },
+    "topics": [
+      "cs-cidr-notation"
+    ],
+    "answer": "A",
+    "page": 8
+  },
+  {
+    "n": 35,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Suppose a circular queue of capacity $(n - 1)$ elements is implemented with an array of $n$ elements. Assume that the insertion and deletion operations are carried out using `REAR` and `FRONT` as array index variables, respectively. Initially, `REAR = FRONT = 0`. The conditions to detect queue full and queue empty are"
+    ],
+    "options": {
+      "A": "full: `(REAR + 1) mod n == FRONT`, empty: `REAR == FRONT`",
+      "B": "full: `(REAR + 1) mod n == FRONT`, empty: `(FRONT + 1) mod n == REAR`",
+      "C": "full: `REAR == FRONT`, empty: `(REAR + 1) mod n == FRONT`",
+      "D": "full: `(FRONT + 1) mod n == REAR`, empty: `REAR == FRONT`"
+    },
+    "topics": [
+      "cs-queues"
+    ],
+    "answer": "A",
+    "page": 8
+  },
+  {
+    "n": 36,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the program given below, in a block-structured pseudo-language with lexical scoping and nesting of procedures permitted.",
+      {
+        "type": "code",
+        "language": "text",
+        "value": "Program main;\n   Var ...\n\n   Procedure A1;\n      Var ...\n      Call A2;\n   End A1\n\n   Procedure A2;\n      Var ...\n\n      Procedure A21;\n         Var ...\n         Call A1;\n      End A21\n\n      Call A21;\n   End A2\n\n   Call A1;\nEnd main."
+      },
+      "Consider the calling chain: $\\text{Main} \\to A1 \\to A2 \\to A21 \\to A1$\n\nThe correct set of activation records along with their access links is given by"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "cs12_q36_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "cs12_q36_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "cs12_q36_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "cs12_q36_d"
+        }
+      ]
+    },
+    "topics": [
+      "cs-runtime-environments"
+    ],
+    "answer": "D",
+    "page": 9
+  },
+  {
+    "n": 37,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "How many onto (or surjective) functions are there from an $n$-element ($n \\ge 2$) set to a 2-element set?"
+    ],
+    "options": {
+      "A": "$2^n$",
+      "B": "$2^n - 1$",
+      "C": "$2^n - 2$",
+      "D": "$2(2^n - 2)$"
+    },
+    "topics": [
+      "cs-sets-relations-functions-partial-orders-and-lattices"
+    ],
+    "answer": "C",
+    "page": 10
+  },
+  {
+    "n": 38,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Let $G$ be a complete undirected graph on 6 vertices. If vertices of $G$ are labeled, then the number of distinct cycles of length 4 in $G$ is equal to"
+    ],
+    "options": {
+      "A": "15",
+      "B": "30",
+      "C": "90",
+      "D": "360"
+    },
+    "topics": [
+      "cs-graphs-connectivity-matching-colouring"
+    ],
+    "answer": "B",
+    "page": 10
+  },
+  {
+    "n": 39,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A list of $n$ strings, each of length $n$, is sorted into lexicographic order using the merge-sort algorithm. The worst case running time of this computation is"
+    ],
+    "options": {
+      "A": "$O(n \\log n)$",
+      "B": "$O(n^2 \\log n)$",
+      "C": "$O(n^2 + \\log n)$",
+      "D": "$O(n^2)$"
+    },
+    "topics": [
+      "cs-sorting",
+      "cs-asymptotic-worst-case-time-and-space-complexity"
+    ],
+    "answer": "B",
+    "page": 10
+  },
+  {
+    "n": 40,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the directed graph shown in the figure below. There are multiple shortest paths between vertices S and T. Which one will be reported by Dijkstra’s shortest path algorithm? Assume that, in any iteration, the shortest path to a vertex $v$ is updated only when a strictly shorter path to $v$ is discovered.",
+      {
+        "type": "image",
+        "assetId": "cs12_q40"
+      }
+    ],
+    "options": {
+      "A": "SDT",
+      "B": "SBDT",
+      "C": "SACDT",
+      "D": "SACET"
+    },
+    "topics": [
+      "cs-shortest-paths"
+    ],
+    "answer": "D",
+    "page": 10
+  },
+  {
+    "n": 41,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A file system with 300 GByte disk uses a file descriptor with 8 direct block addresses, 1 indirect block address and 1 doubly indirect block address. The size of each disk block is 128 Bytes and the size of each disk block address is 8 Bytes. The maximum possible file size in this file system is"
+    ],
+    "options": {
+      "A": "3 KBytes",
+      "B": "35 KBytes",
+      "C": "280 KBytes",
+      "D": "dependent on the size of the disk"
+    },
+    "topics": [
+      "cs-file-systems"
+    ],
+    "answer": "B",
+    "page": 10
+  },
+  {
+    "n": 42,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the virtual page reference string\n\n$$1, 2, 3, 2, 4, 1, 3, 2, 4, 1$$\n\non a demand paged virtual memory system running on a computer system that has main memory size of 3 page frames which are initially empty. Let LRU, FIFO and OPTIMAL denote the number of page faults under the corresponding page replacement policy. Then"
+    ],
+    "options": {
+      "A": "OPTIMAL < LRU < FIFO",
+      "B": "OPTIMAL < FIFO < LRU",
+      "C": "OPTIMAL = LRU",
+      "D": "OPTIMAL = FIFO"
+    },
+    "topics": [
+      "cs-memory-management-and-virtual-memory"
+    ],
+    "answer": "B",
+    "page": 10
+  },
+  {
+    "n": 43,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Suppose $R_1(A, B)$ and $R_2(C, D)$ are two relation schemas. Let $r_1$ and $r_2$ be the corresponding relation instances. $B$ is a foreign key that refers to $C$ in $R_2$. If data in $r_1$ and $r_2$ satisfy referential integrity constraints, which of the following is ALWAYS TRUE?"
+    ],
+    "options": {
+      "A": "$\\Pi_B(r_1) - \\Pi_C(r_2) = \\emptyset$",
+      "B": "$\\Pi_C(r_2) - \\Pi_B(r_1) = \\emptyset$",
+      "C": "$\\Pi_B(r_1) = \\Pi_C(r_2)$",
+      "D": "$\\Pi_B(r_1) - \\Pi_C(r_2) \\neq \\emptyset$"
+    },
+    "topics": [
+      "cs-integrity-constraints",
+      "cs-relational-algebra"
+    ],
+    "answer": "A",
+    "page": 10
+  },
+  {
+    "n": 44,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider a source computer ($S$) transmitting a file of size $10^6$ bits to a destination computer ($D$) over a network of two routers ($R_1$ and $R_2$) and three links ($L_1, L_2,$ and $L_3$). $L_1$ connects $S$ to $R_1$; $L_2$ connects $R_1$ to $R_2$; and $L_3$ connects $R_2$ to $D$. Let each link be of length 100 km. Assume signals travel over each link at a speed of $10^8$ meters per second. Assume that the link bandwidth on each link is 1 Mbps. Let the file be broken down into 1000 packets each of size 1000 bits. Find the total sum of transmission and propagation delays in transmitting the file from $S$ to $D$?"
+    ],
+    "options": {
+      "A": "1005 ms",
+      "B": "1010 ms",
+      "C": "3000 ms",
+      "D": "3003 ms"
+    },
+    "topics": [
+      "cs-packet-switching",
+      "cs-performance-metrics"
+    ],
+    "answer": "A",
+    "page": 11
+  },
+  {
+    "n": 45,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider an instance of TCP’s Additive Increase Multiplicative Decrease (AIMD) algorithm where the window size at the start of the slow start phase is 2 MSS and the threshold at the start of the first transmission is 8 MSS. Assume that a timeout occurs during the fifth transmission. Find the congestion window size at the end of the tenth transmission."
+    ],
+    "options": {
+      "A": "8 MSS",
+      "B": "14 MSS",
+      "C": "7 MSS",
+      "D": "12 MSS"
+    },
+    "topics": [
+      "cs-congestion-control"
+    ],
+    "answer": "C",
+    "page": 11
+  },
+  {
+    "n": 46,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the set of strings on $\\{0,1\\}$ in which, every substring of 3 symbols has at most two zeros. For example, 001110 and 011001 are in the language, but 100010 is not. All strings of length less than 3 are also in the language. A partially completed DFA that accepts this language is shown below.",
+      {
+        "type": "image",
+        "assetId": "cs12_q46_q"
+      },
+      "The missing arcs in the DFA are"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "cs12_q46_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "cs12_q46_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "cs12_q46_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "cs12_q46_d"
+        }
+      ]
+    },
+    "topics": [
+      "cs-regular-expressions-and-finite-automata"
+    ],
+    "answer": "D",
+    "page": 11
+  },
+  {
+    "n": 47,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The height of a tree is defined as the number of edges on the longest path in the tree. The function shown in the pseudocode below is invoked as `height(root)` to compute the height of a binary tree rooted at the tree pointer `root`.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "int height (treeptr n) {\n    if (n == NULL) return -1;\n    if (n->left == NULL)\n        if (n->right == NULL) return 0;\n        else return /* Box 1 */; \n    else {\n        h1 = height(n->left);\n        if (n->right == NULL) return (1 + h1);\n        else {\n            h2 = height(n->right);\n            return /* Box 2 */;\n        }\n    }\n}"
+      },
+      "The appropriate expressions for the two boxes B1 and B2 are"
+    ],
+    "options": {
+      "A": "B1: `(1 + height(n->right))` | B2: `(1 + max(h1, h2))`",
+      "B": "B1: `(height(n->right))` | B2: `(1 + max(h1, h2))`",
+      "C": "B1: `height(n->right)` | B2: `max(h1, h2)`",
+      "D": "B1: `(1 + height(n->right))` | B2: `max(h1, h2)`"
+    },
+    "topics": [
+      "cs-trees",
+      "cs-recursion"
+    ],
+    "answer": "A",
+    "page": 12
+  },
+  {
+    "n": 48,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "**Common Data for Questions 48 and 49:**\n\nConsider the following C code segment.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "int a, b, c = 0;\n\nvoid prtFun(void);\nmain() {\n    static int a = 1;               /* Line 1 */\n    prtFun();\n    a += 1;\n    prtFun();\n    printf(\"\\n %d  %d\", a, b);\n}\n\nvoid prtFun(void) {\n    static int a = 2;              /* Line 2 */\n    int b = 1;\n    a += ++b;\n    printf(\"\\n %d  %d\", a, b);\n}"
+      },
+      "What output will be generated by the given code segment?"
+    ],
+    "options": {
+      "A": "3 1\n4 1\n4 2",
+      "B": "4 2\n6 1\n6 1",
+      "C": "4 2\n6 2\n2 0",
+      "D": "3 1\n5 2\n5 2"
+    },
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": "C",
+    "page": 13
+  },
+  {
+    "n": 49,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "**Common Data for Questions 48 and 49:**\n\nConsider the following C code segment.",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "int a, b, c = 0;\n\nvoid prtFun(void);\nmain() {\n    static int a = 1;               /* Line 1 */\n    prtFun();\n    a += 1;\n    prtFun();\n    printf(\"\\n %d  %d\", a, b);\n}\n\nvoid prtFun(void) {\n    static int a = 2;              /* Line 2 */\n    int b = 1;\n    a += ++b;\n    printf(\"\\n %d  %d\", a, b);\n}"
+      },
+      "What output will be generated by the given code segment if:\n- Line 1 is replaced by `auto int a = 1;`\n- Line 2 is replaced by `register int a = 2;`"
+    ],
+    "options": {
+      "A": "3 1\n4 1\n4 2",
+      "B": "4 2\n6 1\n6 1",
+      "C": "4 2\n6 2\n2 0",
+      "D": "4 2\n4 2\n2 0"
+    },
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": "D",
+    "page": 13
+  },
+  {
+    "n": 50,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "**Common Data for Questions 50 and 51:**\n\nConsider the following relations A, B and C:\n\n**Relation A:**\n\n| Id | Name | Age |\n| :---: | :---: | :---: |\n| 12 | Arun | 60 |\n| 15 | Shreya | 24 |\n| 99 | Rohit | 11 |\n\n**Relation B:**\n\n| Id | Name | Age |\n| :---: | :---: | :---: |\n| 15 | Shreya | 24 |\n| 25 | Hari | 40 |\n| 98 | Rohit | 20 |\n| 99 | Rohit | 11 |\n\n**Relation C:**\n\n| Id | Phone | Area |\n| :---: | :---: | :---: |\n| 10 | 2200 | 02 |\n| 99 | 2100 | 01 |\n\nHow many tuples does the result of the following relational algebra expression contain? Assume that the schema of $A \\cup B$ is the same as that of $A$.\n\n$$(A \\cup B) \\bowtie_{A.Id > 40 \\lor C.Id < 15} C$$"
+    ],
+    "options": {
+      "A": "7",
+      "B": "4",
+      "C": "5",
+      "D": "9"
+    },
+    "topics": [
+      "cs-relational-algebra"
+    ],
+    "answer": "A",
+    "page": 14
+  },
+  {
+    "n": 51,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "**Common Data for Questions 50 and 51:**\n\nConsider the following relations A, B and C:\n\n**Relation A:**\n\n| Id | Name | Age |\n| :---: | :---: | :---: |\n| 12 | Arun | 60 |\n| 15 | Shreya | 24 |\n| 99 | Rohit | 11 |\n\n**Relation B:**\n\n| Id | Name | Age |\n| :---: | :---: | :---: |\n| 15 | Shreya | 24 |\n| 25 | Hari | 40 |\n| 98 | Rohit | 20 |\n| 99 | Rohit | 11 |\n\n**Relation C:**\n\n| Id | Phone | Area |\n| :---: | :---: | :---: |\n| 10 | 2200 | 02 |\n| 99 | 2100 | 01 |\n\nHow many tuples does the result of the following SQL query contain?",
+      {
+        "type": "code",
+        "language": "sql",
+        "value": "SELECT A.Id\nFROM A\nWHERE A.Age > ALL (SELECT B.Age\n                  FROM B\n                  WHERE B.Name = 'Arun')"
+      }
+    ],
+    "options": {
+      "A": "4",
+      "B": "3",
+      "C": "0",
+      "D": "1"
+    },
+    "topics": [
+      "cs-sql"
+    ],
+    "answer": "B",
+    "page": 14
+  },
+  {
+    "n": 52,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "**Statement for Linked Answer Questions 52 and 53:**\n\nFor the grammar below, a partial LL(1) parsing table is also presented along with the grammar. Entries that need to be filled are indicated as E1, E2, and E3. $\\epsilon$ is the empty string, $\\$$ indicates end of input, and $|$ separates alternate right hand sides of productions.\n\n$$S \\to aAbB \\mid bAaB \\mid \\epsilon$$\n$$A \\to S$$\n$$B \\to S$$\n\n| | a | b | $ |\n| :--- | :--- | :--- | :--- |\n| **S** | E1 | E2 | $S \\to \\epsilon$ |\n| **A** | $A \\to S$ | $A \\to S$ | error |\n| **B** | $B \\to S$ | $B \\to S$ | E3 |\n\nThe FIRST and FOLLOW sets for the non-terminals A and B are"
+    ],
+    "options": {
+      "A": "$\\text{FIRST}(A) = \\{a, b, \\epsilon\\} = \\text{FIRST}(B)$, $\\text{FOLLOW}(A) = \\{a, b\\}$, $\\text{FOLLOW}(B) = \\{a, b, \\$\\}$",
+      "B": "$\\text{FIRST}(A) = \\{a, b, \\$\\}$, $\\text{FIRST}(B) = \\{a, b, \\epsilon\\}$, $\\text{FOLLOW}(A) = \\{a, b\\}$, $\\text{FOLLOW}(B) = \\{\\$\\}$",
+      "C": "$\\text{FIRST}(A) = \\{a, b, \\epsilon\\} = \\text{FIRST}(B)$, $\\text{FOLLOW}(A) = \\{a, b\\}$, $\\text{FOLLOW}(B) = \\emptyset$",
+      "D": "$\\text{FIRST}(A) = \\{a, b\\} = \\text{FIRST}(B)$, $\\text{FOLLOW}(A) = \\{a, b\\}$, $\\text{FOLLOW}(B) = \\{a, b\\}$"
+    },
+    "topics": [
+      "cs-parsing"
+    ],
+    "answer": "A",
+    "page": 15
+  },
+  {
+    "n": 53,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "**Statement for Linked Answer Questions 52 and 53:**\n\nFor the grammar below, a partial LL(1) parsing table is also presented along with the grammar. Entries that need to be filled are indicated as E1, E2, and E3. $\\epsilon$ is the empty string, $\\$$ indicates end of input, and $|$ separates alternate right hand sides of productions.\n\n$$S \\to aAbB \\mid bAaB \\mid \\epsilon$$\n$$A \\to S$$\n$$B \\to S$$\n\n| | a | b | $ |\n| :--- | :--- | :--- | :--- |\n| **S** | E1 | E2 | $S \\to \\epsilon$ |\n| **A** | $A \\to S$ | $A \\to S$ | error |\n| **B** | $B \\to S$ | $B \\to S$ | E3 |\n\nThe appropriate entries for E1, E2, and E3 are"
+    ],
+    "options": {
+      "A": "E1: $S \\to aAbB, A \\to S$ | E2: $S \\to bAaB, B \\to S$ | E3: $B \\to S$",
+      "B": "E1: $S \\to aAbB, S \\to \\epsilon$ | E2: $S \\to bAaB, S \\to \\epsilon$ | E3: $S \\to \\epsilon$",
+      "C": "E1: $S \\to aAbB, S \\to \\epsilon$ | E2: $S \\to bAaB, S \\to \\epsilon$ | E3: $B \\to S$",
+      "D": "E1: $A \\to S, S \\to \\epsilon$ | E2: $B \\to S, S \\to \\epsilon$ | E3: $B \\to S$"
+    },
+    "topics": [
+      "cs-parsing"
+    ],
+    "answer": "C",
+    "page": 15
+  },
+  {
+    "n": 54,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "**Statement for Linked Answer Questions 54 and 55:**\n\nA computer has a 256 KByte, 4-way set associative, write back data cache with block size of 32 Bytes. The processor sends 32 bit addresses to the cache controller. Each cache tag directory entry contains, in addition to address tag, 2 valid bits, 1 modified bit and 1 replacement bit.\n\nThe number of bits in the tag field of an address is"
+    ],
+    "options": {
+      "A": "11",
+      "B": "14",
+      "C": "16",
+      "D": "27"
+    },
+    "topics": [
+      "cs-cache-memory-mapping"
+    ],
+    "answer": "C",
+    "page": 15
+  },
+  {
+    "n": 55,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "**Statement for Linked Answer Questions 54 and 55:**\n\nA computer has a 256 KByte, 4-way set associative, write back data cache with block size of 32 Bytes. The processor sends 32 bit addresses to the cache controller. Each cache tag directory entry contains, in addition to address tag, 2 valid bits, 1 modified bit and 1 replacement bit.\n\nThe size of the cache tag directory is"
+    ],
+    "options": {
+      "A": "160 Kbits",
+      "B": "136 Kbits",
+      "C": "40 Kbits",
+      "D": "32 Kbits"
+    },
+    "topics": [
+      "cs-cache-memory-mapping"
+    ],
+    "answer": "A",
+    "page": 15
+  },
+  {
+    "n": 56,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The cost function for a product in a firm is given by $5q^2$, where $q$ is the amount of production. The firm can sell the product at a market price of 50 per unit. The number of units to be produced by the firm such that the profit is maximized is"
+    ],
+    "options": {
+      "A": "5",
+      "B": "10",
+      "C": "15",
+      "D": "25"
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "A",
+    "page": 16
+  },
+  {
+    "n": 57,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Choose the most appropriate alternative from the options given below to complete the following sentence:\n\nDespite several _________ the mission succeeded in its attempt to resolve the conflict."
+    ],
+    "options": {
+      "A": "attempts",
+      "B": "setbacks",
+      "C": "meetings",
+      "D": "delegations"
+    },
+    "topics": [
+      "ga-basic-vocabulary-words-idioms-and-phrases-in-context"
+    ],
+    "answer": "B",
+    "page": 16
+  },
+  {
+    "n": 58,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which one of the following options is the closest in meaning to the word given below?\n\n**Mitigate**"
+    ],
+    "options": {
+      "A": "Diminish",
+      "B": "Divulge",
+      "C": "Dedicate",
+      "D": "Denote"
+    },
+    "topics": [
+      "ga-basic-vocabulary-words-idioms-and-phrases-in-context"
+    ],
+    "answer": "A",
+    "page": 16
+  },
+  {
+    "n": 59,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Choose the grammatically INCORRECT sentence:"
+    ],
+    "options": {
+      "A": "They gave us the money back less the service charges of Three Hundred rupees.",
+      "B": "This country’s expenditure is not less than that of Bangladesh.",
+      "C": "The committee initially asked for a funding of Fifty Lakh rupees, but later settled for a lesser sum.",
+      "D": "This country’s expenditure on educational reforms is very less."
+    },
+    "topics": [
+      "ga-basic-english-grammar-tenses-articles-adjectives-preposition"
+    ],
+    "answer": "D",
+    "page": 16
+  },
+  {
+    "n": 60,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Choose the most appropriate alternative from the options given below to complete the following sentence:\n\nSuresh’s dog is the one _________ was hurt in the stampede."
+    ],
+    "options": {
+      "A": "that",
+      "B": "which",
+      "C": "who",
+      "D": "whom"
+    },
+    "topics": [
+      "ga-basic-english-grammar-tenses-articles-adjectives-preposition"
+    ],
+    "answer": "A",
+    "page": 16
+  },
+  {
+    "n": 61,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Wanted Temporary, Part-time persons for the post of Field Interviewer to conduct personal interviews to collect and collate economic data. Requirements: High School-pass, must be available for Day, Evening and Saturday work. Transportation paid, expenses reimbursed.\n\nWhich one of the following is the best inference from the above advertisement?"
+    ],
+    "options": {
+      "A": "Gender-discriminatory",
+      "B": "Xenophobic",
+      "C": "Not designed to make the post attractive",
+      "D": "Not gender-discriminatory"
+    },
+    "topics": [
+      "ga-reading-and-comprehension"
+    ],
+    "answer": "D",
+    "page": 16
+  },
+  {
+    "n": 62,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A political party orders an arch for the entrance to the ground in which the annual convention is being held. The profile of the arch follows the equation $y = 2x - 0.1x^2$ where $y$ is the height of the arch in meters. The maximum possible height of the arch is"
+    ],
+    "options": {
+      "A": "8 meters",
+      "B": "10 meters",
+      "C": "12 meters",
+      "D": "14 meters"
+    },
+    "topics": [
+      "ga-mensuration-and-geometry",
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "B",
+    "page": 16
+  },
+  {
+    "n": 63,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "An automobile plant contracted to buy shock absorbers from two suppliers X and Y. X supplies 60% and Y supplies 40% of the shock absorbers. All shock absorbers are subjected to a quality test. The ones that pass the quality test are considered reliable. Of X’s shock absorbers, 96% are reliable. Of Y’s shock absorbers, 72% are reliable.\n\nThe probability that a randomly chosen shock absorber, which is found to be reliable, is made by Y is"
+    ],
+    "options": {
+      "A": "0.288",
+      "B": "0.334",
+      "C": "0.667",
+      "D": "0.720"
+    },
+    "topics": [
+      "ga-elementary-statistics-and-probability"
+    ],
+    "answer": "B",
+    "page": 17
+  },
+  {
+    "n": 64,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Which of the following assertions are CORRECT?\n\n- **P:** Adding 7 to each entry in a list adds 7 to the mean of the list\n- **Q:** Adding 7 to each entry in a list adds 7 to the standard deviation of the list\n- **R:** Doubling each entry in a list doubles the mean of the list\n- **S:** Doubling each entry in a list leaves the standard deviation of the list unchanged"
+    ],
+    "options": {
+      "A": "P, Q",
+      "B": "Q, R",
+      "C": "P, R",
+      "D": "R, S"
+    },
+    "topics": [
+      "ga-elementary-statistics-and-probability"
+    ],
+    "answer": "C",
+    "page": 17
+  },
+  {
+    "n": 65,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Given the sequence of terms: AD, CG, FK, JP, the next term is"
+    ],
+    "options": {
+      "A": "OV",
+      "B": "OW",
+      "C": "PV",
+      "D": "PW"
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "A",
+    "page": 17
+  }
+]

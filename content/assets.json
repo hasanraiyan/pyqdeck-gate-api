@@ -931,6 +931,91 @@
     "altText": "Digital circuit: the input goes directly to one NAND gate and through a NOT gate to a second NAND gate; the two NAND gates are cross-coupled, and the output is taken at the first NAND gate"
   },
   {
+    "id": "cs12_q12",
+    "url": "/static/images/cs12_q12.png",
+    "altText": "State transition diagram of NFA"
+  },
+  {
+    "id": "cs12_q26_a",
+    "url": "/static/images/cs12_q26_a.png",
+    "altText": "Candidate graph option A"
+  },
+  {
+    "id": "cs12_q26_b",
+    "url": "/static/images/cs12_q26_b.png",
+    "altText": "Candidate graph option B"
+  },
+  {
+    "id": "cs12_q26_c",
+    "url": "/static/images/cs12_q26_c.png",
+    "altText": "Candidate graph option C"
+  },
+  {
+    "id": "cs12_q26_d",
+    "url": "/static/images/cs12_q26_d.png",
+    "altText": "Candidate graph option D"
+  },
+  {
+    "id": "cs12_q26_q",
+    "url": "/static/images/cs12_q26_q.png",
+    "altText": "Base undirected graph with 8 vertices"
+  },
+  {
+    "id": "cs12_q30",
+    "url": "/static/images/cs12_q30.png",
+    "altText": "Four-variable Karnaugh map with don't cares"
+  },
+  {
+    "id": "cs12_q36_a",
+    "url": "/static/images/cs12_q36_a.png",
+    "altText": "Activation records and access links option A"
+  },
+  {
+    "id": "cs12_q36_b",
+    "url": "/static/images/cs12_q36_b.png",
+    "altText": "Activation records and access links option B"
+  },
+  {
+    "id": "cs12_q36_c",
+    "url": "/static/images/cs12_q36_c.png",
+    "altText": "Activation records and access links option C"
+  },
+  {
+    "id": "cs12_q36_d",
+    "url": "/static/images/cs12_q36_d.png",
+    "altText": "Activation records and access links option D"
+  },
+  {
+    "id": "cs12_q40",
+    "url": "/static/images/cs12_q40.png",
+    "altText": "Directed weighted graph with source S and target T"
+  },
+  {
+    "id": "cs12_q46_a",
+    "url": "/static/images/cs12_q46_a.png",
+    "altText": "Missing arcs transition matrix option A"
+  },
+  {
+    "id": "cs12_q46_b",
+    "url": "/static/images/cs12_q46_b.png",
+    "altText": "Missing arcs transition matrix option B"
+  },
+  {
+    "id": "cs12_q46_c",
+    "url": "/static/images/cs12_q46_c.png",
+    "altText": "Missing arcs transition matrix option C"
+  },
+  {
+    "id": "cs12_q46_d",
+    "url": "/static/images/cs12_q46_d.png",
+    "altText": "Missing arcs transition matrix option D"
+  },
+  {
+    "id": "cs12_q46_q",
+    "url": "/static/images/cs12_q46_q.png",
+    "altText": "Partially completed DFA state transition diagram"
+  },
+  {
     "id": "cs13_q14",
     "url": "/static/images/cs13_q14.png",
     "altText": "Network topology connecting source S to destination D through two intermediate routers R"
