@@ -130,15 +130,15 @@ export async function auditContent(
                 location: `${loc} (${context})`,
                 message: `Referenced asset "${block.assetId}" is missing from assets.json.`,
               });
-            } else {
-              // Check if physical file exists
+            } else if (!assetEntry.url.startsWith('http://') && !assetEntry.url.startsWith('https://')) {
+              // Check if physical file exists for local static assets
               const filename = path.basename(new URL(assetEntry.url, 'http://dummy.local').pathname);
               if (!existingFiles.has(filename)) {
                 issues.push({
                   severity: 'warning',
                   category: 'asset',
                   location: `${loc} (${context})`,
-                  message: `Asset file "${filename}" for asset "${block.assetId}" not found in public/images.`,
+                  message: `Local asset file "${filename}" for asset "${block.assetId}" not found in public/images.`,
                 });
               }
             }
@@ -312,9 +312,12 @@ export async function auditContent(
       if (!referencedAssetIds.has(a.id)) {
         orphanAssets.push(a.id);
       }
-      const filename = path.basename(new URL(a.url, 'http://dummy.local').pathname);
-      if (!existingFiles.has(filename)) {
-        missingAssets.push(a.id);
+      const isCloudUrl = a.url.startsWith('https://') || a.url.startsWith('http://');
+      if (!isCloudUrl) {
+        const filename = path.basename(new URL(a.url, 'http://dummy.local').pathname);
+        if (!existingFiles.has(filename)) {
+          missingAssets.push(a.id);
+        }
       }
     }
   }
