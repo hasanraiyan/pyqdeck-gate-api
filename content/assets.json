@@ -931,6 +931,21 @@
     "altText": "Digital circuit: the input goes directly to one NAND gate and through a NOT gate to a second NAND gate; the two NAND gates are cross-coupled, and the output is taken at the first NAND gate"
   },
   {
+    "id": "cs13_q14",
+    "url": "/static/images/cs13_q14.png",
+    "altText": "Network topology connecting source S to destination D through two intermediate routers R"
+  },
+  {
+    "id": "cs13_q33",
+    "url": "/static/images/cs13_q33.png",
+    "altText": "DFA state transition diagram with states q0, q1, q2"
+  },
+  {
+    "id": "cs13_q38",
+    "url": "/static/images/cs13_q38.png",
+    "altText": "Access graphs of modules M1 and M2 with methods as filled circles and attributes as unfilled circles"
+  },
+  {
     "id": "cs14s1_q23",
     "url": "/static/images/cs14s1_q23.png",
     "altText": "Directed graph with four vertices P, Q, R, S and directed edges"
