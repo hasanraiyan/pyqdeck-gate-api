@@ -931,6 +931,36 @@
     "altText": "Digital circuit: the input goes directly to one NAND gate and through a NOT gate to a second NAND gate; the two NAND gates are cross-coupled, and the output is taken at the first NAND gate"
   },
   {
+    "id": "cs10_q09",
+    "url": "/static/images/cs10_q09.png",
+    "altText": "4-to-1 Multiplexer circuit diagram for Question 9"
+  },
+  {
+    "id": "cs10_q21",
+    "url": "/static/images/cs10_q21.png",
+    "altText": "Control flow graphs of modules A and B for Question 21"
+  },
+  {
+    "id": "cs10_q31",
+    "url": "/static/images/cs10_q31.png",
+    "altText": "Combinational logic circuit of NOR gates for Question 31"
+  },
+  {
+    "id": "cs10_q32",
+    "url": "/static/images/cs10_q32.png",
+    "altText": "Sequential logic circuit for Question 32"
+  },
+  {
+    "id": "cs10_q48",
+    "url": "/static/images/cs10_q48.png",
+    "altText": "L1, L2 cache and main memory unit connection diagram for Questions 48 and 49"
+  },
+  {
+    "id": "cs10_q54",
+    "url": "/static/images/cs10_q54.png",
+    "altText": "Network topology with 6 routers R1 to R6 for Questions 54 and 55"
+  },
+  {
     "id": "cs11_q13_a",
     "url": "/static/images/cs11_q13_a.png",
     "altText": "XNOR logic circuit option A"

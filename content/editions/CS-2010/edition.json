@@ -1,0 +1,20 @@
+{
+  "paper": "CS",
+  "year": 2010,
+  "totalQuestions": 65,
+  "totalMarks": 100,
+  "organisingInstitute": "IIT Guwahati",
+  "durationMinutes": 180,
+  "documents": [
+    {
+      "kind": "question_paper",
+      "title": "CS 2010 question paper",
+      "officialUrl": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3O2f6poQd0f5jcep8R6K2BEsHu3UzSWqmLxgh"
+    },
+    {
+      "kind": "answer_key",
+      "title": "CS 2010 answer key",
+      "officialUrl": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3O2f6poQd0f5jcep8R6K2BEsHu3UzSWqmLxgh"
+    }
+  ]
+}
