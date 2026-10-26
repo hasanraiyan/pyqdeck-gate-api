@@ -1,0 +1,20 @@
+{
+  "paper": "CS",
+  "year": 2009,
+  "totalQuestions": 60,
+  "totalMarks": 100,
+  "organisingInstitute": "IIT Roorkee",
+  "durationMinutes": 180,
+  "documents": [
+    {
+      "kind": "question_paper",
+      "title": "CS 2009 question paper",
+      "officialUrl": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3lFPp5OqKRb9oBPLa2CiMpf7vq3tlUeH1kEjF"
+    },
+    {
+      "kind": "answer_key",
+      "title": "CS 2009 answer key",
+      "officialUrl": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3lFPp5OqKRb9oBPLa2CiMpf7vq3tlUeH1kEjF"
+    }
+  ]
+}

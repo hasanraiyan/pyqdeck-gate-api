@@ -1,0 +1,1261 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which one of the following is NOT necessarily a property of a Group?"
+    ],
+    "options": {
+      "A": "Commutativity",
+      "B": "Associativity",
+      "C": "Existence of inverse for every element",
+      "D": "Existence of identity"
+    },
+    "topics": [
+      "cs-monoids-groups"
+    ],
+    "answer": "A",
+    "page": 2
+  },
+  {
+    "n": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "What is the chromatic number of an $n$-vertex simple connected graph which does not contain any odd length cycle? Assume $n \\ge 2$."
+    ],
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "$n-1$",
+      "D": "$n$"
+    },
+    "topics": [
+      "cs-graphs-connectivity-matching-colouring"
+    ],
+    "answer": "A",
+    "page": 2
+  },
+  {
+    "n": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which one of the following is TRUE for any simple connected undirected graph with more than 2 vertices?"
+    ],
+    "options": {
+      "A": "No two vertices have the same degree.",
+      "B": "At least two vertices have the same degree.",
+      "C": "At least three vertices have the same degree.",
+      "D": "All vertices have the same degree."
+    },
+    "topics": [
+      "cs-graphs-connectivity-matching-colouring"
+    ],
+    "answer": "B",
+    "page": 2
+  },
+  {
+    "n": 4,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the binary relation $R = \\{(x, y), (x, z), (z, x), (z, y)\\}$ on the set $\\{x, y, z\\}$. Which one of the following is TRUE?"
+    ],
+    "options": {
+      "A": "$R$ is symmetric but NOT antisymmetric.",
+      "B": "$R$ is NOT symmetric but antisymmetric.",
+      "C": "$R$ is both symmetric and antisymmetric.",
+      "D": "$R$ is neither symmetric nor antisymmetric."
+    },
+    "topics": [
+      "cs-sets-relations-functions-partial-orders-and-lattices"
+    ],
+    "answer": "D",
+    "page": 2
+  },
+  {
+    "n": 5,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "$(1217)_8$ is equivalent to"
+    ],
+    "options": {
+      "A": "$(1217)_{16}$",
+      "B": "$(028\\text{F})_{16}$",
+      "C": "$(2297)_{10}$",
+      "D": "$(0\\text{B}17)_{16}$"
+    },
+    "topics": [
+      "cs-number-representation-and-arithmetic-fixed-and-floating-poin"
+    ],
+    "answer": "B",
+    "page": 2
+  },
+  {
+    "n": 6,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "What is the minimum number of gates required to implement the Boolean function $(AB + C)$ if we have to use only 2-input NOR gates?"
+    ],
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "5"
+    },
+    "topics": [
+      "cs-design-of-combinational-and-sequential-circuits"
+    ],
+    "answer": "B",
+    "page": 2
+  },
+  {
+    "n": 7,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "How many $32\\text{K} \\times 1$ RAM chips are needed to provide a memory capacity of $256\\text{ K-bytes}$?"
+    ],
+    "options": {
+      "A": "8",
+      "B": "32",
+      "C": "64",
+      "D": "128"
+    },
+    "topics": [
+      "cs-cache-memory-mapping"
+    ],
+    "answer": "C",
+    "page": 2
+  },
+  {
+    "n": 8,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A CPU generally handles an interrupt by executing an interrupt service routine"
+    ],
+    "options": {
+      "A": "as soon as an interrupt is raised.",
+      "B": "by checking the interrupt register at the end of fetch cycle.",
+      "C": "by checking the interrupt register after finishing the execution of the current instruction.",
+      "D": "by checking the interrupt register at fixed time intervals."
+    },
+    "topics": [
+      "cs-i-o-interface-interrupt-and-dma"
+    ],
+    "answer": "C",
+    "page": 2
+  },
+  {
+    "n": 9,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "In which one of the following page replacement policies, Belady's anomaly may occur?"
+    ],
+    "options": {
+      "A": "FIFO",
+      "B": "Optimal",
+      "C": "LRU",
+      "D": "MRU"
+    },
+    "topics": [
+      "cs-memory-management-and-virtual-memory"
+    ],
+    "answer": "A",
+    "page": 2
+  },
+  {
+    "n": 10,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The essential content(s) in each entry of a page table is/are"
+    ],
+    "options": {
+      "A": "virtual page number.",
+      "B": "page frame number.",
+      "C": "both virtual page number and page frame number.",
+      "D": "access right information."
+    },
+    "topics": [
+      "cs-memory-management-and-virtual-memory"
+    ],
+    "answer": "B",
+    "page": 2
+  },
+  {
+    "n": 11,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "What is the number of swaps required to sort $n$ elements using selection sort, in the worst case?"
+    ],
+    "options": {
+      "A": "$\\Theta(n)$",
+      "B": "$\\Theta(n \\log n)$",
+      "C": "$\\Theta(n^2)$",
+      "D": "$\\Theta(n^2 \\log n)$"
+    },
+    "topics": [
+      "cs-sorting"
+    ],
+    "answer": "A",
+    "page": 2
+  },
+  {
+    "n": 12,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "$$S \\to aSa \\mid bSb \\mid a \\mid b$$",
+      "The language generated by the above grammar over the alphabet $\\{a, b\\}$ is the set of"
+    ],
+    "options": {
+      "A": "all palindromes.",
+      "B": "all odd length palindromes.",
+      "C": "strings that begin and end with the same symbol.",
+      "D": "all even length palindromes."
+    },
+    "topics": [
+      "cs-context-free-grammars-and-push-down-automata"
+    ],
+    "answer": "B",
+    "page": 3
+  },
+  {
+    "n": 13,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which of the following statement(s) is/are correct regarding Bellman-Ford shortest path algorithm?",
+      "P. Always finds a negative weighted cycle, if one exists.\nQ. Finds whether any negative weighted cycle is reachable from the source."
+    ],
+    "options": {
+      "A": "P only",
+      "B": "Q only",
+      "C": "both P and Q",
+      "D": "neither P nor Q"
+    },
+    "topics": [
+      "cs-shortest-paths"
+    ],
+    "answer": "B",
+    "page": 3
+  },
+  {
+    "n": 14,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Let $\\pi_A$ be a problem that belongs to the class NP. Then which one of the following is TRUE?"
+    ],
+    "options": {
+      "A": "There is no polynomial time algorithm for $\\pi_A$.",
+      "B": "If $\\pi_A$ can be solved deterministically in polynomial time, then $\\text{P} = \\text{NP}$.",
+      "C": "If $\\pi_A$ is NP-hard, then it is NP-complete.",
+      "D": "$\\pi_A$ may be undecidable."
+    },
+    "topics": [
+      "cs-turing-machines-and-undecidability"
+    ],
+    "answer": "C",
+    "page": 3
+  },
+  {
+    "n": 15,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which one of the following languages over the alphabet $\\{0, 1\\}$ is described by the regular expression: $(0 + 1)^*0(0 + 1)^*0(0 + 1)^*$ ?"
+    ],
+    "options": {
+      "A": "The set of all strings containing the substring 00.",
+      "B": "The set of all strings containing at most two 0's.",
+      "C": "The set of all strings containing at least two 0's.",
+      "D": "The set of all strings that begin and end with either 0 or 1."
+    },
+    "topics": [
+      "cs-regular-expressions-and-finite-automata"
+    ],
+    "answer": "C",
+    "page": 3
+  },
+  {
+    "n": 16,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which one of the following is FALSE?"
+    ],
+    "options": {
+      "A": "There is a unique minimal DFA for every regular language.",
+      "B": "Every NFA can be converted to an equivalent PDA.",
+      "C": "Complement of every context-free language is recursive.",
+      "D": "Every nondeterministic PDA can be converted to an equivalent deterministic PDA."
+    },
+    "topics": [
+      "cs-context-free-grammars-and-push-down-automata"
+    ],
+    "answer": "D",
+    "page": 3
+  },
+  {
+    "n": 17,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Match all items in Group 1 with correct options from those given in Group 2.",
+      "| Group 1 | Group 2 |\n| :--- | :--- |\n| P. Regular expression | 1. Syntax analysis |\n| Q. Pushdown automata | 2. Code generation |\n| R. Dataflow analysis | 3. Lexical analysis |\n| S. Register allocation | 4. Code Optimization |"
+    ],
+    "options": {
+      "A": "P – 4, Q – 1, R – 2, S – 3",
+      "B": "P – 3, Q – 1, R – 4, S – 2",
+      "C": "P – 3, Q – 4, R – 1, S – 2",
+      "D": "P – 2, Q – 1, R – 4, S – 3"
+    },
+    "topics": [
+      "cs-lexical-analysis"
+    ],
+    "answer": "B",
+    "page": 3
+  },
+  {
+    "n": 18,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the program below:",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "#include <stdio.h>\n\nint fun(int n, int *f_p) {\n    int t, f;\n    if (n <= 1) {\n        *f_p = 1;\n        return 1;\n    }\n    t = fun(n-1, f_p);\n    f = t + *f_p;\n    *f_p = t;\n    return f;\n}\n\nint main() {\n    int x = 15;\n    printf(\"%d\\n\", fun(5, &x));\n    return 0;\n}"
+      },
+      "The value printed is:"
+    ],
+    "options": {
+      "A": "6",
+      "B": "8",
+      "C": "14",
+      "D": "15"
+    },
+    "topics": [
+      "cs-recursion"
+    ],
+    "answer": "B",
+    "page": 4
+  },
+  {
+    "n": 19,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The coupling between different modules of a software is categorized as follows:",
+      "I. Content coupling\nII. Common coupling\nIII. Control coupling\nIV. Stamp coupling\nV. Data coupling",
+      "Coupling between modules can be ranked in the order of strongest (least desirable) to weakest (most desirable) as follows:"
+    ],
+    "options": {
+      "A": "I – II – III – IV – V",
+      "B": "V – IV – III – II – I",
+      "C": "I – III – V – II – IV",
+      "D": "IV – II – V – III – I"
+    },
+    "topics": [
+      "cs-programming-in-c"
+    ],
+    "answer": "A",
+    "page": 4
+  },
+  {
+    "n": 20,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Consider the HTML table definition given below:",
+      {
+        "type": "code",
+        "language": "html",
+        "value": "<table border=1>\n  <tr> <td rowspan=2> ab </td>\n       <td colspan=2> cd </td>\n  </tr>\n  <tr> <td> ef </td>\n       <td rowspan=2> gh </td>\n  </tr>\n  <tr> <td colspan=2> ik </td>\n  </tr>\n</table>"
+      },
+      "The number of rows in each column and the number of columns in each row are:"
+    ],
+    "options": {
+      "A": "(2, 2, 3) and (2, 3, 2)",
+      "B": "(2, 2, 3) and (2, 2, 3)",
+      "C": "(2, 3, 2) and (2, 3, 2)",
+      "D": "(2, 3, 2) and (2, 2, 3)"
+    },
+    "topics": [
+      "cs-dns-and-http"
+    ],
+    "answer": "C",
+    "page": 4
+  },
+  {
+    "n": 21,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "An unbalanced dice (with 6 faces, numbered from 1 to 6) is thrown. The probability that the face value is odd is $90\\%$ of the probability that the face value is even. The probability of getting any even numbered face is the same.",
+      "If the probability that the face is even given that it is greater than 3 is $0.75$, which one of the following options is closest to the probability that the face value exceeds 3?"
+    ],
+    "options": {
+      "A": "0.453",
+      "B": "0.468",
+      "C": "0.485",
+      "D": "0.492"
+    },
+    "topics": [
+      "cs-conditional-probability-and-bayes-theorem"
+    ],
+    "answer": "C",
+    "page": 5
+  },
+  {
+    "n": 22,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "For the composition table of a cyclic group shown below",
+      "| $*$ | $a$ | $b$ | $c$ | $d$ |\n| :---: | :---: | :---: | :---: | :---: |\n| **$a$** | $a$ | $b$ | $c$ | $d$ |\n| **$b$** | $b$ | $a$ | $d$ | $c$ |\n| **$c$** | $c$ | $d$ | $b$ | $a$ |\n| **$d$** | $d$ | $c$ | $a$ | $b$ |",
+      "Which one of the following choices is correct?"
+    ],
+    "options": {
+      "A": "$a, b$ are generators",
+      "B": "$b, c$ are generators",
+      "C": "$c, d$ are generators",
+      "D": "$d, a$ are generators"
+    },
+    "topics": [
+      "cs-monoids-groups"
+    ],
+    "answer": "B",
+    "page": 5
+  },
+  {
+    "n": 23,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Which one of the following is the most appropriate logical formula to represent the statement:",
+      "\"Gold and silver ornaments are precious\"",
+      "The following notations are used:\n- $G(x)$: $x$ is a gold ornament.\n- $S(x)$: $x$ is a silver ornament.\n- $P(x)$: $x$ is precious."
+    ],
+    "options": {
+      "A": "$\\forall x (P(x) \\to (G(x) \\land S(x)))$",
+      "B": "$\\forall x ((G(x) \\land S(x)) \\to P(x))$",
+      "C": "$\\exists x ((G(x) \\land S(x)) \\to P(x))$",
+      "D": "$\\forall x ((G(x) \\lor S(x)) \\to P(x))$"
+    },
+    "topics": [
+      "cs-propositional-and-first-order-logic"
+    ],
+    "answer": "D",
+    "page": 5
+  },
+  {
+    "n": 24,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The binary operation $\\square$ is defined as follows:",
+      "| $P$ | $Q$ | $P \\square Q$ |\n| :---: | :---: | :---: |\n| T | T | T |\n| T | F | T |\n| F | T | F |\n| F | F | T |",
+      "Which one of the following is equivalent to $P \\lor Q$?"
+    ],
+    "options": {
+      "A": "$\\neg Q \\square \\neg P$",
+      "B": "$P \\square \\neg Q$",
+      "C": "$\\neg P \\square Q$",
+      "D": "$\\neg P \\square \\neg Q$"
+    },
+    "topics": [
+      "cs-propositional-and-first-order-logic"
+    ],
+    "answer": "B",
+    "page": 5
+  },
+  {
+    "n": 25,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "$$\\int_{0}^{\\pi/4} \\frac{1 - \\tan x}{1 + \\tan x} \\, dx$$",
+      "evaluates to"
+    ],
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "$\\ln 2$",
+      "D": "$\\frac{1}{2} \\ln 2$"
+    },
+    "topics": [
+      "cs-integration"
+    ],
+    "answer": "D",
+    "page": 5
+  },
+  {
+    "n": 26,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following well-formed formulae:",
+      "I. $\\neg \\forall x (P(x))$\nII. $\\neg \\exists x (P(x))$\nIII. $\\neg \\exists x (\\neg P(x))$\nIV. $\\exists x (\\neg P(x))$",
+      "Which of the above are equivalent?"
+    ],
+    "options": {
+      "A": "I and III",
+      "B": "I and IV",
+      "C": "II and III",
+      "D": "II and IV"
+    },
+    "topics": [
+      "cs-propositional-and-first-order-logic"
+    ],
+    "answer": "B",
+    "page": 6
+  },
+  {
+    "n": 27,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Given the following state table of an FSM with two states A and B, one input and one output:",
+      "| Present State A | Present State B | Input | Next State A | Next State B | Output |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| 0 | 0 | 0 | 0 | 0 | 1 |\n| 0 | 1 | 0 | 1 | 0 | 0 |\n| 1 | 0 | 0 | 0 | 1 | 0 |\n| 1 | 1 | 0 | 1 | 0 | 0 |\n| 0 | 0 | 1 | 0 | 1 | 0 |\n| 0 | 1 | 1 | 0 | 0 | 1 |\n| 1 | 0 | 1 | 0 | 1 | 1 |\n| 1 | 1 | 1 | 0 | 0 | 1 |",
+      "If the initial state is $\\text{A} = 0, \\text{B} = 0$, what is the minimum length of an input string which will take the machine to the state $\\text{A} = 0, \\text{B} = 1$ with $\\text{Output} = 1$?"
+    ],
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+    },
+    "topics": [
+      "cs-design-of-combinational-and-sequential-circuits"
+    ],
+    "answer": "A",
+    "page": 6
+  },
+  {
+    "n": 28,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider a 4 stage pipeline processor. The number of cycles needed by the four instructions I1, I2, I3, I4 in stages S1, S2, S3, S4 is shown below:",
+      "| | S1 | S2 | S3 | S4 |\n| :---: | :---: | :---: | :---: | :---: |\n| **I1** | 2 | 1 | 1 | 1 |\n| **I2** | 1 | 3 | 2 | 2 |\n| **I3** | 2 | 1 | 1 | 3 |\n| **I4** | 1 | 2 | 2 | 2 |",
+      "What is the number of cycles needed to execute the following loop?",
+      "`for (i = 1 to 2) {I1; I2; I3; I4;}`"
+    ],
+    "options": {
+      "A": "16",
+      "B": "23",
+      "C": "28",
+      "D": "30"
+    },
+    "topics": [
+      "cs-instruction-pipelining-and-pipeline-hazards"
+    ],
+    "answer": "D",
+    "page": 6
+  },
+  {
+    "n": 29,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider a 4-way set associative cache (initially empty) with total 16 cache blocks. The main memory consists of 256 blocks and the request for memory blocks is in the following order:",
+      "$$0, 255, 1, 4, 3, 8, 133, 159, 216, 129, 63, 8, 48, 32, 73, 92, 155$$",
+      "Which one of the following memory block will NOT be in cache if LRU replacement policy is used?"
+    ],
+    "options": {
+      "A": "3",
+      "B": "8",
+      "C": "129",
+      "D": "216"
+    },
+    "topics": [
+      "cs-cache-memory-mapping"
+    ],
+    "answer": "D",
+    "page": 6
+  },
+  {
+    "n": 30,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider a system with 4 types of resources R1 (3 units), R2 (2 units), R3 (3 units), R4 (2 units). A non-preemptive resource allocation policy is used. At any given instance, a request is not entertained if it cannot be completely satisfied. Three processes P1, P2, P3 request the resources as follows if executed independently.",
+      "| Process P1: | Process P2: | Process P3: |\n| :--- | :--- | :--- |\n| $t = 0$: requests 2 units of R2 | $t = 0$: requests 2 units of R3 | $t = 0$: requests 1 unit of R4 |\n| $t = 1$: requests 1 unit of R3 | $t = 2$: requests 1 unit of R4 | $t = 2$: requests 2 units of R1 |\n| $t = 3$: requests 2 units of R1 | $t = 4$: requests 1 unit of R1 | $t = 5$: releases 2 units of R1 |\n| $t = 5$: releases 1 unit of R2 and 1 unit of R1 | $t = 6$: releases 1 unit of R3 | $t = 7$: requests 1 unit of R2 |\n| $t = 7$: releases 1 unit of R3 | $t = 8$: Finishes | $t = 8$: requests 1 unit of R3 |\n| $t = 8$: requests 2 units of R4 | | $t = 9$: Finishes |\n| $t = 10$: Finishes | | |",
+      "Which one of the following statements is TRUE if all three processes run concurrently starting at time $t = 0$?"
+    ],
+    "options": {
+      "A": "All processes will finish without any deadlock.",
+      "B": "Only P1 and P2 will be in deadlock.",
+      "C": "Only P1 and P3 will be in deadlock.",
+      "D": "All three processes will be in deadlock."
+    },
+    "topics": [
+      "cs-deadlock"
+    ],
+    "answer": "A",
+    "page": 7
+  },
+  {
+    "n": 31,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider a disk system with 100 cylinders. The requests to access the cylinders occur in following sequence:",
+      "$$4, 34, 10, 7, 19, 73, 2, 15, 6, 20$$",
+      "Assuming that the head is currently at cylinder 50, what is the time taken to satisfy all requests if it takes 1 ms to move from one cylinder to adjacent one and shortest seek time first policy is used?"
+    ],
+    "options": {
+      "A": "95 ms",
+      "B": "119 ms",
+      "C": "233 ms",
+      "D": "276 ms"
+    },
+    "topics": [
+      "cs-file-systems"
+    ],
+    "answer": "B",
+    "page": 7
+  },
+  {
+    "n": 32,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "In the following process state transition diagram for a uniprocessor system, assume that there are always some processes in the ready state:",
+      {
+        "type": "image",
+        "assetId": "cs09_q32"
+      },
+      "Now consider the following statements:",
+      "I. If a process makes a transition D, it would result in another process making transition A immediately.\nII. A process $\\text{P}_2$ in blocked state can make transition E while another process $\\text{P}_1$ is in running state.\nIII. The OS uses preemptive scheduling.\nIV. The OS uses non-preemptive scheduling.",
+      "Which of the above statements are TRUE?"
+    ],
+    "options": {
+      "A": "I and II",
+      "B": "I and III",
+      "C": "II and III",
+      "D": "II and IV"
+    },
+    "topics": [
+      "cs-processes"
+    ],
+    "answer": "C",
+    "page": 7
+  },
+  {
+    "n": 33,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The `enter_CS()` and `leave_CS()` functions to implement critical section of a process are realized using test-and-set instruction as follows:",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "void enter_CS(X) {\n    while (test-and-set(X));\n}\n\nvoid leave_CS(X) {\n    X = 0;\n}"
+      },
+      "In the above solution, X is a memory location associated with the CS and is initialized to 0. Now consider the following statements:",
+      "I. The above solution to CS problem is deadlock-free.\nII. The solution is starvation free.\nIII. The processes enter CS in FIFO order.\nIV. More than one process can enter CS at the same time.",
+      "Which of the above statements are TRUE?"
+    ],
+    "options": {
+      "A": "I only",
+      "B": "I and II",
+      "C": "II and III",
+      "D": "IV only"
+    },
+    "topics": [
+      "cs-concurrency-and-synchronization"
+    ],
+    "answer": "A",
+    "page": 8
+  },
+  {
+    "n": 34,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A multilevel page table is preferred in comparison to a single level page table for translating virtual address to physical address because"
+    ],
+    "options": {
+      "A": "it reduces the memory access time to read or write a memory location.",
+      "B": "it helps to reduce the size of page table needed to implement the virtual address space of a process.",
+      "C": "it is required by the translation lookaside buffer.",
+      "D": "it helps to reduce the number of page faults in page replacement algorithms."
+    },
+    "topics": [
+      "cs-memory-management-and-virtual-memory"
+    ],
+    "answer": "B",
+    "page": 8
+  },
+  {
+    "n": 35,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The running time of an algorithm is represented by the following recurrence relation:",
+      "$$T(n) = \\begin{cases} n & n \\le 3 \\\\ T\\left(\\left\\lfloor \\frac{n}{3} \\right\\rfloor\\right) + cn & \\text{otherwise} \\end{cases}$$",
+      "Which one of the following represents the time complexity of the algorithm?"
+    ],
+    "options": {
+      "A": "$\\Theta(n)$",
+      "B": "$\\Theta(n \\log n)$",
+      "C": "$\\Theta(n^2)$",
+      "D": "$\\Theta(n^2 \\log n)$"
+    },
+    "topics": [
+      "cs-asymptotic-worst-case-time-and-space-complexity"
+    ],
+    "answer": "A",
+    "page": 8
+  },
+  {
+    "n": 36,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The keys $12, 18, 13, 2, 3, 23, 5$ and $15$ are inserted into an initially empty hash table of length 10 using open addressing with hash function $h(k) = k \\bmod 10$ and linear probing. What is the resultant hash table?"
+    ],
+    "options": {
+      "A": "| Index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| **Key** | | | 2 | 23 | | 15 | | | 18 | |",
+      "B": "| Index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| **Key** | | | 12 | 13 | | 5 | | | 18 | |",
+      "C": "| Index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| **Key** | | | 12 | 13 | 2 | 3 | 23 | 5 | 18 | 15 |",
+      "D": "| Index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| **Key** | | | 12, 2 | 13, 3, 23 | | 5, 15 | | | 18 | |"
+    },
+    "topics": [
+      "cs-hashing"
+    ],
+    "answer": "C",
+    "page": 8
+  },
+  {
+    "n": 37,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "What is the maximum height of any AVL-tree with 7 nodes? Assume that the height of a tree with a single node is 0."
+    ],
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "5"
+    },
+    "topics": [
+      "cs-trees"
+    ],
+    "answer": "B",
+    "page": 9
+  },
+  {
+    "n": 38,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following graph:",
+      {
+        "type": "image",
+        "assetId": "cs09_q38"
+      },
+      "Which one of the following is NOT the sequence of edges added to the minimum spanning tree using Kruskal's algorithm?"
+    ],
+    "options": {
+      "A": "(b, e) (e, f) (a, c) (b, c) (f, g) (c, d)",
+      "B": "(b, e) (e, f) (a, c) (f, g) (b, c) (c, d)",
+      "C": "(b, e) (a, c) (e, f) (b, c) (f, g) (c, d)",
+      "D": "(b, e) (e, f) (b, c) (a, c) (f, g) (c, d)"
+    },
+    "topics": [
+      "cs-minimum-spanning-trees"
+    ],
+    "answer": "D",
+    "page": 9
+  },
+  {
+    "n": 39,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "In quick sort, for sorting $n$ elements, the $(n/4)^{\\text{th}}$ smallest element is selected as pivot using an $O(n)$ time algorithm. What is the worst case time complexity of the quick sort?"
+    ],
+    "options": {
+      "A": "$\\Theta(n)$",
+      "B": "$\\Theta(n \\log n)$",
+      "C": "$\\Theta(n^2)$",
+      "D": "$\\Theta(n^2 \\log n)$"
+    },
+    "topics": [
+      "cs-sorting"
+    ],
+    "answer": "B",
+    "page": 9
+  },
+  {
+    "n": 40,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Let $L = L_1 \\cap L_2$, where $L_1$ and $L_2$ are languages as defined below:",
+      "$$L_1 = \\{a^m b^m c a^n b^n \\mid m, n \\ge 0\\}$$",
+      "$$L_2 = \\{a^i b^j c^k \\mid i, j, k \\ge 0\\}$$",
+      "Then $L$ is"
+    ],
+    "options": {
+      "A": "not recursive.",
+      "B": "regular.",
+      "C": "context-free but not regular.",
+      "D": "recursively enumerable but not context-free."
+    },
+    "topics": [
+      "cs-regular-and-context-free-languages-pumping-lemma"
+    ],
+    "answer": "C",
+    "page": 9
+  },
+  {
+    "n": 41,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "image",
+        "assetId": "cs09_q41"
+      },
+      "The above DFA accepts the set of all strings over $\\{0, 1\\}$ that"
+    ],
+    "options": {
+      "A": "begin either with 0 or 1.",
+      "B": "end with 0.",
+      "C": "end with 00.",
+      "D": "contain the substring 00."
+    },
+    "topics": [
+      "cs-regular-expressions-and-finite-automata"
+    ],
+    "answer": "C",
+    "page": 9
+  },
+  {
+    "n": 42,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Which of the following statements are TRUE?",
+      "I. There exist parsing algorithms for some programming languages whose complexities are less than $\\Theta(n^3)$.\nII. A programming language which allows recursion can be implemented with static storage allocation.\nIII. No L-attributed definition can be evaluated in the framework of bottom-up parsing.\nIV. Code improving transformations can be performed at both source language and intermediate code level."
+    ],
+    "options": {
+      "A": "I and II",
+      "B": "I and IV",
+      "C": "III and IV",
+      "D": "I, III and IV"
+    },
+    "topics": [
+      "cs-parsing"
+    ],
+    "answer": "B",
+    "page": 9
+  },
+  {
+    "n": 43,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider two transactions $T_1$ and $T_2$, and four schedules $S_1, S_2, S_3, S_4$ of $T_1$ and $T_2$ as given below:",
+      "$$T_1: R_1[x]\\ W_1[x]\\ W_1[y]$$\n$$T_2: R_2[x]\\ R_2[y]\\ W_2[y]$$",
+      "$$S_1: R_1[x]\\ R_2[x]\\ R_2[y]\\ W_1[x]\\ W_1[y]\\ W_2[y]$$\n$$S_2: R_1[x]\\ R_2[x]\\ R_2[y]\\ W_1[x]\\ W_2[y]\\ W_1[y]$$\n$$S_3: R_1[x]\\ W_1[x]\\ R_2[x]\\ W_1[y]\\ R_2[y]\\ W_2[y]$$\n$$S_4: R_2[x]\\ R_2[y]\\ R_1[x]\\ W_1[x]\\ W_1[y]\\ W_2[y]$$",
+      "Which of the above schedules are conflict-serializable?"
+    ],
+    "options": {
+      "A": "$S_1$ and $S_2$",
+      "B": "$S_2$ and $S_3$",
+      "C": "$S_3$ only",
+      "D": "$S_4$ only"
+    },
+    "topics": [
+      "cs-transactions-and-concurrency-control"
+    ],
+    "answer": "B",
+    "page": 10
+  },
+  {
+    "n": 44,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The following key values are inserted into a B+ -tree in which order of the internal nodes is 3, and that of the leaf nodes is 2, in the sequence given below. The order of internal nodes is the maximum number of tree pointers in each node, and the order of leaf nodes is the maximum number of data items that can be stored in it. The B+ -tree is initially empty.",
+      "$$10, 3, 6, 8, 4, 2, 1$$",
+      "The maximum number of times leaf nodes would get split up as a result of these insertions is"
+    ],
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "5"
+    },
+    "topics": [
+      "cs-indexing-b-and-b-trees"
+    ],
+    "answer": "C",
+    "page": 10
+  },
+  {
+    "n": 45,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Let $R$ and $S$ be relational schemes such that $R = \\{a, b, c\\}$ and $S = \\{c\\}$. Now consider the following queries on the database:",
+      "I. $\\pi_{R-S}(r) - \\pi_{R-S}(\\pi_{R-S}(r) \\times s - \\pi_{R-S, S}(r))$\nII. $\\{ t \\mid t \\in \\pi_{R-S}(r) \\land \\forall u \\in s (\\exists v \\in r (u = v[S] \\land t = v[R-S])) \\}$\nIII. $\\{ t \\mid t \\in \\pi_{R-S}(r) \\land \\forall v \\in r (\\exists u \\in s (u = v[S] \\land t = v[R-S])) \\}$",
+      "IV.",
+      {
+        "type": "code",
+        "language": "sql",
+        "value": "SELECT R.a, R.b\nFROM R, S\nWHERE R.c = S.c"
+      },
+      "Which of the above queries are equivalent?"
+    ],
+    "options": {
+      "A": "I and II",
+      "B": "I and III",
+      "C": "II and IV",
+      "D": "III and IV"
+    },
+    "topics": [
+      "cs-relational-algebra"
+    ],
+    "answer": "A",
+    "page": 10
+  },
+  {
+    "n": 46,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "In the RSA public key cryptosystem, the private and public keys are $(e, n)$ and $(d, n)$ respectively, where $n = p*q$ and $p$ and $q$ are large primes. Besides, $n$ is public and $p$ and $q$ are private. Let $M$ be an integer such that $0 < M < n$ and $\\phi(n) = (p-1)(q-1)$. Now consider the following equations:",
+      "I. $M' = M^e \\bmod n$, and $M = (M')^d \\bmod n$\nII. $ed \\equiv 1 \\bmod n$\nIII. $ed \\equiv 1 \\bmod \\phi(n)$\nIV. $M' = M^e \\bmod \\phi(n)$, and $M = (M')^d \\bmod \\phi(n)$",
+      "Which of the above equations correctly represent RSA cryptosystem?"
+    ],
+    "options": {
+      "A": "I and II",
+      "B": "I and III",
+      "C": "II and IV",
+      "D": "III and IV"
+    },
+    "topics": [
+      "cs-packet-switching"
+    ],
+    "answer": "B",
+    "page": 10
+  },
+  {
+    "n": 47,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "While opening a TCP connection, the initial sequence number is to be derived using a time-of-day (ToD) clock that keeps running even when the host is down. The low order 32 bits of the counter of the ToD clock is to be used for the initial sequence numbers. The clock counter increments once per millisecond. The maximum packet lifetime is given to be 64s.",
+      "Which one of the choices given below is closest to the minimum permissible rate at which sequence numbers used for packets of a connection can increase?"
+    ],
+    "options": {
+      "A": "0.015/s",
+      "B": "0.064/s",
+      "C": "0.135/s",
+      "D": "0.327/s"
+    },
+    "topics": [
+      "cs-flow-control"
+    ],
+    "answer": "C",
+    "page": 11
+  },
+  {
+    "n": 48,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Let $G(x)$ be the generator polynomial used for CRC checking. What is the condition that should be satisfied by $G(x)$ to detect odd number of bits in error?"
+    ],
+    "options": {
+      "A": "$G(x)$ contains more than two terms.",
+      "B": "$G(x)$ does not divide $1 + x^k$, for any $k$ not exceeding the frame length.",
+      "C": "$1 + x$ is a factor of $G(x)$.",
+      "D": "$G(x)$ has an odd number of terms."
+    },
+    "topics": [
+      "cs-error-detection"
+    ],
+    "answer": "C",
+    "page": 11
+  },
+  {
+    "n": 49,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Which of the following statements are TRUE?",
+      "I. The context diagram should depict the system as a single bubble.\nII. External entities should be identified clearly at all levels of DFDs.\nIII. Control information should not be represented in a DFD.\nIV. A data store can be connected either to another data store or to an external entity."
+    ],
+    "options": {
+      "A": "II and III",
+      "B": "I, II and IV",
+      "C": "I and III",
+      "D": "I, II and III"
+    },
+    "topics": [
+      "cs-er-model"
+    ],
+    "answer": "C",
+    "page": 11
+  },
+  {
+    "n": 50,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider the following statements about the cyclomatic complexity of the control flow graph of a program module. Which of these are TRUE?",
+      "I. The cyclomatic complexity of a module is equal to the maximum number of linearly independent circuits in the graph.\nII. The cyclomatic complexity of a module is the number of decisions in the module plus one, where a decision is effectively any conditional statement in the module.\nIII. The cyclomatic complexity can also be used as a number of linearly independent paths that should be tested during path coverage testing."
+    ],
+    "options": {
+      "A": "I and II",
+      "B": "II and III",
+      "C": "I and III",
+      "D": "I, II and III"
+    },
+    "topics": [
+      "cs-graph-traversals"
+    ],
+    "answer": "B",
+    "page": 11
+  },
+  {
+    "n": 51,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "**Common Data for Questions 51 and 52:**",
+      "A hard disk has 63 sectors per track, 10 platters each with 2 recording surfaces and 1000 cylinders. The address of a sector is given as a triple $\\langle c, h, s \\rangle$, where $c$ is the cylinder number, $h$ is the surface number and $s$ is the sector number. Thus, the $0^{\\text{th}}$ sector is addressed as $\\langle 0, 0, 0 \\rangle$, the $1^{\\text{st}}$ sector as $\\langle 0, 0, 1 \\rangle$, and so on.",
+      "The address $\\langle 400, 16, 29 \\rangle$ corresponds to sector number:"
+    ],
+    "options": {
+      "A": "505035",
+      "B": "505036",
+      "C": "505037",
+      "D": "505038"
+    },
+    "topics": [
+      "cs-file-systems"
+    ],
+    "answer": "C",
+    "page": 11
+  },
+  {
+    "n": 52,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "**Common Data for Questions 51 and 52:**",
+      "A hard disk has 63 sectors per track, 10 platters each with 2 recording surfaces and 1000 cylinders. The address of a sector is given as a triple $\\langle c, h, s \\rangle$, where $c$ is the cylinder number, $h$ is the surface number and $s$ is the sector number. Thus, the $0^{\\text{th}}$ sector is addressed as $\\langle 0, 0, 0 \\rangle$, the $1^{\\text{st}}$ sector as $\\langle 0, 0, 1 \\rangle$, and so on.",
+      "The address of $1039^{\\text{th}}$ sector is"
+    ],
+    "options": {
+      "A": "$\\langle 0, 15, 31 \\rangle$",
+      "B": "$\\langle 0, 16, 30 \\rangle$",
+      "C": "$\\langle 0, 16, 31 \\rangle$",
+      "D": "$\\langle 0, 17, 31 \\rangle$"
+    },
+    "topics": [
+      "cs-file-systems"
+    ],
+    "answer": "C",
+    "page": 12
+  },
+  {
+    "n": 53,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "**Common Data for Questions 53 and 54:**",
+      "A sub-sequence of a given sequence is just the given sequence with some elements (possibly none or all) left out. We are given two sequences $X[m]$ and $Y[n]$ of lengths $m$ and $n$, respectively, with indexes of $X$ and $Y$ starting from 0.",
+      "We wish to find the length of the longest common sub-sequence (LCS) of $X[m]$ and $Y[n]$ as $l(m, n)$, where an incomplete recursive definition for the function $l(i, j)$ to compute the length of the LCS of $X[m]$ and $Y[n]$ is given below:",
+      {
+        "type": "code",
+        "language": "c",
+        "value": "l(i, j) = 0       , if either i=0 or j=0\n        = expr1   , if i, j > 0 and X[i-1] = Y[j-1]\n        = expr2   , if i, j > 0 and X[i-1] != Y[j-1]"
+      },
+      "Which one of the following options is correct?"
+    ],
+    "options": {
+      "A": "$\\text{expr1} \\equiv l(i-1, j) + 1$",
+      "B": "$\\text{expr1} \\equiv l(i, j-1)$",
+      "C": "$\\text{expr2} \\equiv \\max(l(i-1, j), l(i, j-1))$",
+      "D": "$\\text{expr2} \\equiv \\max(l(i-1, j-1), l(i, j))$"
+    },
+    "topics": [
+      "cs-dynamic-programming"
+    ],
+    "answer": "C",
+    "page": 12
+  },
+  {
+    "n": 54,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "**Common Data for Questions 53 and 54:**",
+      "A sub-sequence of a given sequence is just the given sequence with some elements (possibly none or all) left out. We are given two sequences $X[m]$ and $Y[n]$ of lengths $m$ and $n$, respectively, with indexes of $X$ and $Y$ starting from 0.",
+      "The values of $l(i, j)$ could be obtained by dynamic programming based on the correct recursive definition of $l(i, j)$ of the form given above, using an array $L[M, N]$, where $M = m + 1$ and $N = n + 1$, such that $L[i, j] = l(i, j)$.",
+      "Which one of the following statements would be TRUE regarding the dynamic programming solution for the recursive definition of $l(i, j)$?"
+    ],
+    "options": {
+      "A": "All elements of $L$ should be initialized to 0 for the values of $l(i, j)$ to be properly computed.",
+      "B": "The values of $l(i, j)$ may be computed in a row major order or column major order of $L[M, N]$.",
+      "C": "The values of $l(i, j)$ cannot be computed in either row major order or column major order of $L[M, N]$.",
+      "D": "$L[p, q]$ needs to be computed before $L[r, s]$ if either $p < r$ or $q < s$."
+    },
+    "topics": [
+      "cs-dynamic-programming"
+    ],
+    "answer": "B",
+    "page": 12
+  },
+  {
+    "n": 55,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "**Common Data for Questions 55 and 56:**",
+      "Consider the following relational schema:\n- Suppliers(**sid: integer**, sname: string, city: string, street: string)\n- Parts(**pid: integer**, pname: string, color: string)\n- Catalog(**sid: integer, pid: integer**, cost: real)",
+      "Consider the following relational query on the above database:",
+      {
+        "type": "code",
+        "language": "sql",
+        "value": "SELECT S.sname\nFROM Suppliers S\nWHERE S.sid NOT IN ( SELECT C.sid\n                     FROM Catalog C\n                     WHERE C.pid NOT IN ( SELECT P.pid\n                                          FROM Parts P\n                                          WHERE P.color <> 'blue' ))"
+      },
+      "Assume that relations corresponding to the above schema are not empty. Which one of the following is the correct interpretation of the above query?"
+    ],
+    "options": {
+      "A": "Find the names of all suppliers who have supplied a non-blue part.",
+      "B": "Find the names of all suppliers who have not supplied a non-blue part.",
+      "C": "Find the names of all suppliers who have supplied only blue parts.",
+      "D": "Find the names of all suppliers who have not supplied only blue parts."
+    },
+    "topics": [
+      "cs-sql"
+    ],
+    "answer": "D",
+    "page": 13
+  },
+  {
+    "n": 56,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "**Common Data for Questions 55 and 56:**",
+      "Consider the following relational schema:\n- Suppliers(**sid: integer**, sname: string, city: string, street: string)\n- Parts(**pid: integer**, pname: string, color: string)\n- Catalog(**sid: integer, pid: integer**, cost: real)",
+      "Assume that, in the suppliers relation above, each supplier and each street within a city has a unique name, and (sname, city) forms a candidate key. No other functional dependencies are implied other than those implied by primary and candidate keys. Which one of the following is TRUE about the above schema?"
+    ],
+    "options": {
+      "A": "The schema is in BCNF.",
+      "B": "The schema is in 3NF but not in BCNF.",
+      "C": "The schema is in 2NF but not in 3NF.",
+      "D": "The schema is not in 2NF."
+    },
+    "topics": [
+      "cs-normal-forms"
+    ],
+    "answer": "B",
+    "page": 13
+  },
+  {
+    "n": 57,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "**Statement for Linked Answer Questions 57 and 58:**",
+      "Frames of 1000 bits are sent over a $10^6\\text{ bps}$ duplex link between two hosts. The propagation time is 25ms. Frames are to be transmitted into this link to maximally pack them in transit (within the link).",
+      "What is the minimum number of bits ($l$) that will be required to represent the sequence numbers distinctly? Assume that no time gap needs to be given between transmission of two frames."
+    ],
+    "options": {
+      "A": "$l = 2$",
+      "B": "$l = 3$",
+      "C": "$l = 4$",
+      "D": "$l = 5$"
+    },
+    "topics": [
+      "cs-flow-control"
+    ],
+    "answer": "D",
+    "page": 13
+  },
+  {
+    "n": 58,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "**Statement for Linked Answer Questions 57 and 58:**",
+      "Frames of 1000 bits are sent over a $10^6\\text{ bps}$ duplex link between two hosts. The propagation time is 25ms. Frames are to be transmitted into this link to maximally pack them in transit (within the link).",
+      "Suppose that the sliding window protocol is used with the sender window size of $2^l$, where $l$ is the number of bits identified in the earlier part and acknowledgements are always piggy backed. After sending $2^l$ frames, what is the minimum time the sender will have to wait before starting transmission of the next frame? (Identify the closest choice ignoring the frame processing time.)"
+    ],
+    "options": {
+      "A": "16ms",
+      "B": "18ms",
+      "C": "20ms",
+      "D": "22ms"
+    },
+    "topics": [
+      "cs-flow-control"
+    ],
+    "answer": "B",
+    "page": 13
+  },
+  {
+    "n": 59,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "**Statement for Linked Answer Questions 59 and 60:**",
+      "Consider a binary max-heap implemented using an array.",
+      "Which one of the following array represents a binary max-heap?"
+    ],
+    "options": {
+      "A": "$\\{ 25, 12, 16, 13, 10, 8, 14 \\}$",
+      "B": "$\\{ 25, 14, 13, 16, 10, 8, 12 \\}$",
+      "C": "$\\{ 25, 14, 16, 13, 10, 8, 12 \\}$",
+      "D": "$\\{ 25, 14, 12, 13, 10, 8, 16 \\}$"
+    },
+    "topics": [
+      "cs-binary-heaps"
+    ],
+    "answer": "C",
+    "page": 14
+  },
+  {
+    "n": 60,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "**Statement for Linked Answer Questions 59 and 60:**",
+      "Consider a binary max-heap implemented using an array.",
+      "What is the content of the array after two delete operations on the correct answer to the previous question?"
+    ],
+    "options": {
+      "A": "$\\{ 14, 13, 12, 10, 8 \\}$",
+      "B": "$\\{ 14, 12, 13, 8, 10 \\}$",
+      "C": "$\\{ 14, 13, 8, 12, 10 \\}$",
+      "D": "$\\{ 14, 13, 12, 8, 10 \\}$"
+    },
+    "topics": [
+      "cs-binary-heaps"
+    ],
+    "answer": "D",
+    "page": 14
+  }
+]

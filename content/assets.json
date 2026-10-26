@@ -931,6 +931,21 @@
     "altText": "Digital circuit: the input goes directly to one NAND gate and through a NOT gate to a second NAND gate; the two NAND gates are cross-coupled, and the output is taken at the first NAND gate"
   },
   {
+    "id": "cs09_q32",
+    "url": "/static/images/cs09_q32.png",
+    "altText": "Process state transition diagram for Question 32"
+  },
+  {
+    "id": "cs09_q38",
+    "url": "/static/images/cs09_q38.png",
+    "altText": "Graph for Kruskal's minimum spanning tree for Question 38"
+  },
+  {
+    "id": "cs09_q41",
+    "url": "/static/images/cs09_q41.png",
+    "altText": "Deterministic Finite Automaton for Question 41"
+  },
+  {
     "id": "cs10_q09",
     "url": "/static/images/cs10_q09.png",
     "altText": "4-to-1 Multiplexer circuit diagram for Question 9"
