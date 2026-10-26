@@ -1,4 +1,8 @@
 import { readFile } from 'node:fs/promises';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
+
+const execFileAsync = promisify(execFile);
 import path from 'node:path';
 import { Command } from 'commander';
 import { isProduction } from '@/config/env';
@@ -26,7 +30,7 @@ import { syncEmbeddings } from '@/modules/search/sync';
 import { formatMetrics, readMetrics } from '@/cli/metrics';
 import { AppConfigRepository } from '@/modules/app-config/app-config.repository';
 import { policyVersion } from '@/modules/app-config/app-config.schema';
-import { downloadPdf, parsePages, pdfImage, pdfInfo, pdfText, uploadPdf } from '@/cli/pdf';
+import { downloadPdf, imageCrop, parsePages, pdfImage, pdfInfo, pdfText, uploadPdf } from '@/cli/pdf';
 
 /**
  * `pnpm gate ...`: one tool for loading content into PYQDeck Gate. Every
@@ -299,6 +303,100 @@ question
     run(async (ref: string, numbers: string[]) => {
       const r = await removeQuestions(root(), ref, numbers.map(Number));
       print(r, `Removed ${r.removed}; ${r.total} left.`);
+    }),
+  );
+
+program
+  .command('crop <file>')
+  .requiredOption('--clip <x0,y0,x1,y1>', 'rectangle in pixels from top-left: x0,y0,x1,y1')
+  .option('--out <file>', 'where to save (default work/<name>.png)')
+  .option(
+    '--asset <id>',
+    'also add it as an asset (public/images + assets.json) for use in questions',
+  )
+  .option('--alt <text>', 'description when used with --asset')
+  .description('crop a rectangle in pixels from an image file (e.g. CS/<paper>/page-NN.png) and optionally add as asset')
+  .action(
+    run(
+      async (
+        file: string,
+        o: {
+          clip: string;
+          out?: string;
+          asset?: string;
+          alt?: string;
+        },
+      ) => {
+        const clip = o.clip.split(',').map(Number);
+        if (clip.length !== 4 || clip.some(Number.isNaN))
+          throw new Error('--clip needs four numbers: x0,y0,x1,y1');
+        const out = o.out ?? path.join('work', o.asset ? `${o.asset}.png` : 'crop.png');
+        const r = await imageCrop(file, {
+          clip: clip as [number, number, number, number],
+          out,
+        });
+        if (o.asset) {
+          const entry = await addAsset(root(), path.resolve('public'), o.asset, out, {
+            width: r.width,
+            height: r.height,
+            altText: o.alt,
+          });
+          print(
+            { ...r, asset: entry },
+            `Saved ${r.file} (${r.width}x${r.height}) and added asset ${entry.id}.`,
+          );
+        } else {
+          print(r, `Saved ${r.file} (${r.width}x${r.height}).`);
+        }
+      },
+    ),
+  );
+
+program
+  .command('detect <image>')
+  .description('detect diagrams in a page image with YOLO model and save annotated box image')
+  .option('--grid', 'overlay coordinate grid on the annotated image')
+  .option('--conf <n>', 'confidence threshold', '0.25')
+  .option('--out <file>', 'where to save annotated image (default work/detected/...)')
+  .option('--model <path>', 'path to YOLO model file (default D:/model/best.pt)')
+  .action(
+    run(async (image: string, o: { grid?: boolean; conf: string; out?: string; model?: string }) => {
+      const args = [path.resolve('scripts', 'detect_diagrams.py'), path.resolve(image), '--conf', o.conf];
+      if (o.grid) args.push('--grid');
+      if (o.out) args.push('--out', path.resolve(o.out));
+      if (o.model) args.push('--model', path.resolve(o.model));
+      if (opts().json) args.push('--json');
+      const { stdout } = await execFileAsync('python', args);
+      if (opts().json) {
+        console.log(stdout.trim());
+      } else {
+        print(stdout.trim(), stdout.trim());
+      }
+    }),
+  );
+
+program
+  .command('grid <image>')
+  .description('overlay coordinate grid on an image for precise pixel measurement')
+  .option('--out <file>', 'where to save grid image (default work/detected/...)')
+  .option('--step <n>', 'grid minor step in pixels', '50')
+  .action(
+    run(async (image: string, o: { out?: string; step: string }) => {
+      const args = [
+        path.resolve('scripts', 'detect_diagrams.py'),
+        path.resolve(image),
+        '--grid-only',
+        '--step',
+        o.step,
+      ];
+      if (o.out) args.push('--out', path.resolve(o.out));
+      if (opts().json) args.push('--json');
+      const { stdout } = await execFileAsync('python', args);
+      if (opts().json) {
+        console.log(stdout.trim());
+      } else {
+        print(stdout.trim(), stdout.trim());
+      }
     }),
   );
 

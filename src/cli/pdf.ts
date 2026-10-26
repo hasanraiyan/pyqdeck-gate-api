@@ -107,6 +107,37 @@ export async function pdfImage(file: string, o: ImageOptions) {
   return { file: o.out, width, height };
 }
 
+export async function imageCrop(
+  file: string,
+  o: { clip: [number, number, number, number]; out: string },
+) {
+  const m = await mupdf();
+  const buf = await readFile(file);
+  const doc = m.Document.openDocument(buf, 'image/png');
+  const page = doc.loadPage(0);
+  const [bx0, by0, bx1, by1] = page.getBounds();
+  const origW = buf.readUInt32BE(16);
+  const origH = buf.readUInt32BE(20);
+  const sx = origW / (bx1 - bx0);
+  const sy = origH / (by1 - by0);
+  const full = page.toPixmap(m.Matrix.scale(sx, sy), m.ColorSpace.DeviceRGB, false, true);
+  const [px0, py0, px1, py1] = o.clip;
+  const width = Math.round(px1 - px0);
+  const height = Math.round(py1 - py0);
+  if (width <= 0 || height <= 0) throw new Error('The clip rectangle is empty or outside bounds');
+  const pixmap = new m.Pixmap(m.ColorSpace.DeviceRGB, [0, 0, width, height], false);
+  const from = full.getPixels();
+  const to = pixmap.getPixels();
+  const n = full.getNumberOfComponents();
+  for (let row = 0; row < height; row++) {
+    const src = (py0 + row) * full.getStride() + px0 * n;
+    to.set(from.subarray(src, src + width * n), row * pixmap.getStride());
+  }
+  await mkdir(path.dirname(o.out), { recursive: true });
+  await writeFile(o.out, Buffer.from(pixmap.asPNG()));
+  return { file: o.out, width, height };
+}
+
 export interface UploadPdfOptions {
   name?: string;
 }

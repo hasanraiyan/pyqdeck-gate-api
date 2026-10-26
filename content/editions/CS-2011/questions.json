@@ -235,33 +235,17 @@
     "type": "MCQ",
     "marks": 1,
     "content": [
-      "Which one of the following circuits is NOT equivalent to a 2-input XNOR (exclusive NOR) gate?"
+      "Which one of the following circuits is NOT equivalent to a 2-input XNOR (exclusive NOR) gate?",
+      {
+        "type": "image",
+        "assetId": "cs11_q13"
+      }
     ],
     "options": {
-      "A": [
-        {
-          "type": "image",
-          "assetId": "cs11_q13_a"
-        }
-      ],
-      "B": [
-        {
-          "type": "image",
-          "assetId": "cs11_q13_b"
-        }
-      ],
-      "C": [
-        {
-          "type": "image",
-          "assetId": "cs11_q13_c"
-        }
-      ],
-      "D": [
-        {
-          "type": "image",
-          "assetId": "cs11_q13_d"
-        }
-      ]
+      "A": "(A)",
+      "B": "(B)",
+      "C": "(C)",
+      "D": "(D)"
     },
     "topics": [
       "cs-design-of-combinational-and-sequential-circuits",
@@ -458,33 +442,17 @@
     "type": "MCQ",
     "marks": 1,
     "content": [
-      "A max-heap is a heap where the value of each parent is greater than or equal to the value of its children. Which of the following is a max-heap?"
+      "A max-heap is a heap where the value of each parent is greater than or equal to the value of its children. Which of the following is a max-heap?",
+      {
+        "type": "image",
+        "assetId": "cs11_q23"
+      }
     ],
     "options": {
-      "A": [
-        {
-          "type": "image",
-          "assetId": "cs11_q23_a"
-        }
-      ],
-      "B": [
-        {
-          "type": "image",
-          "assetId": "cs11_q23_b"
-        }
-      ],
-      "C": [
-        {
-          "type": "image",
-          "assetId": "cs11_q23_c"
-        }
-      ],
-      "D": [
-        {
-          "type": "image",
-          "assetId": "cs11_q23_d"
-        }
-      ]
+      "A": "(A)",
+      "B": "(B)",
+      "C": "(C)",
+      "D": "(D)"
     },
     "topics": [
       "cs-data-structures"
@@ -555,33 +523,17 @@
     "type": "MCQ",
     "marks": 2,
     "content": [
-      "Consider two binary operators '$\\uparrow$' and '$\\downarrow$' with the precedence of operator $\\downarrow$ being lower than that of the operator $\\uparrow$. Operator $\\uparrow$ is right associative while operator $\\downarrow$ is left associative. Which one of the following represents the parse tree for expression $(7 \\downarrow 3 \\uparrow 4 \\uparrow 3 \\downarrow 2)$?"
+      "Consider two binary operators '$\\uparrow$' and '$\\downarrow$' with the precedence of operator $\\downarrow$ being lower than that of the operator $\\uparrow$. Operator $\\uparrow$ is right associative while operator $\\downarrow$ is left associative. Which one of the following represents the parse tree for expression $(7 \\downarrow 3 \\uparrow 4 \\uparrow 3 \\downarrow 2)$?",
+      {
+        "type": "image",
+        "assetId": "cs11_q27"
+      }
     ],
     "options": {
-      "A": [
-        {
-          "type": "image",
-          "assetId": "cs11_q26_a"
-        }
-      ],
-      "B": [
-        {
-          "type": "image",
-          "assetId": "cs11_q26_b"
-        }
-      ],
-      "C": [
-        {
-          "type": "image",
-          "assetId": "cs11_q26_c"
-        }
-      ],
-      "D": [
-        {
-          "type": "image",
-          "assetId": "cs11_q26_d"
-        }
-      ]
+      "A": "(A)",
+      "B": "(B)",
+      "C": "(C)",
+      "D": "(D)"
     },
     "topics": [
       "cs-parsing"
@@ -933,38 +885,22 @@
     "type": "MCQ",
     "marks": 2,
     "content": [
-      "A deterministic finite automaton (DFA) $D$ with alphabet $\\Sigma = \\{a, b\\}$ is given below.",
+      "A deterministic finite automaton (DFA) D with alphabet $\\Sigma = \\{a, b\\}$ is given below.",
       {
         "type": "image",
         "assetId": "cs11_q45_q"
       },
-      "Which of the following finite state machines is a valid minimal DFA which accepts the same language as $D$?"
+      "Which of the following finite state machines is a valid minimal DFA which accepts the same language as D?",
+      {
+        "type": "image",
+        "assetId": "cs11_q45"
+      }
     ],
     "options": {
-      "A": [
-        {
-          "type": "image",
-          "assetId": "cs11_q45_a"
-        }
-      ],
-      "B": [
-        {
-          "type": "image",
-          "assetId": "cs11_q45_b"
-        }
-      ],
-      "C": [
-        {
-          "type": "image",
-          "assetId": "cs11_q45_c"
-        }
-      ],
-      "D": [
-        {
-          "type": "image",
-          "assetId": "cs11_q45_d"
-        }
-      ]
+      "A": "(A)",
+      "B": "(B)",
+      "C": "(C)",
+      "D": "(D)"
     },
     "topics": [
       "cs-regular-expressions-and-finite-automata"

@@ -933,91 +933,141 @@
   {
     "id": "cs09_q32",
     "url": "/static/images/cs09_q32.png",
+    "width": 456,
+    "height": 171,
     "altText": "Process state transition diagram for Question 32"
   },
   {
     "id": "cs09_q38",
     "url": "/static/images/cs09_q38.png",
+    "width": 303,
+    "height": 133,
     "altText": "Graph for Kruskal's minimum spanning tree for Question 38"
   },
   {
     "id": "cs09_q41",
     "url": "/static/images/cs09_q41.png",
+    "width": 375,
+    "height": 110,
     "altText": "Deterministic Finite Automaton for Question 41"
   },
   {
     "id": "cs10_q09",
     "url": "/static/images/cs10_q09.png",
+    "width": 389,
+    "height": 249,
     "altText": "4-to-1 Multiplexer circuit diagram for Question 9"
   },
   {
     "id": "cs10_q21",
     "url": "/static/images/cs10_q21.png",
+    "width": 322,
+    "height": 223,
     "altText": "Control flow graphs of modules A and B for Question 21"
   },
   {
     "id": "cs10_q31",
     "url": "/static/images/cs10_q31.png",
+    "width": 475,
+    "height": 300,
     "altText": "Combinational logic circuit of NOR gates for Question 31"
   },
   {
     "id": "cs10_q32",
     "url": "/static/images/cs10_q32.png",
+    "width": 490,
+    "height": 245,
     "altText": "Sequential logic circuit for Question 32"
   },
   {
     "id": "cs10_q48",
     "url": "/static/images/cs10_q48.png",
+    "width": 510,
+    "height": 103,
     "altText": "L1, L2 cache and main memory unit connection diagram for Questions 48 and 49"
   },
   {
     "id": "cs10_q54",
     "url": "/static/images/cs10_q54.png",
+    "width": 280,
+    "height": 165,
     "altText": "Network topology with 6 routers R1 to R6 for Questions 54 and 55"
+  },
+  {
+    "id": "cs11_q13",
+    "url": "/static/images/cs11_q13.png",
+    "width": 660,
+    "height": 235,
+    "altText": "Logic circuits for options A, B, C, D"
   },
   {
     "id": "cs11_q13_a",
     "url": "/static/images/cs11_q13_a.png",
+    "width": 155,
+    "height": 60,
     "altText": "XNOR logic circuit option A"
   },
   {
     "id": "cs11_q13_b",
     "url": "/static/images/cs11_q13_b.png",
+    "width": 200,
+    "height": 60,
     "altText": "XNOR logic circuit option B"
   },
   {
     "id": "cs11_q13_c",
     "url": "/static/images/cs11_q13_c.png",
+    "width": 165,
+    "height": 70,
     "altText": "XNOR logic circuit option C"
   },
   {
     "id": "cs11_q13_d",
     "url": "/static/images/cs11_q13_d.png",
+    "width": 300,
+    "height": 125,
     "altText": "XNOR logic circuit option D"
   },
   {
     "id": "cs11_q17",
     "url": "/static/images/cs11_q17.png",
+    "width": 364,
+    "height": 169,
     "altText": "Undirected graphs K4 and Q3"
+  },
+  {
+    "id": "cs11_q23",
+    "url": "/static/images/cs11_q23.png",
+    "width": 605,
+    "height": 502,
+    "altText": "Binary tree max-heap options A, B, C, D"
   },
   {
     "id": "cs11_q23_a",
     "url": "/static/images/cs11_q23_a.png",
+    "width": 210,
+    "height": 205,
     "altText": "Binary tree max-heap option A"
   },
   {
     "id": "cs11_q23_b",
     "url": "/static/images/cs11_q23_b.png",
+    "width": 210,
+    "height": 160,
     "altText": "Binary tree max-heap option B"
   },
   {
     "id": "cs11_q23_c",
     "url": "/static/images/cs11_q23_c.png",
+    "width": 210,
+    "height": 170,
     "altText": "Binary tree max-heap option C"
   },
   {
     "id": "cs11_q23_d",
     "url": "/static/images/cs11_q23_d.png",
+    "width": 210,
+    "height": 175,
     "altText": "Binary tree max-heap option D"
   },
   {
@@ -1041,14 +1091,32 @@
     "altText": "Expression parse tree option D"
   },
   {
+    "id": "cs11_q27",
+    "url": "/static/images/cs11_q27.png",
+    "width": 670,
+    "height": 547,
+    "altText": "Expression parse tree options A, B, C, D"
+  },
+  {
     "id": "cs11_q36",
     "url": "/static/images/cs11_q36.png",
+    "width": 207,
+    "height": 241,
     "altText": "Expression tree for load-store evaluation"
   },
   {
     "id": "cs11_q40",
     "url": "/static/images/cs11_q40.png",
+    "width": 708,
+    "height": 259,
     "altText": "Pipeline stages and register delay specifications"
+  },
+  {
+    "id": "cs11_q45",
+    "url": "/static/images/cs11_q45.png",
+    "width": 646,
+    "height": 360,
+    "altText": "Candidate minimal DFA options A, B, C, D"
   },
   {
     "id": "cs11_q45_a",
@@ -1073,26 +1141,36 @@
   {
     "id": "cs11_q45_q",
     "url": "/static/images/cs11_q45_q.png",
+    "width": 261,
+    "height": 151,
     "altText": "Base deterministic finite automaton D"
   },
   {
     "id": "cs11_q50",
     "url": "/static/images/cs11_q50.png",
+    "width": 280,
+    "height": 387,
     "altText": "Three D-type flip-flops counter circuit diagram"
   },
   {
     "id": "cs11_q52",
     "url": "/static/images/cs11_q52.png",
+    "width": 265,
+    "height": 280,
     "altText": "Network topology with five nodes N1 to N5"
   },
   {
     "id": "cs11_q54",
     "url": "/static/images/cs11_q54.png",
+    "width": 195,
+    "height": 150,
     "altText": "Sample graph structure for n = 4"
   },
   {
     "id": "cs11_q62",
     "url": "/static/images/cs11_q62.png",
+    "width": 630,
+    "height": 386,
     "altText": "Microbes toxicity versus potency scatter plot"
   },
   {
