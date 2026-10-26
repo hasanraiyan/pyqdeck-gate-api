@@ -38,7 +38,8 @@ import { syncEmbeddings } from '@/modules/search/sync';
 import { formatMetrics, readMetrics } from '@/cli/metrics';
 import { AppConfigRepository } from '@/modules/app-config/app-config.repository';
 import { policyVersion } from '@/modules/app-config/app-config.schema';
-import { downloadPdf, imageCrop, parsePages, pdfImage, pdfInfo, pdfText, uploadPdf } from '@/cli/pdf';
+import { downloadPdf, ensurePdfFile, imageCrop, parsePages, pdfImage, pdfInfo, pdfText, uploadPdf } from '@/cli/pdf';
+import { ingestPdf } from '@/cli/ingest';
 
 /**
  * `pnpm gate ...`: one tool for loading content into PYQDeck Gate. Every
@@ -736,26 +737,181 @@ pdf
     }),
   );
 pdf
-  .command('render <file>')
+  .command('render <file-or-url>')
   .option('--pages <list>', 'for example 1-5,9 (default: all)')
-  .option('--scale <n>', 'zoom, default 1.5', '1.5')
-  .option('--outdir <folder>', 'where to save page-NN.png files', 'work/pages')
-  .description('render pages to PNG files, to read them as pictures (math, figures, tables)')
+  .option('--scale <n>', 'zoom, default 2', '2')
+  .option('--outdir <folder>', 'where to save output files')
+  .option('--ocr', 'run Tesseract OCR on rendered pages')
+  .option('--detect', 'detect diagrams using YOLO model')
+  .option('--crop', 'auto-crop candidate diagrams from detections')
+  .option('--folder-per-page', 'create a folder for each page containing image, text, OCR and crops')
+  .option('--conf <n>', 'confidence threshold for diagram detection', '0.25')
+  .description('render pages to PNG files, with optional OCR and diagram detection')
   .action(
-    run(async (file: string, o: { pages?: string; scale: string; outdir: string }) => {
-      const info = await pdfInfo(file);
-      const pages = parsePages(o.pages, info.pages);
-      const written = [];
-      for (const page of pages) {
-        const out = path.join(o.outdir, `page-${String(page).padStart(2, '0')}.png`);
-        const r = await pdfImage(file, { page, scale: Number(o.scale), out });
-        written.push({ page, file: out, width: r.width, height: r.height });
-      }
-      print(
-        written,
-        `Saved ${written.length} pages in ${o.outdir} (${written[0]?.width}x${written[0]?.height} each).`,
-      );
-    }),
+    run(
+      async (
+        fileOrUrl: string,
+        o: {
+          pages?: string;
+          scale: string;
+          outdir?: string;
+          ocr?: boolean;
+          detect?: boolean;
+          crop?: boolean;
+          folderPerPage?: boolean;
+          conf?: string;
+        },
+      ) => {
+        const localFile = await ensurePdfFile(fileOrUrl);
+        if (o.folderPerPage || o.ocr || o.detect || o.crop) {
+          const res = await ingestPdf(localFile, {
+            pages: o.pages,
+            scale: Number(o.scale),
+            outdir: o.outdir,
+            ocr: o.ocr ?? false,
+            detect: o.detect ?? false,
+            crop: o.crop ?? false,
+            conf: o.conf ? Number(o.conf) : 0.25,
+            onProgress: (p) => {
+              if (!opts().json) {
+                console.log(
+                  `[${p.page}/${p.total}] Processed page in ${p.folder} (${p.detectionsCount ?? 0} diagrams, ${p.cropsCount ?? 0} crops)`,
+                );
+              }
+            },
+          });
+          print(
+            res,
+            `Processed ${res.processedPages} pages into ${res.outdir} with per-page folders.`,
+          );
+          return;
+        }
+
+        const outdir = o.outdir ?? 'work/pages';
+        const info = await pdfInfo(localFile);
+        const pages = parsePages(o.pages, info.pages);
+        const written = [];
+        for (const page of pages) {
+          const out = path.join(outdir, `page-${String(page).padStart(2, '0')}.png`);
+          const r = await pdfImage(localFile, { page, scale: Number(o.scale), out });
+          written.push({ page, file: out, width: r.width, height: r.height });
+        }
+        print(
+          written,
+          `Saved ${written.length} pages in ${outdir} (${written[0]?.width}x${written[0]?.height} each).`,
+        );
+      },
+    ),
+  );
+
+pdf
+  .command('ingest <file-or-url>')
+  .option('--pages <list>', 'page list e.g. 1-10,15 (default: all)')
+  .option('--scale <n>', 'render scale, default 2', '2')
+  .option('--outdir <folder>', 'output root directory (default: work/ingested/<basename>)')
+  .option('--conf <n>', 'diagram detection confidence threshold', '0.25')
+  .option('--no-ocr', 'skip Tesseract OCR extraction')
+  .option('--no-detect', 'skip diagram detection')
+  .option('--no-crop', 'skip candidate diagram auto-cropping')
+  .option('--model <path>', 'custom path to YOLO diagram model')
+  .description(
+    'complete ingestion pipeline: download/render pages, run Tesseract OCR, YOLO diagram detection, and auto-crop candidates into per-page folders',
+  )
+  .action(
+    run(
+      async (
+        fileOrUrl: string,
+        o: {
+          pages?: string;
+          scale: string;
+          outdir?: string;
+          conf: string;
+          ocr: boolean;
+          detect: boolean;
+          crop: boolean;
+          model?: string;
+        },
+      ) => {
+        const res = await ingestPdf(fileOrUrl, {
+          pages: o.pages,
+          scale: Number(o.scale),
+          outdir: o.outdir,
+          conf: Number(o.conf),
+          ocr: o.ocr,
+          detect: o.detect,
+          crop: o.crop,
+          model: o.model,
+          onProgress: (p) => {
+            if (!opts().json) {
+              const diagStr = `${p.detectionsCount ?? 0} diagram(s)`;
+              const cropStr = p.cropsCount ? `, ${p.cropsCount} crop(s)` : '';
+              console.log(
+                `[Page ${p.page}] -> ${p.folder} | text: ${p.textLength} chars, OCR: ${p.ocrLength ?? 0} chars | ${diagStr}${cropStr}`,
+              );
+            }
+          },
+        });
+        print(
+          res,
+          `Ingested ${res.processedPages} pages into ${res.outdir}\nEach page folder contains page.png, text.txt, ocr.txt, detections.json, detections.txt, and candidate crops.`,
+        );
+      },
+    ),
+  );
+
+program
+  .command('ingest <file-or-url>')
+  .option('--pages <list>', 'page list e.g. 1-10,15 (default: all)')
+  .option('--scale <n>', 'render scale, default 2', '2')
+  .option('--outdir <folder>', 'output root directory (default: work/ingested/<basename>)')
+  .option('--conf <n>', 'diagram detection confidence threshold', '0.25')
+  .option('--no-ocr', 'skip Tesseract OCR extraction')
+  .option('--no-detect', 'skip diagram detection')
+  .option('--no-crop', 'skip candidate diagram auto-cropping')
+  .option('--model <path>', 'custom path to YOLO diagram model')
+  .description(
+    'complete ingestion pipeline: download/render pages, run Tesseract OCR, YOLO diagram detection, and auto-crop candidates into per-page folders',
+  )
+  .action(
+    run(
+      async (
+        fileOrUrl: string,
+        o: {
+          pages?: string;
+          scale: string;
+          outdir?: string;
+          conf: string;
+          ocr: boolean;
+          detect: boolean;
+          crop: boolean;
+          model?: string;
+        },
+      ) => {
+        const res = await ingestPdf(fileOrUrl, {
+          pages: o.pages,
+          scale: Number(o.scale),
+          outdir: o.outdir,
+          conf: Number(o.conf),
+          ocr: o.ocr,
+          detect: o.detect,
+          crop: o.crop,
+          model: o.model,
+          onProgress: (p) => {
+            if (!opts().json) {
+              const diagStr = `${p.detectionsCount ?? 0} diagram(s)`;
+              const cropStr = p.cropsCount ? `, ${p.cropsCount} crop(s)` : '';
+              console.log(
+                `[Page ${p.page}] -> ${p.folder} | text: ${p.textLength} chars, OCR: ${p.ocrLength ?? 0} chars | ${diagStr}${cropStr}`,
+              );
+            }
+          },
+        });
+        print(
+          res,
+          `Ingested ${res.processedPages} pages into ${res.outdir}\nEach page folder contains page.png, text.txt, ocr.txt, detections.json, detections.txt, and candidate crops.`,
+        );
+      },
+    ),
   );
 pdf
   .command('image <file>')

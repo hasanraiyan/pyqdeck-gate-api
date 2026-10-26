@@ -9,10 +9,21 @@ async function mupdf(): Promise<Mupdf> {
   return lib;
 }
 
+export async function ensurePdfFile(fileOrUrl: string, defaultDir = 'work'): Promise<string> {
+  if (/^https?:\/\//i.test(fileOrUrl)) {
+    const filename = path.basename(new URL(fileOrUrl).pathname) || 'document.pdf';
+    const out = path.join(defaultDir, filename);
+    await downloadPdf(fileOrUrl, out);
+    return out;
+  }
+  return fileOrUrl;
+}
+
 async function open(file: string) {
+  const localFile = await ensurePdfFile(file);
   const m = await mupdf();
-  const doc = m.Document.openDocument(await readFile(file), 'application/pdf');
-  return { m, doc };
+  const doc = m.Document.openDocument(await readFile(localFile), 'application/pdf');
+  return { m, doc, file: localFile };
 }
 
 /** "1-3,7" to [1,2,3,7]. Pages are numbered from 1. */
