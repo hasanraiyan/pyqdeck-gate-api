@@ -1,0 +1,20 @@
+{
+  "paper": "CS",
+  "year": 2007,
+  "totalQuestions": 85,
+  "totalMarks": 150,
+  "organisingInstitute": "IIT Kanpur",
+  "durationMinutes": 180,
+  "documents": [
+    {
+      "kind": "question_paper",
+      "title": "CS 2007 question paper",
+      "officialUrl": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3MTuxSaynfhaGxtr2Rud6pODBHwyEmjIoJASz"
+    },
+    {
+      "kind": "answer_key",
+      "title": "CS 2007 answer key",
+      "officialUrl": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3MTuxSaynfhaGxtr2Rud6pODBHwyEmjIoJASz"
+    }
+  ]
+}
