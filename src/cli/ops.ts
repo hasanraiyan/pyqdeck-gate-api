@@ -303,3 +303,215 @@ export async function addAsset(
   );
   return entry;
 }
+
+export interface QuestionSearchResult {
+  id: string;
+  folder: string;
+  paper: string;
+  year: number;
+  n: number;
+  type: string;
+  marks: number;
+  topics: string[];
+  page?: number;
+  preview: string;
+  answer: string;
+}
+
+export interface FindQuestionsOptions {
+  edition?: string;
+  paper?: string;
+  year?: number;
+  topic?: string;
+  type?: string;
+  marks?: number;
+  limit?: number;
+}
+
+/** Search questions across editions with optional filters. */
+export async function findQuestions(
+  root: string,
+  query?: string,
+  options: FindQuestionsOptions = {},
+): Promise<QuestionSearchResult[]> {
+  const content = await loadContent(root);
+  const qLower = query?.trim().toLowerCase();
+  const results: QuestionSearchResult[] = [];
+  const limit = options.limit ?? 20;
+
+  for (const ed of content.editions) {
+    if (options.paper && ed.paper !== options.paper.toUpperCase()) continue;
+    if (options.year && ed.file.year !== options.year) continue;
+    if (
+      options.edition &&
+      ed.folder.toLowerCase() !== options.edition.toLowerCase() &&
+      ed.id.toLowerCase() !== options.edition.toLowerCase()
+    ) {
+      continue;
+    }
+
+    for (const q of ed.questions) {
+      if (options.type && q.type.toUpperCase() !== options.type.toUpperCase()) continue;
+      if (options.marks && q.marks !== options.marks) continue;
+      if (options.topic && !q.topics.some((t) => t.toLowerCase().includes(options.topic!.toLowerCase()))) {
+        continue;
+      }
+
+      const text = joinBlocks(q.content as Block[]);
+      let optionsText = '';
+      if (q.options) {
+        optionsText = q.options.map((opt) => joinBlocks(opt.content as Block[])).join(' ');
+      }
+
+      const fullText = `${text} ${optionsText}`.toLowerCase();
+      if (qLower && !fullText.includes(qLower)) continue;
+
+      const a = q.answer;
+      const ansStr = a.options
+        ? a.options.join(', ')
+        : a.exact !== undefined
+          ? String(a.exact)
+          : `${a.min} to ${a.max}`;
+
+      results.push({
+        id: questionId(ed.id, q.n),
+        folder: ed.folder,
+        paper: ed.paper,
+        year: ed.file.year,
+        n: q.n,
+        type: q.type,
+        marks: q.marks,
+        topics: q.topics,
+        page: q.page,
+        preview: text.length > 120 ? `${text.slice(0, 117)}...` : text,
+        answer: ansStr,
+      });
+
+      if (results.length >= limit) return results;
+    }
+  }
+
+  return results;
+}
+
+export interface EditionOverview {
+  folder: string;
+  id: string;
+  paper: string;
+  paperName: string;
+  year: number;
+  session?: string;
+  totalQuestions: number;
+  expectedQuestions: number;
+  totalMarks: number;
+  expectedMarks: number;
+  isComplete: boolean;
+}
+
+/** Lists all editions with overview information. */
+export async function listEditions(root: string): Promise<EditionOverview[]> {
+  const content = await loadContent(root);
+  const paperNames = new Map(content.papers.map((p) => [p.code, p.name]));
+
+  return content.editions.map((e) => {
+    const qCount = e.questions.length;
+    const marks = e.questions.reduce((sum, q) => sum + q.marks, 0);
+    return {
+      folder: e.folder,
+      id: e.id,
+      paper: e.paper,
+      paperName: paperNames.get(e.paper) ?? e.paper,
+      year: e.file.year,
+      session: e.file.session,
+      totalQuestions: qCount,
+      expectedQuestions: e.file.totalQuestions,
+      totalMarks: marks,
+      expectedMarks: e.file.totalMarks,
+      isComplete: qCount === e.file.totalQuestions && marks === e.file.totalMarks,
+    };
+  });
+}
+
+export interface DetailedAsset {
+  id: string;
+  url: string;
+  width?: number;
+  height?: number;
+  altText?: string;
+  isCloudUrl: boolean;
+  fileExists: boolean;
+  fileSize?: number;
+  usedInQuestions: string[];
+}
+
+/** Lists all assets with disk status and question usage references. */
+export async function listAssetsDetailed(
+  root: string,
+  publicDir: string,
+  options: { missingOnly?: boolean; unusedOnly?: boolean } = {},
+): Promise<DetailedAsset[]> {
+  const content = await loadContent(root);
+  const { stat } = await import('node:fs/promises');
+
+  // Map asset usage in questions
+  const usageMap = new Map<string, string[]>();
+  for (const ed of content.editions) {
+    for (const q of ed.questions) {
+      const qRef = `${ed.folder}#Q${q.n}`;
+      const scanBlocks = (blocks: unknown[]) => {
+        if (!Array.isArray(blocks)) return;
+        for (const b of blocks) {
+          if (b && typeof b === 'object' && (b as Record<string, unknown>).type === 'image') {
+            const assetId = (b as Record<string, unknown>).assetId;
+            if (typeof assetId === 'string') {
+              const list = usageMap.get(assetId) ?? [];
+              if (!list.includes(qRef)) list.push(qRef);
+              usageMap.set(assetId, list);
+            }
+          }
+        }
+      };
+
+      scanBlocks(q.content as unknown[]);
+      if (q.options) {
+        for (const opt of q.options) scanBlocks(opt.content as unknown[]);
+      }
+    }
+  }
+
+  const results: DetailedAsset[] = [];
+  for (const a of content.assets) {
+    const isCloudUrl = a.url.startsWith('https://') || a.url.startsWith('http://');
+    const filename = path.basename(new URL(a.url, 'http://dummy.local').pathname);
+    const localFile = path.join(publicDir, 'images', filename);
+
+    let fileExists = false;
+    let fileSize: number | undefined;
+    try {
+      const s = await stat(localFile);
+      fileExists = true;
+      fileSize = s.size;
+    } catch {
+      fileExists = false;
+    }
+
+    const usedInQuestions = usageMap.get(a.id) ?? [];
+
+    if (options.missingOnly && fileExists) continue;
+    if (options.unusedOnly && usedInQuestions.length > 0) continue;
+
+    results.push({
+      id: a.id,
+      url: a.url,
+      width: a.width,
+      height: a.height,
+      altText: a.altText,
+      isCloudUrl,
+      fileExists,
+      fileSize,
+      usedInQuestions,
+    });
+  }
+
+  return results;
+}

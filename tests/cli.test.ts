@@ -1,4 +1,4 @@
-import { cp, mkdtemp, readFile, rm, stat } from 'node:fs/promises';
+import { cp, mkdtemp, readFile, rm, stat, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
@@ -6,13 +6,20 @@ import {
   addAsset,
   addQuestions,
   editionStatus,
+  findQuestions,
   initEdition,
+  listAssetsDetailed,
+  listEditions,
   listTopics,
   removeQuestions,
   resolveEdition,
   showQuestions,
 } from '@/cli/ops';
 import { parsePages, pdfImage, pdfInfo, pdfText } from '@/cli/pdf';
+import { fillQuestionsFromKey, parseKeyWords } from '@/cli/key';
+import { auditContent } from '@/cli/audit';
+import { exportEditionMarkdown } from '@/cli/export';
+import { syllabusTree } from '@/cli/syllabus';
 
 const fixtures = path.join(__dirname, 'fixtures');
 
@@ -213,5 +220,97 @@ describe('pdf', () => {
     const png = await readFile(path.join(root, 'part.png'));
     expect(png.subarray(1, 4).toString()).toBe('PNG');
     await expect(pdfImage(sample, { page: 5, out })).rejects.toThrow(/outside 1-2/);
+  });
+});
+
+describe('new tools and ops', () => {
+  beforeEach(async () => {
+    await initEdition(root, 'CS', 2025);
+    await addQuestions(root, 'CS-2025', [
+      mcq(1, { content: 'Sorting array with quicksort', topics: ['sorting'] }),
+      mcq(2, { content: 'Recurrence relation solution', topics: ['recurrences'] }),
+    ]);
+  });
+
+  it('searches questions across editions by query, topic, and paper', async () => {
+    const res = await findQuestions(root, 'quicksort');
+    expect(res).toHaveLength(1);
+    expect(res[0]).toMatchObject({ n: 1, paper: 'CS', year: 2025 });
+
+    const topicRes = await findQuestions(root, undefined, { topic: 'recurrences' });
+    expect(topicRes).toHaveLength(1);
+    expect(topicRes[0]!.n).toBe(2);
+
+    const empty = await findQuestions(root, 'nonexistent query');
+    expect(empty).toHaveLength(0);
+  });
+
+  it('lists editions with completion stats', async () => {
+    const list = await listEditions(root);
+    expect(list).toHaveLength(1);
+    expect(list[0]).toMatchObject({
+      folder: 'CS-2025',
+      paper: 'CS',
+      year: 2025,
+      totalQuestions: 2,
+      expectedQuestions: 65,
+      isComplete: false,
+    });
+  });
+
+  it('parses answer key words and fills draft questions', () => {
+    // Simulated words: 1 1 MCQ CS A 1 2 1 NAT CS 10 to 12 2
+    const words = [
+      '1', '1', 'MCQ', 'CS', 'A', '1',
+      '2', '1', 'NAT', 'CS', '10', 'to', '12', '2',
+    ];
+    const key = parseKeyWords(words);
+    expect(key[1]).toMatchObject({ type: 'MCQ', key: 'A', marks: 1 });
+    expect(key[2]).toMatchObject({ type: 'NAT', key: '10 to 12', marks: 2 });
+
+    const drafts = [
+      { n: 1, content: 'Q1', options: { A: 'A', B: 'B' }, topics: ['sorting'] },
+      { n: 2, content: 'Q2', topics: ['sorting'] },
+    ];
+    const filled = fillQuestionsFromKey(key, drafts);
+    expect(filled[0]).toMatchObject({ n: 1, type: 'MCQ', marks: 1, answer: 'A' });
+    expect(filled[1]).toMatchObject({ n: 2, type: 'NAT', marks: 2, answer: { min: 10, max: 12 } });
+  });
+
+  it('exports edition to formatted Markdown', async () => {
+    const exp = await exportEditionMarkdown(root, 'CS-2025', { answers: true });
+    expect(exp.markdown).toContain('# GATE 2025');
+    expect(exp.markdown).toContain('Sorting array with quicksort');
+    expect(exp.markdown).toContain('Answer Key & Topic Breakdown');
+  });
+
+  it('renders syllabus tree and topic stats', async () => {
+    const trees = await syllabusTree(root, 'CS');
+    expect(trees).toHaveLength(1);
+    expect(trees[0]!.tree).toContain('Algorithms');
+    expect(trees[0]!.tree).toContain('sorting');
+    expect(trees[0]!.stats.find((s) => s.id === 'sorting')?.questionCount).toBe(1);
+  });
+
+  it('audits content and reports orphan assets or missing fields', async () => {
+    const audit = await auditContent(root, 'CS-2025');
+    expect(audit.totalEditions).toBe(1);
+    expect(audit.totalQuestions).toBe(2);
+    // Missing page numbers in questions will be flagged as warning
+    expect(audit.issues.some((i) => i.category === 'formatting')).toBe(true);
+  });
+
+  it('lists detailed assets and verifies disk presence', async () => {
+    const publicDir = path.join(root, 'public');
+    const file = path.join(fixtures, 'sample.pdf');
+    await addAsset(root, publicDir, 'fig_test', file, { altText: 'Test' });
+
+    const assets = await listAssetsDetailed(root, publicDir);
+    expect(assets).toHaveLength(1);
+    expect(assets[0]!).toMatchObject({
+      id: 'fig_test',
+      fileExists: true,
+      isCloudUrl: false,
+    });
   });
 });

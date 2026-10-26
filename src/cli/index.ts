@@ -20,11 +20,19 @@ import {
   addAsset,
   addQuestions,
   editionStatus,
+  findQuestions,
   initEdition,
+  listAssetsDetailed,
+  listEditions,
   listTopics,
   removeQuestions,
   showQuestions,
 } from '@/cli/ops';
+import { fillQuestionsFromKey, parseAnswerKey } from '@/cli/key';
+import { auditContent } from '@/cli/audit';
+import { exportEditionMarkdown } from '@/cli/export';
+import { syllabusTree } from '@/cli/syllabus';
+import { diffDb, pingDb } from '@/cli/db-tools';
 import { providerEmbedder } from '@/modules/search/embeddings';
 import { syncEmbeddings } from '@/modules/search/sync';
 import { formatMetrics, readMetrics } from '@/cli/metrics';
@@ -124,6 +132,39 @@ program
     run(async () => {
       const r = summarise(await loadContent(root()));
       print(r.data, r.text);
+      if (!r.ok) process.exitCode = 1;
+    }),
+  );
+
+program
+  .command('audit [edition]')
+  .description('deep quality and sanity audit (assets, math/latex, topics, marks, formatting)')
+  .action(
+    run(async (edition?: string) => {
+      const r = await auditContent(root(), edition);
+      const lines: string[] = [];
+      const errCount = r.issues.filter((i) => i.severity === 'error').length;
+      const warnCount = r.issues.filter((i) => i.severity === 'warning').length;
+      lines.push(
+        `Audited ${r.totalEditions} edition(s), ${r.totalQuestions} questions, ${r.totalAssets} assets: ` +
+          `${errCount} error(s), ${warnCount} warning(s)`,
+      );
+      if (r.orphanAssets.length > 0) {
+        lines.push(`\nOrphan assets (${r.orphanAssets.length} not referenced in any question):`);
+        lines.push(`  ${r.orphanAssets.slice(0, 10).join(', ')}${r.orphanAssets.length > 10 ? '...' : ''}`);
+      }
+      if (r.missingAssets.length > 0) {
+        lines.push(`\nMissing asset files (${r.missingAssets.length} in assets.json but missing on disk):`);
+        lines.push(`  ${r.missingAssets.slice(0, 10).join(', ')}${r.missingAssets.length > 10 ? '...' : ''}`);
+      }
+      if (r.issues.length > 0) {
+        lines.push('\nIssues:');
+        for (const i of r.issues) {
+          const badge = i.severity === 'error' ? 'ERROR  ' : i.severity === 'warning' ? 'warning' : 'info   ';
+          lines.push(`  ${badge} [${i.category}] ${i.location}: ${i.message}`);
+        }
+      }
+      print(r, lines.join('\n'));
       if (!r.ok) process.exitCode = 1;
     }),
   );
@@ -230,7 +271,62 @@ program
     }),
   );
 
+const syllabus = program.command('syllabus').description('syllabus tree and topic hierarchy');
+syllabus
+  .command('tree [paper]')
+  .description('render ASCII tree of subjects, topics, and question counts')
+  .action(
+    run(async (paper?: string) => {
+      const results = await syllabusTree(root(), paper);
+      const text = results.length
+        ? results
+            .map(
+              (r) =>
+                `${r.tree}\n\nTotal topics: ${r.totalTopics} (${r.zeroCountTopics} with 0 questions)`,
+            )
+            .join('\n\n')
+        : 'No syllabus found.';
+      print(results, text);
+    }),
+  );
+
 const edition = program.command('edition').description('editions (one paper of one year)');
+edition
+  .command('list')
+  .description('list all editions in content with questions, marks, and completion status')
+  .action(
+    run(async () => {
+      const rows = await listEditions(root());
+      const text = rows.length
+        ? rows
+            .map(
+              (r) =>
+                `${r.folder.padEnd(18)} ${r.paper.padEnd(4)} ${String(r.year).padEnd(5)} ` +
+                `${String(r.totalQuestions).padStart(2)}/${r.expectedQuestions} Qs  ` +
+                `${String(r.totalMarks).padStart(3)}/${r.expectedMarks} Marks  ` +
+                `[${r.isComplete ? 'COMPLETE' : 'INCOMPLETE'}]`,
+            )
+            .join('\n')
+        : 'No editions found.';
+      print(rows, text);
+    }),
+  );
+edition
+  .command('export <edition>')
+  .description('export an edition as formatted Markdown (for proofreading or review)')
+  .option('--out <file>', 'where to save markdown output')
+  .option('--answers', 'include answer key and topic breakdown at the end', true)
+  .option('--no-answers', 'omit answers from the export')
+  .action(
+    run(async (ref: string, o: { out?: string; answers?: boolean }) => {
+      const r = await exportEditionMarkdown(root(), ref, { out: o.out, answers: o.answers });
+      if (o.out) {
+        print(r, `Exported ${ref} to ${o.out}`);
+      } else {
+        print(r, r.markdown);
+      }
+    }),
+  );
 edition
   .command('init <paper> <year>')
   .option('--session <name>', 'for papers held in several sets, e.g. set1')
@@ -272,6 +368,93 @@ edition
 
 const question = program.command('q').description('questions of an edition');
 question
+  .command('find [pattern]')
+  .description('search questions across editions by text pattern, paper, topic, type, or marks')
+  .option('--edition <name>', 'filter to a specific edition')
+  .option('--paper <code>', 'filter to paper (CS, DA, ...)')
+  .option('--year <year>', 'filter by exam year')
+  .option('--topic <id>', 'filter by topic ID')
+  .option('--type <type>', 'filter by question type (MCQ, MSQ, NAT)')
+  .option('--marks <n>', 'filter by marks (1 or 2)')
+  .option('--limit <n>', 'max results to show', '20')
+  .action(
+    run(
+      async (
+        pattern: string | undefined,
+        o: {
+          edition?: string;
+          paper?: string;
+          year?: string;
+          topic?: string;
+          type?: string;
+          marks?: string;
+          limit?: string;
+        },
+      ) => {
+        const results = await findQuestions(root(), pattern, {
+          edition: o.edition,
+          paper: o.paper,
+          year: o.year ? Number(o.year) : undefined,
+          topic: o.topic,
+          type: o.type,
+          marks: o.marks ? Number(o.marks) : undefined,
+          limit: o.limit ? Number(o.limit) : 20,
+        });
+        const text = results.length
+          ? results
+              .map(
+                (q) =>
+                  `${q.id.padEnd(20)} [${q.type} ${q.marks}M]  topics: ${q.topics.join(', ')}\n` +
+                  `  ${q.preview.replace(/\n+/g, ' ')}\n` +
+                  `  answer: ${q.answer}`,
+              )
+              .join('\n\n')
+          : 'No questions matched the search criteria.';
+        print(results, text);
+      },
+    ),
+  );
+question
+  .command('fill <key-file> <batch-file>')
+  .description('fill type, marks, and answer from an answer key JSON into draft questions')
+  .option('--out <file>', 'where to save output JSON')
+  .action(
+    run(async (keyFile: string, batchFile: string, o: { out?: string }) => {
+      const keyRaw = JSON.parse(await readFile(keyFile, 'utf8'));
+      const batchRaw = JSON.parse(await readFile(batchFile, 'utf8'));
+      const list = Array.isArray(batchRaw) ? batchRaw : [batchRaw];
+      const filled = fillQuestionsFromKey(keyRaw, list);
+      if (o.out) {
+        await (await import('node:fs/promises')).writeFile(
+          o.out,
+          JSON.stringify(filled, null, 2),
+          'utf8',
+        );
+        print(filled, `Filled ${filled.length} question(s) from ${keyFile} and saved to ${o.out}`);
+      } else {
+        print(filled, JSON.stringify(filled, null, 2));
+      }
+    }),
+  );
+question
+  .command('batch <edition> <batch-file>')
+  .requiredOption('--key <file>', 'path to the official answer key JSON (e.g. work/key.json)')
+  .option('--replace', 'overwrite questions with the same number')
+  .description('fill draft questions from key and add to edition in one atomic, validated step')
+  .action(
+    run(async (editionRef: string, batchFile: string, o: { key: string; replace?: boolean }) => {
+      const keyRaw = JSON.parse(await readFile(o.key, 'utf8'));
+      const batchRaw = JSON.parse(await readFile(batchFile, 'utf8'));
+      const list = Array.isArray(batchRaw) ? batchRaw : [batchRaw];
+      const filled = fillQuestionsFromKey(keyRaw, list);
+      const r = await addQuestions(root(), editionRef, filled, { replace: o.replace });
+      print(
+        r,
+        `Filled from key and added ${r.added} (${r.replaced} replaced) to ${r.folder}; now ${r.total} total.${r.warnings.map((w) => `\nwarning ${w.where}: ${w.message}`).join('')}`,
+      );
+    }),
+  );
+question
   .command('add <edition> [file]')
   .description(
     'add questions from a JSON file (a list or one object), or from stdin when no file is given',
@@ -303,6 +486,29 @@ question
     run(async (ref: string, numbers: string[]) => {
       const r = await removeQuestions(root(), ref, numbers.map(Number));
       print(r, `Removed ${r.removed}; ${r.total} left.`);
+    }),
+  );
+
+const keyCommand = program.command('key').description('official GATE answer keys');
+keyCommand
+  .command('parse <file>')
+  .description('parse an official answer key PDF or text JSON into work/key.json format')
+  .option('--out <file>', 'save parsed key to a JSON file (e.g. work/key.json)')
+  .option(
+    '--section-split',
+    'handle General Aptitude (Q1-10) and Subject (Q1-55) split numbering restarting at 1',
+  )
+  .action(
+    run(async (file: string, o: { out?: string; sectionSplit?: boolean }) => {
+      const r = await parseAnswerKey(file, { out: o.out, sectionSplit: o.sectionSplit });
+      const typesStr = Object.entries(r.summary.byType)
+        .map(([k, v]) => `${k}: ${v}`)
+        .join(', ');
+      print(
+        r,
+        `Parsed ${r.summary.questions} questions (${typesStr}), total marks: ${r.summary.totalMarks} (Q${r.summary.min}..Q${r.summary.max})` +
+          (o.out ? `\nSaved to ${o.out}` : ''),
+      );
     }),
   );
 
@@ -448,6 +654,36 @@ program
     }),
   );
 
+program
+  .command('assets:list')
+  .alias('asset:list')
+  .description('list all assets with disk existence, cloud upload status, and question references')
+  .option('--missing', 'only show assets whose image file is missing on disk')
+  .option('--unused', 'only show assets not referenced by any question')
+  .action(
+    run(async (o: { missing?: boolean; unused?: boolean }) => {
+      const rows = await listAssetsDetailed(root(), path.resolve('public'), {
+        missingOnly: o.missing,
+        unusedOnly: o.unused,
+      });
+      const text = rows.length
+        ? rows
+            .map((a) => {
+              const fileStatus = a.fileExists ? 'FILE OK' : 'MISSING FILE';
+              const uploadStatus = a.isCloudUrl ? 'ONLINE' : 'LOCAL';
+              const dims = a.width && a.height ? `${a.width}x${a.height}px` : 'no dims';
+              const usage =
+                a.usedInQuestions.length > 0
+                  ? `used in ${a.usedInQuestions.length} Q (${a.usedInQuestions.slice(0, 3).join(', ')}${a.usedInQuestions.length > 3 ? '...' : ''})`
+                  : 'UNUSED';
+              return `${a.id.padEnd(20)} [${fileStatus.padEnd(12)} | ${uploadStatus.padEnd(7)}]  ${dims.padEnd(10)}  ${usage}`;
+            })
+            .join('\n')
+        : 'No assets matching criteria.';
+      print(rows, text);
+    }),
+  );
+
 // --- pdf -------------------------------------------------------------------
 
 const pdf = program
@@ -577,6 +813,54 @@ pdf
 // --- database --------------------------------------------------------------
 
 const db = program.command('db').description('the database in DATABASE_URL');
+db.command('ping')
+  .description('test database connection and measure roundtrip latency')
+  .action(
+    run(async () => {
+      const r = await pingDb(getDb());
+      print(
+        r,
+        `Connected to ${host()} in ${r.latencyMs}ms\n  Database: ${r.database}\n  User: ${r.user}\n  Version: ${r.version}\n  Migrations applied: ${r.migrationsApplied}\n  Server time: ${r.serverTime}`,
+      );
+    }),
+  );
+db.command('diff')
+  .description('compare database content against local content/ files')
+  .action(
+    run(async () => {
+      const r = await diffDb(getDb(), root());
+      const lines: string[] = [];
+      lines.push(`Database Diff vs ${root()}:`);
+      lines.push(
+        `Papers: ${r.papers.inSync.length} in sync, ${r.papers.contentOnly.length} content-only, ${r.papers.dbOnly.length} db-only`,
+      );
+      if (r.papers.contentOnly.length) lines.push(`  Not in DB: ${r.papers.contentOnly.join(', ')}`);
+      if (r.papers.dbOnly.length) lines.push(`  Only in DB: ${r.papers.dbOnly.join(', ')}`);
+
+      lines.push('\nEditions:');
+      for (const ed of r.editions.details) {
+        const badge =
+          ed.status === 'in_sync'
+            ? 'IN SYNC'
+            : ed.status === 'needs_publish'
+              ? 'NEEDS PUBLISH'
+              : ed.status === 'not_in_db'
+                ? 'NOT IN DB'
+                : 'COUNT MISMATCH';
+        lines.push(
+          `  ${ed.id.padEnd(20)} [${badge}]  Content: ${ed.contentQuestions} Qs | DB: ${ed.dbPublished} published, ${ed.dbDrafts} drafts`,
+        );
+      }
+      if (r.embeddings.publishedWithoutEmbeddings > 0) {
+        lines.push(
+          `\nEmbeddings: ${r.embeddings.publishedWithoutEmbeddings} published question(s) need embeddings. Run "gate embed".`,
+        );
+      } else {
+        lines.push('\nEmbeddings: search index is in sync.');
+      }
+      print({ database: host(), ...r }, lines.join('\n'));
+    }),
+  );
 db.command('migrate')
   .description('apply new migrations')
   .action(
