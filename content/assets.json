@@ -3931,6 +3931,139 @@
     "altText": "Phase-locked-loop block diagram with divide-by-20 counter, phase detector, loop filter, VCO and divide-by-1024 counter"
   },
   {
+    "id": "me22s1_q05",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3zLjnCoT8WMr6vSaxi1AOgCKbspfNuETDdUVG",
+    "width": 380,
+    "height": 250,
+    "altText": "A trapezoidal block placed over a rectangular block with an arrow from the right"
+  },
+  {
+    "id": "me22s1_q05_a",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt321IrPR97L4Uvj8i6ybGCXKBleSFmsMTfqpcx",
+    "width": 190,
+    "height": 165,
+    "altText": "Option A side view"
+  },
+  {
+    "id": "me22s1_q05_b",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3UOkoDDtovA5izfyI8ZMUdJqnR4EtmTpjgXaD",
+    "width": 180,
+    "height": 165,
+    "altText": "Option B side view"
+  },
+  {
+    "id": "me22s1_q05_c",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3aBQ3GlP91tJlwbBznkXSZGYc50PHpNOqysQF",
+    "width": 200,
+    "height": 175,
+    "altText": "Option C side view"
+  },
+  {
+    "id": "me22s1_q05_d",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3MIIfoJpynfhaGxtr2Rud6pODBHwyEmjIoJAS",
+    "width": 200,
+    "height": 120,
+    "altText": "Option D side view"
+  },
+  {
+    "id": "me22s1_q16",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3gvL8eqH25empFOstWNkGB7P1rSjJKThXfuoC",
+    "width": 485,
+    "height": 330,
+    "altText": "A uniform light slender beam AB pinned at A and supported by cable CB with weight W hanging from B"
+  },
+  {
+    "id": "me22s1_q17",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3qHvWzkfNVOC0zrewJvuSERP9L62GlY4KAayn",
+    "width": 520,
+    "height": 500,
+    "altText": "Schematic of a simple Watt governor mechanism with spindle O1O2 rotating at angular velocity omega"
+  },
+  {
+    "id": "me22s1_q30",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3MrmNtaynfhaGxtr2Rud6pODBHwyEmjIoJASz",
+    "width": 467,
+    "height": 262,
+    "altText": "A purely convergent nozzle with steady, inviscid compressible flow operating under choked condition showing P0, back pressure Pback and exit plane"
+  },
+  {
+    "id": "me22s1_q31",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3mZZNwRk0YglGoQFVsNJqpm5nPBhLukK4CtHf",
+    "width": 749,
+    "height": 209,
+    "altText": "A thin rigid rod pivoted at O with a 10 cm arm and a point mass hitting it normally at 200 cm/s"
+  },
+  {
+    "id": "me22s1_q32",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3hw3VxAFOD9RHUV2I4MmpCSli5daYbN3coBvs",
+    "width": 350,
+    "height": 267,
+    "altText": "A rigid uniform annular disc pivoted on a knife edge A with inner radius r and outer radius R"
+  },
+  {
+    "id": "me22s1_q37",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3JNMUtADpuaXPHNR20GxoDOIQmgfvy7CblcBr",
+    "width": 520,
+    "height": 235,
+    "altText": "An L-shaped elastic member ABC clamped at A and connected to a pin in a slot at C under horizontal force P"
+  },
+  {
+    "id": "me22s1_q38",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt30FhRPkuBqKAc46gzZJibeVE31tWXymkloQN0",
+    "width": 460,
+    "height": 415,
+    "altText": "A planar four-bar linkage mechanism with 3 revolute kinematic pairs and 1 prismatic kinematic pair showing links AG, AB, CDEF and slider B"
+  },
+  {
+    "id": "me22s1_q40",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3KsaHIYgw8AkvRDjSbdt4xXzNi6Wq1U2TZMnI",
+    "width": 480,
+    "height": 430,
+    "altText": "Bracket attached to column by two rivets U and V loaded with eccentric load P"
+  },
+  {
+    "id": "me22s1_q48",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3IPXt26rukVd0LqzhcvWUbryTZp5Xf4ixlsJj",
+    "width": 795,
+    "height": 375,
+    "altText": "Truss structure loaded with 2 kN horizontal load at H and 4 kN vertical load at G"
+  },
+  {
+    "id": "me22s1_q50",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3NvJ0oLMlz9UvQ3EHkm1oN0rAT74DRXJ8bKSj",
+    "width": 775,
+    "height": 350,
+    "altText": "Two rigid bars PR and QR hinged at R with vertical force F resting on horizontal floor"
+  },
+  {
+    "id": "me22s1_q51",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3NIi6GVMlz9UvQ3EHkm1oN0rAT74DRXJ8bKSj",
+    "width": 470,
+    "height": 215,
+    "altText": "Sphere of mass m and radius r rotating with angular velocity omega resting on horizontal surface with gravity g"
+  },
+  {
+    "id": "me22s1_q53",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3CMTaKe1P3iCuHJQGXSdsDtknMvK9gpxL2fT0",
+    "width": 535,
+    "height": 455,
+    "altText": "Epicyclic gear train with sun gear 1, planet gear 2, and ring gear 3 with carrier arm OP"
+  },
+  {
+    "id": "me22s1_q59",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3qLlwu1fNVOC0zrewJvuSERP9L62GlY4KAayn",
+    "width": 635,
+    "height": 410,
+    "altText": "Product structure tree with Level 0 to Level 3 showing BOM relationships for product P"
+  },
+  {
+    "id": "me22s1_q64",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3R7eGRbo1wrVb3ynUtsq8oWeaOhIECNMmFZPv",
+    "width": 802,
+    "height": 320,
+    "altText": "Heat conduction and radiation across slab with fluid convection on surface 2 and specified temperature on surface 1"
+  },
+  {
     "id": "me23_q03",
     "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3l2hRefqKRb9oBPLa2CiMpf7vq3tlUeH1kEjF",
     "altText": "Pie charts showing distribution of Universities and Colleges across Grades I, II, and III"
