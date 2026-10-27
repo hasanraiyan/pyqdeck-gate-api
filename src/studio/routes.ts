@@ -530,6 +530,8 @@ export function createStudioRouter(): Router {
         kind?: string;
         alt?: string | null;
         questionNo?: number | string | null;
+        box?: unknown;
+        padding?: number;
       }>(req);
       const crop = findCrop(workspace, param(req, 'cropId'));
       const decision = input.decision !== undefined ? parseDecision(input.decision) : undefined;
@@ -538,6 +540,50 @@ export function createStudioRouter(): Router {
 
       if (decision === 'rejected' && crop.assetId) {
         await removeAssetCompletely(workspace, crop.assetId);
+      }
+
+      let updatedAsset: StudioAsset | undefined;
+      if (input.box !== undefined) {
+        // A human fixed a detected rectangle: cut the page again and keep the asset in sync.
+        const page = workspace.pages.find((item) => item.n === crop.page);
+        if (!page) throw new HttpError(404, `Page ${crop.page} is not in this workspace.`);
+        const parsed = parseBox(input.box, page.width, page.height);
+        const padding = numberInRange(input.padding, 'padding', 0, 120) ?? 0;
+        const box = paddedBox(parsed.contentBox, page.width, page.height, padding);
+        const cropAbs = fromRepoRel(crop.file);
+        const cut = await imageCrop(fromRepoRel(page.image), { clip: box, out: cropAbs });
+        const editedAt = new Date().toISOString();
+        updateCrop(workspace, crop.id, {
+          box,
+          contentBox: parsed.contentBox,
+          width: cut.width,
+          height: cut.height,
+          editedAt,
+        });
+
+        const asset = crop.assetId
+          ? workspace.assets.find((item) => item.assetId === crop.assetId)
+          : undefined;
+        if (asset) {
+          const entry = await addAssetToContent(
+            CONTENT_ROOT,
+            PUBLIC_ROOT,
+            asset.assetId,
+            cropAbs,
+            {
+              width: cut.width,
+              height: cut.height,
+              altText: asset.alt,
+              upload: false,
+            },
+          );
+          asset.box = box;
+          asset.width = cut.width;
+          asset.height = cut.height;
+          asset.url = entry.url;
+          asset.editedAt = editedAt;
+          updatedAsset = asset;
+        }
       }
 
       updateCrop(workspace, crop.id, {
@@ -549,6 +595,7 @@ export function createStudioRouter(): Router {
       await writeWorkspace(workspace);
       res.json({
         crop: findCrop(workspace, crop.id),
+        asset: updatedAsset,
         suggestedAssetId: suggestionFor(workspace, crop.id),
         counts: workspaceCounts(workspace),
       });

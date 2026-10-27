@@ -123,8 +123,17 @@ export const api = {
   updateCrop(
     id: string,
     cropId: string,
-    body: { decision?: string; kind?: string; alt?: string | null; questionNo?: number | null },
-  ): Promise<{ crop: Crop; suggestedAssetId: string; counts: WorkspaceCounts }> {
+    body: {
+      decision?: string;
+      kind?: string;
+      alt?: string | null;
+      questionNo?: number | null;
+      /** New rectangle in page pixels. Omit to leave the image alone. */
+      box?: [number, number, number, number];
+      /** White space to add around `box` before cutting. */
+      padding?: number;
+    },
+  ): Promise<{ crop: Crop; asset?: Asset; suggestedAssetId: string; counts: WorkspaceCounts }> {
     return request(
       'PATCH',
       `/api/workspaces/${encodeURIComponent(id)}/crops/${encodeURIComponent(cropId)}`,

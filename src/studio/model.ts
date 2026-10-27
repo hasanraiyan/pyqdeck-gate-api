@@ -217,7 +217,11 @@ export function mergePageCrops(previousPages: StudioPage[], nextPages: StudioPag
 
     for (const old of oldCrops) {
       if (kept.has(old.id)) continue;
-      const humanWork = old.source === 'manual' || old.decision !== 'pending' || Boolean(old.assetId);
+      const humanWork =
+        old.source === 'manual' ||
+        old.decision !== 'pending' ||
+        Boolean(old.assetId) ||
+        Boolean(old.editedAt);
       if (humanWork) crops.push(old);
     }
 

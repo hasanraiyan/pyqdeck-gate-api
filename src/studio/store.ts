@@ -160,6 +160,12 @@ export function updateCrop(
     questionNo?: number | null;
     assetId?: string | null;
     addedAt?: string | null;
+    box?: [number, number, number, number];
+    contentBox?: [number, number, number, number];
+    file?: string;
+    width?: number;
+    height?: number;
+    editedAt?: string | null;
   },
 ): StudioCrop {
   const crop = findCrop(workspace, cropId);
@@ -169,6 +175,12 @@ export function updateCrop(
   if (patch.questionNo !== undefined) crop.questionNo = patch.questionNo ?? undefined;
   if (patch.assetId !== undefined) crop.assetId = patch.assetId ?? undefined;
   if (patch.addedAt !== undefined) crop.addedAt = patch.addedAt ?? undefined;
+  if (patch.box !== undefined) crop.box = patch.box;
+  if (patch.contentBox !== undefined) crop.contentBox = patch.contentBox;
+  if (patch.file !== undefined) crop.file = patch.file;
+  if (patch.width !== undefined) crop.width = patch.width;
+  if (patch.height !== undefined) crop.height = patch.height;
+  if (patch.editedAt !== undefined) crop.editedAt = patch.editedAt ?? undefined;
   return crop;
 }
 

@@ -1189,26 +1189,6 @@
     "altText": "Candidate minimal DFA options A, B, C, D"
   },
   {
-    "id": "cs11_q45_a",
-    "url": "/static/images/cs11_q45_a.png",
-    "altText": "Candidate minimal DFA option A"
-  },
-  {
-    "id": "cs11_q45_b",
-    "url": "/static/images/cs11_q45_b.png",
-    "altText": "Candidate minimal DFA option B"
-  },
-  {
-    "id": "cs11_q45_c",
-    "url": "/static/images/cs11_q45_c.png",
-    "altText": "Candidate minimal DFA option C"
-  },
-  {
-    "id": "cs11_q45_d",
-    "url": "/static/images/cs11_q45_d.png",
-    "altText": "Candidate minimal DFA option D"
-  },
-  {
     "id": "cs11_q45_q",
     "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3uKKsolnZonlZs3cwBd4NALvItGmPYiJb9kFS",
     "width": 261,
@@ -2748,25 +2728,190 @@
     "altText": "Three concept hierarchies drawn as vertical chains: Year, Month, Day for time; Country, State, City for location; Item Category, Item Type, Item for product"
   },
   {
-    "id": "fig_cs_2014_set_1_q36",
-    "url": "/static/images/fig_cs_2014_set_1_q36.png",
-    "width": 700,
-    "height": 280,
-    "altText": "DFA for Q36"
+    "id": "ee26_p02",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3hkLDcxFOD9RHUV2I4MmpCSli5daYbN3coBvs",
+    "width": 912,
+    "height": 788
   },
   {
-    "id": "fig_cs_2014_set_1_q38",
-    "url": "/static/images/fig_cs_2014_set_1_q38.png",
-    "width": 720,
-    "height": 420,
-    "altText": "Venn diagrams for Q38"
+    "id": "ee26_q05",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3odnMODXbclhfmMjGS4vrkTOBNJd6s95zQKAE",
+    "width": 906,
+    "height": 717
   },
   {
-    "id": "fig_cs_2014_set_1_q45",
-    "url": "/static/images/fig_cs_2014_set_1_q45.png",
-    "width": 640,
-    "height": 440,
-    "altText": "4-to-1 multiplexer for Q45"
+    "id": "ee26_q07",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt362MR1cINOaxWdHLIFk5yA8nQczeDw79qpUMK",
+    "width": 486,
+    "height": 505
+  },
+  {
+    "id": "ee26_q08",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3XnrXCzaXqdp0ZSubI3kMLxhwEHgO71An8Yor",
+    "width": 805,
+    "height": 201
+  },
+  {
+    "id": "ee26_q09",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3jwig9gNpRi9UunTWlOVygKXkz4YfmxjwqZIP",
+    "width": 741,
+    "height": 310
+  },
+  {
+    "id": "ee26_q19",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3YFGLZ8KjIsiEeB2SMz1OkJVmoAQa9b5cUhNW",
+    "width": 774,
+    "height": 385
+  },
+  {
+    "id": "ee26_q22",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3S8hLwV4Z8wU0KfPy6DiaXh3BNCSdrzH1o5q7",
+    "width": 443,
+    "height": 202
+  },
+  {
+    "id": "ee26_q23",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt39ideR1CAP3l2oS1tRcjrhIZJinYK8azF4qNV",
+    "width": 590,
+    "height": 256
+  },
+  {
+    "id": "ee26_q24",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt35Xwe7ruRCOqpPjlcFVGszdWQib06RvDnUYfu",
+    "width": 530,
+    "height": 400
+  },
+  {
+    "id": "ee26_q25",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3g65RTrH25empFOstWNkGB7P1rSjJKThXfuoC",
+    "width": 826,
+    "height": 448
+  },
+  {
+    "id": "ee26_q27",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt38m5qtaOnipx4HMjIKskdZ6eyB9obUJOvtXm5",
+    "width": 497,
+    "height": 365
+  },
+  {
+    "id": "ee26_q28",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3MYDhMSynfhaGxtr2Rud6pODBHwyEmjIoJASz",
+    "width": 864,
+    "height": 370
+  },
+  {
+    "id": "ee26_q29",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3JS7vRJpuaXPHNR20GxoDOIQmgfvy7CblcBrs",
+    "width": 825,
+    "height": 319
+  },
+  {
+    "id": "ee26_q33",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3YGmZX7KjIsiEeB2SMz1OkJVmoAQa9b5cUhNW",
+    "width": 701,
+    "height": 349
+  },
+  {
+    "id": "ee26_q33_b",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3HGd4yyUS2NFBfUX79QrZLVzAlk15dJiwjycb",
+    "width": 738,
+    "height": 319
+  },
+  {
+    "id": "ee26_q34",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3qUJH9YfNVOC0zrewJvuSERP9L62GlY4KAayn",
+    "width": 637,
+    "height": 241
+  },
+  {
+    "id": "ee26_q38",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3XAVk4FaXqdp0ZSubI3kMLxhwEHgO71An8Yor",
+    "width": 708,
+    "height": 313
+  },
+  {
+    "id": "ee26_q39",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3flbD8McdjS6xWRhksTa8EICqYGXJmZcO0grp",
+    "width": 770,
+    "height": 514
+  },
+  {
+    "id": "ee26_q41",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3wmbTxNi7gLt38NirKEjZaFUOc1plueknfvPC",
+    "width": 485,
+    "height": 276
+  },
+  {
+    "id": "ee26_q43",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3lmUy7XqKRb9oBPLa2CiMpf7vq3tlUeH1kEjF",
+    "width": 701,
+    "height": 330
+  },
+  {
+    "id": "ee26_q44",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3ceuViO29ZmXfMQ1VN3ev8ro6RUqaCBOLnwKI",
+    "width": 674,
+    "height": 449
+  },
+  {
+    "id": "ee26_q45",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3K2XSRjgw8AkvRDjSbdt4xXzNi6Wq1U2TZMnI",
+    "width": 809,
+    "height": 384
+  },
+  {
+    "id": "ee26_q46",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3N6tHwT5Mlz9UvQ3EHkm1oN0rAT74DRXJ8bKS",
+    "width": 490,
+    "height": 445
+  },
+  {
+    "id": "ee26_q47",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3oqQKoBXbclhfmMjGS4vrkTOBNJd6s95zQKAE",
+    "width": 828,
+    "height": 297
+  },
+  {
+    "id": "ee26_q48",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt38WAIrg6Onipx4HMjIKskdZ6eyB9obUJOvtXm",
+    "width": 831,
+    "height": 293
+  },
+  {
+    "id": "ee26_q51",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3zwVKVwXT8WMr6vSaxi1AOgCKbspfNuETDdUV",
+    "width": 576,
+    "height": 389
+  },
+  {
+    "id": "ee26_q54",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3fLPMNfcdjS6xWRhksTa8EICqYGXJmZcO0grp",
+    "width": 607,
+    "height": 184
+  },
+  {
+    "id": "ee26_q57",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3jyI4hQINpRi9UunTWlOVygKXkz4YfmxjwqZI",
+    "width": 394,
+    "height": 344
+  },
+  {
+    "id": "ee26_q58",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3vvUeUnmBozHjNdfUqyJIihOQwCGpTbZ84mt9",
+    "width": 541,
+    "height": 235
+  },
+  {
+    "id": "ee26_q60",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3b8WUXV8wUsjcQH3Iy26T1Lk5nYzPJiKVadEu",
+    "width": 797,
+    "height": 297
+  },
+  {
+    "id": "ee26_q61",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt30zLH1rBqKAc46gzZJibeVE31tWXymkloQN07",
+    "width": 721,
+    "height": 269
   },
   {
     "id": "in21_q02",

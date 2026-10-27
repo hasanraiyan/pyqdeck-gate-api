@@ -34,6 +34,8 @@ export interface StudioCrop {
   questionNo?: number;
   createdAt: string;
   addedAt?: string;
+  /** Set when a human moved or resized the box, so a re-run does not throw the fix away. */
+  editedAt?: string;
 }
 
 export interface StudioPage {
@@ -64,6 +66,8 @@ export interface StudioAsset {
   width: number;
   height: number;
   addedAt: string;
+  /** Bumped when the crop behind an asset is adjusted, so previews refresh. */
+  editedAt?: string;
 }
 
 export type WorkspaceStatus = 'new' | 'ingesting' | 'review' | 'done';

@@ -24,6 +24,7 @@ export interface Crop {
   questionNo?: number;
   createdAt: string;
   addedAt?: string;
+  editedAt?: string;
 }
 
 export interface Page {
@@ -54,6 +55,7 @@ export interface Asset {
   width: number;
   height: number;
   addedAt: string;
+  editedAt?: string;
 }
 
 export interface Workspace {
