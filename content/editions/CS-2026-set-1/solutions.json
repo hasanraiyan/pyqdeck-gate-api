@@ -1,0 +1,1925 @@
+{
+  "1": {
+    "hints": [
+      "An antonym has the opposite meaning. First identify what role a protagonist plays in a story.",
+      "A protagonist is the main character, usually the hero. Look for the option that names the character who opposes the hero.",
+      "Eliminate the three options that describe people by belief or action (agnostic, arsonist, anarchist); the remaining word is the literary opposite of protagonist."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Establish the meaning.** A *protagonist* is the principal character around whom a story is built; in most narratives this is the hero or the central figure."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Identify the opposite.** The character who opposes the protagonist and creates the central conflict is the *antagonist*. The pair is defined by opposition: the protagonist drives the action, the antagonist resists it."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Check the other options.** *Agnostic* is a person who holds that the existence of God (or ultimate reality) is unknown or unknowable. *Arsonist* is a person who deliberately sets fire to property. *Anarchist* is a person who rejects all forms of government or authority. None of these is defined by opposition to a protagonist."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the correct option is B: antagonist."
+      }
+    ]
+  },
+  "2": {
+    "hints": [
+      "Each of the two given patterns is made of exactly four unit tiles. Count the tiles in each option.",
+      "Rotating or repeating the pieces cannot change the total number of tiles, so the constructed pattern must contain a multiple of 4 tiles.",
+      "All options except one have a tile count divisible by 4. Find the option whose area is not a multiple of 4."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Describe the two building blocks.** The first pattern is a 2×2 block of four tiles; the second is a 1×4 strip of four tiles. Each copy therefore contributes exactly 4 tiles, whatever its orientation."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — State the necessary condition.** If a pattern is built from *m* copies of these pieces, it contains 4m tiles. The total tile count must be a multiple of 4. Overlaps are forbidden, so no tile is shared or lost."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Count the tiles in each option.**\n- A: 2 rows × 4 columns = 8 tiles, a multiple of 4.\n- B: 3 rows × 4 columns = 12 tiles, a multiple of 4.\n- C: 3 rows × 5 columns = 15 tiles, **not** a multiple of 4.\n- D: 4 rows × 5 columns = 20 tiles, a multiple of 4."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Show the other options can actually be built.**\n- A: two 2×2 blocks placed side by side.\n- B: three horizontal 1×4 strips, one per row.\n- D: four 2×2 blocks fill the 4×4 part, and one vertical 1×4 strip fills the remaining column."
+      },
+      {
+        "type": "text",
+        "text": "Option C cannot be built because 15 tiles can never be written as 4m. Therefore the correct option is C."
+      }
+    ]
+  },
+  "3": {
+    "hints": [
+      "In a knock-out tournament, every game eliminates exactly one player and nobody returns.",
+      "The tournament ends when only one undefeated player remains, so count how many players must be eliminated.",
+      "Starting from 64 players, the number of eliminations needed is 64 minus the one eventual winner."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Understand the elimination rule.** Each game has one loser, and that loser is eliminated permanently. Therefore every game reduces the number of surviving players by exactly 1."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Count the required reduction.** The tournament starts with 64 players and ends with 1 winner who is never eliminated. The total number of players who must be eliminated is 64 − 1 = 63."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Relate eliminations to games.** Since each game removes exactly one player, the number of games equals the number of eliminations: 63 games."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Verify with the round structure.** Rounds reduce the field as 64 → 32 → 16 → 8 → 4 → 2 → 1. The games are 32 + 16 + 8 + 4 + 2 + 1 = 63, which agrees."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the correct option is C: 63 games."
+      }
+    ]
+  },
+  "4": {
+    "hints": [
+      "Write the total credits as the sum of the four components: project, core, specialization and elective.",
+      "To maximise electives, use the largest permitted total and the smallest permitted specialization credits.",
+      "Compute elective maximum = 70 − (15 + 20 + 10), and check that the resulting total is at least 60."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — List the fixed and variable parts.** Core courses require exactly 15 credits and the project requires exactly 20 credits, so 35 credits are compulsory. Specialization requires at least 10 credits. Elective credits, say *E*, are what we want to maximise."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Write the constraints.** The total enrollment must satisfy\n15 + 20 + S + E ≥ 60 and 15 + 20 + S + E ≤ 70, where S ≥ 10. Since E is to be maximised, S should be as small as allowed: S = 10."
+      },
+      {
+        "type": "math",
+        "value": "E \\le 70-(15+20+10)=70-45=25",
+        "display": true
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Check feasibility.** With E = 25 and S = 10, the total is 15 + 20 + 10 + 25 = 70, which satisfies both the minimum of 60 and the maximum of 70. Any larger E would make the total exceed 70."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the correct option is D: 25 credits."
+      }
+    ]
+  },
+  "5": {
+    "hints": [
+      "Write the sentence as an implication: teacher in the room → every student is standing silently.",
+      "A statement and its contrapositive are logically equivalent; the converse is not.",
+      "Check which option reverses the direction of the given implication instead of using its contrapositive."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Translate the statement.** Let T mean 'the teacher is in the room' and let S mean 'all students are standing silently'. The given statement is the implication T → S."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Examine each option.**\n- **A**: If some student is not standing silently, then ¬S; from T → S we get ¬S → ¬T, so A is the contrapositive and is necessarily true.\n- **B**: T → 'all students are silent', which is part of S and is necessarily true.\n- **D**: T → 'all students are standing', also part of S and necessarily true."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Test the remaining option.** **C** says 'if all students are standing, then the teacher is in the room', i.e. S → T. This is the converse of T → S and is not implied. Counterexample: the teacher is absent, but the students happen to be standing silently. The given statement is still true (it says nothing about the teacher being absent), yet C is false."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the statement that is not necessarily true is C."
+      }
+    ]
+  },
+  "6": {
+    "hints": [
+      "Distinguish a claim about what always happens from a claim about what sometimes happens.",
+      "The passage says combinatorics is 'sometimes' used in modelling and that probabilities are 'often' assigned.",
+      "Mark P false if it says 'always'; mark Q true if the passage explicitly describes assigning probabilities to compute averages."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Read what the passage actually claims.** The passage says combinatorics is 'sometimes used in the modeling of several physical phenomena'. It does not say that every physical model uses combinatorics."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Evaluate statement P.** P says combinatorics is *always* invoked in the modelling of physical phenomena. The word 'always' turns a limited claim ('sometimes') into a universal claim. The passage gives no evidence for the universal version, so P is false."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Evaluate statement Q.** Q says modelling some physical phenomena involves assigning probabilities to combinatorial possibilities in order to compute average values. This is exactly what the passage states in its last two sentences, so Q is true."
+      },
+      {
+        "type": "text",
+        "text": "Therefore P is false and Q is true: the correct option is B."
+      }
+    ]
+  },
+  "7": {
+    "hints": [
+      "Read the front view as the outline seen from the front and the top view as the footprint seen from above.",
+      "In a drawing, a line inside a face usually marks a change of depth (an edge where a nearer surface ends), not necessarily a change of height.",
+      "Compare the top-view footprint and the internal edges of the front view. Only one structure has both the 3-column-by-2-row front outline and the notched footprint."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Read the front view.** Its outer outline is a rectangle three columns wide and two rows high. Inside it there are edges: a vertical edge between the left and middle columns in the upper part, a horizontal edge across the middle and right columns at mid-height, and a vertical edge between the middle and right columns in the lower part. These internal lines are depth edges: a shorter block in front hides the lower part of a taller block behind it, and its top edge appears as the horizontal line."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Read the top view.** The footprint is a 3×3 grid with the front-right square missing. In other words, the object occupies eight base positions: a full strip on the left and a 2-deep region on the right, with a step cut out at the front-right."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Eliminate the options.**\n- (i) is a staircase; its profile decreases with depth and its footprint is not the required 3×3-minus-one shape.\n- (ii) contains an enclosed gap between blocks; from above this would appear as a hole inside the footprint, which Panel I does not show.\n- (iii) places its tall blocks at the front, so the front face of the left column would be one continuous surface without the horizontal depth edge seen in Panel I.\n- (iv) has the required eight-square footprint with the front-right corner cut away, and its tall block is at the back-left with lower blocks in front. From the front the lower front-left block hides the bottom half of the taller block behind it, producing exactly the horizontal edge in Panel I; the right side is one level lower, as drawn."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the structure that possesses both views is (iv), option D."
+      }
+    ]
+  },
+  "8": {
+    "hints": [
+      "Understand the function H_K(S) = max(S − K, 0): it stays at zero until S reaches K, then rises with slope 1.",
+      "The graph of N(S) is zero up to 10, rises with slope 1 from (10,0) to (20,10), and then becomes constant at 10.",
+      "Start with H_10(S) to create the rise; then subtract a second ramp starting at 20 so that the rise stops."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Interpret the building block.** For a fixed K, H_K(S) = max(S − K, 0). It is 0 for S ≤ K, and for S > K it equals S − K, a straight line of slope 1. Its graph is a ramp that starts rising at S = K."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Read the given graph of N(S).** From S = 0 to S = 10, N(S) = 0. From S = 10 to S = 20, it rises linearly from 0 to 10, so its slope is 1. From S = 20 onward it stays constant at 10."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Build N from ramps.** H_10(S) gives exactly the rising part: 0 before 10, then S − 10. But H_10 alone would keep increasing forever. Subtract H_20(S), which is 0 until S = 20 and then equals S − 20; this cancels the unwanted rise after 20. Thus N(S) = H_10(S) − H_20(S)."
+      },
+      {
+        "type": "math",
+        "value": "N(15)=H_{10}(15)-H_{20}(15)=5-0=5,\\qquad N(25)=H_{10}(25)-H_{20}(25)=15-5=10,\\qquad N(5)=0",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "The check matches the graph at three different regions. Therefore the correct option is A: H_10(S) − H_20(S)."
+      }
+    ]
+  },
+  "9": {
+    "hints": [
+      "Use the final medal order and the clues about which rounds could contain each athlete's best throw.",
+      "Vesely's best throw cannot be in rounds 1–2 (no medal-winning throws there), round 6 (foul), or round 4 (Jakub had the best throw of that round).",
+      "After four rounds Vesely was second and could not improve in the remaining rounds. Combine that with the round-4 clue to isolate the only possible round."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Fix the medal order.** Neeraj won gold, Jakub won silver and Vesely won bronze. Therefore Vesely's best throw is a bronze-medal throw, while Jakub's best throw must be better than Vesely's best."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Eliminate rounds 1 and 2.** Clue (i) says that in the first two rounds the other two athletes (Jakub and Vesely) did not have any medal-winning throws. Since Vesely did win a medal, his best throw cannot have occurred in round 1 or round 2."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Eliminate rounds 4, 5 and 6.**\n- Clue (ii): the round-6 throws of both Jakub and Vesely were fouls, so round 6 cannot contain Vesely's best throw.\n- Clue (iii): after four rounds Vesely was in second position and could not improve on his best throw in the succeeding rounds. Hence his best throw was made in round 4 or earlier, and rounds 5 and 6 are ruled out.\n- Clue (iv): in round 4 Jakub had the best throw of that round. If Vesely's best throw were in round 4, Jakub's round-4 throw would be even longer, putting Jakub ahead of Vesely after round 4. That contradicts clue (iii), which says Vesely was second after four rounds. So round 4 is also ruled out."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Conclude.** The only round not eliminated is round 3. Vesely must have produced his best throw in the third round, remained second after four rounds, and could not improve later."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the correct option is A: Third."
+      }
+    ]
+  },
+  "10": {
+    "hints": [
+      "List ordered pairs (first roll, second roll); there are 6 × 6 = 36 equally likely outcomes.",
+      "Count the pairs in which the first number divides the second number exactly.",
+      "For first roll a = 1,2,3,4,5,6, the numbers of valid second rolls are 6, 3, 2, 1, 1, 1 respectively. Add them."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Set up the sample space.** Each roll has 6 equally likely outcomes, so there are 6 × 6 = 36 ordered pairs (a, b), where a is the first roll and b is the second roll."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Translate the condition.** 'b is an integer multiple of a' means b = k·a for some positive integer k. For each fixed a, count how many values of b in {1, 2, 3, 4, 5, 6} satisfy this."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Count by first roll.**\n- a = 1: b can be 1, 2, 3, 4, 5, 6 → 6 outcomes.\n- a = 2: b can be 2, 4, 6 → 3 outcomes.\n- a = 3: b can be 3, 6 → 2 outcomes.\n- a = 4: b can be 4 → 1 outcome.\n- a = 5: b can be 5 → 1 outcome.\n- a = 6: b can be 6 → 1 outcome.\nTotal favourable pairs = 6 + 3 + 2 + 1 + 1 + 1 = 14."
+      },
+      {
+        "type": "math",
+        "value": "\\Pr=\\frac{14}{36}=\\frac{7}{18}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Therefore the correct option is C: 7/18."
+      }
+    ]
+  },
+  "11": {
+    "hints": [
+      "Track the numbers of red and blue balls after each draw; the urn starts with (1 red, 1 blue).",
+      "After the first step the counts are (2, 1) or (1, 2), so equality cannot occur after one step. Equality after two steps requires drawing the colour that currently has only one ball.",
+      "Multiply the probability of the first colour by the probability of drawing the other colour on the second draw, and add the two symmetric cases."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Model one step.** At each step a ball is chosen uniformly from the urn, and one extra ball of the same colour is added. The chosen colour's count increases by 1; the other colour's count is unchanged."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Trace the first step.** Initially there is 1 red and 1 blue, so each colour is chosen with probability 1/2.\n- If red is drawn, the urn becomes (2 red, 1 blue).\n- If blue is drawn, the urn becomes (1 red, 2 blue).\nIn either case the counts are unequal (2 and 1), so equality is impossible after one step."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Trace the second step.** Suppose the urn is (2 red, 1 blue). To end with equal counts (2, 2), the second draw must be blue, which has probability 1/3: the new state is (2 red, 2 blue). By symmetry, if the urn is (1 red, 2 blue), the second draw must be red, again probability 1/3, giving (2 red, 2 blue)."
+      },
+      {
+        "type": "math",
+        "value": "\\Pr(\\text{equal after two steps})=\\frac{1}{2}\\cdot\\frac{1}{3}+\\frac{1}{2}\\cdot\\frac{1}{3}=\\frac{1}{6}+\\frac{1}{6}=\\frac{1}{3}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Therefore the correct option is B: 1/3."
+      }
+    ]
+  },
+  "12": {
+    "hints": [
+      "The parity condition applies to all four rows and all four columns, giving eight parity equations.",
+      "Choose the top-left 3×3 block freely. The last entry in each of the first three rows and columns is then forced.",
+      "The bottom-right entry is forced by both the last row and the last column. Show that the two requirements agree, so every free 3×3 block gives exactly one valid matrix."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Understand the constraint.** In every row and every column, the number of 1s must be even; equivalently, the XOR (sum modulo 2) of the entries in each row and column must be 0."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Fill the matrix.** Choose the 3 × 3 top-left block arbitrarily: there are 2^9 ways. For each of the first three rows, the entry in column 4 is forced: set it to 0 or 1 so that the row contains an even number of 1s. Similarly, for each of the first three columns, the entry in row 4 is forced by the column parity."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Check the bottom-right entry.** The last row requires entry (4,4) to equal the parity of the three entries already placed in row 4, which is the parity of the first three column parities. The last column requires (4,4) to equal the parity of the three entries in column 4, which is the parity of the first three row parities. Both quantities equal the parity of all nine freely chosen entries, so the two requirements agree. Thus no choice is ever inconsistent."
+      },
+      {
+        "type": "math",
+        "value": "\\text{Number of matrices}=2^{9}=512",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Therefore the correct option is A: 512."
+      }
+    ]
+  },
+  "13": {
+    "hints": [
+      "Multiplicity of an eigenvalue is the number of times it occurs as a root of the characteristic polynomial.",
+      "The characteristic polynomial of an n × n matrix has degree n, so no eigenvalue can occur more than n times.",
+      "The identity matrix is the simplest example that attains the bound."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Recall the definition.** The algebraic multiplicity of an eigenvalue λ is the number of times (λ − x) appears as a factor of the characteristic polynomial det(M − xI). The characteristic polynomial of an n × n matrix has degree n."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Derive the upper bound.** Since the total degree is n, the multiplicities of all eigenvalues sum to n. Therefore no single eigenvalue can have multiplicity greater than n. This rules out n + 1 immediately."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Show that n is attainable.** Take M = I_n, the n × n identity matrix. Its characteristic polynomial is (1 − x)^n, so λ = 1 has multiplicity n. Hence the maximum possible multiplicity is exactly n, not n − 1 and not 1."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the correct option is A: n."
+      }
+    ]
+  },
+  "14": {
+    "hints": [
+      "For each addressing mode, ask where the operand value comes from and whether an address must first be fetched.",
+      "An immediate operand is encoded directly in the instruction; an indirect operand reaches the data through a stored address.",
+      "Base-plus-index is used to walk consecutive array elements; base-plus-displacement is used to reach a fixed field inside a record."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Immediate.** In immediate addressing the operand is a literal value contained in the instruction itself. In a high-level language this corresponds to a **constant** (List II item 4). So P–4."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Indirect.** In indirect addressing the instruction specifies a location that contains the address of the operand. The stored address acts like a **pointer** (item 2). So Q–2."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Base with index.** The effective address is the sum of a base register and an index register. Varying the index selects successive elements of an **array** (item 1). So R–1."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Base with offset/displacement.** The effective address is a base address plus a fixed displacement. The displacement selects a particular field at a fixed distance inside a **record** (item 3). So S–3."
+      },
+      {
+        "type": "text",
+        "text": "The matching is P–4, Q–2, R–1, S–3, which is option B."
+      }
+    ]
+  },
+  "15": {
+    "hints": [
+      "In a load-store architecture, arithmetic instructions operate only on registers; only LOAD and STORE touch memory.",
+      "The first operand of every instruction is the destination. So an ADD must write its result into a register.",
+      "Carry out Z = X + Y by loading X and Y into registers, adding them into a third register, then storing that register into Z."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — State the architectural restriction.** In a load-store architecture, ALU instructions such as ADD cannot take memory operands directly. Data must first be brought into registers by LOAD, and results are written back to memory by STORE."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Write the required data flow.** The high-level statement Z = X + Y needs X and Y as inputs, an addition, and Z as the destination. With only three registers available, a valid sequence is: LOAD R0, X; LOAD R1, Y; ADD R2, R0, R1; STORE Z, R2. Because the first operand is the destination, R2 receives the sum."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Check the other options.**\n- A uses ADD Z, X, Y with memory operands, which load-store does not allow.\n- B ends with ADD Z, R0, Y: the destination is memory and Y is a memory operand.\n- C uses ADD R0, X, Y with memory operands, and it stores into Z before the addition result is available in the required form."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Verify option D.** It loads both operands, adds them into R2 (the destination), and stores R2 into Z. This respects both the load-store rule and the destination-first convention."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the correct option is D."
+      }
+    ]
+  },
+  "16": {
+    "hints": [
+      "A data hazard occurs when an instruction needs a value that a previous instruction has not yet written back.",
+      "Name the dependence from the reader's point of view: the later instruction reads after the earlier instruction writes.",
+      "Distinguish true dependences from name dependences, which renaming can remove."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Define a data hazard.** A data hazard arises when an instruction depends on the result of an earlier instruction that is still in the pipeline. The later instruction must wait until the earlier result is available."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Identify the dependence type.** The dangerous ordering is: the earlier instruction writes a register, and a later instruction reads that same register. This is **read-after-write (RAW)**, also called a true dependence."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Explain the other choices.** Write-after-read (WAR) and write-after-write (WAW) are name dependences: they can be removed by register renaming and do not represent a flow of data. Read-after-read (RAR) involves no write at all and cannot be a hazard."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the correct option is B: Read-after-write."
+      }
+    ]
+  },
+  "17": {
+    "hints": [
+      "Solve the recurrence for T₂ first; it does not depend on T₁.",
+      "For T₂(n) = 5T₂(n/4) + Θ(log n), compare log n with n^(log₄5). Since log n grows much more slowly, the homogeneous term dominates.",
+      "In T₁(n) = 4T₁(n/2) + T₂(n), the homogeneous part gives n². Compare the exponent log₄5 ≈ 1.16 with 2."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Solve T₂.** The recurrence is T₂(n) = 5T₂(n/4) + Θ(log₂ n). Here a = 5, b = 4, so the critical exponent is log₄5. Numerically, log₄5 = ln 5 / ln 4 ≈ 1.161. The forcing function Θ(log n) satisfies log n = O(n^(1.161−ε)) for a small ε > 0, so this is Case 1 of the Master Theorem."
+      },
+      {
+        "type": "math",
+        "value": "T_2(n)=\\Theta\\left(n^{\\log_4 5}\\right)",
+        "display": true
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Substitute into T₁.** Now T₁(n) = 4T₁(n/2) + Θ(n^(log₄5)). For the homogeneous part, a = 4 and b = 2, so n^(log₂4) = n². Since 1.161 < 2, the forcing term is polynomially smaller than n², and Case 1 applies again."
+      },
+      {
+        "type": "math",
+        "value": "T_1(n)=\\Theta(n^2)",
+        "display": true
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Sanity check.** T₂ grows about as n^1.16, much slower than the n² work produced by the four half-size subproblems of T₁. Therefore the n² term controls T₁. The other options incorrectly use n^(log₄5) or add a logarithmic factor."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the correct option is A: T₁(n) = Θ(n²)."
+      }
+    ]
+  },
+  "18": {
+    "hints": [
+      "Recall how a TCP connection is opened and closed: a three-way handshake is used, and either endpoint may close first.",
+      "TCP is full-duplex, so both directions carry data independently.",
+      "Consider what happens if both endpoints send FIN at approximately the same time."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Check connection setup.** TCP uses a three-way handshake (SYN, SYN-ACK, ACK), not a two-way handshake. So statement A is false."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Check who may close.** Either the client or the server can initiate connection termination by sending FIN; there is no rule that the client must close first. So statement B is false."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Check duplex operation.** TCP provides full-duplex communication: data can flow in both directions at the same time. So statement C is false."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Check simultaneous close.** Both endpoints may send FIN at the same time. Each then acknowledges the other's FIN, and the connection terminates after both sides have completed the closing sequence. This is a valid TCP simultaneous-close scenario, so D is true."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the correct option is D."
+      }
+    ]
+  },
+  "19": {
+    "hints": [
+      "HTTP/1.1 introduced persistent connections: one TCP connection can carry multiple request-response exchanges to the same server.",
+      "A TCP connection has one server endpoint, so objects stored on different servers cannot share that connection.",
+      "Pipelining allows a client to send another request before the previous response has completely arrived."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Persistent connections to one server.** HTTP/1.1 keeps the TCP connection open by default and reuses it for multiple objects. If the objects of a webpage are on the same server, they can be downloaded over the same connection. So A is true."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Different servers.** A TCP connection is identified by a pair of endpoints (IP address and port). Objects stored on different servers require connections to different endpoints, so one connection cannot fetch them. So B is false."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Pipelining.** HTTP/1.1 permits pipelining: the client may issue a new request without waiting for the previous response to finish downloading. So C is true."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Reuse across pages.** Because the connection persists, it can be reused to download several webpages from the same server, not just one page. So D is true."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the correct options are A, C and D."
+      }
+    ]
+  },
+  "20": {
+    "hints": [
+      "The vector (0,1,0,...,0) is the second standard basis vector e₂. Being in the null space means M e₂ = 0.",
+      "M e₂ is exactly the second column of M. A zero column forces the determinant to be zero and reduces the rank.",
+      "Use the closure of the null space under scalar multiplication to produce more than one nonzero vector."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Translate the condition.** Let e₂ = (0, 1, 0, ..., 0). The product M e₂ selects the second column of M. Since e₂ is in the null space, M e₂ = 0, so the second column of M is entirely zero."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Determinant.** A matrix with a zero column is singular, so det(M) = 0. This makes B true and A false."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Rank.** The rank is at most n − 1 because one column is zero. It need not equal 1: for example, if all other columns are independent, the rank is n − 1. So C is not always correct."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — More null vectors.** The null space is closed under scalar multiplication. Since e₂ is a nonzero null vector, 2e₂ is another nonzero null vector distinct from e₂. Hence there are at least two nonzero vectors in the null space, so D is true."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the correct options are B and D."
+      }
+    ]
+  },
+  "21": {
+    "hints": [
+      "Evaluate F for the four possible pairs (P,Q); two-input Boolean expressions are small enough to tabulate completely.",
+      "Simplify ¬P + Q and ¬P·Q first, then apply XOR.",
+      "The resulting truth table has 1s at (0,0) and (1,1), which is the XNOR function. Test each option for that same table."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Evaluate the two subexpressions.** Let A = ¬P + Q and B = ¬P·Q. Compute both for each input pair:"
+      },
+      {
+        "type": "table",
+        "header": [
+          "P",
+          "Q",
+          "¬P + Q",
+          "¬P·Q",
+          "F = A ⊕ B"
+        ],
+        "rows": [
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "1",
+            "1",
+            "1",
+            "0"
+          ],
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "1",
+            "1",
+            "1",
+            "0",
+            "1"
+          ]
+        ]
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Identify the function.** F is 1 exactly when P and Q are equal, and 0 when they differ. This is the XNOR function: F = ¬(P ⊕ Q)."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Test each option.**\n- A: ¬(P ⊕ Q) has exactly the table above, so A is correct.\n- B: P ⊕ Q is 0,1,1,0 for the four rows, which is the complement of F, so B is wrong.\n- C: ¬P ⊕ Q. Complementing one input of XOR produces the complement of the original XOR, so ¬P ⊕ Q = ¬(P ⊕ Q) = F. Thus C is correct.\n- D: ¬P ⊕ ¬Q. Complementing both inputs leaves XOR unchanged, so this equals P ⊕ Q, not F. D is wrong."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the correct options are A and C."
+      }
+    ]
+  },
+  "22": {
+    "hints": [
+      "In sign-magnitude form, the leftmost bit is the sign (1 = negative, 0 = positive) and the remaining seven bits give the magnitude.",
+      "Decode X and Y, then note that 8-bit sign-magnitude represents integers only from −127 to +127.",
+      "Compute each of the four results and check whether it lies inside that range."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Decode X.** X = 10110100. The sign bit is 1, so X is negative. The magnitude is 0110100₂ = 32 + 16 + 4 = 52. Hence X = −52."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Decode Y.** Y = 01001100. The sign bit is 0, so Y is positive. The magnitude is 1001100₂ = 64 + 8 + 4 = 76. Hence Y = +76."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — State the representable range.** With one sign bit and seven magnitude bits, the largest magnitude is 1111111₂ = 127. The range is −127 to +127; results of magnitude 128 or more overflow."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Evaluate each operation.**\n- A: X + Y = −52 + 76 = 24, inside the range.\n- B: X − Y = −52 − 76 = −128, outside the range → overflow.\n- C: −X + Y = 52 + 76 = 128, outside the range → overflow.\n- D: −X − Y = 52 − 76 = −24, inside the range."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the operations that overflow are B and C."
+      }
+    ]
+  },
+  "23": {
+    "hints": [
+      "In a 1-indexed binary heap, the children of index i are at 2i and 2i + 1.",
+      "A node is a leaf exactly when it has no child, i.e. when 2i > n. Therefore the non-leaf indices are 1 through floor(n/2).",
+      "For odd n, floor(n/2) = (n−1)/2. The first leaf is therefore (n−1)/2 + 1 = (n+1)/2."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Locate the leaves.** In an array-based binary heap with indices 1 through n, node i has left child 2i. A node has no children exactly when 2i > n, i.e. i > n/2. Hence the leaves are the indices floor(n/2) + 1, ..., n, and the internal (non-leaf) nodes are 1, ..., floor(n/2)."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Use n odd.** Write n = 2m + 1. Then floor(n/2) = m = (n−1)/2. The leaves are m + 1, ..., 2m + 1, and the first leaf is m + 1 = (n+1)/2."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Classify the options.**\n- (n+1)/2 is the first leaf → it is a leaf.\n- (n−1)/2 = floor(n/2) is an internal node → not a leaf.\n- (n−3)/2 = floor(n/2) − 1 is an internal node → not a leaf.\n- n is the last index, hence a leaf."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the indices that do NOT correspond to leaf nodes are B and C."
+      }
+    ]
+  },
+  "24": {
+    "hints": [
+      "Compute h(x) = (x + 7) mod 11 for each key, then insert in the given order.",
+      "Linear probing scans the next slot (wrapping from 10 to 0) until an empty slot is found.",
+      "Track the occupied slots after all six insertions; only one of the listed positions remains empty."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Hash each key.** h(1) = 8, h(13) = 20 mod 11 = 9, h(22) = 29 mod 11 = 7, h(15) = 22 mod 11 = 0, h(11) = 18 mod 11 = 7, h(24) = 31 mod 11 = 9."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Insert without collisions first.**\n- 1 → slot 8.\n- 13 → slot 9.\n- 22 → slot 7.\n- 15 → slot 0."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Resolve collisions by linear probing.**\n- 11 hashes to 7, which is occupied by 22. Probe 8 (occupied by 1), 9 (occupied by 13), 10 (empty) → place 11 in slot 10.\n- 24 hashes to 9, occupied by 13. Probe 10 (occupied by 11), 0 (occupied by 15), 1 (empty) → place 24 in slot 1."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — List the final table.** Occupied slots: 0, 1, 7, 8, 9, 10. Empty slots: 2, 3, 4, 5, 6. Among the listed positions, 0, 10 and 1 are occupied; only 2 is empty."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the correct option is C: position 2."
+      }
+    ]
+  },
+  "25": {
+    "hints": [
+      "A grammar is ambiguous if some string has two different parse trees (equivalently, two distinct leftmost or rightmost derivations).",
+      "Try to derive abb in two ways by choosing which S in S → aSbS produces the b.",
+      "For abab, split the string after the first a as S b S and see how many ways the remainder can be divided."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Show ambiguity using abb.** The grammar is S → aSbS | bS | ε. Consider the string abb. It can be parsed in two structurally different ways:\n- First parse: S ⇒ a S b S, where the first S becomes bS → b and the final S becomes ε. This gives a·b·b·ε = abb.\n- Second parse: S ⇒ a S b S, where the first S becomes ε and the final S becomes bS → b. This gives a·ε·b·b = abb.\nThese use different parse trees, so the grammar is ambiguous. A and B are true."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Count rightmost derivations of abab.** Any derivation must start with S → aSbS. The remaining suffix after the leading a is b a b, which must match S b S. Writing the first S as ε gives b S with S deriving ab; any nonempty choice for that first S produces an extra a or b before the b separator and cannot match. The string ab itself has only the parse S → aSbS with both S's equal to ε. Therefore abab has exactly one rightmost derivation. C is true."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Check statement D.** The grammar is a context-free grammar, so its language is context-free. Membership in a context-free language is decidable (for example, by a CYK or Earley parser), so the language is not undecidable. D is false."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the true statements are A, B and C."
+      }
+    ]
+  },
+  "26": {
+    "hints": [
+      "Converting an NFA with k states by the subset construction gives a DFA whose states are subsets of the NFA states.",
+      "There are at most 2^k such subsets, and minimisation can only merge states, never create new ones.",
+      "For k = 6, the maximum is 2^6 = 64. Any value above 64 is impossible; also remember that a DFA needs at least one state."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Recall the subset construction.** A deterministic automaton equivalent to an NFA with 6 states can be built whose states are subsets of the 6 NFA states. There are 2^6 = 64 possible subsets."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Bound the minimal DFA.** The constructed DFA has at most 64 states, and minimisation can only merge equivalent states. Therefore the minimal DFA equivalent to a 6-state NFA has at most 64 states."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Check each option.**\n- 32 is possible.\n- 65 exceeds 64 and is impossible.\n- 1 is possible (for example, an NFA for the empty language or for Σ* has a one-state minimal DFA).\n- 128 exceeds 64 and is impossible."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the numbers that CANNOT occur are 65 and 128, i.e. options B and D."
+      }
+    ]
+  },
+  "27": {
+    "hints": [
+      "Classify each error by the compiler phase that detects it: tokenisation (lexical), grammar structure (syntactic), or type compatibility (semantic).",
+      "Look carefully at S1: the opening double quote of the string literal has no matching closing quote on that line.",
+      "S3 assigns a string literal (type char*) to an int*. This is not a grammar violation; it is a type mismatch."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Analyse S1.** `char *str1 = \"Hello;    /* Statement S1 */` opens a string literal with `\"` but never closes it before the end of the line. The lexical analyser cannot form a valid string token, so S1 has a **lexical** error."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Analyse S2.** `char *str2 = \"Hello;\";` is a well-formed declaration: a char pointer initialised with a string literal. The semicolon inside the quotes is part of the string, and the statement is terminated correctly. S2 has no lexical or syntactic error."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Analyse S3.** `int *str3 = \"Hello\";` is grammatically a valid declaration, but it initialises an int* with a value of type char*. The types are incompatible, which is detected during semantic analysis (type checking). So S3 has a **semantic** error."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Match the options.** S1 is lexical and S3 is semantic, which is exactly option C. Options A and B wrongly call S2 erroneous, and D misclassifies S1 as syntactic."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the correct option is C."
+      }
+    ]
+  },
+  "28": {
+    "hints": [
+      "LL(1) parsing is predictive: the parser chooses a production using one lookahead token and never backtracks.",
+      "LL(1) requires disjoint FIRST sets for alternative productions of the same non-terminal; common prefixes would make those sets overlap.",
+      "Compare the power of LL(1) with SLR, and recall that left recursion must be removed rather than required."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Backtracking.** LL(1) parsers use a parsing table and a single lookahead symbol; they do not backtrack. So A is false."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Left recursion.** A left-recursive grammar can make an LL(1) parser loop forever, so left recursion must be eliminated. It is certainly not required. So B is false."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Left factoring.** For a grammar to be LL(1), the FIRST sets of alternative productions for each non-terminal must be disjoint. Two alternatives sharing a common prefix would have overlapping FIRST sets. Removing such common prefixes is precisely left factoring, so an LL(1) grammar must be in left-factored form. C is true."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Relative power.** SLR parsers handle a strictly larger class of grammars than LL(1) parsers. So D is false."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the only true statement is C."
+      }
+    ]
+  },
+  "29": {
+    "hints": [
+      "Distinguish deadlock prevention (structurally denying a necessary condition) from deadlock avoidance (checking future safety).",
+      "In a resource-allocation graph, request edges and assignment edges point in opposite directions.",
+      "Recall the definition of a safe state: there exists a completion order in which every process can obtain its remaining resources."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Evaluate A.** Banker's algorithm does not prevent deadlock by forbidding a condition. It *avoids* deadlock by granting a request only if the system remains in a safe state. Calling it a prevention method is therefore false."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Evaluate B.** Deadlock requires the hold-and-wait condition. If a process must request all its resources at once (or release what it holds before waiting), hold-and-wait is denied, and deadlock cannot form. B is true."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Evaluate C.** In a resource-allocation graph, a *request* edge goes from a process to a resource, while an *assignment* edge goes from a resource to a process. The statement reverses the assignment edge, so C is false."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Evaluate D.** A safe state guarantees that there is at least one order in which all processes can finish without deadlock. That is the definition of safety, so D is true."
+      },
+      {
+        "type": "text",
+        "text": "The question asks for the FALSE statements, so the answer is A and C."
+      }
+    ]
+  },
+  "30": {
+    "hints": [
+      "Use Armstrong's axioms: reflexivity, augmentation, transitivity, union and decomposition.",
+      "A functional dependency with a composite left side does not generally decompose into dependencies on the individual attributes.",
+      "For the false options, construct small relations with two or three tuples that satisfy the premise but violate the conclusion."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Test A.** From {P,Q} → {R} and {P} → {R}, can we conclude {Q} → {R}? No. Example relation with tuples (P,Q,R) = (1,2,5) and (2,2,6): P → R holds (P = 1 gives 5, P = 2 gives 6), but Q = 2 is associated with both 5 and 6, so Q → R fails. A is not always true."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Test B.** {P,Q} → {R} does not imply P → R or Q → R. Take tuples (1,1,5), (1,2,6), (2,1,6), (2,2,7). Each (P,Q) pair has a unique R, but neither P alone nor Q alone determines R. B is false."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Test C.** Given P → R and Q → S, augment the first dependency by Q to get {P,Q} → {R,Q} (Q is unchanged by P → R), and augment the second by P to get {P,Q} → {S,P}. Union then gives {P,Q} → {R,S}. C is always true."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Test D.** If P → R, then adding Q to the left side cannot destroy the dependency: whenever two tuples agree on P and Q, they certainly agree on P, hence on R. So {P,Q} → {R}. This is the augmentation rule, so D is always true."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the always-true options are C and D."
+      }
+    ]
+  },
+  "31": {
+    "hints": [
+      "Compare the guarantees of 3NF and BCNF decomposition, especially losslessness and dependency preservation.",
+      "The 3NF synthesis algorithm always produces a lossless, dependency-preserving 3NF decomposition.",
+      "Remember the containment chain 1NF ⊇ 2NF ⊇ 3NF ⊇ BCNF: a 3NF decomposition is automatically also a 2NF and 1NF decomposition."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — 3NF.** The 3NF synthesis algorithm (build a relation for each dependency, then add a key if needed) always gives a lossless and dependency-preserving decomposition into 3NF. So A is true."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — 1NF.** A relation is in 1NF when all attributes are atomic. Any relation can be converted to 1NF, and the dependency-preserving 3NF decomposition from Step 1 is also in 1NF and still preserves all dependencies. Hence a dependency-preserving 1NF decomposition always exists. B is true."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — BCNF.** BCNF is stricter than 3NF. A classic example R(A,B,C) with AB → C and C → B is in 3NF but not BCNF; every BCNF decomposition loses one of the dependencies. Therefore a dependency-preserving BCNF decomposition is not always possible. C is true."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — 2NF.** Since every 3NF relation is also in 2NF, the dependency-preserving 3NF decomposition is automatically a dependency-preserving 2NF decomposition. So it is always possible, making D false."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the true statements are A, B and C."
+      }
+    ]
+  },
+  "32": {
+    "hints": [
+      "Continuity at 0 requires the limit of f(x) as x → 0⁺ to equal f(0) = 3.",
+      "Rewrite log_e(1/x) as −log_e x. As x → 0⁺, log_e x → −∞, so the term involving c₂ diverges unless its coefficient vanishes.",
+      "Set c₂ = 0 first, then use e⁰ = 1 to find c₁."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Apply the continuity condition.** f(0) = 3 because the 'otherwise' branch gives 3. For continuity at x = 0, we need lim(x→0⁺) f(x) = 3."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Simplify the logarithm.** For x > 0, log_e(1/x) = log_e(1) − log_e(x) = −log_e x. Therefore f(x) = c₁e^x − c₂(−log_e x) = c₁e^x + c₂log_e x."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Take the limit.** As x → 0⁺, e^x → 1 and log_e x → −∞. If c₂ ≠ 0, the term c₂log_e x diverges, so the limit cannot be finite. Hence c₂ must be 0. With c₂ = 0, f(x) → c₁·1 = c₁."
+      },
+      {
+        "type": "math",
+        "value": "c_1=3,\\qquad c_2=0,\\qquad c_1+c_2=3",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Therefore c₁ + c₂ = 3."
+      }
+    ]
+  },
+  "33": {
+    "hints": [
+      "In a full binary tree every node has either 0 or 2 children. Relate the number of leaves L to the number of internal nodes I.",
+      "Use I + L = 23 and L = I + 1 to find I.",
+      "To maximise the height, make the tree as thin as possible: each internal node has one leaf child and one internal child, except the deepest internal node."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Use the full-binary-tree property.** Let I be the number of internal nodes and L the number of leaves. Every internal node has exactly two children, so the total number of child links is 2I. Counting by parent-child relationships gives 2I = I + L − 1, hence L = I + 1."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Find I.** The total number of nodes is I + L = 23. Substituting L = I + 1 gives 2I + 1 = 23, so I = 11 and L = 12."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Maximise the height.** Height is measured in edges on the longest root-to-leaf path. To make the tree as tall as possible, give each internal node one leaf child and one internal child, continuing down a single chain; the last internal node has two leaves. Each internal node then adds exactly one edge to the longest path, so the maximum height equals I = 11."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Verify.** Such a tree has 11 internal nodes and 12 leaves, totaling 23 nodes, and its longest path passes through all 11 internal nodes, giving height 11."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the maximum possible height is 11."
+      }
+    ]
+  },
+  "34": {
+    "hints": [
+      "Trace the values of the parameter i and the local variable i separately; C allows an inner declaration to shadow an outer name.",
+      "The block `{ int i = 0; ... }` creates a new variable i that exists only inside the if body.",
+      "The printf call is outside that block, so it sees the parameter i, not the inner variable."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Enter func.** main calls func(i, j) with i = 9 and j = 10. C passes arguments by value, so inside func the parameters are i = 9 and j = 10."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Enter the if block.** The condition i < j is 9 < 10, which is true. Inside the block, the declaration `int i = 0;` creates a new local variable named i that shadows the parameter throughout the block. The while loop increments this inner i from 0 to 10 and adds 2 to j ten times, making j = 30 (the parameter j, not main's j)."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Leave the block.** The inner i goes out of scope when the if block ends. The printf statement is outside the block, so the identifier i again refers to the parameter, whose value was never changed and is still 9."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Note about j.** The change to j is local to func; main's j remains 10. Only i is printed, and j is not used again."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the output is 9."
+      }
+    ]
+  },
+  "35": {
+    "hints": [
+      "A deadlock is possible if every process can hold one instance while waiting for its second instance.",
+      "With 5 processes each holding one instance, five instances are already allocated; check whether anyone can obtain a second.",
+      "Find the smallest k such that, in the worst case, at least one process can always acquire its second instance, finish, and release both."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Identify the dangerous state.** Each process needs at most 2 instances and can request them one at a time. The worst case is that each of the 5 processes has acquired 1 instance and is waiting for a second. If no instance is free, all five wait forever: deadlock."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Show k = 5 is insufficient.** With k = 5, the state above is attainable: all 5 instances are held, one by each process, and every process needs one more. No process can proceed, so the system is not deadlock-free for every execution."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Show k = 6 is sufficient.** With 6 instances and 5 processes, even if every process holds one instance, one instance remains free. That free instance can be given to some process as its second instance. That process can finish, releasing both instances. The two released instances then let other processes acquire their second instances and finish, one after another. Thus no deadlock occurs."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Conclude.** The minimum number of instances that guarantees freedom from deadlock is 6."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the answer is 6."
+      }
+    ]
+  },
+  "36": {
+    "hints": [
+      "Split each 32-bit pattern into sign (1 bit), exponent (8 bits) and mantissa (23 bits); the stored exponent has bias 127.",
+      "X = 0x35C00000 has exponent field 0x6B and fraction 0x400000; Y = 0x34A00000 has exponent field 0x69 and fraction 0x200000.",
+      "Write both numbers with the same power of two, add the significands, then renormalise and convert back to hexadecimal."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Decode X = 0x35C00000.** In binary: 0 | 01101011 | 100 0000 0000 0000 0000 000. The sign is 0 (positive). The exponent field is 01101011₂ = 107, so the unbiased exponent is 107 − 127 = −20. The fraction is 0.5, so the significand is 1.5. Thus X = 1.5 × 2^(−20)."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Decode Y = 0x34A00000.** In binary: 0 | 01101001 | 010 0000 0000 0000 0000 000. The exponent field is 01101001₂ = 105, so the unbiased exponent is 105 − 127 = −22. The fraction is 0.25, so the significand is 1.25. Thus Y = 1.25 × 2^(−22)."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Add with a common exponent.** Write X using exponent −22: 1.5 × 2^(−20) = 6 × 2^(−22). Therefore X + Y = (6 + 1.25) × 2^(−22) = 7.25 × 2^(−22)."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Renormalise.** 7.25 × 2^(−22) = 1.8125 × 2^(−20). The unbiased exponent is −20, so the stored exponent field is −20 + 127 = 107 = 0x6B = 01101011₂. The fraction is 0.8125 = 0.1101₂, giving fraction bits 110 1000 0000 0000 0000 000."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 5 — Assemble the bits.** Sign 0, exponent 01101011, fraction 1101 followed by zeros: 0 01101011 11010000000000000000000. Grouping into nibbles gives 0011 0101 1110 1000 0000 0000 0000 0000 = 0x35E80000."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the correct option is C: 35E80000."
+      }
+    ]
+  },
+  "37": {
+    "hints": [
+      "For a D flip-flop, the D input equals the required next state: D₁ = Q₁⁺ and D₀ = Q₀⁺.",
+      "Use the table to write Q₁⁺ separately for P = 0 and P = 1, then combine the two cases with P and ¬P.",
+      "For P = 0, Q₁⁺ = Q₁ + Q₀; for P = 1, Q₁⁺ = Q₁Q₀. Apply the same procedure to Q₀⁺."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Read D inputs from the table.** A D flip-flop copies its input to its output on the clock edge, so D₁ must equal the next state Q₁⁺ and D₀ must equal Q₀⁺ for every row."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Derive D₁ = Q₁⁺.**\n- When P = 0: the rows give Q₁⁺ = 0, 1, 1, 1 for Q₁Q₀ = 00, 01, 10, 11. This is 1 whenever Q₁ = 1 or Q₀ = 1, so Q₁⁺ = Q₁ + Q₀.\n- When P = 1: the rows give Q₁⁺ = 0, 0, 0, 1, which is 1 only for Q₁Q₀ = 11, so Q₁⁺ = Q₁Q₀.\nCombining: D₁ = ¬P(Q₁ + Q₀) + P(Q₁Q₀) = ¬P Q₁ + ¬P Q₀ + Q₁Q₀."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Derive D₀ = Q₀⁺.**\n- When P = 0: Q₀⁺ = 1, 0, 1, 1 for Q₁Q₀ = 00, 01, 10, 11. This is 1 when Q₁ = 1 or Q₀ = 0, so Q₀⁺ = Q₁ + ¬Q₀.\n- When P = 1: Q₀⁺ = 0, 0, 1, 0, which is 1 only for Q₁Q₀ = 10, so Q₀⁺ = Q₁¬Q₀.\nCombining: D₀ = ¬P(Q₁ + ¬Q₀) + P(Q₁¬Q₀) = ¬P¬Q₀ + ¬P Q₁ + Q₁¬Q₀."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Compare with the options.** These expressions match option B exactly: D₁ = ¬P Q₁ + ¬P Q₀ + Q₁Q₀ and D₀ = ¬P¬Q₀ + ¬P Q₁ + Q₁¬Q₀."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the correct option is B."
+      }
+    ]
+  },
+  "38": {
+    "hints": [
+      "Split the 32-bit physical address into tag, index and block offset. The offset needs log₂(block size) bits.",
+      "For a direct-mapped cache, the number of blocks is cache size divided by block size; its index uses log₂ of that number.",
+      "For a K-way set-associative cache, the number of sets is (number of blocks)/K, so the index shrinks by log₂K = L bits while the offset stays the same."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Basic sizes.** The physical address is 32 bits. The block size is 128 = 2^7 bytes, so the block offset uses 7 bits. The cache holds 2^23 bytes, so it contains 2^23 / 2^7 = 2^16 blocks."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Direct-mapped cache.** Every one of the 2^16 blocks has its own index, so the index field is 16 bits. The tag is what remains: M = 32 − 16 − 7 = 9 bits."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — K-way set-associative cache.** Let K = 2^L. The number of sets is 2^16 / 2^L = 2^(16−L), so the index field is (16 − L) bits. The offset is still 7 bits. Therefore the tag is N = 32 − (16 − L) − 7 = 9 + L = M + L."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Interpret.** Increasing associativity by a factor of 2^L removes L index bits and adds them to the tag, so the tag grows by L bits. Hence N = M + L."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the correct option is A: N = M + L."
+      }
+    ]
+  },
+  "39": {
+    "hints": [
+      "The list is guaranteed non-empty, so the base case is a list with exactly one node, not the empty list.",
+      "A single node is detected by head->next == NULL. In that case the answer is 1.",
+      "For a longer list, count the current node and recurse on the rest of the list, starting at head->next."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Identify the base case.** The function is promised a non-empty list. If head points to a single node, then head->next is NULL, and the list size is 1. So E1 should be head->next == NULL and the returned value should be 1."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Identify the recursive case.** Otherwise the list has at least two nodes: the current node plus the rest of the list beginning at head->next. The size is 1 + getListSize(head->next), so E2 should be 1 + getListSize(head->next)."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Check the other options.**\n- A uses head == NULL as the base, which describes an empty list and would return 1 incorrectly; its recursion getListSize(head) never advances, causing infinite recursion.\n- C also uses head == NULL; on reaching the last node it would call getListSize(NULL) and count a phantom node.\n- D uses the correct base but recurses on head instead of head->next, so it never advances."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Verify with a two-node list.** E1 is false at the first node, so the function returns 1 + getListSize(second node). At the second node head->next is NULL, so it returns 1. The total is 2, which is correct."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the correct option is B."
+      }
+    ]
+  },
+  "40": {
+    "hints": [
+      "A complete binary tree on 15 nodes is the perfect binary tree with four levels. Because the keys are exactly 1 to 15, its shape and every node's key are fixed.",
+      "In a BST built by insertion, every parent must be inserted before its children. Determine which nodes can be inserted second and third.",
+      "Node 5's parent in the complete tree is 6, and 6's parent is 4. Check whether 5 can be inserted third without violating that ancestor order and the final shape."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Determine the final tree.** A complete binary tree with 15 nodes is a perfect tree of height 3. Filling the keys 1 to 15 in order gives the BST whose root is 8, with left child 4 and right child 12; the next level is 2, 6, 10, 14; the leaves are 1, 3, 5, 7, 9, 11, 13, 15."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Use the insertion rule.** In a BST built by insertion, a parent is always inserted before its child, and the first inserted key becomes the root. Therefore the first key is 8. The second key must be a child of 8 in the final tree: it is either 4 or 12."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Enumerate possible third keys.**\n- If the second key is 4, the third key can be 12 (the other child of the root) or a child of 4, namely 2 or 6.\n- If the second key is 12, the third key can be 4 or a child of 12, namely 10 or 14.\nThus the possible third keys are 2, 4, 6, 10, 12 and 14."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Explain why 5 is impossible.** In the final tree, 5 is the left child of 6, and 6 is the right child of 4. For 5 to be inserted third, its parent 6 would have to be inserted earlier, so the first two insertions would be 8 and 6. But inserting 6 immediately after 8 (before 4) places 6 as the left child of 8, not as the right child of 4. The final shape then cannot be the required complete tree. Therefore 5 can never be the third inserted element."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the correct option is D: 5."
+      }
+    ]
+  },
+  "41": {
+    "hints": [
+      "For S1, compare the sets of paths of length at most k and at most k+1. Allowing one more edge can only add candidates.",
+      "For S2, test the smallest nontrivial case k = 1. d₁(x) is the minimum weight of a single edge from s to x.",
+      "Make the direct edge s→v cheaper than the direct edge s→u, while the two-edge path s→a→u→v is the overall shortest route to v."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Prove S1.** The set of paths from s to u of length at most k is contained in the set of paths of length at most k+1. Taking the minimum weight over a larger set cannot increase the minimum, so d_(k+1)(u) ≤ d_k(u). Thus S1 is true for every k and every u."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Disprove S2 with a counterexample.** Consider vertices s, a, u, v and edges with weights: s–a = 1, a–u = 1, u–v = 1, s–u = 10, s–v = 4. The shortest s-to-v path is s–a–u–v with weight 3, so the edge (u,v) belongs to a shortest path to v."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Check S2 for k = 1.** A path of length at most 1 from s uses a single edge. The only one-edge route to u is s–u with weight 10, so d₁(u) = 10. The only one-edge route to v is s–v with weight 4, so d₁(v) = 4. Hence d₁(u) > d₁(v), which contradicts the claimed d_k(u) ≤ d_k(v)."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Conclude.** S1 is always true, but S2 fails in the counterexample above, so it is not always true. Therefore only S1 is true."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the correct option is A."
+      }
+    ]
+  },
+  "42": {
+    "hints": [
+      "An expression is redundant at a point if it has already been computed on every path reaching that point and its operands have not been redefined since.",
+      "At B4, trace the two paths: through B2 and through B3. Check whether g*k and b+i are available on both.",
+      "At B5, check whether c+m has been computed on every path reaching B5; note that B3 is bypassed on the B2 path."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Define availability.** A common subexpression is redundant at a block if the same expression was computed earlier on every path to that block and none of its operands has been redefined in between. Such an expression can be replaced by a reference to the earlier result."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Analyse B4.** There are two paths into B4: B1–B2–B4 and B1–B3–B4.\n- The expression g*k is computed in B2 (a = g*k) and in B3 (t = g*k). In both blocks g and k remain unchanged, so g*k is available on both paths. Therefore x = g*k in B4 is redundant.\n- The expression b+i is computed in B1 (a = b+i). However, B3 contains b = c+m, which redefines b. On the B1–B3–B4 path, the old b+i is no longer valid. So b+i is not available on every path, and y = b+i is not redundant."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Analyse B5.** The expression c+m is computed in B3 (b = c+m). But the path B1–B2–B4–B5 bypasses B3, so c+m has not been computed on every path reaching B5. Therefore z = c+m is not redundant."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Match the result.** B4 has the redundant expression g*k only; B5 has none. This is option D."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the correct option is D."
+      }
+    ]
+  },
+  "43": {
+    "hints": [
+      "Rename the tuple variables: in ⟨u,v⟩ ∈ R, u is the P-component and v is the Q-component.",
+      "In ⟨v,w⟩ ∈ S, v is the X-component and w is the Y-component. The same variable v links the two relations.",
+      "The output is only u, which is R.P. Join R and S on R.Q = S.X and project P."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Decode the tuples.** The schema is R(P,Q) and S(X,Y). A tuple ⟨u,v⟩ ∈ R means that u is a value of P and v is a value of Q. A tuple ⟨v,w⟩ ∈ S means that v is a value of X and w is a value of Y."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Identify the join condition.** The same variable v appears in both tuples, so the two relations are joined by equating the Q-value of R with the X-value of S: R.Q = S.X. The variables w and the matching condition are existential, so they do not appear in the output."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Identify the projection.** The output tuple is ⟨u⟩, i.e. only the P-value. Therefore the relational-algebra expression joins R and S on R.Q = S.X and projects R.P. Written with S first, this is Π_P(S ⋈_{S.X = R.Q} R)."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Eliminate the others.** A joins on R.P = S.X (wrong attributes); C joins on R.P = S.Y (wrong); D joins on S.Y = R.Q (wrong). Only B uses the shared attribute v correctly."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the correct option is B."
+      }
+    ]
+  },
+  "44": {
+    "hints": [
+      "In slow start, the congestion window starts at 1 segment and doubles after every successful round-trip time.",
+      "Track the range of segment numbers sent in each RTT: 1; 2–3; 4–7; 8–15; and so on.",
+      "Find the RTT in which the range first contains segment 2000. The slow-start threshold of 10000 is much larger, so it does not interfere."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — State the slow-start rule.** Initially cwnd = 1 segment. After each RTT, cwnd doubles: 1, 2, 4, 8, 16, ... segments. The sender transmits one full window per RTT because it always has data."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — List the segment ranges.**\n- t = 0: segments 1 (1 segment).\n- t = 1: segments 2–3 (2 segments).\n- t = 2: segments 4–7 (4).\n- t = 3: segments 8–15 (8).\n- t = 4: segments 16–31.\n- t = 5: segments 32–63.\n- t = 6: segments 64–127.\n- t = 7: segments 128–255.\n- t = 8: segments 256–511.\n- t = 9: segments 512–1023.\n- t = 10: segments 1024–2047."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Locate segment 2000.** Segment 2000 lies between 1024 and 2047, so its transmission starts in the window sent at t = 10. Since the RTT is 1 ms, the transmission occurs at some time t with 10 ≤ t < 11."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Check the threshold.** The slow-start threshold is 10000 segments. The window is still far below that value when segment 2000 is sent, so the sender remains in slow start and the doubling pattern above is valid."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the correct option is B: 10 ≤ t < 11."
+      }
+    ]
+  },
+  "45": {
+    "hints": [
+      "Link utilization is the fraction of time the sender is busy transmitting. To reach 100%, the sender must be able to keep transmitting while an acknowledgement is in flight.",
+      "Compute the frame transmission time Tt and the round-trip propagation time 2Tp.",
+      "For a sliding-window protocol, 100% utilization requires W·Tt ≥ Tt + 2Tp, i.e. W ≥ 1 + 2Tp/Tt."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Compute the transmission time.** Each frame is 1000 bits and the link rate is 100 kbps = 100,000 bps. Therefore Tt = 1000 / 100000 = 0.01 s = 10 ms."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Compute the round-trip time.** The one-way propagation delay is 100 ms, so the round-trip propagation time is 2Tp = 200 ms. Processing and acknowledgement transmission times are zero."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Apply the window condition.** For the sender to be continuously busy, it must be able to transmit for at least one full transmission-plus-round-trip interval before waiting for an acknowledgement. Thus W·Tt ≥ Tt + 2Tp."
+      },
+      {
+        "type": "math",
+        "value": "W \\ge \\frac{T_t+2T_p}{T_t}=1+\\frac{2T_p}{T_t}=1+\\frac{200}{10}=21",
+        "display": true
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Verify.** With W = 21, the sender transmits 21 × 10 ms = 210 ms of data, exactly covering the 10 ms transmission plus the 200 ms round trip. W = 20 would cover only 200 ms and leave the link idle for 10 ms, giving less than 100% utilization."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the correct option is B: 21 frames."
+      }
+    ]
+  },
+  "46": {
+    "hints": [
+      "Notice that the two factors are negatives of each other: x − |x|/2 = −(|x|/2 − x).",
+      "Write f as −g², where g = |x|/2 − x. This immediately shows f ≤ 0 and f(0) = 0.",
+      "Write f piecewise for x ≥ 0 and x < 0, then compare the left- and right-hand derivatives at 0."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Simplify f.** Let g(x) = |x|/2 − x. Then f(x) = g(x)·(x − |x|/2) = g(x)·(−g(x)) = −[g(x)]². Therefore f(x) ≤ 0 for all x, and f(0) = 0."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Write f piecewise.**\n- For x ≥ 0: |x| = x, so g = x/2 − x = −x/2 and f = −x²/4.\n- For x < 0: |x| = −x, so g = −x/2 − x = −3x/2 and f = −9x²/4."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Find extrema.** Both pieces are downward-opening parabolas with their maximum at x = 0, where f = 0. Since f < 0 for every x ≠ 0, f has a local (indeed global) maximum at x = 0. Therefore A is true. As |x| grows, f → −∞, so there is no local minimum; B is false."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Examine the derivative.** Differentiating the pieces: f′(x) = −x/2 for x > 0, f′(x) = −9x/2 for x < 0. At x = 0, both one-sided derivatives equal 0, so f′(0) = 0. As x → 0 from either side, f′(x) → 0, so f′ is continuous on ℝ. C is true."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 5 — Differentiability of f′.** The derivative of f′ at 0 from the left is lim(h→0⁻) f′(h)/h = −9/2, while from the right it is −1/2. These one-sided limits differ, so f′ is not differentiable at 0. D is true."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the true statements are A, C and D."
+      }
+    ]
+  },
+  "47": {
+    "hints": [
+      "If v is not in a vertex cover S, then every edge incident to v must be covered by its other endpoint, so all neighbours of v must lie in S.",
+      "A vertex cover of size k cannot contain more than k distinct vertices. Use this to test the degree condition.",
+      "For the other constraints, build small graphs (a path, a triangle, a clique plus a disjoint edge) where a minimum cover of size k excludes v."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Test the degree condition.** Suppose v ∉ S. Every edge (v,u) must then be covered by u, so every neighbour of v belongs to S. Since v has degree at least k+1, S would contain at least k+1 distinct neighbours, contradicting |S| = k. Therefore v must belong to every minimum cover S. A is correct."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Test the path condition.** Let k = 2 and take a path with 3 edges (4 vertices), with v as an internal vertex. The two alternate vertices form a vertex cover of size 2 that excludes v. If this path is the whole graph, the minimum cover size is 2 = k, and v is not forced. So B is not always true."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Test the cycle condition.** Let k = 2 and take a triangle. Any two of its vertices form a vertex cover of size 2, and one can choose the two vertices other than v. Thus v is not forced even though it lies on a cycle of length k+1 = 3. C is not always true."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Test the clique condition.** A clique of size k needs only k−1 vertices to cover all its internal edges. For a concrete counterexample with k = 3, take K₃ plus a disjoint edge; the minimum vertex cover has size 3 (two vertices of the triangle plus one endpoint of the edge), and the cover can be chosen to exclude v. So being in a clique of size k does not force v into every minimum cover. D is not always true."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the only constraint that always ensures v ∈ S is A."
+      }
+    ]
+  },
+  "48": {
+    "hints": [
+      "Plot the minterms on a 4-variable K-map with rows PQ = 00, 01, 11, 10 and columns RS = 00, 01, 11, 10.",
+      "The largest groups are the quad P'S (m1, m3, m5, m7) and the quad QR' (m4, m5, m12, m13).",
+      "After these two quads, the minterms m2, m10 and m14 still need covering. There are two minimal ways to cover them, producing the two correct options."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Place the minterms.** With P,Q,R,S as the variable order (P most significant), the minterms correspond to binary values: 1 = 0001, 2 = 0010, 3 = 0011, 4 = 0100, 5 = 0101, 7 = 0111, 10 = 1010, 12 = 1100, 13 = 1101, 14 = 1110. Mark these cells as 1 in a 4×4 K-map arranged by rows PQ = 00, 01, 11, 10 and columns RS = 00, 01, 11, 10."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Form the large groups.**\n- The cells m1, m3, m5, m7 form a 2×2 quad in which P = 0 and S = 1, giving the implicant P'S.\n- The cells m4, m5, m12, m13 form a 2×2 quad in which Q = 1 and R = 0, giving the implicant QR'.\nThese two quads cover m1, m3, m4, m5, m7, m12, m13."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Cover the remaining minterms.** The uncovered cells are m2 (0010), m10 (1010) and m14 (1110).\n- m2 can be paired either with m3 as P'Q'R, or with m10 as Q'RS'.\n- m14 can be paired either with m10 as PRS', or with m12 as PQS'.\nBecause m10 lies in both possible pairs, the choices are linked. The two consistent minimal covers are:\n- B: P'S + QR' + P'Q'R + PRS' (m2 by P'Q'R; m10 and m14 by PRS').\n- D: P'S + QR' + Q'RS' + PQS' (m2 and m10 by Q'RS'; m12 and m14 by PQS')."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Check the other options.** A is P'S + QR' + P'Q'R + Q'RS'; it covers m2 and m10 but leaves m14 uncovered, so it is not equivalent. C is P'S + QR' + PQS' + PRS'; it covers m12, m14 and m10 but leaves m2 uncovered. Both B and D have 10 literals and are minimal."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the minimal sum-of-products expressions are B and D."
+      }
+    ]
+  },
+  "49": {
+    "hints": [
+      "Use the cycle property: with distinct weights, the heaviest edge of any cycle is excluded from every MST.",
+      "Use the cut property: the unique lightest edge crossing a cut belongs to every MST. Taking the cut {v} gives a statement about v's lightest incident edge.",
+      "The corresponding claims about the lightest edge in a cycle and the heaviest edge incident on a vertex are not true in general; look for small counterexamples."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Prove A (cycle property).** Let e be the unique heaviest edge on a cycle C. If an MST contained e, deleting e would split the tree into two components; following the rest of C would give another edge f crossing that cut with lower weight. Replacing e by f would produce a lighter spanning tree, contradicting minimality. Hence e is in no MST. A is true."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Disprove B.** Take a cycle A–B–C–A with weights AB = 1, BC = 2, CA = 3, and add a vertex D with AD = 0.4 and BD = 0.5. Kruskal's algorithm selects AD, BD and BC (total 2.9) and rejects AB because A and B are already connected through D. Thus AB, although the lightest edge of the cycle ABC, is not in this MST. B is false."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Disprove C.** If v is a leaf, its only incident edge is both its lightest and heaviest incident edge, and that edge must be in every spanning tree (otherwise v would be disconnected). So the heaviest incident edge can certainly belong to an MST. C is false."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Prove D (cut property).** Consider the cut ({v}, V − {v}). The only edges crossing it are the edges incident to v, so the unique lightest incident edge is the unique lightest edge crossing this cut. By the cut property, it belongs to every MST. D is true."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the true statements are A and D."
+      }
+    ]
+  },
+  "50": {
+    "hints": [
+      "In DFS, the discovery and finishing intervals of any two vertices are either nested (ancestor-descendant) or disjoint (different branches).",
+      "For a directed edge (u,v), a back edge is one where v is an ancestor of u. A back edge creates a directed cycle.",
+      "A DAG has no directed cycles, so back edges cannot occur. Also, partially overlapping intervals that are neither nested nor disjoint cannot occur in any DFS."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Recall DFS edge classifications.** For an edge (u,v) in a directed DFS:\n- tree or forward edge: d[u] < d[v] < f[v] < f[u] (v is a descendant of u);\n- back edge: d[v] < d[u] < f[u] < f[v] (v is an ancestor of u);\n- cross edge: d[v] < f[v] < d[u] < f[u] (v's subtree is already finished)."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Exclude back edges.** A back edge means u is a descendant of v and there is also an edge u → v, so the tree path v ⇝ u together with u → v forms a directed cycle. A DAG has no directed cycles, so a back edge can never occur. Option B is impossible."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Exclude crossing intervals.** Option D has d[u] < d[v] < f[u] < f[v], so the intervals overlap but neither contains the other. DFS intervals are always either nested or disjoint, never partially overlapping. Option D is impossible in any DFS."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Confirm the possible cases.** Option A is a tree or forward edge, which can occur in a DAG. Option C is a cross edge, which can also occur in a DAG (for example, when one branch finishes before another begins)."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the options that can NEVER be correct are B and D."
+      }
+    ]
+  },
+  "51": {
+    "hints": [
+      "Regular languages are closed under complement, and every regular language is context-free.",
+      "For statements about L₁, remember that intersecting with a regular language can hide all of L₁: take L₂ to be the empty language.",
+      "Use L₂ = ∅ to show that L₁ need not be regular, need not make L₁ ∪ L₂ regular, and need not be context-free."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Prove C.** L₂ is regular. The class of regular languages is closed under complement, so the complement of L₂ is regular. Every regular language is context-free, so the complement of L₂ is context-free. C is always true."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Disprove A and D.** Take L₂ = ∅, which is regular. Then L₁ ∩ L₂ = ∅ is regular for every language L₁. Choose L₁ to be a non-regular language (for example, {aⁿbⁿ | n ≥ 0}). This satisfies the hypothesis, yet L₁ is not regular and not context-free. Hence A and D are not always true."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Disprove B.** With the same choice L₂ = ∅ and a non-regular L₁, we have L₁ ∪ L₂ = L₁, which is not regular. So B is not always true."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Conclude.** The only statement that holds for every choice of L₁ and L₂ satisfying the hypothesis is C."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the correct option is C."
+      }
+    ]
+  },
+  "52": {
+    "hints": [
+      "Find the invariant for B first: B → aBb | ab adds one a and one b at each step, so every B-string has equal numbers of a's and b's.",
+      "For each A-production, count how many a's and b's are added. Show that every A-string has exactly one more a than b.",
+      "In S → aba A B A bba, the fixed part has equal a's and b's. Two A's contribute two extra a's, so the whole string has n₁ = n₂ + 2."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Analyse B.** The base production B → ab gives one a and one b. The recursive production B → aBb adds one a on the left and one b on the right around an existing B. By induction, every string generated by B has equal numbers of a's and b's: n₁(B) = n₂(B) = k for some k ≥ 1."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Analyse A.** Let a B-string have (k,k) a's and b's.\n- A → aaBBAb adds a total of 2 + k + k = 2 + 2k a's and 1 + k + k = 1 + 2k b's, so it adds exactly one more a than b.\n- A → bBabaa produces b B a b a a, which has k + 3 a's (the single explicit a plus the two trailing a's) and k + 2 b's (the leading b, the explicit b, and the k b's of B), so again exactly one more a than b.\nThus every A-string satisfies n₁(A) = n₂(A) + 1."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Analyse S.** The fixed part of S → aba A B A bba is 'aba' + 'bba', which has 3 a's and 3 b's. The two A's contribute two extra a's, and B contributes equal numbers. Therefore for every s ∈ L(G), n₁(s) = n₂(s) + 2."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Evaluate the statements.** Since n₁ = n₂ + 2, we always have n₁ ≥ n₂, so B is true and A is false. Also, each A contains at least 3 b's and B contains at least 1 b, so n₂(s) ≥ 3 + 3 + 1 + 3 = 10. Hence n₁ = n₂ + 2 < 2n₂ for n₂ > 2, so n₁ ≤ 2n₂ always; D is true and C is false."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the true statements are B and D."
+      }
+    ]
+  },
+  "53": {
+    "hints": [
+      "Compare the languages: G1 produces a type followed by one or more identifiers; G2 produces the same set of declarations through right recursion.",
+      "Classify the attributes: an attribute computed from a child is synthesized; one passed from a parent or left sibling is inherited.",
+      "Check SDD2 first (all attributes flow upward), then check whether SDD1 contains any synthesized attributes besides its inherited V.type."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Compare the languages.** G1 generates T V, where V expands to one or more identifiers (V → V id | id). Thus a declaration is a type followed by a nonempty list of identifiers. G2 generates D → D id | T id, which also produces a type followed by a nonempty list of identifiers. The two grammars generate exactly the same set of declarations, so P = Q. A is true."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Classify SDD2.** In SDD2, D.type is computed from D₁.type or T.type, both of which are children or terminals; the put operations use the type of a child or a terminal. Every attribute is computed from attributes of children, so all attributes are synthesized. An SDD with only synthesized attributes is S-attributed. B is true."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Classify SDD1.** In SDD1, V.type is passed from the parent to the child (V₁.type = V.type), so V.type is an inherited attribute; this makes the definition L-attributed. However, T.type is synthesized from the terminal (int or float), and D.type is synthesized from T.type. Thus SDD1 does contain synthesized attributes, not only inherited ones. C is false."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Compare symbol-table entries.** In both definitions, every identifier in the declaration is entered with the declared type: SDD1 does this through the V productions, and SDD2 through the D productions. The same (identifier, type) pairs are added. D is true."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the true statements are A, B and D."
+      }
+    ]
+  },
+  "54": {
+    "hints": [
+      "A TLB hit means the translation is already available; ask whether the page table would be consulted at all.",
+      "A page-table miss means the page is not present in main memory, so a page fault occurs. The page must be brought in from secondary storage.",
+      "Use the assumption that evicting a page invalidates its cache blocks: after a page fault, the referenced block cannot already be in the cache."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Analyse B.** On a TLB hit, the physical address is obtained directly from the TLB, so the page table is not accessed. A 'page table miss' cannot follow a TLB hit. Therefore B can never happen."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Analyse C.** After a TLB miss, the page table is accessed. A page-table miss means the page is not in main memory, so a page fault occurs and the page is brought in from disk. By the given assumption, when a page is evicted its corresponding cache blocks are marked invalid, and the newly loaded page has no valid cache blocks yet. Hence a cache hit immediately after a page-table miss is impossible. C can never happen."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Confirm A is possible.** The TLB can miss while the page table has a valid entry (a page-table hit), and the data can still be in the cache. This is an ordinary TLB miss on a cached page, so A can happen."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Confirm D is possible.** The TLB can miss, the page can be absent from main memory (page-table miss/page fault), and after servicing the fault the referenced block can still miss in the cache. D can happen."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the sequences that can NEVER happen are B and C."
+      }
+    ]
+  },
+  "55": {
+    "hints": [
+      "A graph is 2-colorable exactly when it is bipartite, which is equivalent to having no cycle of odd length.",
+      "Even cycles alternate between the two colours and are compatible with 2-colouring.",
+      "Test 2-colourability by BFS or DFS, colouring each newly discovered vertex with the opposite colour of its parent and checking every edge once."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Characterise 2-colorability.** A 2-colouring partitions the vertices into two independent sets. Such a partition exists exactly when the graph is bipartite, and a graph is bipartite exactly when it contains no odd cycle. So A is false: an odd cycle cannot be 2-coloured."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Check even cycles.** An even cycle can be coloured by alternating colours around the cycle, and the alternation closes consistently because the length is even. Thus a 2-colorable graph may contain even cycles. B is true."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Analyse the algorithm.** Run BFS or DFS from each unvisited vertex, assign it colour 0, and give each newly discovered neighbour the opposite colour. If an edge ever joins two vertices of the same colour, the graph is not 2-colorable. Each vertex is visited once and each edge is examined a constant number of times, so the running time is Θ(|V| + |E|) with an adjacency list. This is optimal because any algorithm must read the input. C is true."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Check D.** The bound Θ(|E| log |V|) is not optimal; the linear-time BFS/DFS test above is faster. D is false."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the true statements are B and C."
+      }
+    ]
+  },
+  "56": {
+    "hints": [
+      "Find the smallest CIDR prefix that can hold at least 6000 addresses. A /p block contains 2^(32−p) addresses.",
+      "2^12 = 4096 is too small and 2^13 = 8192 is enough, so the client needs a /19.",
+      "A /19 fixes the first 19 bits. In the third octet, a /19 block can start only at multiples of 32; check each proposed starting address."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Choose the prefix length.** A /p block contains 2^(32−p) addresses. For 6000 addresses: 2^12 = 4096 < 6000, while 2^13 = 8192 ≥ 6000. Therefore the smallest sufficient block is a /19."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Check the containing block.** The ISP owns 202.16.0.0/15, which covers 202.16.0.0 through 202.17.255.255. Each /19 must lie entirely within this range."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Check alignment.** A /19 leaves 13 host bits, so the third octet must be a multiple of 2^5 = 32 (and the last octet must be 0).\n- A: 202.16.0.0/19 — third octet 0, a multiple of 32. Valid.\n- B: 202.17.64.0/19 — third octet 64, a multiple of 32. Valid.\n- C: 202.16.32.0/19 — third octet 32, a multiple of 32. Valid.\n- D: 202.17.24.0/19 — third octet 24 is not a multiple of 32. Invalid."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Conclude.** A, B and C are correctly aligned /19 blocks inside the ISP's /15; D is not a valid /19 block boundary."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the blocks that can be assigned are A, B and C."
+      }
+    ]
+  },
+  "57": {
+    "hints": [
+      "A matching is any set of edges with no shared endpoint; the empty set and single edges count.",
+      "For a path on n vertices, consider the last vertex: it is either unmatched, or matched to vertex n−1.",
+      "This gives M(n) = M(n−1) + M(n−2) with M(0) = M(1) = 1. Compute the sequence up to n = 8."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Define the count.** Let M(n) be the number of matchings (including the empty matching) in a path with n vertices and n−1 edges."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Derive the recurrence.** Look at the last vertex n. Either it is unmatched, in which case the remaining n−1 vertices form a path with M(n−1) matchings, or it is matched to vertex n−1. In the second case, vertices n−1 and n are both used, and the remaining n−2 vertices form a path with M(n−2) matchings. Hence M(n) = M(n−1) + M(n−2)."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Set the base cases.** M(0) = 1 (the empty path has only the empty matching) and M(1) = 1 (a single vertex has only the empty matching)."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Compute.** M(2) = 2, M(3) = 3, M(4) = 5, M(5) = 8, M(6) = 13, M(7) = 21, M(8) = 34. These are Fibonacci numbers shifted by one index."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the number of matchings in a path on 8 vertices is 34."
+      }
+    ]
+  },
+  "58": {
+    "hints": [
+      "Use the definition E[X] = Σ x·Pr(X = x) over all possible values of X.",
+      "Separate the values whose probability is 1/6 from those whose probability is 1/12.",
+      "Compute (1+2+5+7)/6 + (3+4+6+8)/12 and check that the probabilities sum to 1."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Check that the distribution is valid.** The four values 1, 2, 5, 7 each have probability 1/6, contributing 4/6. The four values 3, 4, 6, 8 each have probability 1/12, contributing 4/12 = 1/3. The total is 4/6 + 1/3 = 2/3 + 1/3 = 1, as required."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Apply the expectation formula.** Group the terms by probability:"
+      },
+      {
+        "type": "math",
+        "value": "E[X]=\\frac{1+2+5+7}{6}+\\frac{3+4+6+8}{12}",
+        "display": true
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Compute each group.** The first group sums to 15, so its contribution is 15/6 = 2.5. The second group sums to 21, so its contribution is 21/12 = 1.75."
+      },
+      {
+        "type": "math",
+        "value": "E[X]=2.5+1.75=4.25",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Therefore E[X] = 4.25."
+      }
+    ]
+  },
+  "59": {
+    "hints": [
+      "Convert 15000 rpm to the time for one full rotation. Average rotational latency for a randomly placed sector is half a rotation.",
+      "Count the seeks: track 0 → 5, 5 → 12 and 12 → 7, with 1 ms per track crossed.",
+      "Transfer time per sector is (rotation time)/(sectors per track). Add seek time, average rotational latency for all 30 random sectors, and transfer time."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Rotational timing.** At 15000 revolutions per minute, one revolution takes 60/15000 s = 0.004 s = 4 ms. Since the 10 sectors in each track are randomly located, the head waits on average half a revolution for each sector to arrive, i.e. 2 ms per sector."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Seek time.** The head starts at track 0 and visits tracks 5, 12 and 7 in that order. The track-to-track time is 1 ms, so the seeks cost: 0→5 = 5 ms, 5→12 = 7 ms, 12→7 = 5 ms. Total seek = 17 ms."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Transfer time.** There are 400 sectors per track and one revolution is 4 ms, so transferring one sector takes 4/400 = 0.01 ms. The 30 sectors (10 in each of 3 tracks) take 30 × 0.01 = 0.3 ms."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Rotational latency for all sectors.** The 30 random sectors each incur an average latency of 2 ms: 30 × 2 = 60 ms."
+      },
+      {
+        "type": "math",
+        "value": "T_{\\text{total}}=17+0.3+60=77.3\\ \\text{ms}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Therefore the total transfer time is 77.3 ms."
+      }
+    ]
+  },
+  "60": {
+    "hints": [
+      "The pipeline clock is 1 ns, but the EX stage needs t_EX ns for some instructions. Such an instruction occupies EX for ceil(t_EX) clock cycles.",
+      "The first of those cycles is the normal pipeline slot; the remaining ceil(t_EX) − 1 cycles stall the next instruction because the EX stage is still busy.",
+      "Multiply (ceil(t_EX) − 1) by the number M of instructions of that type, then sum over all types."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Relate t_EX to clock cycles.** The clock period is 1 ns. An instruction whose EX operation needs t_EX ns occupies the EX stage for ceil(t_EX) clock cycles. Of these, one cycle is the instruction's ordinary EX slot; the other ceil(t_EX) − 1 cycles are structural-hazard stalls during which the next instruction cannot enter EX."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Compute the stalls per type.**\n- LOAD: ceil(1.8) = 2 → 1 stall each; 15 instructions → 15.\n- IMUL: ceil(1.5) = 2 → 1 stall each; 10 instructions → 10.\n- IDIV: ceil(2.5) = 3 → 2 stalls each; 5 instructions → 10.\n- FADD: ceil(1.7) = 2 → 1 stall each; 10 instructions → 10.\n- FSUB: ceil(1.7) = 2 → 1 stall each; 5 instructions → 5.\n- FMUL: ceil(2.8) = 3 → 2 stalls each; 15 instructions → 30.\n- FDIV: ceil(3.2) = 4 → 3 stalls each; 5 instructions → 15.\n- All other instructions: t_EX < 1.0, so ceil(t_EX) = 1 → 0 stalls."
+      },
+      {
+        "type": "math",
+        "value": "15+10+10+10+5+30+15=95",
+        "display": true
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Verify the reasoning.** The 'extra' cycles are exactly the amount by which each long EX operation exceeds one clock. No other stage causes the delays, and latch time is negligible, so the sum above is the total number of stall cycles."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the number of stall cycles is 95."
+      }
+    ]
+  },
+  "61": {
+    "hints": [
+      "First simplify bar(n): it counts how many times n can be halved (integer division) before reaching 1, which is floor(log₂ n).",
+      "Then foo(n) = 1 + foo(floor(log₂ n)) for n > 1, with foo(1) = 1. Each recursive step applies the floor-logarithm.",
+      "Work upward from foo(n) = 1: find the range of n giving foo = 2, then 3, then 4, then 5. Pick the smallest n in the last range."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Simplify bar.** bar(1) = 0. For n > 1, bar(n) = 1 + bar(n/2) with integer division. This repeatedly halves n until it reaches 1, so bar(n) = floor(log₂ n)."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Simplify foo.** foo(1) = 1, and for n > 1, foo(n) = 1 + foo(bar(n)) = 1 + foo(floor(log₂ n)). So each step replaces n by floor(log₂ n) and adds 1."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Work out the level ranges.**\n- foo(n) = 1 only for n = 1.\n- foo(n) = 2 when floor(log₂ n) = 1, i.e. 2 ≤ n ≤ 3.\n- foo(n) = 3 when floor(log₂ n) is in [2, 3], i.e. 4 ≤ n ≤ 15.\n- foo(n) = 4 when floor(log₂ n) is in [4, 15], i.e. 16 ≤ n ≤ 2^16 − 1 = 65535.\n- foo(n) = 5 when floor(log₂ n) is in [16, 65535], i.e. n ≥ 2^16 = 65536."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Pick the smallest.** The smallest n for which floor(log₂ n) = 16 (and hence foo(n) = 1 + foo(16) = 1 + 4 = 5) is n = 2^16 = 65536."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the smallest positive integer is 65536."
+      }
+    ]
+  },
+  "62": {
+    "hints": [
+      "Reconstruct the BST from preorder: the first value is the root, and the first later value larger than the root begins the right subtree.",
+      "Build the left and right subtrees recursively from their preorder segments.",
+      "List the postorder traversal (left subtree, right subtree, root) and count the position of 60 from 1."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Build the tree.** Preorder is 50, 25, 13, 40, 30, 47, 75, 60, 70, 80, 77. The root is 50. The values before 75 are smaller than 50, so the left subtree preorder is 25, 13, 40, 30, 47; the right subtree preorder is 75, 60, 70, 80, 77."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Left subtree.** Root 25; its left child is 13 (leaf); its right subtree has preorder 40, 30, 47, so 40 is the root, 30 its left child and 47 its right child."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Right subtree.** Root 75; the left subtree preorder is 60, 70, so 60 is the left child of 75 and 70 is the right child of 60. The right subtree preorder is 80, 77, so 80 is the right child of 75 and 77 is the left child of 80."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Write the postorder.** Traverse left, right, root:\n- Left of 50: 13, 30, 47, 40, 25.\n- Right of 50: 70, 60, 77, 80, 75.\n- Root: 50.\nFull postorder: 13, 30, 47, 40, 25, 70, 60, 77, 80, 75, 50. Counting from 1, 60 is the 7th element."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the position of 60 is 7."
+      }
+    ]
+  },
+  "63": {
+    "hints": [
+      "fork() returns 0 in the newly created child and the child's process ID in the parent.",
+      "In each iteration, the child takes the continue branch and goes to the next iteration, while the parent takes the break branch and leaves the loop.",
+      "Count how many processes reach the printf statement. Each process prints once."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Start with the original process.** Call it P. It begins the loop at i = 0."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Trace each iteration.**\n- i = 0: P calls fork(). The child C1 receives 0 and continues; P receives a positive PID, breaks out of the loop, and prints. P is done.\n- i = 1: C1 calls fork(). Its child C2 continues; C1 breaks and prints. C1 is done.\n- i = 2: C2 calls fork(). Its child C3 continues; C2 breaks and prints. C2 is done.\n- C3 continues to i = 3, the loop condition fails, and C3 leaves the loop and prints."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Count the prints.** The processes that reach printf are P, C1, C2 and C3: four processes, each printing 'Hello!' once."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Verify.** Each fork creates exactly one new process, and only the child continues looping; the parent always breaks. Three iterations create three children, plus the original process, for a total of four printf executions."
+      },
+      {
+        "type": "text",
+        "text": "Therefore printf is executed 4 times."
+      }
+    ]
+  },
+  "64": {
+    "hints": [
+      "FCFS is non-preemptive: the CPU is given to processes in arrival order, and each runs to completion.",
+      "Sort all ten processes by arrival time, then simulate: a process starts at the later of its arrival time and the previous finish time.",
+      "For each process, waiting time = finish time − arrival time − burst time. Sum the waiting times and divide by 10."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — List the processes in arrival order.** The A processes (burst 6 s) arrive at 10, 20, 30, 40, 50; the C processes (burst 8 s) arrive at 11, 22, 33, 44, 55. The FCFS order is A1(10), C1(11), A2(20), C2(22), A3(30), C3(33), A4(40), C4(44), A5(50), C5(55)."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Simulate the timeline.**\n- A1 runs 10–16.\n- C1 runs 16–24.\n- A2 runs 24–30.\n- C2 runs 30–38.\n- A3 runs 38–44.\n- C3 runs 44–52.\n- A4 runs 52–58.\n- C4 runs 58–66.\n- A5 runs 66–72.\n- C5 runs 72–80."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Compute each waiting time.** Waiting = start time − arrival time (equivalently finish − arrival − burst):\n- A1: 0; C1: 16 − 11 = 5; A2: 24 − 20 = 4; C2: 30 − 22 = 8; A3: 38 − 30 = 8; C3: 44 − 33 = 11; A4: 52 − 40 = 12; C4: 58 − 44 = 14; A5: 66 − 50 = 16; C5: 72 − 55 = 17."
+      },
+      {
+        "type": "math",
+        "value": "\\text{Average waiting time}=\\frac{0+5+4+8+8+11+12+14+16+17}{10}=\\frac{95}{10}=9.5",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Therefore the average waiting time is 9.5 seconds."
+      }
+    ]
+  },
+  "65": {
+    "hints": [
+      "A superkey is any set of attributes that contains a candidate key. With only two candidate keys, AB and AC, every superkey must contain AB or AC.",
+      "Count the superkeys containing AB (add any subset of the remaining attributes), and similarly for AC.",
+      "Use inclusion–exclusion: subtract the superkeys counted twice, which are those containing both AB and AC, i.e. containing A, B and C."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**Step 1 — Use the candidate keys.** A set of attributes is a superkey exactly when it contains at least one candidate key. The only candidate keys are AB and AC, so every superkey contains AB or AC."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 2 — Superkeys containing AB.** Such a set must contain A and B. The remaining attributes C and D may each be present or absent, giving 2² = 4 sets: AB, ABC, ABD, ABCD."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 3 — Superkeys containing AC.** Such a set must contain A and C. The remaining attributes B and D may each be present or absent, giving 2² = 4 sets: AC, ABC, ACD, ABCD."
+      },
+      {
+        "type": "markdown",
+        "text": "**Step 4 — Apply inclusion–exclusion.** Adding the two counts double-counts the superkeys containing both AB and AC, i.e. those containing A, B and C. D may be present or absent, giving 2 sets: ABC and ABCD. Therefore the total is 4 + 4 − 2 = 6. Explicitly they are AB, ABC, ABD, ABCD, AC and ACD."
+      },
+      {
+        "type": "text",
+        "text": "Therefore the number of superkeys is 6."
+      }
+    ]
+  }
+}
