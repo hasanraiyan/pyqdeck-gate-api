@@ -4001,6 +4001,11 @@
     "altText": "Q24: ship propeller shaft side and end views showing rolling motion"
   },
   {
+    "id": "me21s1_q25",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt32STc8a97L4Uvj8i6ybGCXKBleSFmsMTfqpcx",
+    "altText": "Q25: mass M supported on a spring and a dashpot in parallel"
+  },
+  {
     "id": "me21s1_q30",
     "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3e8uCVWSjsYidfF6y5BJWuxMT3ZvDR0oCIkOE",
     "altText": "Q30: two degree of freedom system, spring-mass with pendulum rod PQ"
@@ -4024,6 +4029,36 @@
     "id": "me21s1_q50",
     "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3JgKcHrpuaXPHNR20GxoDOIQmgfvy7CblcBrs",
     "altText": "Q50: two spheres of radius 125 mm in a 400 mm wide channel"
+  },
+  {
+    "id": "me21s1_q51",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3TYsFcibCJZpfiyxzHRrbgL9AavOKjN75QqIl",
+    "altText": "Q51: overhanging beam PQR with 20 kN/m UDL, spans 2000 mm and 1000 mm, rectangular cross-section 100 x 24 mm"
+  },
+  {
+    "id": "me21s1_q52",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3KQBraPgw8AkvRDjSbdt4xXzNi6Wq1U2TZMnI",
+    "altText": "Q52: Whitworth quick return mechanism with links O, A, P, R, S"
+  },
+  {
+    "id": "me21s1_q53",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt39zGmiZaCAP3l2oS1tRcjrhIZJinYK8azF4qN",
+    "altText": "Q53: short shoe drum brake with lever, dimensions in mm"
+  },
+  {
+    "id": "me21s1_q54",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3nijdXKLLV2Ai4Shk3X8NOZz7omuwPE5pFfB0",
+    "altText": "Q54: cantilever beam 100 mm long with fluctuating load 800 N to 1600 N and 12 x 20 mm cross-section"
+  },
+  {
+    "id": "me21s1_q55",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3yms8vO6rRzD9Ug5bTtXCOkN7EaK6mWilpYSh",
+    "altText": "Q55: rectangular cantilever beam welded to support by two fillet welds, 50 mm x 40 mm section, 2 kN load at 150 mm"
+  },
+  {
+    "id": "me21s2_q08",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3y2kFyt6rRzD9Ug5bTtXCOkN7EaK6mWilpYSh",
+    "altText": "Equilateral triangle with its inscribed circle and circumscribed circle"
   },
   {
     "id": "me21s2_q14",
