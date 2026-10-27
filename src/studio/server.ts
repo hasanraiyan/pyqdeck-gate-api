@@ -61,7 +61,9 @@ export async function createStudioApp(): Promise<Express> {
       const { createServer } = await import('vite');
       const vite = await createServer({
         configFile: path.join(REPO_ROOT, 'studio', 'vite.config.mts'),
-        server: { middlewareMode: true },
+        // Middleware mode would otherwise open a second HMR port (24678), which conflicts
+        // when an older studio is still running. A manual refresh is fine for this tool.
+        server: { middlewareMode: true, hmr: false, ws: false },
         appType: 'spa',
       });
       app.use(vite.middlewares);
@@ -88,7 +90,8 @@ export async function startStudio(options: StartStudioOptions): Promise<void> {
   const url = `http://${options.host}:${options.port}`;
   const server = app.listen(options.port, options.host, () => {
     console.log(`\nGate Studio: ${url}`);
-    console.log('Local only. Review crops, add assets, then finish for the AI handoff.\n');
+    console.log('Local only. Press Ctrl+C to stop.');
+    console.log('Review crops, add assets, then finish for the AI handoff.\n');
     if (options.open) {
       const command =
         process.platform === 'win32'
@@ -103,8 +106,31 @@ export async function startStudio(options: StartStudioOptions): Promise<void> {
   server.headersTimeout = 66_000;
 
   await new Promise<void>((resolve) => {
-    const stop = () => server.close(() => resolve());
-    process.once('SIGINT', stop);
-    process.once('SIGTERM', stop);
+    let stopping = false;
+    const shutdown = (message: string | undefined, code: number) => {
+      if (stopping) return;
+      stopping = true;
+      if (message) console.log(message);
+      process.exitCode = code;
+      server.close(() => resolve());
+      // SSE and keep-alive sockets would otherwise hold the process open after Ctrl+C.
+      server.closeAllConnections();
+      setTimeout(() => process.exit(code), 3000).unref();
+    };
+
+    server.once('error', (err: NodeJS.ErrnoException) => {
+      if (err.code === 'EADDRINUSE') {
+        console.error(
+          `Port ${options.port} is already in use. Stop the other Gate Studio or use --port <n>.`,
+        );
+      } else {
+        console.error('[studio] server error:', err);
+      }
+      shutdown(undefined, 1);
+    });
+
+    for (const signal of ['SIGINT', 'SIGTERM', 'SIGBREAK', 'SIGHUP'] as const) {
+      process.once(signal, () => shutdown(`\nStopping Gate Studio (${signal})...`, 0));
+    }
   });
 }

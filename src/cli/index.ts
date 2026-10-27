@@ -1,6 +1,5 @@
 import { readFile } from 'node:fs/promises';
-import { existsSync } from 'node:fs';
-import { execFile, spawn } from 'node:child_process';
+import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 
 const execFileAsync = promisify(execFile);
@@ -1128,31 +1127,16 @@ program
   .option('--open', 'open the browser when it is ready')
   .action(
     run(async (o: { port: string; host: string; open?: boolean }) => {
-      const repoRoot = path.resolve(__dirname, '..', '..');
-      const devScript = path.join(repoRoot, 'src', 'studio', 'dev.ts');
-      if (!existsSync(devScript)) {
-        throw new Error(`Studio source not found at ${devScript}. Run this from the API repo.`);
+      const port = Number(o.port);
+      if (!Number.isInteger(port) || port < 1 || port > 65535) {
+        throw new Error('Port must be a whole number between 1 and 65535.');
       }
-      const tsxCli = path.join(repoRoot, 'node_modules', 'tsx', 'dist', 'cli.mjs');
-      const args = [devScript, '--port', o.port, '--host', o.host];
-      if (o.open) args.push('--open');
-      const command = existsSync(tsxCli)
-        ? { file: process.execPath, args: [tsxCli, ...args] }
-        : { file: 'npx', args: ['tsx', ...args] };
-
-      console.log(`Starting Gate Studio on http://${o.host}:${o.port}`);
-      await new Promise<void>((resolve, reject) => {
-        const child = spawn(command.file, command.args, {
-          stdio: 'inherit',
-          shell: command.file === 'npx',
-          cwd: repoRoot,
-        });
-        child.on('error', reject);
-        child.on('close', (code) => {
-          if (code === 0) resolve();
-          else reject(new Error(`Gate Studio exited with code ${code}`));
-        });
-      });
+      if (!['127.0.0.1', 'localhost', '::1'].includes(o.host)) {
+        throw new Error('Gate Studio is local-only. Use 127.0.0.1, localhost or ::1.');
+      }
+      // Run in this process so Ctrl+C reaches the server's shutdown handler directly.
+      const { startStudio } = await import('../studio/server.js');
+      await startStudio({ port, host: o.host, open: o.open });
     }),
   );
 
