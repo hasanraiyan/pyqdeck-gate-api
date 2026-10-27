@@ -139,6 +139,22 @@ named(
   }),
 );
 named(
+  'Hint',
+  z.object({
+    questionId: z.string(),
+    position: z.number().int().describe('1 is the first, easiest hint'),
+    content: z.unknown().describe('Hint body (structured blocks)'),
+  }),
+);
+named(
+  'Solution',
+  z.object({
+    questionId: z.string(),
+    content: z.unknown().describe('Worked solution (structured blocks)'),
+    version: z.number().int(),
+  }),
+);
+named(
   'PageMeta',
   z.object({
     page: z.number().int(),
@@ -477,6 +493,28 @@ export const operations: Operation[] = [
     summary: 'The answer of one question',
     params: idParam,
     data: ref('Answer'),
+    errors: [404],
+  },
+  {
+    method: 'get',
+    path: '/questions/{id}/hints',
+    tag: 'Questions',
+    summary: 'Hints for one question, easiest first',
+    description:
+      'An empty list when the question has no hints. Hints never travel with the question, so a student sees one only after asking for it.',
+    params: idParam,
+    data: list('Hint'),
+    errors: [404],
+  },
+  {
+    method: 'get',
+    path: '/questions/{id}/solution',
+    tag: 'Questions',
+    summary: 'The worked solution of one question',
+    description:
+      '404 when none was written. A solution never travels with the question or the answer, so a student sees it only after submitting (FR-API-02).',
+    params: idParam,
+    data: ref('Solution'),
     errors: [404],
   },
   {

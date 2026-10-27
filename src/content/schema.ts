@@ -159,6 +159,15 @@ const blocks = z.union([
     .transform((arr): Block[] => arr.flat()),
 ]);
 
+/** One hint or one solution: a string, a single block, or several blocks. */
+const richBlocks = z.union([
+  blockOrText,
+  z
+    .array(blockOrText)
+    .min(1)
+    .transform((arr): Block[] => arr.flat()),
+]);
+
 const id = z.string().regex(/^[a-z0-9][a-z0-9_-]*$/, 'use lowercase letters, digits, - and _');
 
 export const papersFile = z.array(
@@ -283,6 +292,10 @@ export const questionsFile = z.array(
       .optional(),
     topics: z.array(id).min(1),
     answer,
+    /** Nudges before the answer, easiest first; each is a string or blocks. */
+    hints: z.array(richBlocks).min(1).optional(),
+    /** A worked explanation, revealed only after the student submits. */
+    solution: richBlocks.optional(),
     /** Page of the question paper PDF. */
     page: z.number().int().positive().optional(),
   }),

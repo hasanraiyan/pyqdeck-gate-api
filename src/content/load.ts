@@ -274,6 +274,8 @@ function check(c: Omit<Content, 'issues'> & { issues: Issue[] }) {
       const blocksOf = [
         ...(Array.isArray(q.content) ? q.content : []),
         ...(q.options ?? []).flatMap((o) => (Array.isArray(o.content) ? o.content : [])),
+        ...(q.hints ?? []).flat(),
+        ...(q.solution ?? []),
       ] as Block[];
       for (const b of blocksOf) {
         if (b.type === 'text') {

@@ -325,6 +325,29 @@ export class ContentService {
     });
   }
 
+  /** Hints of a question, easiest first. A question without hints answers with an empty list. */
+  hints(questionId: string) {
+    return this.cached(`hints:${questionId}`, async () => {
+      const row = await this.repo.solution(questionId);
+      if (!row) {
+        if (!(await this.repo.publishedQuestionExists(questionId))) {
+          throw AppError.notFound('Question not found');
+        }
+        return [];
+      }
+      return row.hints.map((content, i) => ({ questionId, position: i + 1, content }));
+    });
+  }
+
+  /** The worked solution of one question. Never part of a question read (FR-API-02). */
+  solution(questionId: string) {
+    return this.cached(`solution:${questionId}`, async () => {
+      const row = await this.repo.solution(questionId);
+      if (!row?.body || row.body.length === 0) throw AppError.notFound('Solution not found');
+      return { questionId, content: row.body, version: row.version };
+    });
+  }
+
   editionDocuments(editionId: string) {
     return this.cached(`edition-documents:${editionId}`, async () => {
       const rows = await this.repo.editionDocuments(editionId);

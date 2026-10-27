@@ -10,6 +10,14 @@
     "options": { "A": "Quick sort", "B": "Merge sort", "C": "Heap sort", "D": "Selection sort" },
     "topics": ["sorting"],
     "answer": "B",
+    "hints": [
+      "What does it mean for a sort to be stable?",
+      { "type": "math", "value": "O(n \\log n)" }
+    ],
+    "solution": [
+      "Merge sort keeps equal keys in their original order.",
+      { "type": "text", "text": "Therefore the answer is B." }
+    ],
     "page": 2
   },
   {
@@ -30,7 +38,8 @@
       { "type": "code", "language": "c", "value": "int a[3] = {1,2,3};\nprintf(\"%d\", *(a+1));" }
     ],
     "topics": ["c-pointers"],
-    "answer": 2
+    "answer": 2,
+    "hints": ["Trace the pointer arithmetic."]
   },
   {
     "n": 4,

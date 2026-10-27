@@ -10,6 +10,15 @@ async function load<T>(dir: string, name: string): Promise<T> {
   return JSON.parse(await readFile(path.join(dir, name), 'utf8')) as T;
 }
 
+/** An optional file of the seed folder: content that not every dataset carries. */
+async function loadOptional<T>(dir: string, name: string): Promise<T | undefined> {
+  try {
+    return await load<T>(dir, name);
+  } catch {
+    return undefined;
+  }
+}
+
 /**
  * Loads the placeholder content in `seed/` (the same files the app ships as
  * mock data). Safe to run again: it clears the content tables first, so the
@@ -24,11 +33,12 @@ export async function seed(db: Db, dir = SEED_DIR) {
   const answers = await load<Record<string, Json>>(dir, 'answers.json');
   const documents = await load<Json[]>(dir, 'documents.json');
   const assets = await load<Json[]>(dir, 'assets.json');
+  const solutions = (await loadOptional<Record<string, Json>>(dir, 'solutions.json')) ?? {};
 
   await db.transaction(async (tx) => {
     await tx.query(
-      `truncate answers, question_topics, questions, documents, assets, syllabus_versions,
-         paper_subjects, topics, subjects, editions, papers cascade`,
+      `truncate solutions, answers, question_topics, questions, documents, assets,
+         syllabus_versions, paper_subjects, topics, subjects, editions, papers cascade`,
     );
 
     for (const [i, p] of papers.entries()) {
@@ -177,6 +187,14 @@ export async function seed(db: Db, dir = SEED_DIR) {
           a.precision ?? null,
         ],
       );
+    }
+
+    for (const [questionId, s] of Object.entries(solutions)) {
+      await tx.query('insert into solutions (question_id, hints, body) values ($1,$2,$3)', [
+        questionId,
+        JSON.stringify(s.hints ?? []),
+        s.body ? JSON.stringify(s.body) : null,
+      ]);
     }
   });
 }

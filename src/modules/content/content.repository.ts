@@ -70,6 +70,15 @@ export interface AnswerRow {
   precision: number | null;
 }
 
+export interface SolutionRow {
+  questionId: string;
+  /** Content blocks per hint, easiest first. */
+  hints: unknown[][];
+  /** Content blocks of the worked solution; null when none was written. */
+  body: unknown[] | null;
+  version: number;
+}
+
 export interface QuestionRow {
   id: string;
   paperCode: string;
@@ -270,6 +279,7 @@ export class ContentRepository {
          (select count(*) from editions),
          (select count(*) from questions where status = 'published'),
          (select count(*) from answers),
+         (select count(*) from solutions),
          (select count(*) from assets),
          (select count(*) from syllabus_versions),
          (select md5(coalesce(string_agg(code || ':' || name || ':' || sort_order, ',' order by code), ''))
@@ -370,6 +380,25 @@ export class ContentRepository {
       [editionId],
     );
     return rows;
+  }
+
+  /** Hints and solution of a published question; undefined when none were written. */
+  async solution(questionId: string): Promise<SolutionRow | undefined> {
+    const { rows } = await this.db.query<SolutionRow>(
+      `select s.question_id as "questionId", s.hints, s.body, s.version
+       from solutions s join questions q on q.id = s.question_id
+       where s.question_id = $1 and q.status = 'published'`,
+      [questionId],
+    );
+    return rows[0];
+  }
+
+  async publishedQuestionExists(id: string): Promise<boolean> {
+    const { rows } = await this.db.query(
+      `select 1 from questions where id = $1 and status = 'published'`,
+      [id],
+    );
+    return rows.length > 0;
   }
 }
 

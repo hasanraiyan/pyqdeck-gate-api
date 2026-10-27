@@ -64,6 +64,20 @@ describe('loading', () => {
     expect(q[2]!.answer).toEqual({ exact: 2 });
   });
 
+  it('normalises hints and the solution into blocks', async () => {
+    const q = (await loadContent(fixture)).editions[0]!.questions;
+    expect(q[0]!.hints).toEqual([
+      [{ type: 'text', text: 'What does it mean for a sort to be stable?' }],
+      [{ type: 'math', value: 'O(n \\log n)', display: false }],
+    ]);
+    expect(q[0]!.solution).toEqual([
+      { type: 'text', text: 'Merge sort keeps equal keys in their original order.' },
+      { type: 'text', text: 'Therefore the answer is B.' },
+    ]);
+    expect(q[1]!.hints).toBeUndefined();
+    expect(q[1]!.solution).toBeUndefined();
+  });
+
   it('reports every kind of mistake with where it is', async () => {
     const dir = await copyFixture();
     await editJson(path.join(dir, 'editions/CS-2025/questions.json'), (qs) => {
@@ -161,6 +175,49 @@ describe('importing', () => {
     expect((await answer(2)).correctOptions).toEqual(['A', 'C']);
     expect((await answer(3)).numeric).toEqual({ exact: 2 });
     expect((await answer(4)).numeric).toEqual({ min: 11.9, max: 12.1 });
+  });
+
+  it('serves hints and the solution apart from the question', async () => {
+    const app = createApp({ db });
+    const hints = await request(app).get('/api/v1/questions/q_cs_2025_01/hints');
+    expect(hints.body.data).toEqual([
+      {
+        questionId: 'q_cs_2025_01',
+        position: 1,
+        content: [{ type: 'text', text: 'What does it mean for a sort to be stable?' }],
+      },
+      {
+        questionId: 'q_cs_2025_01',
+        position: 2,
+        content: [{ type: 'math', value: 'O(n \\log n)', display: false }],
+      },
+    ]);
+
+    const solution = await request(app).get('/api/v1/questions/q_cs_2025_01/solution');
+    expect(solution.body.data).toMatchObject({ questionId: 'q_cs_2025_01', version: 1 });
+    expect(solution.body.data.content).toEqual([
+      { type: 'text', text: 'Merge sort keeps equal keys in their original order.' },
+      { type: 'text', text: 'Therefore the answer is B.' },
+    ]);
+
+    // A question may have hints without a solution.
+    const hinted = await request(app).get('/api/v1/questions/q_cs_2025_03/hints');
+    expect(hinted.body.data).toHaveLength(1);
+    expect((await request(app).get('/api/v1/questions/q_cs_2025_03/solution')).status).toBe(404);
+
+    // Neither is ever part of a question read (FR-API-02).
+    const question = await request(app).get('/api/v1/questions/q_cs_2025_01');
+    const keys = Object.keys(question.body.data);
+    expect(keys).not.toContain('hints');
+    expect(keys).not.toContain('solution');
+
+    // A question without hints answers with an empty list; unknown ones are 404.
+    expect((await request(app).get('/api/v1/questions/q_cs_2025_02/hints')).body.data).toEqual([]);
+    expect(
+      (await request(app).get('/api/v1/questions/q_cs_2025_02/solution')).body.error.code,
+    ).toBe('NOT_FOUND');
+    expect((await request(app).get('/api/v1/questions/nope/hints')).status).toBe(404);
+    expect((await request(app).get('/api/v1/questions/nope/solution')).status).toBe(404);
   });
 
   it('counts in the syllabus include sub-topics', async () => {

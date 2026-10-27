@@ -254,6 +254,24 @@ describe('answers', () => {
   });
 });
 
+describe('solutions', () => {
+  it('returns hints easiest first and the worked solution', async () => {
+    const hints = await get('/questions/q_cs_2025_01/hints');
+    expect(hints.body.data.map((h: Json) => h.position)).toEqual([1, 2]);
+    expect(hints.body.data[0].content[0].text).toContain('what is given');
+    const solution = await get('/questions/q_cs_2025_01/solution');
+    expect(solution.body.data).toMatchObject({ questionId: 'q_cs_2025_01', version: 1 });
+    expect(solution.body.data.content.at(-1).text).toBe('Therefore the correct option is A.');
+  });
+
+  it('answers an empty list for hints and 404 for a missing solution', async () => {
+    expect((await get('/questions/q_cs_2025_04/hints')).body.data).toEqual([]);
+    expect((await get('/questions/q_cs_2025_04/solution')).status).toBe(404);
+    expect((await get('/questions/nope/hints')).status).toBe(404);
+    expect((await get('/questions/nope/solution')).status).toBe(404);
+  });
+});
+
 describe('documents and assets', () => {
   it('lists the documents of an edition', async () => {
     const res = await get('/editions/ed_cs_2025/documents');

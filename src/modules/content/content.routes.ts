@@ -176,6 +176,12 @@ export function createContentRouter(
   router.get('/questions/:id/answer', validate({ params: idParam }), async (_req, res) =>
     ok(res, await service.answer(checked(res).params.id!)),
   );
+  router.get('/questions/:id/hints', validate({ params: idParam }), async (_req, res) =>
+    ok(res, await service.hints(checked(res).params.id!)),
+  );
+  router.get('/questions/:id/solution', validate({ params: idParam }), async (_req, res) =>
+    ok(res, await service.solution(checked(res).params.id!)),
+  );
 
   router.get('/assets/:id', validate({ params: idParam }), async (req, res) => {
     const asset = await service.asset(checked(res).params.id!);

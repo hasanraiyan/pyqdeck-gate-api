@@ -27,6 +27,7 @@ export interface ImportSummary {
 
 /** Every content table, children first. Used by the reset command. */
 export const CONTENT_TABLES = [
+  'solutions',
   'answers',
   'question_topics',
   'questions',
@@ -406,6 +407,27 @@ async function importEdition(tx: Db, e: LoadedEdition, options: ImportOptions) {
       [json(answers)],
     );
   }
+
+  // Hints and solutions travel with the question in the same file. A question that loses
+  // them in the file loses them here too, so the file stays the source of truth.
+  const solutions = e.questions.flatMap((q) => {
+    const hints = q.hints ?? [];
+    if (hints.length === 0 && q.solution === undefined) return [];
+    return [{ question_id: questionId(e.id, q.n), hints, body: q.solution ?? null }];
+  });
+  await tx.query(
+    `insert into solutions (question_id, hints, body)
+     select x.question_id, x.hints, x.body
+     from jsonb_to_recordset($1::jsonb) as x(question_id text, hints jsonb, body jsonb)
+     on conflict (question_id) do update set hints = excluded.hints, body = excluded.body,
+       version = solutions.version + 1, updated_at = now()`,
+    [json(solutions)],
+  );
+  await tx.query(
+    `delete from solutions s using questions q
+     where s.question_id = q.id and q.edition_id = $1 and not (s.question_id = any($2))`,
+    [e.id, solutions.map((s) => s.question_id)],
+  );
 
   let pruned = 0;
   if (options.prune) {
