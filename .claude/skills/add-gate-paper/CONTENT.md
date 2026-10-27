@@ -207,6 +207,16 @@ Optional. The hints and worked solution of a question, kept apart from `question
 
 Keys are question numbers. An entry needs `hints` (easiest first), a `solution`, or both; each takes the same block forms as `content` above. The app shows the hints only when the student asks, and the solution only after they submit. A question without an entry has none, and a number that is not in `questions.json` is an error. An entry removed from the file is removed from the database on the next import.
 
+### Writing hints and solutions
+
+Write for a student who could not solve the question alone, without padding.
+
+- Hints, easiest first: (1) point to the concept, (2) suggest the method or formula, (3) narrow the next step. Never state the answer.
+- Solution: break the question down (what is given, what is asked), explain each rule or formula before using it, show the substitution and arithmetic, then verify the result — substitute back, use a second method, or show why the other options fail.
+- Reasoning questions need the relationships or eliminations written out; numerical ones need the derivation; vocabulary and grammar ones should quote the clue in the sentence.
+- Never invent facts the question does not state. If a claim cannot be concluded from the clues, say so plainly.
+- Adapt the length to the question: two well-explained steps beat five empty ones. Explain why each step is needed, not just what it is.
+
 ## What the checker rejects
 
 An answer that is not one of the options; an MCQ with more than one correct option; a NAT with options, or without a number; a topic that is not in any syllabus file of the paper; marks without a rule in the scheme; a question number used twice; bad JSON. It warns (but does not stop) when the number of questions or the marks do not add up to the edition's totals, or when an image is not in `assets.json`.

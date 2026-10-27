@@ -1,37 +1,60 @@
 {
   "1": {
     "hints": [
-      "Say each noun phrase aloud: the choice depends on the sound that follows, not the spelling.",
-      "A singular countable noun mentioned for the first time usually takes \"a\" or \"an\"."
+      "The choice between a, an and the depends on two things: whether the noun is mentioned for the first time, and the sound that follows the blank — not the spelling.",
+      "For each blank, first decide whether the noun is new or already known, then listen to the first sound of the next word.",
+      "\"University\" begins with the consonant sound /j/, and the h in \"honorable\" is silent, so that word begins with a vowel sound."
     ],
     "solution": [
-      { "type": "markdown", "text": "**Step 1:** \"younger brother\" is mentioned for the first time, so it takes the indefinite article **a**." },
-      { "type": "markdown", "text": "**Step 2:** \"university\" begins with the consonant sound /j/ (as in \"you\"), so it takes **a**, not \"an\"." },
-      { "type": "markdown", "text": "**Step 3:** \"honorable\" has a silent h and begins with the vowel sound /ɒ/, so it takes **an**." },
-      { "type": "text", "text": "The sequence is a; a; an, so the correct option is A." }
+      { "type": "markdown", "text": "**Step 1 — Understand what is being tested.** Three blanks stand before *younger brother*, *university* and *honorable man*. The article depends on two things: whether the noun is mentioned for the first time (a/an versus the) and whether the next word starts with a vowel sound or a consonant sound (an versus a)." },
+      { "type": "markdown", "text": "**Step 2 — State the rules.** A singular countable noun mentioned for the first time takes **a** before a consonant sound and **an** before a vowel sound. **The** points to something already known to the reader. What matters is the sound, not the letter: *a university* (/j/ sound) but *an hour* (silent h)." },
+      { "type": "markdown", "text": "**Step 3 — Apply the rules to each blank.**\n- *younger brother*: first mention, begins with the consonant /j/ sound → **a**.\n- *university*: first mention, begins with the consonant /j/ sound → **a**, not \"an\".\n- *honorable man*: first mention; the h is silent, so the word begins with the vowel sound /ɒ/ → **an**." },
+      { "type": "markdown", "text": "**Step 4 — Check the sentence.** \"Ravi had a younger brother who taught at a university. He was widely regarded as an honorable man.\" Every article matches the sound of the word after it, so the sequence is a; a; an." },
+      { "type": "text", "text": "Therefore the correct option is A." }
     ]
   },
   "2": {
     "hints": [
-      "Find the contrast the sentence draws: short-term gains against long-term stability.",
-      "\"Myopic\" comes from a word about near-sightedness."
+      "The word describes a decision, so its meaning comes from the contrast the sentence draws between two time scales.",
+      "Replace the word with each option and keep only the one that leaves the sentence's meaning unchanged: sacrificing long-term stability for short-term gains.",
+      "Three options describe long-term thinking; the sentence needs the opposite — being unable to see far ahead."
     ],
     "solution": [
-      { "type": "markdown", "text": "**Step 1:** The decision sacrifices long-term stability to accommodate short-term gains, so the word must mean near-sighted in planning." },
-      { "type": "markdown", "text": "**Step 2:** \"Visionary\", \"progressive\" and \"innovative\" all describe long-term thinking, the opposite of the sentence; **shortsighted** fits exactly." },
+      { "type": "markdown", "text": "**Step 1 — Understand the question.** We must replace *myopic* with the option that keeps the sentence's meaning: the CEO's decision sacrificed long-term stability to gain short-term benefits." },
+      { "type": "markdown", "text": "**Step 2 — Establish the meaning from context.** *Myopic* literally means near-sighted. Applied to a decision, it means unable to look far ahead — choosing an immediate gain over a lasting one. The contrast with *long-term stability* fixes that meaning." },
+      { "type": "markdown", "text": "**Step 3 — Test each option in context.**\n- *visionary*, *progressive* and *innovative* describe people or ideas that look forward, which is the opposite of what the sentence says; they would reverse its meaning.\n- *shortsighted* means unable to see far ahead, which is exactly the quality being criticised." },
+      { "type": "markdown", "text": "**Step 4 — Verify by substitution.** \"...was considered shortsighted because it sacrificed long-term stability...\" reads naturally and keeps the cause-and-effect. The other three make the sentence contradict itself." },
       { "type": "text", "text": "Therefore the correct option is B." }
     ]
   },
   "3": {
     "hints": [
-      "The total marks rise by the same amount whether you look at the student's marks or at the average.",
-      "The corrected mark is 42 instead of 24, and the average rises by 0.6."
+      "Correcting one student's marks changes the total by a fixed amount, and that change is then shared by every student in the class.",
+      "Start from Average = Total / n. Only the total changes, so the rise in the average equals the change in the total divided by n.",
+      "The total rises by 42 − 24 = 18 and the average rises by 31.4 − 30.8 = 0.6; combine those two facts to find n."
     ],
     "solution": [
-      { "type": "markdown", "text": "**Step 1:** The total increases by 42 − 24 = **18**." },
-      { "type": "markdown", "text": "**Step 2:** The average increases by 31.4 − 30.8 = **0.6**." },
-      { "type": "markdown", "text": "**Step 3:** Total increase = average increase × number of students, so n = 18 / 0.6 = **30**." },
-      { "type": "text", "text": "Therefore the correct option is C." }
+      { "type": "markdown", "text": "**Step 1 — Understand the question.** One student's marks were recorded as 24 instead of 42. Correcting them raises the class average from 30.8 to 31.4. Given: the wrong marks 24, the actual marks 42, the old average 30.8 and the new average 31.4. Find: the number of students n." },
+      { "type": "markdown", "text": "**Step 2 — Relate the change in total to the change in average.** The average is the total marks divided by the number of students. Only one student's marks change, so the total rises by 42 − 24 = 18 while n stays the same. That extra 18 is spread over n students, so the average rises by 18/n." },
+      { "type": "math", "value": "\\text{Average} = \\frac{\\text{total}}{n} \\quad\\Rightarrow\\quad \\frac{18}{n} = 31.4 - 30.8 = 0.6", "display": true },
+      { "type": "markdown", "text": "**Step 3 — Solve for n.** From 18/n = 0.6, we get n = 18 / 0.6 = 30." },
+      { "type": "markdown", "text": "**Step 4 — Verify.** With 30 students, an 18-mark increase raises the average by 18/30 = 0.6, exactly the stated change. The other options would give 18/25 = 0.72, 18/28 ≈ 0.64 and 18/32 ≈ 0.56, none of which match." },
+      { "type": "text", "text": "Therefore the correct option is C: 30 students." }
+    ]
+  },
+  "4": {
+    "hints": [
+      "Draw the relationships as a tree: R above Q, Q above S and T, and mark each person's gender from the wording.",
+      "For each statement, follow the links one at a time. A statement that says \"only one\" needs direct evidence from the clues, not just silence.",
+      "\"Sister of S\" makes T a daughter of Q as well, and P, being Q's brother, is a brother of the parent of S and T."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "**Step 1 — Understand the question and draw the tree.** From the clues:\n- P is the brother of Q → P is male and is Q's sibling.\n- R is the mother of Q → R is female and sits one level above Q.\n- S is the daughter of Q → Q is a parent of S, and S is female.\n- T is the sister of S → T is female and, since sisters share parents, T is also a child of Q.\nThe tree is R → Q → (S, T), with P beside Q." },
+      { "type": "markdown", "text": "**Step 2 — Check statement (1): R is the grandmother of S.** R is the mother of Q, and Q is the parent of S. A parent's mother is the grandmother, so (1) is true, whichever gender Q has." },
+      { "type": "markdown", "text": "**Step 3 — Check statement (2): P is the uncle of S and T.** P is the brother of Q, who is the parent of S and T. A brother of one's parent is one's uncle, so P is the uncle of both. This uses the fact that T is also Q's child, which follows from T being S's sister. Statement (2) is true." },
+      { "type": "markdown", "text": "**Step 4 — Check statements (3) and (4).**\n- (3) *R has only one son*: we know P is a son of R, but nothing says whether Q is a son or whether R has other children. The count is not established, so (3) is not supported.\n- (4) *Q has only one daughter*: S and T are both daughters of Q, so Q has at least two daughters. (4) is false." },
+      { "type": "markdown", "text": "**Step 5 — Verify against the options.** Only (1) and (2) are true. Option B wrongly includes (3), while C and D depend on (3) or (4), so only A fits." },
+      { "type": "text", "text": "Therefore the correct option is A." }
     ]
   }
 }
