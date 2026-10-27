@@ -65,17 +65,35 @@ describe('loading', () => {
   });
 
   it('normalises hints and the solution into blocks', async () => {
-    const q = (await loadContent(fixture)).editions[0]!.questions;
-    expect(q[0]!.hints).toEqual([
-      [{ type: 'text', text: 'What does it mean for a sort to be stable?' }],
-      [{ type: 'math', value: 'O(n \\log n)', display: false }],
+    const e = (await loadContent(fixture)).editions[0]!;
+    expect(e.solutions).toEqual([
+      {
+        n: 1,
+        hints: [
+          [{ type: 'text', text: 'What does it mean for a sort to be stable?' }],
+          [{ type: 'math', value: 'O(n \\log n)', display: false }],
+        ],
+        solution: [
+          { type: 'text', text: 'Merge sort keeps equal keys in their original order.' },
+          { type: 'text', text: 'Therefore the answer is B.' },
+        ],
+      },
+      {
+        n: 3,
+        hints: [[{ type: 'text', text: 'Trace the pointer arithmetic.' }]],
+        solution: null,
+      },
     ]);
-    expect(q[0]!.solution).toEqual([
-      { type: 'text', text: 'Merge sort keeps equal keys in their original order.' },
-      { type: 'text', text: 'Therefore the answer is B.' },
-    ]);
-    expect(q[1]!.hints).toBeUndefined();
-    expect(q[1]!.solution).toBeUndefined();
+  });
+
+  it('rejects a solution for a question that is not in the file', async () => {
+    const dir = await copyFixture();
+    await editJson(path.join(dir, 'editions/CS-2025/solutions.json'), (s) => {
+      s['99'] = { hints: ['Any hint.'] };
+    });
+    const errors = (await loadContent(dir)).issues.filter((i) => i.level === 'error');
+    expect(errors.some((e) => e.message === 'Q99 is not in questions.json')).toBe(true);
+    await rm(dir, { recursive: true });
   });
 
   it('reports every kind of mistake with where it is', async () => {
@@ -240,7 +258,7 @@ describe('importing', () => {
     await importContent(db, content);
     const again = await importContent(db, content);
     expect(again).toMatchObject({ editions: 0, questions: 0, syllabusVersions: 0 });
-    expect(again.skipped).toBe(3); // the edition, the syllabus and the asset list
+    expect(again.skipped).toBe(4); // the edition, its solutions, the syllabus and the asset list
 
     const version = async () =>
       (
@@ -267,11 +285,57 @@ describe('importing', () => {
     });
     const content = await loadContent(dir);
     expect((await pendingChanges(db, content)).changed).toEqual(['edition ed_cs_2025']);
-    expect(await importContent(db, content)).toMatchObject({ editions: 1, skipped: 2 });
+    expect(await importContent(db, content)).toMatchObject({ editions: 1, skipped: 3 });
     const q = await request(createApp({ db })).get('/api/v1/questions/q_cs_2025_01');
     expect(q.body.data.content[0].text).toBe('Which sort is stable? (edited)');
 
     // Put the original text back for the tests that follow.
+    await importContent(db, await loadContent(fixture));
+    await rm(dir, { recursive: true });
+  });
+
+  it('writes only the solutions when only they change', async () => {
+    const dir = await copyFixture();
+    await importContent(db, await loadContent(dir));
+
+    const questionVersion = async () =>
+      (
+        await db.query<{ version: number }>('select version from questions where id = $1', [
+          'q_cs_2025_01',
+        ])
+      ).rows[0]!.version;
+    const before = await questionVersion();
+
+    await editJson(path.join(dir, 'editions/CS-2025/solutions.json'), (s) => {
+      s['1'].hints[0] = 'Stability keeps equal keys in their original order.';
+    });
+    const content = await loadContent(dir);
+    expect((await pendingChanges(db, content)).changed).toEqual(['solutions ed_cs_2025']);
+    expect(await importContent(db, content)).toMatchObject({
+      editions: 0,
+      questions: 0,
+      solutions: 2,
+    });
+    expect(await questionVersion()).toBe(before);
+
+    const hints = await request(createApp({ db })).get('/api/v1/questions/q_cs_2025_01/hints');
+    expect(hints.body.data[0].content).toEqual([
+      { type: 'text', text: 'Stability keeps equal keys in their original order.' },
+    ]);
+
+    // An entry removed from the file is removed from the database too.
+    await editJson(path.join(dir, 'editions/CS-2025/solutions.json'), (s) => {
+      delete s['1'];
+    });
+    await importContent(db, await loadContent(dir));
+    expect(
+      (await request(createApp({ db })).get('/api/v1/questions/q_cs_2025_01/hints')).body.data,
+    ).toEqual([]);
+    expect(
+      (await request(createApp({ db })).get('/api/v1/questions/q_cs_2025_01/solution')).status,
+    ).toBe(404);
+
+    // Put the original files back for the tests that follow.
     await importContent(db, await loadContent(fixture));
     await rm(dir, { recursive: true });
   });
@@ -336,6 +400,8 @@ describe('a paper held in two sets', () => {
       ['CS-2026-set-1', 'Set 1'],
     ] as const) {
       await cp(base, path.join(dir, 'editions', folder), { recursive: true });
+      // These sets hold questions 1 and 2 only, so the sample solutions do not apply.
+      await rm(path.join(dir, 'editions', folder, 'solutions.json'));
       await editJson(path.join(dir, 'editions', folder, 'edition.json'), (e) => {
         e.year = 2026;
         e.session = name;

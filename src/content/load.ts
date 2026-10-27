@@ -6,6 +6,7 @@ import {
   editionFile,
   papersFile,
   questionsFile,
+  solutionsFile,
   standardScheme,
   syllabusFile,
   type Block,
@@ -21,6 +22,13 @@ export interface Issue {
   message: string;
 }
 
+/** One entry of `solutions.json`, by question number. */
+export interface LoadedSolution {
+  n: number;
+  hints: Block[][];
+  solution: Block[] | null;
+}
+
 export interface LoadedEdition {
   /** Folder name, for messages. */
   folder: string;
@@ -29,6 +37,7 @@ export interface LoadedEdition {
   file: EditionFile;
   scheme: ReturnType<typeof standardScheme>;
   questions: QuestionInput[];
+  solutions: LoadedSolution[];
 }
 
 export interface Content {
@@ -154,6 +163,7 @@ export async function loadContent(root: string): Promise<Content> {
   for (const folder of folders.sort()) {
     const editionPath = path.join(editionsDir, folder, 'edition.json');
     const questionsPath = path.join(editionsDir, folder, 'questions.json');
+    const solutionsPath = path.join(editionsDir, folder, 'solutions.json');
     if (!(await exists(editionPath))) {
       issues.push({
         level: 'error',
@@ -176,7 +186,15 @@ export async function loadContent(root: string): Promise<Content> {
           issues,
         )
       : [];
-    if (!file || !questions) continue;
+    const solutions = (await exists(solutionsPath))
+      ? parse(
+          solutionsFile,
+          await readJson(solutionsPath, issues),
+          `editions/${folder}/solutions.json`,
+          issues,
+        )
+      : {};
+    if (!file || !questions || !solutions) continue;
     editions.push({
       folder,
       id: editionId(file.paper, file.year, file.session),
@@ -186,6 +204,11 @@ export async function loadContent(root: string): Promise<Content> {
         ? { rules: file.markingScheme.rules.map((r) => ({ ...r })) }
         : standardScheme(),
       questions,
+      solutions: Object.entries(solutions).map(([n, s]) => ({
+        n: Number(n),
+        hints: s.hints ?? [],
+        solution: s.solution ?? null,
+      })),
     });
   }
 
@@ -226,6 +249,42 @@ function check(c: Omit<Content, 'issues'> & { issues: Issue[] }) {
 
   const assetIds = new Set(c.assets.map((a) => a.id));
   const seenEditions = new Set<string>();
+
+  const checkBlocks = (where: string, list: Block[]) => {
+    for (const b of list) {
+      if (b.type === 'text') {
+        if (b.text.includes('```')) {
+          err(
+            where,
+            'text block contains markdown code fences (```). Use an explicit code block ({ type: "code", language, value }) instead.',
+          );
+        }
+        if (/<\/?(u|br|table|tr|td|th|div|span)[ >/]/i.test(b.text)) {
+          err(
+            where,
+            'text block contains raw HTML tags (e.g. <u>, <br>). Use explicit code/table blocks or markdown bold instead.',
+          );
+        }
+        if (/\\\\(dots|{|})/.test(b.text)) {
+          err(
+            where,
+            'text block contains double-escaped LaTeX (\\\\dots or \\\\{). Use single backslash in LaTeX.',
+          );
+        }
+      } else if (b.type === 'math') {
+        if (/\\\\(dots|{|})/.test(b.value)) {
+          err(
+            where,
+            'math block contains double-escaped LaTeX (\\\\dots or \\\\{). Use single backslash in LaTeX.',
+          );
+        }
+      }
+    }
+    for (const a of imageIds(list)) {
+      if (!assetIds.has(a))
+        warn(where, `image "${a}" is not in assets.json (fine if it is already in the database)`);
+    }
+  };
 
   for (const e of c.editions) {
     const at = `editions/${e.folder}`;
@@ -271,45 +330,20 @@ function check(c: Omit<Content, 'issues'> & { issues: Issue[] }) {
         }
       }
 
-      const blocksOf = [
+      checkBlocks(where, [
         ...(Array.isArray(q.content) ? q.content : []),
         ...(q.options ?? []).flatMap((o) => (Array.isArray(o.content) ? o.content : [])),
-        ...(q.hints ?? []).flat(),
-        ...(q.solution ?? []),
-      ] as Block[];
-      for (const b of blocksOf) {
-        if (b.type === 'text') {
-          if (b.text.includes('```')) {
-            err(
-              where,
-              'text block contains markdown code fences (```). Use an explicit code block ({ type: "code", language, value }) instead.',
-            );
-          }
-          if (/<\/?(u|br|table|tr|td|th|div|span)[ >/]/i.test(b.text)) {
-            err(
-              where,
-              'text block contains raw HTML tags (e.g. <u>, <br>). Use explicit code/table blocks or markdown bold instead.',
-            );
-          }
-          if (/\\\\(dots|{|})/.test(b.text)) {
-            err(
-              where,
-              'text block contains double-escaped LaTeX (\\\\dots or \\\\{). Use single backslash in LaTeX.',
-            );
-          }
-        } else if (b.type === 'math') {
-          if (/\\\\(dots|{|})/.test(b.value)) {
-            err(
-              where,
-              'math block contains double-escaped LaTeX (\\\\dots or \\\\{). Use single backslash in LaTeX.',
-            );
-          }
-        }
+      ]);
+    }
+
+    const seenSolutionNumbers = new Set<number>();
+    for (const s of e.solutions) {
+      if (seenSolutionNumbers.has(s.n)) err(`${at} > solutions.json`, `Q${s.n} is given twice`);
+      seenSolutionNumbers.add(s.n);
+      if (!seenNumbers.has(s.n)) {
+        err(`${at} > solutions.json`, `Q${s.n} is not in questions.json`);
       }
-      for (const a of imageIds(blocksOf)) {
-        if (!assetIds.has(a))
-          warn(where, `image "${a}" is not in assets.json (fine if it is already in the database)`);
-      }
+      checkBlocks(`${at} > Q${s.n}`, [...s.hints.flat(), ...(s.solution ?? [])]);
     }
 
     if (e.questions.length > 0 && e.questions.length !== e.file.totalQuestions) {

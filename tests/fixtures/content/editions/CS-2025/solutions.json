@@ -1,0 +1,15 @@
+{
+  "1": {
+    "hints": [
+      "What does it mean for a sort to be stable?",
+      { "type": "math", "value": "O(n \\log n)" }
+    ],
+    "solution": [
+      "Merge sort keeps equal keys in their original order.",
+      { "type": "text", "text": "Therefore the answer is B." }
+    ]
+  },
+  "3": {
+    "hints": ["Trace the pointer arithmetic."]
+  }
+}

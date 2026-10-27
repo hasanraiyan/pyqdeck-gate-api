@@ -19,6 +19,8 @@ export interface ImportSummary {
   syllabusVersions: number;
   editions: number;
   questions: number;
+  /** Questions whose hints or solution were written from `solutions.json`. */
+  solutions: number;
   published: number;
   pruned: number;
   /** Editions, syllabus files and the asset list that were left alone because they did not change. */
@@ -79,6 +81,13 @@ const editionPart = (e: LoadedEdition, options: ImportOptions) => ({
   prune: options.prune ?? false,
 });
 
+/**
+ * Hints and solutions are hashed apart from the edition, so editing only them
+ * does not write the edition's questions again.
+ */
+const hasSolutions = (e: LoadedEdition, stored: Map<string, string>) =>
+  e.solutions.length > 0 || stored.has(`solutions:${e.id}`);
+
 /** Which editions, syllabus files and assets an import would write now. Reads only. */
 export async function pendingChanges(db: Db, content: Content, options: ImportOptions = {}) {
   const stored = new Map(
@@ -91,9 +100,11 @@ export async function pendingChanges(db: Db, content: Content, options: ImportOp
   const parts: [string, string, unknown][] = [
     ...content.syllabi.map((s) => ['syllabus', s.id, s] as [string, string, unknown]),
     ['assets', 'all', content.assets],
-    ...selectEditions(content, options).map(
-      (e) => ['edition', e.id, editionPart(e, options)] as [string, string, unknown],
-    ),
+    ...selectEditions(content, options).flatMap((e) => {
+      const out: [string, string, unknown][] = [['edition', e.id, editionPart(e, options)]];
+      if (hasSolutions(e, stored)) out.push(['solutions', e.id, e.solutions]);
+      return out;
+    }),
   ];
   const changed = parts
     .filter(([kind, id, v]) => options.force || stored.get(`${kind}:${id}`) !== hashOf(v))
@@ -133,6 +144,7 @@ export async function importContent(
     syllabusVersions: 0,
     editions: 0,
     questions: 0,
+    solutions: 0,
     published: 0,
     pruned: 0,
     skipped: 0,
@@ -190,12 +202,22 @@ export async function importContent(
     }
 
     for (const e of editions) {
-      if (!(await changed('edition', e.id, editionPart(e, options)))) continue;
-      const done = await importEdition(tx, e, options);
-      summary.editions++;
-      summary.questions += done.questions;
-      summary.published += done.published;
-      summary.pruned += done.pruned;
+      const solutionsChanged = hasSolutions(e, stored)
+        ? await changed('solutions', e.id, e.solutions)
+        : false;
+      const editionChanged = await changed('edition', e.id, editionPart(e, options));
+      if (!editionChanged && !solutionsChanged) continue;
+      if (editionChanged) {
+        const done = await importEdition(tx, e, options);
+        summary.editions++;
+        summary.questions += done.questions;
+        summary.published += done.published;
+        summary.pruned += done.pruned;
+      }
+      if (solutionsChanged) {
+        await importSolutions(tx, e);
+        summary.solutions += e.solutions.length;
+      }
     }
   });
 
@@ -408,26 +430,8 @@ async function importEdition(tx: Db, e: LoadedEdition, options: ImportOptions) {
     );
   }
 
-  // Hints and solutions travel with the question in the same file. A question that loses
-  // them in the file loses them here too, so the file stays the source of truth.
-  const solutions = e.questions.flatMap((q) => {
-    const hints = q.hints ?? [];
-    if (hints.length === 0 && q.solution === undefined) return [];
-    return [{ question_id: questionId(e.id, q.n), hints, body: q.solution ?? null }];
-  });
-  await tx.query(
-    `insert into solutions (question_id, hints, body)
-     select x.question_id, x.hints, x.body
-     from jsonb_to_recordset($1::jsonb) as x(question_id text, hints jsonb, body jsonb)
-     on conflict (question_id) do update set hints = excluded.hints, body = excluded.body,
-       version = solutions.version + 1, updated_at = now()`,
-    [json(solutions)],
-  );
-  await tx.query(
-    `delete from solutions s using questions q
-     where s.question_id = q.id and q.edition_id = $1 and not (s.question_id = any($2))`,
-    [e.id, solutions.map((s) => s.question_id)],
-  );
+  // Hints and solutions are written by `importSolutions`, under their own
+  // hash, so a hint edit does not rewrite the questions above.
 
   let pruned = 0;
   if (options.prune) {
@@ -438,6 +442,34 @@ async function importEdition(tx: Db, e: LoadedEdition, options: ImportOptions) {
     pruned = del.rows.length;
   }
   return { questions: rows.length, published, pruned };
+}
+
+/**
+ * Writes the edition's `solutions.json`. An entry removed from the file is
+ * removed here too, so the file stays the source of truth.
+ */
+async function importSolutions(tx: Db, e: LoadedEdition) {
+  const rows = e.solutions.map((s) => ({
+    question_id: questionId(e.id, s.n),
+    hints: s.hints,
+    body: s.solution,
+  }));
+  if (rows.length > 0) {
+    await tx.query(
+      `insert into solutions (question_id, hints, body)
+       select x.question_id, x.hints, x.body
+       from jsonb_to_recordset($1::jsonb) as x(question_id text, hints jsonb, body jsonb)
+       on conflict (question_id) do update set hints = excluded.hints, body = excluded.body,
+         version = solutions.version + 1, updated_at = now()`,
+      [json(rows)],
+    );
+  }
+  // An emptied file removes every solution the edition had.
+  await tx.query(
+    `delete from solutions s using questions q
+     where s.question_id = q.id and q.edition_id = $1 and not (s.question_id = any($2))`,
+    [e.id, rows.map((r) => r.question_id)],
+  );
 }
 
 export async function setEditionStatus(

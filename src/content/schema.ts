@@ -292,15 +292,33 @@ export const questionsFile = z.array(
       .optional(),
     topics: z.array(id).min(1),
     answer,
-    /** Nudges before the answer, easiest first; each is a string or blocks. */
-    hints: z.array(richBlocks).min(1).optional(),
-    /** A worked explanation, revealed only after the student submits. */
-    solution: richBlocks.optional(),
     /** Page of the question paper PDF. */
     page: z.number().int().positive().optional(),
   }),
 );
 export type QuestionInput = z.infer<typeof questionsFile>[number];
+
+/**
+ * Hints and the worked solution of one question. They live in a file of their
+ * own so editing a hint does not rewrite the question it belongs to.
+ */
+export const solutionsEntry = z
+  .object({
+    /** Nudges before the answer, easiest first; each is a string or blocks. */
+    hints: z.array(richBlocks).min(1).optional(),
+    /** A worked explanation, revealed only after the student submits. */
+    solution: richBlocks.optional(),
+  })
+  .refine(
+    (s) => s.hints !== undefined || s.solution !== undefined,
+    'give hints, a solution, or both',
+  );
+
+/** `editions/<edition>/solutions.json`, keyed by question number. */
+export const solutionsFile = z.record(
+  z.string().regex(/^\d+$/, 'key by question number, e.g. "7"'),
+  solutionsEntry,
+);
 
 export const assetsFile = z.array(
   z.object({

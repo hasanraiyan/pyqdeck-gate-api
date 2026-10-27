@@ -279,7 +279,7 @@ export class ContentRepository {
          (select count(*) from editions),
          (select count(*) from questions where status = 'published'),
          (select count(*) from answers),
-         (select count(*) from solutions),
+         (select coalesce(sum(version), 0) from solutions),
          (select count(*) from assets),
          (select count(*) from syllabus_versions),
          (select md5(coalesce(string_agg(code || ':' || name || ':' || sort_order, ',' order by code), ''))

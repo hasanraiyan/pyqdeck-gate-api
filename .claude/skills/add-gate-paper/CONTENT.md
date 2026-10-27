@@ -13,6 +13,7 @@ content/
     CS-2025/
       edition.json
       questions.json
+      solutions.json               (optional: hints and worked solution)
     DA-2025/ ...
     CS-2024-set1/ ...               a folder per paper and year (and session, when there is one)
 ```
@@ -186,6 +187,25 @@ A list item can be a plain string (text) or one of:
   }
 ]
 ```
+
+## editions/CS-2025/solutions.json
+
+Optional. The hints and worked solution of a question, kept apart from `questions.json` so editing a hint does not rewrite the edition's questions.
+
+```json
+{
+  "7": {
+    "hints": [
+      "Which comparison does a stable sort keep?",
+      { "type": "math", "value": "O(n \\log n)" }
+    ],
+    "solution": ["Merge sort keeps equal keys in their original order."]
+  },
+  "9": { "hints": ["Trace the pointer arithmetic."] }
+}
+```
+
+Keys are question numbers. An entry needs `hints` (easiest first), a `solution`, or both; each takes the same block forms as `content` above. The app shows the hints only when the student asks, and the solution only after they submit. A question without an entry has none, and a number that is not in `questions.json` is an error. An entry removed from the file is removed from the database on the next import.
 
 ## What the checker rejects
 

@@ -1,0 +1,37 @@
+{
+  "1": {
+    "hints": [
+      "Say each noun phrase aloud: the choice depends on the sound that follows, not the spelling.",
+      "A singular countable noun mentioned for the first time usually takes \"a\" or \"an\"."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "**Step 1:** \"younger brother\" is mentioned for the first time, so it takes the indefinite article **a**." },
+      { "type": "markdown", "text": "**Step 2:** \"university\" begins with the consonant sound /j/ (as in \"you\"), so it takes **a**, not \"an\"." },
+      { "type": "markdown", "text": "**Step 3:** \"honorable\" has a silent h and begins with the vowel sound /ɒ/, so it takes **an**." },
+      { "type": "text", "text": "The sequence is a; a; an, so the correct option is A." }
+    ]
+  },
+  "2": {
+    "hints": [
+      "Find the contrast the sentence draws: short-term gains against long-term stability.",
+      "\"Myopic\" comes from a word about near-sightedness."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "**Step 1:** The decision sacrifices long-term stability to accommodate short-term gains, so the word must mean near-sighted in planning." },
+      { "type": "markdown", "text": "**Step 2:** \"Visionary\", \"progressive\" and \"innovative\" all describe long-term thinking, the opposite of the sentence; **shortsighted** fits exactly." },
+      { "type": "text", "text": "Therefore the correct option is B." }
+    ]
+  },
+  "3": {
+    "hints": [
+      "The total marks rise by the same amount whether you look at the student's marks or at the average.",
+      "The corrected mark is 42 instead of 24, and the average rises by 0.6."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "**Step 1:** The total increases by 42 − 24 = **18**." },
+      { "type": "markdown", "text": "**Step 2:** The average increases by 31.4 − 30.8 = **0.6**." },
+      { "type": "markdown", "text": "**Step 3:** Total increase = average increase × number of students, so n = 18 / 0.6 = **30**." },
+      { "type": "text", "text": "Therefore the correct option is C." }
+    ]
+  }
+}
