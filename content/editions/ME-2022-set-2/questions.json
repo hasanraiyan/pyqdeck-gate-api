@@ -1,0 +1,2987 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Writing too many things on the ________ while teaching could make the students get _________."
+      }
+    ],
+    "options": {
+      "A": "bored / board",
+      "B": "board / bored",
+      "C": "board / board",
+      "D": "bored / bored"
+    },
+    "topics": [
+      "ga-basic-english-grammar-tenses-articles-adjectives-preposition"
+    ],
+    "answer": "B",
+    "page": 51
+  },
+  {
+    "n": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Which one of the following is a representation (not to scale and in bold) of all values of "
+      },
+      {
+        "type": "math",
+        "value": "x"
+      },
+      {
+        "type": "text",
+        "text": " satisfying the inequality "
+      },
+      {
+        "type": "math",
+        "value": "2 - 5x \\le -\\frac{6x-5}{3}"
+      },
+      {
+        "type": "text",
+        "text": " on the real number line?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "me22s2_q02_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "me22s2_q02_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "me22s2_q02_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "me22s2_q02_d"
+        }
+      ]
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "C",
+    "page": 52
+  },
+  {
+    "n": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "If "
+      },
+      {
+        "type": "math",
+        "value": "f(x) = 2\\ln\\left(\\sqrt{e^x}\\right)"
+      },
+      {
+        "type": "text",
+        "text": ", what is the area bounded by "
+      },
+      {
+        "type": "math",
+        "value": "f(x)"
+      },
+      {
+        "type": "text",
+        "text": " for the interval "
+      },
+      {
+        "type": "math",
+        "value": "[0, 2]"
+      },
+      {
+        "type": "text",
+        "text": " on the "
+      },
+      {
+        "type": "math",
+        "value": "x"
+      },
+      {
+        "type": "text",
+        "text": "-axis?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{2}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "1"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "2"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "4"
+        }
+      ]
+    },
+    "topics": [
+      "ga-mensuration-and-geometry"
+    ],
+    "answer": "C",
+    "page": 53
+  },
+  {
+    "n": 4,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "A person was born on the fifth Monday of February in a particular year. Which one of the following statements is correct based on the above information?"
+      }
+    ],
+    "options": {
+      "A": "The 2nd February of that year is a Tuesday",
+      "B": "There will be five Sundays in the month of February in that year",
+      "C": "The 1st February of that year is a Sunday",
+      "D": "All Mondays of February in that year have even dates"
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "A",
+    "page": 54
+  },
+  {
+    "n": 5,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "image",
+        "assetId": "me22s2_q05"
+      },
+      {
+        "type": "text",
+        "text": "Which one of the groups given below can be assembled to get the shape that is shown above using each piece only once without overlapping with each other? (rotation and translation operations may be used)."
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "me22s2_q05_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "me22s2_q05_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "me22s2_q05_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "me22s2_q05_d"
+        }
+      ]
+    },
+    "topics": [
+      "ga-transformation-of-shapes-translation-rotation-scaling-mirror"
+    ],
+    "answer": "B",
+    "page": 55
+  },
+  {
+    "n": 6,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Fish belonging to species S in the deep sea have skins that are extremely black (ultra-black skin). This helps them not only to avoid predators but also sneakily attack their prey. However, having this extra layer of black pigment results in lower collagen on their skin, making their skin more fragile."
+      },
+      {
+        "type": "text",
+        "text": "Which one of the following is the CORRECT logical inference based on the information in the above passage?"
+      }
+    ],
+    "options": {
+      "A": "Having ultra-black skin is only advantageous to species S",
+      "B": "Species S with lower collagen in their skin are at an advantage because it helps them avoid predators",
+      "C": "Having ultra-black skin has both advantages and disadvantages to species S",
+      "D": "Having ultra-black skin is only disadvantageous to species S but advantageous only to their predators"
+    },
+    "topics": [
+      "ga-reading-and-comprehension"
+    ],
+    "answer": "C",
+    "page": 56
+  },
+  {
+    "n": 7,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "For the past "
+      },
+      {
+        "type": "math",
+        "value": "m"
+      },
+      {
+        "type": "text",
+        "text": " days, the average daily production at a company was 100 units per day."
+      },
+      {
+        "type": "text",
+        "text": "If today's production of 180 units changes the average to 110 units per day, what is the value of "
+      },
+      {
+        "type": "math",
+        "value": "m"
+      },
+      {
+        "type": "text",
+        "text": "?"
+      }
+    ],
+    "options": {
+      "A": "18",
+      "B": "10",
+      "C": "7",
+      "D": "5"
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "C",
+    "page": 57
+  },
+  {
+    "n": 8,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the following functions for non-zero positive integers, "
+      },
+      {
+        "type": "math",
+        "value": "p"
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "q"
+      },
+      {
+        "type": "text",
+        "text": "."
+      },
+      {
+        "type": "math",
+        "value": "f(p,q) = \\underbrace{p \\times p \\times p \\times \\dots \\times p}_{q \\text{ terms}} = p^q; \\quad f(p,1) = p",
+        "display": true
+      },
+      {
+        "type": "math",
+        "value": "g(p,q) = p^{p^{p^{p^{\\cdot^{\\cdot^{\\cdot}}}}}} \\ \\text{(up to } q \\text{ terms)}; \\quad g(p,1) = p",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Which one of the following options is correct based on the above?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "f(2,2) = g(2,2)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "f(g(2,2), 2) < f(2, g(2,2))"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "g(2,1) \\neq f(2,1)"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "f(3,2) > g(3,2)"
+        }
+      ]
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "A",
+    "page": 58
+  },
+  {
+    "n": 9,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Four cities P, Q, R and S are connected through one-way routes as shown in the figure. The travel time between any two connected cities is one hour. The boxes beside each city name describe the starting time of first train of the day and their frequency of operation. For example, from city P, the first trains of the day start at 8 AM with a frequency of 90 minutes to each of R and S. A person does not spend additional time at any city other than the waiting time for the next connecting train."
+      },
+      {
+        "type": "image",
+        "assetId": "me22s2_q09"
+      },
+      {
+        "type": "text",
+        "text": "If the person starts from R at 7 AM and is required to visit S and return to R, what is the minimum time required?"
+      }
+    ],
+    "options": {
+      "A": "6 hours 30 minutes",
+      "B": "3 hours 45 minutes",
+      "C": "4 hours 30 minutes",
+      "D": "5 hours 15 minutes"
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "A",
+    "page": 59
+  },
+  {
+    "n": 10,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Equal sized circular regions are shaded in a square sheet of paper of 1 cm side length. Two cases, case M and case N, are considered as shown in the figures below. In the case M, four circles are shaded in the square sheet and in the case N, nine circles are shaded in the square sheet as shown."
+      },
+      {
+        "type": "image",
+        "assetId": "me22s2_q10"
+      },
+      {
+        "type": "text",
+        "text": "What is the ratio of the areas of unshaded regions of case M to that of case N?"
+      }
+    ],
+    "options": {
+      "A": "2 : 3",
+      "B": "1 : 1",
+      "C": "3 : 2",
+      "D": "2 : 1"
+    },
+    "topics": [
+      "ga-mensuration-and-geometry"
+    ],
+    "answer": "B",
+    "page": 60
+  },
+  {
+    "n": 11,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "image",
+        "assetId": "me22s2_q11"
+      },
+      {
+        "type": "text",
+        "text": "F(t) is a periodic square wave function as shown. It takes only two values, 4 and 0, and stays at each of these values for 1 second before changing. What is the constant term in the Fourier series expansion of F(t)?"
+      }
+    ],
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "topics": [
+      "me-fourier-series"
+    ],
+    "answer": "B",
+    "page": 61
+  },
+  {
+    "n": 12,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider a cube of unit edge length and sides parallel to co-ordinate axes, with its centroid at the point (1, 2, 3). The surface integral "
+      },
+      {
+        "type": "math",
+        "value": "\\int_A \\vec{F} \\cdot d\\vec{A}"
+      },
+      {
+        "type": "text",
+        "text": " of a vector field "
+      },
+      {
+        "type": "math",
+        "value": "\\vec{F} = 3x\\hat{i} + 5y\\hat{j} + 6z\\hat{k}"
+      },
+      {
+        "type": "text",
+        "text": " over the entire surface "
+      },
+      {
+        "type": "math",
+        "value": "A"
+      },
+      {
+        "type": "text",
+        "text": " of the cube is _______."
+      }
+    ],
+    "options": {
+      "A": "14",
+      "B": "27",
+      "C": "28",
+      "D": "31"
+    },
+    "topics": [
+      "me-gauss-stokes-and-green-s-theorems"
+    ],
+    "answer": "A",
+    "page": 62
+  },
+  {
+    "n": 13,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the definite integral"
+      },
+      {
+        "type": "math",
+        "value": "\\int_{1}^{2} (4x^2 + 2x + 6) \\, dx.",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Let "
+      },
+      {
+        "type": "math",
+        "value": "I_e"
+      },
+      {
+        "type": "text",
+        "text": " be the exact value of the integral. If the same integral is estimated using Simpson's rule with 10 equal subintervals, the value is "
+      },
+      {
+        "type": "math",
+        "value": "I_s"
+      },
+      {
+        "type": "text",
+        "text": ". The percentage error is defined as "
+      },
+      {
+        "type": "math",
+        "value": "e = 100 \\times (I_e - I_s)/I_e"
+      },
+      {
+        "type": "text",
+        "text": ". The value of "
+      },
+      {
+        "type": "math",
+        "value": "e"
+      },
+      {
+        "type": "text",
+        "text": " is"
+      }
+    ],
+    "options": {
+      "A": "2.5",
+      "B": "3.5",
+      "C": "1.2",
+      "D": "0"
+    },
+    "topics": [
+      "me-trapezoidal-and-simpson-s-rules"
+    ],
+    "answer": "D",
+    "page": 62
+  },
+  {
+    "n": 14,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Given "
+      },
+      {
+        "type": "math",
+        "value": "\\int_{-\\infty}^{\\infty} e^{-x^2} \\, dx = \\sqrt{\\pi}"
+      },
+      {
+        "type": "text",
+        "text": "."
+      },
+      {
+        "type": "text",
+        "text": "If "
+      },
+      {
+        "type": "math",
+        "value": "a"
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "b"
+      },
+      {
+        "type": "text",
+        "text": " are positive integers, the value of "
+      },
+      {
+        "type": "math",
+        "value": "\\int_{-\\infty}^{\\infty} e^{-a(x+b)^2} \\, dx"
+      },
+      {
+        "type": "text",
+        "text": " is ________."
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\sqrt{\\pi a}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\sqrt{\\frac{\\pi}{a}}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "b\\sqrt{\\pi a}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "b\\sqrt{\\frac{\\pi}{a}}"
+        }
+      ]
+    },
+    "topics": [
+      "me-calculus"
+    ],
+    "answer": "B",
+    "page": 63
+  },
+  {
+    "n": 15,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "A polynomial "
+      },
+      {
+        "type": "math",
+        "value": "\\varphi(s) = a_n s^n + a_{n-1} s^{n-1} + \\dots + a_1 s + a_0"
+      },
+      {
+        "type": "text",
+        "text": " of degree "
+      },
+      {
+        "type": "math",
+        "value": "n > 3"
+      },
+      {
+        "type": "text",
+        "text": " with constant real coefficients "
+      },
+      {
+        "type": "math",
+        "value": "a_n,\\ a_{n-1},\\ \\dots a_0"
+      },
+      {
+        "type": "text",
+        "text": " has triple roots at "
+      },
+      {
+        "type": "math",
+        "value": "s = -\\sigma"
+      },
+      {
+        "type": "text",
+        "text": ". Which one of the following conditions must be satisfied?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\varphi(s) = 0"
+        },
+        {
+          "type": "text",
+          "text": " at all the three values of "
+        },
+        {
+          "type": "math",
+          "value": "s"
+        },
+        {
+          "type": "text",
+          "text": " satisfying "
+        },
+        {
+          "type": "math",
+          "value": "s^3 + \\sigma^3 = 0"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\varphi(s) = 0,\\ \\frac{d\\varphi(s)}{ds} = 0,\\ \\text{and}\\ \\frac{d^2\\varphi(s)}{ds^2} = 0"
+        },
+        {
+          "type": "text",
+          "text": " at "
+        },
+        {
+          "type": "math",
+          "value": "s = -\\sigma"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\varphi(s) = 0,\\ \\frac{d^2\\varphi(s)}{ds^2} = 0,\\ \\text{and}\\ \\frac{d^4\\varphi(s)}{ds^4} = 0"
+        },
+        {
+          "type": "text",
+          "text": " at "
+        },
+        {
+          "type": "math",
+          "value": "s = -\\sigma"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\varphi(s) = 0,\\ \\text{and}\\ \\frac{d^3\\varphi(s)}{ds^3} = 0"
+        },
+        {
+          "type": "text",
+          "text": " at "
+        },
+        {
+          "type": "math",
+          "value": "s = -\\sigma"
+        }
+      ]
+    },
+    "topics": [
+      "me-linear-algebra"
+    ],
+    "answer": "B",
+    "page": 63
+  },
+  {
+    "n": 16,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Which one of the following is the definition of ultimate tensile strength (UTS) obtained from a stress-strain test on a metal specimen?"
+      }
+    ],
+    "options": {
+      "A": "Stress value where the stress-strain curve transitions from elastic to plastic behavior",
+      "B": "The maximum load attained divided by the original cross-sectional area",
+      "C": "The maximum load attained divided by the corresponding instantaneous cross-sectional area",
+      "D": "Stress where the specimen fractures"
+    },
+    "topics": [
+      "me-stress-and-strain"
+    ],
+    "answer": "B",
+    "page": 64
+  },
+  {
+    "n": 17,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "A massive uniform rigid circular disc is mounted on a frictionless bearing at the end E of a massive uniform rigid shaft AE which is suspended horizontally in a uniform gravitational field by two identical light inextensible strings AB and CD as shown, where G is the center of mass of the shaft-disc assembly and "
+      },
+      {
+        "type": "math",
+        "value": "g"
+      },
+      {
+        "type": "text",
+        "text": " is the acceleration due to gravity. The disc is then given a rapid spin "
+      },
+      {
+        "type": "math",
+        "value": "\\omega"
+      },
+      {
+        "type": "text",
+        "text": " about its axis in the positive x-axis direction as shown, while the shaft remains at rest. The direction of rotation is defined by using the right-hand thumb rule. If the string AB is suddenly cut, assuming negligible energy dissipation, the shaft AE will"
+      },
+      {
+        "type": "image",
+        "assetId": "me22s2_q17"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "rotate slowly (compared to "
+        },
+        {
+          "type": "math",
+          "value": "\\omega"
+        },
+        {
+          "type": "text",
+          "text": ") about the negative z-axis direction"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "rotate slowly (compared to "
+        },
+        {
+          "type": "math",
+          "value": "\\omega"
+        },
+        {
+          "type": "text",
+          "text": ") about the positive z-axis direction"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "rotate slowly (compared to "
+        },
+        {
+          "type": "math",
+          "value": "\\omega"
+        },
+        {
+          "type": "text",
+          "text": ") about the positive y-axis direction"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "rotate slowly (compared to "
+        },
+        {
+          "type": "math",
+          "value": "\\omega"
+        },
+        {
+          "type": "text",
+          "text": ") about the negative y-axis direction"
+        }
+      ]
+    },
+    "topics": [
+      "me-gyroscope"
+    ],
+    "answer": "A",
+    "page": 65
+  },
+  {
+    "n": 18,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "A structural member under loading has a uniform state of plane stress which in usual notations is given by "
+      },
+      {
+        "type": "math",
+        "value": "\\sigma_x = 3P,\\ \\sigma_y = -2P\\ \\text{and}\\ \\tau_{xy} = \\sqrt{2}P"
+      },
+      {
+        "type": "text",
+        "text": ", where "
+      },
+      {
+        "type": "math",
+        "value": "P > 0"
+      },
+      {
+        "type": "text",
+        "text": ". The yield strength of the material is 350 MPa. If the member is designed using the maximum distortion energy theory, then the value of "
+      },
+      {
+        "type": "math",
+        "value": "P"
+      },
+      {
+        "type": "text",
+        "text": " at which yielding starts (according to the maximum distortion energy theory) is"
+      }
+    ],
+    "options": {
+      "A": "70 MPa",
+      "B": "90 MPa",
+      "C": "120 MPa",
+      "D": "75 MPa"
+    },
+    "topics": [
+      "me-failure-theories"
+    ],
+    "answer": "A",
+    "page": 66
+  },
+  {
+    "n": 19,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Fluidity of a molten alloy during sand casting depends on its solidification range. The phase diagram of a hypothetical binary alloy of components A and B is shown in the figure with its eutectic composition and temperature. All the lines in this phase diagram, including the solidus and liquidus lines, are straight lines. If this binary alloy with 15 weight % of B is poured into a mould at a pouring temperature of 800 ºC, then the solidification range is"
+      },
+      {
+        "type": "image",
+        "assetId": "me22s2_q19"
+      }
+    ],
+    "options": {
+      "A": "400 ºC",
+      "B": "250 ºC",
+      "C": "800 ºC",
+      "D": "150 ºC"
+    },
+    "topics": [
+      "me-solidification-and-cooling"
+    ],
+    "answer": "D",
+    "page": 67
+  },
+  {
+    "n": 20,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "A shaft of diameter "
+      },
+      {
+        "type": "math",
+        "value": "25^{-0.04}_{-0.07}"
+      },
+      {
+        "type": "text",
+        "text": " mm is assembled in a hole of diameter "
+      },
+      {
+        "type": "math",
+        "value": "25^{+0.02}_{-0.00}"
+      },
+      {
+        "type": "text",
+        "text": " mm. Match the allowance and limit parameter in Column I with its corresponding quantitative value in Column II for this shaft-hole assembly."
+      },
+      {
+        "type": "table",
+        "header": [
+          "Allowance and limit parameter (Column I)",
+          "Quantitative value (Column II)"
+        ],
+        "rows": [
+          [
+            "P Allowance",
+            "1 0.09 mm"
+          ],
+          [
+            "Q Maximum clearance",
+            "2 24.96 mm"
+          ],
+          [
+            "R Maximum material limit for hole",
+            "3 0.04 mm"
+          ],
+          [
+            "",
+            "4 25.0 mm"
+          ]
+        ]
+      }
+    ],
+    "options": {
+      "A": "P-3, Q-1, R-4",
+      "B": "P-1, Q-3, R-2",
+      "C": "P-1, Q-3, R-4",
+      "D": "P-3, Q-1, R-2"
+    },
+    "topics": [
+      "me-limits-fits-and-tolerances"
+    ],
+    "answer": "A",
+    "page": 68
+  },
+  {
+    "n": 21,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Match the additive manufacturing technique in Column I with its corresponding input material in Column II."
+      },
+      {
+        "type": "table",
+        "header": [
+          "Additive manufacturing technique (Column I)",
+          "Input material (Column II)"
+        ],
+        "rows": [
+          [
+            "P Fused deposition modelling",
+            "1 Photo sensitive liquid resin"
+          ],
+          [
+            "Q Laminated object manufacturing",
+            "2 Heat fusible powder"
+          ],
+          [
+            "R Selective laser sintering",
+            "3 Filament of polymer"
+          ],
+          [
+            "",
+            "4 Sheet of thermoplastic or green compacted metal sheet"
+          ]
+        ]
+      }
+    ],
+    "options": {
+      "A": "P-3, Q-4, R-2",
+      "B": "P-1, Q-2, R-4",
+      "C": "P-2, Q-3, R-1",
+      "D": "P-4, Q-1, R-4"
+    },
+    "topics": [
+      "me-additive-manufacturing-processes"
+    ],
+    "answer": "A",
+    "page": 69
+  },
+  {
+    "n": 22,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Which one of the following CANNOT impart linear motion in a CNC machine?"
+      }
+    ],
+    "options": {
+      "A": "Linear motor",
+      "B": "Ball screw",
+      "C": "Lead screw",
+      "D": "Chain and sprocket"
+    },
+    "topics": [
+      "me-nc-cnc-machines-and-cnc-programming"
+    ],
+    "answer": "D",
+    "page": 70
+  },
+  {
+    "n": 23,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Which one of the following is an intensive property of a thermodynamic system?"
+      }
+    ],
+    "options": {
+      "A": "Mass",
+      "B": "Density",
+      "C": "Energy",
+      "D": "Volume"
+    },
+    "topics": [
+      "me-thermodynamic-systems-and-processes"
+    ],
+    "answer": "B",
+    "page": 70
+  },
+  {
+    "n": 24,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider a steady flow through a horizontal divergent channel, as shown in the figure, with supersonic flow at the inlet. The direction of flow is from left to right."
+      },
+      {
+        "type": "image",
+        "assetId": "me22s2_q24"
+      },
+      {
+        "type": "text",
+        "text": "Pressure at location B is observed to be higher than that at an upstream location A. Which among the following options can be the reason?"
+      }
+    ],
+    "options": {
+      "A": "Since volume flow rate is constant, velocity at B is lower than velocity at A",
+      "B": "Normal shock",
+      "C": "Viscous effect",
+      "D": "Boundary layer separation"
+    },
+    "topics": [
+      "me-one-dimensional-compressible-fluid-flow"
+    ],
+    "answer": "B",
+    "page": 71
+  },
+  {
+    "n": 25,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Which of the following non-dimensional terms is an estimate of Nusselt number?"
+      }
+    ],
+    "options": {
+      "A": "Ratio of internal thermal resistance of a solid to the boundary layer thermal resistance",
+      "B": "Ratio of the rate at which internal energy is advected to the rate of conduction heat transfer",
+      "C": "Non-dimensional temperature gradient",
+      "D": "Non-dimensional velocity gradient multiplied by Prandtl number"
+    },
+    "topics": [
+      "me-dimensionless-parameters-in-convective-heat-transfer"
+    ],
+    "answer": "C",
+    "page": 72
+  },
+  {
+    "n": 26,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "A square plate is supported in four different ways (configurations (P) to (S) as shown in the figure). A couple moment "
+      },
+      {
+        "type": "math",
+        "value": "C"
+      },
+      {
+        "type": "text",
+        "text": " is applied on the plate. Assume all the members to be rigid and mass-less, and all joints to be frictionless. All support links of the plate are identical."
+      },
+      {
+        "type": "image",
+        "assetId": "me22s2_q26"
+      },
+      {
+        "type": "text",
+        "text": "The square plate can remain in equilibrium in its initial state for which one or more of the following support configurations?"
+      }
+    ],
+    "options": {
+      "A": "Configuration (P)",
+      "B": "Configuration (Q)",
+      "C": "Configuration (R)",
+      "D": "Configuration (S)"
+    },
+    "topics": [
+      "me-free-body-diagrams-and-equilibrium"
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "page": 73
+  },
+  {
+    "n": 27,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider sand casting of a cube of edge length a. A cylindrical riser is placed at the top of the casting. Assume solidification time, "
+      },
+      {
+        "type": "math",
+        "value": "t \\propto V/A"
+      },
+      {
+        "type": "text",
+        "text": ", where V is the volume and A is the total surface area dissipating heat. If the top of the riser is insulated, which of the following radius/radii of riser is/are acceptable?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{a}{3}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{a}{2}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{a}{4}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{a}{6}"
+        }
+      ]
+    },
+    "topics": [
+      "me-solidification-and-cooling"
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "page": 74
+  },
+  {
+    "n": 28,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Which of these processes involve(s) melting in metallic workpieces?"
+      }
+    ],
+    "options": {
+      "A": "Electrochemical machining",
+      "B": "Electric discharge machining",
+      "C": "Laser beam machining",
+      "D": "Electron beam machining"
+    },
+    "topics": [
+      "me-non-traditional-machining-processes"
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "page": 74
+  },
+  {
+    "n": 29,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "The velocity field in a fluid is given to be "
+      },
+      {
+        "type": "math",
+        "value": "\\vec{V} = (4xy)\\hat{i} + 2(x^2 - y^2)\\hat{j}"
+      },
+      {
+        "type": "text",
+        "text": ". Which of the following statement(s) is/are correct?"
+      }
+    ],
+    "options": {
+      "A": "The velocity field is one-dimensional.",
+      "B": "The flow is incompressible.",
+      "C": "The flow is irrotational.",
+      "D": [
+        {
+          "type": "text",
+          "text": "The acceleration experienced by a fluid particle is zero at "
+        },
+        {
+          "type": "math",
+          "value": "(x = 0,\\ y = 0)"
+        }
+      ]
+    },
+    "topics": [
+      "me-differential-equations-of-continuity-and-momentum"
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "page": 75
+  },
+  {
+    "n": 30,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "A rope with two mass-less platforms at its two ends passes over a fixed pulley as shown in the figure. Discs with narrow slots and having equal weight of 20 N each can be placed on the platforms. The number of discs placed on the left side platform is "
+      },
+      {
+        "type": "math",
+        "value": "n"
+      },
+      {
+        "type": "text",
+        "text": " and that on the right side platform is "
+      },
+      {
+        "type": "math",
+        "value": "m"
+      },
+      {
+        "type": "text",
+        "text": "."
+      },
+      {
+        "type": "text",
+        "text": "It is found that for "
+      },
+      {
+        "type": "math",
+        "value": "n = 5"
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "m = 0"
+      },
+      {
+        "type": "text",
+        "text": ", a force "
+      },
+      {
+        "type": "math",
+        "value": "F = 200\\ \\mathrm{N}"
+      },
+      {
+        "type": "text",
+        "text": " (refer to part (i) of the figure) is just sufficient to initiate upward motion of the left side platform. If the force "
+      },
+      {
+        "type": "math",
+        "value": "F"
+      },
+      {
+        "type": "text",
+        "text": " is removed then the minimum value of "
+      },
+      {
+        "type": "math",
+        "value": "m"
+      },
+      {
+        "type": "text",
+        "text": " (refer to part (ii) of the figure) required to prevent downward motion of the left side platform is______ (in integer)."
+      },
+      {
+        "type": "image",
+        "assetId": "me22s2_q30"
+      }
+    ],
+    "topics": [
+      "me-friction-and-its-applications"
+    ],
+    "answer": 3,
+    "page": 76
+  },
+  {
+    "n": 31,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "For a dynamical system governed by the equation,"
+      },
+      {
+        "type": "math",
+        "value": "\\ddot{x}(t) + 2\\zeta\\omega_n\\dot{x}(t) + \\omega_n^2 x(t) = 0,",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "the damping ratio "
+      },
+      {
+        "type": "math",
+        "value": "\\zeta"
+      },
+      {
+        "type": "text",
+        "text": " is equal to "
+      },
+      {
+        "type": "math",
+        "value": "\\frac{1}{2\\pi}log_e 2"
+      },
+      {
+        "type": "text",
+        "text": ". The displacement x of this system is measured during a hammer test. A displacement peak in the positive displacement direction is measured to be 4 mm. Neglecting higher powers (>1) of the damping ratio, the displacement at the next peak in the positive direction will be ___________ mm (in integer)."
+      }
+    ],
+    "topics": [
+      "me-free-and-forced-vibration-of-linear-systems"
+    ],
+    "answer": {
+      "min": 1.95,
+      "max": 2.05
+    },
+    "page": 76
+  },
+  {
+    "n": 32,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "An electric car manufacturer underestimated the January sales of car by 20 units, while the actual sales was 120 units. If the manufacturer uses exponential smoothing method with a smoothing constant of "
+      },
+      {
+        "type": "math",
+        "value": "\\alpha = 0.2"
+      },
+      {
+        "type": "text",
+        "text": ", then the sales forecast for the month of February of the same year is ___________ units (in integer)."
+      }
+    ],
+    "topics": [
+      "me-forecasting-models"
+    ],
+    "answer": 104,
+    "page": 77
+  },
+  {
+    "n": 33,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "The demand of a certain part is 1000 parts/year and its cost is ₹1000/part. The orders are placed based on the economic order quantity (EOQ). The cost of ordering is ₹100/order and the lead time for receiving the orders is 5 days. If the holding cost is ₹20/part/year, the inventory level for placing the orders is _________ parts (round off to the nearest integer)."
+      }
+    ],
+    "topics": [
+      "me-inventory-control"
+    ],
+    "answer": {
+      "min": 13,
+      "max": 15
+    },
+    "page": 77
+  },
+  {
+    "n": 34,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider 1 kg of an ideal gas at 1 bar and 300 K contained in a rigid and perfectly insulated container. The specific heat of the gas at constant volume "
+      },
+      {
+        "type": "math",
+        "value": "c_v"
+      },
+      {
+        "type": "text",
+        "text": " is equal to 750 J∙kg⁻¹∙K⁻¹. A stirrer performs 225 kJ of work on the gas. Assume that the container does not participate in the thermodynamic interaction. The final pressure of the gas will be ___________ bar (in integer)."
+      }
+    ],
+    "topics": [
+      "me-analysis-of-closed-and-open-systems"
+    ],
+    "answer": 2,
+    "page": 77
+  },
+  {
+    "n": 35,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Wien's law is stated as follows: "
+      },
+      {
+        "type": "math",
+        "value": "\\lambda_{max} T = C"
+      },
+      {
+        "type": "text",
+        "text": ", where C is 2898 µm∙K and "
+      },
+      {
+        "type": "math",
+        "value": "\\lambda_{max}"
+      },
+      {
+        "type": "text",
+        "text": " is the wavelength at which the emissive power of a black body is maximum for a given temperature T. The spectral hemispherical emissivity ("
+      },
+      {
+        "type": "math",
+        "value": "\\varepsilon_{\\lambda}"
+      },
+      {
+        "type": "text",
+        "text": ") of a surface is shown in the figure below (1Å = 10⁻¹⁰m). The temperature at which the total hemispherical emissivity will be highest is __________ K (round off to the nearest integer)."
+      },
+      {
+        "type": "image",
+        "assetId": "me22s2_q35"
+      }
+    ],
+    "topics": [
+      "me-wien-s-displacement-law"
+    ],
+    "answer": {
+      "min": 4825,
+      "max": 4835
+    },
+    "page": 78
+  },
+  {
+    "n": 36,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "For the exact differential equation,"
+      },
+      {
+        "type": "math",
+        "value": "\\frac{du}{dx} = \\frac{-xu^2}{2 + x^2 u},",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "which one of the following is the solution?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "u^2 + 2x^2 = \\text{constant}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "xu^2 + u = \\text{constant}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{2}x^2 u^2 + 2u = \\text{constant}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{2}ux^2 + 2x = \\text{constant}"
+        }
+      ]
+    },
+    "topics": [
+      "me-differential-equations"
+    ],
+    "answer": "C",
+    "page": 79
+  },
+  {
+    "n": 37,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A rigid homogeneous uniform block of mass 1 kg, height "
+      },
+      {
+        "type": "math",
+        "value": "h = 0.4\\ \\mathrm{m}"
+      },
+      {
+        "type": "text",
+        "text": " and width "
+      },
+      {
+        "type": "math",
+        "value": "b = 0.3\\ \\mathrm{m}"
+      },
+      {
+        "type": "text",
+        "text": " is pinned at one corner and placed upright in a uniform gravitational field ("
+      },
+      {
+        "type": "math",
+        "value": "g = 9.81\\ \\mathrm{m/s^2}"
+      },
+      {
+        "type": "text",
+        "text": "), supported by a roller in the configuration shown in the figure. A short duration (impulsive) force "
+      },
+      {
+        "type": "math",
+        "value": "F"
+      },
+      {
+        "type": "text",
+        "text": ", producing an impulse "
+      },
+      {
+        "type": "math",
+        "value": "I_F"
+      },
+      {
+        "type": "text",
+        "text": ", is applied at a height of "
+      },
+      {
+        "type": "math",
+        "value": "d = 0.3\\ \\mathrm{m}"
+      },
+      {
+        "type": "text",
+        "text": " from the bottom as shown. Assume all joints to be frictionless. The minimum value of "
+      },
+      {
+        "type": "math",
+        "value": "I_F"
+      },
+      {
+        "type": "text",
+        "text": " required to topple the block is"
+      },
+      {
+        "type": "image",
+        "assetId": "me22s2_q37"
+      }
+    ],
+    "options": {
+      "A": "0.953 Ns",
+      "B": "1.403 Ns",
+      "C": "0.814 Ns",
+      "D": "1.172 Ns"
+    },
+    "topics": [
+      "me-kinematics-and-dynamics-of-rigid-bodies"
+    ],
+    "answer": "A",
+    "page": 80
+  },
+  {
+    "n": 38,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A linear elastic structure under plane stress condition is subjected to two sets of loading, I and II. The resulting states of stress at a point corresponding to these two loadings are as shown in the figure below. If these two sets of loading are applied simultaneously, then the net normal component of stress "
+      },
+      {
+        "type": "math",
+        "value": "\\sigma_{xx}"
+      },
+      {
+        "type": "text",
+        "text": " is ________."
+      },
+      {
+        "type": "image",
+        "assetId": "me22s2_q38"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "3\\sigma/2"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\sigma\\left(1 + 1/\\sqrt{2}\\right)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\sigma/2"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\sigma\\left(1 - 1/\\sqrt{2}\\right)"
+        }
+      ]
+    },
+    "topics": [
+      "me-stress-and-strain-transformations-in-2d"
+    ],
+    "answer": "A",
+    "page": 81
+  },
+  {
+    "n": 39,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A rigid body in the X-Y plane consists of two point masses (1 kg each) attached to the ends of two massless rods, each of 1 cm length, as shown in the figure. It rotates at 30 RPM counter-clockwise about the Z-axis passing through point O. A point mass of "
+      },
+      {
+        "type": "math",
+        "value": "\\sqrt{2}"
+      },
+      {
+        "type": "text",
+        "text": " kg, attached to one end of a third massless rod, is used for balancing the body by attaching the free end of the rod to point O. The length of the third rod is ________ cm."
+      },
+      {
+        "type": "image",
+        "assetId": "me22s2_q39"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "1"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\sqrt{2}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "1/\\sqrt{2}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "1/2\\sqrt{2}"
+        }
+      ]
+    },
+    "topics": [
+      "me-balancing-of-reciprocating-and-rotating-masses"
+    ],
+    "answer": "A",
+    "page": 82
+  },
+  {
+    "n": 40,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A spring mass damper system (mass m, stiffness k, and damping coefficient c) excited by a force "
+      },
+      {
+        "type": "math",
+        "value": "F(t) = B\\sin\\omega t"
+      },
+      {
+        "type": "text",
+        "text": ", where "
+      },
+      {
+        "type": "math",
+        "value": "B"
+      },
+      {
+        "type": "text",
+        "text": ", "
+      },
+      {
+        "type": "math",
+        "value": "\\omega"
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "t"
+      },
+      {
+        "type": "text",
+        "text": " are the amplitude, frequency and time, respectively, is shown in the figure. Four different responses of the system (marked as (i) to (iv)) are shown just to the right of the system figure. In the figures of the responses, "
+      },
+      {
+        "type": "math",
+        "value": "A"
+      },
+      {
+        "type": "text",
+        "text": " is the amplitude of response shown in red color and the dashed lines indicate its envelope. The responses represent only the qualitative trend and those are not drawn to any specific scale."
+      },
+      {
+        "type": "image",
+        "assetId": "me22s2_q40"
+      },
+      {
+        "type": "text",
+        "text": "Four different parameter and forcing conditions are mentioned below."
+      },
+      {
+        "type": "math",
+        "value": "(P)\\ c > 0\\ \\text{and}\\ \\omega = \\sqrt{k/m}"
+      },
+      {
+        "type": "math",
+        "value": "(Q)\\ c < 0\\ \\text{and}\\ \\omega \\neq 0"
+      },
+      {
+        "type": "math",
+        "value": "(R)\\ c = 0\\ \\text{and}\\ \\omega = \\sqrt{k/m}"
+      },
+      {
+        "type": "math",
+        "value": "(S)\\ c = 0\\ \\text{and}\\ \\omega \\cong \\sqrt{k/m}"
+      },
+      {
+        "type": "text",
+        "text": "Which one of the following options gives correct match (indicated by arrow →) of the parameter and forcing conditions to the responses?"
+      }
+    ],
+    "options": {
+      "A": "(P) → (i), (Q) → (iii), (R) → (iv), (S) → (ii)",
+      "B": "(P) → (ii), (Q) → (iii), (R) → (iv), (S) → (i)",
+      "C": "(P) → (i), (Q) → (iv), (R) → (ii), (S) → (iii)",
+      "D": "(P) → (iii), (Q) → (iv), (R) → (ii), (S) → (i)"
+    },
+    "topics": [
+      "me-free-and-forced-vibration-of-linear-systems"
+    ],
+    "answer": "C",
+    "page": 83
+  },
+  {
+    "n": 41,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Parts P1-P7 are machined first on a milling machine and then polished at a separate machine. Using the information in the following table, the minimum total completion time required for carrying out both the operations for all 7 parts is __________ hours."
+      },
+      {
+        "type": "table",
+        "header": [
+          "Part",
+          "Milling (hours)",
+          "Polishing (hours)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "8",
+            "6"
+          ],
+          [
+            "P2",
+            "3",
+            "2"
+          ],
+          [
+            "P3",
+            "3",
+            "4"
+          ],
+          [
+            "P4",
+            "4",
+            "6"
+          ],
+          [
+            "P5",
+            "5",
+            "7"
+          ],
+          [
+            "P6",
+            "6",
+            "4"
+          ],
+          [
+            "P7",
+            "2",
+            "1"
+          ]
+        ]
+      }
+    ],
+    "options": {
+      "A": "31",
+      "B": "33",
+      "C": "30",
+      "D": "32"
+    },
+    "topics": [
+      "me-scheduling"
+    ],
+    "answer": "B",
+    "page": 84
+  },
+  {
+    "n": 42,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A manufacturing unit produces two products P1 and P2. For each piece of P1 and P2, the table below provides quantities of materials M1, M2, and M3 required, and also the profit earned. The maximum quantity available per day for M1, M2 and M3 is also provided. The maximum possible profit per day is ₹__________."
+      },
+      {
+        "type": "table",
+        "header": [
+          "",
+          "M1",
+          "M2",
+          "M3",
+          "Profit per piece (₹)"
+        ],
+        "rows": [
+          [
+            "P1",
+            "2",
+            "2",
+            "0",
+            "150"
+          ],
+          [
+            "P2",
+            "3",
+            "1",
+            "2",
+            "100"
+          ],
+          [
+            "Maximum quantity available per day",
+            "70",
+            "50",
+            "40",
+            ""
+          ]
+        ]
+      }
+    ],
+    "options": {
+      "A": "5000",
+      "B": "4000",
+      "C": "3000",
+      "D": "6000"
+    },
+    "topics": [
+      "me-linear-programming"
+    ],
+    "answer": "B",
+    "page": 85
+  },
+  {
+    "n": 43,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A tube of uniform diameter D is immersed in a steady flowing inviscid liquid stream of velocity V, as shown in the figure. Gravitational acceleration is represented by "
+      },
+      {
+        "type": "math",
+        "value": "g"
+      },
+      {
+        "type": "text",
+        "text": ". The volume flow rate through the tube is ______."
+      },
+      {
+        "type": "image",
+        "assetId": "me22s2_q43"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{\\pi}{4}D^2 V"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{\\pi}{4}D^2 \\sqrt{2gh_2}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{\\pi}{4}D^2 \\sqrt{2g(h_1 + h_2)}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{\\pi}{4}D^2 \\sqrt{V^2 - 2gh_2}"
+        }
+      ]
+    },
+    "topics": [
+      "me-bernoulli-s-equation"
+    ],
+    "answer": "D",
+    "page": 86
+  },
+  {
+    "n": 44,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "The steady velocity field in an inviscid fluid of density 1.5 is given to be "
+      },
+      {
+        "type": "math",
+        "value": "\\vec{V} = (y^2 - x^2)\\hat{i} + (2xy)\\hat{j}"
+      },
+      {
+        "type": "text",
+        "text": ". Neglecting body forces, the pressure gradient at "
+      },
+      {
+        "type": "math",
+        "value": "(x = 1,\\ y = 1)"
+      },
+      {
+        "type": "text",
+        "text": " is __________ ."
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "10\\hat{i}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "20\\hat{i}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "-6\\hat{i} - 6\\hat{j}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "-4\\hat{i} - 4\\hat{j}"
+        }
+      ]
+    },
+    "topics": [
+      "me-differential-equations-of-continuity-and-momentum"
+    ],
+    "answer": "C",
+    "page": 87
+  },
+  {
+    "n": 45,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "In a vapour compression refrigeration cycle, the refrigerant enters the compressor in saturated vapour state at evaporator pressure, with specific enthalpy equal to 250 kJ/kg. The exit of the compressor is superheated at condenser pressure with specific enthalpy equal to 300 kJ/kg. At the condenser exit, the refrigerant is throttled to the evaporator pressure. The coefficient of performance (COP) of the cycle is 3. If the specific enthalpy of the saturated liquid at evaporator pressure is 50 kJ/kg, then the dryness fraction of the refrigerant at entry to evaporator is _________."
+      }
+    ],
+    "options": {
+      "A": "0.2",
+      "B": "0.25",
+      "C": "0.3",
+      "D": "0.35"
+    },
+    "topics": [
+      "me-vapour-and-gas-refrigeration-and-heat-pump-cycles"
+    ],
+    "answer": "B",
+    "page": 87
+  },
+  {
+    "n": 46,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A is a 3×5 real matrix of rank 2. For the set of homogeneous equations Ax = 0, where 0 is a zero vector and x is a vector of unknown variables, which of the following is/are true?"
+      }
+    ],
+    "options": {
+      "A": "The given set of equations will have a unique solution.",
+      "B": "The given set of equations will be satisfied by a zero vector of appropriate size.",
+      "C": "The given set of equations will have infinitely many solutions.",
+      "D": "The given set of equations will have many but a finite number of solutions."
+    },
+    "topics": [
+      "me-matrix-algebra"
+    ],
+    "answer": [
+      "B",
+      "C"
+    ],
+    "page": 88
+  },
+  {
+    "n": 47,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "The lengths of members BC and CE in the frame shown in the figure are equal. All the members are rigid and lightweight, and the friction at the joints is negligible. Two forces of magnitude "
+      },
+      {
+        "type": "math",
+        "value": "Q > 0"
+      },
+      {
+        "type": "text",
+        "text": " are applied as shown, each at the mid-length of the respective member on which it acts."
+      },
+      {
+        "type": "image",
+        "assetId": "me22s2_q47"
+      },
+      {
+        "type": "text",
+        "text": "Which one or more of the following members do not carry any load (force)?"
+      }
+    ],
+    "options": {
+      "A": "AB",
+      "B": "CD",
+      "C": "EF",
+      "D": "GH"
+    },
+    "topics": [
+      "me-free-body-diagrams-and-equilibrium"
+    ],
+    "answer": [
+      "B",
+      "D"
+    ],
+    "page": 89
+  },
+  {
+    "n": 48,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "If the sum and product of eigenvalues of a "
+      },
+      {
+        "type": "math",
+        "value": "2 \\times 2"
+      },
+      {
+        "type": "text",
+        "text": " real matrix "
+      },
+      {
+        "type": "math",
+        "value": "\\begin{bmatrix} 3 & p \\\\ p & q \\end{bmatrix}"
+      },
+      {
+        "type": "text",
+        "text": " are 4 and "
+      },
+      {
+        "type": "math",
+        "value": "-1"
+      },
+      {
+        "type": "text",
+        "text": " respectively, then "
+      },
+      {
+        "type": "math",
+        "value": "|p|"
+      },
+      {
+        "type": "text",
+        "text": " is ______ (in integer)."
+      }
+    ],
+    "topics": [
+      "me-matrix-algebra"
+    ],
+    "answer": 2,
+    "page": 90
+  },
+  {
+    "n": 49,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Given "
+      },
+      {
+        "type": "math",
+        "value": "z = x + iy,\\ i = \\sqrt{-1}"
+      },
+      {
+        "type": "text",
+        "text": ". C is a circle of radius 2 with the centre at the origin. If the contour C is traversed anticlockwise, then the value of the integral"
+      },
+      {
+        "type": "math",
+        "value": "\\frac{1}{2\\pi} \\oint_C \\frac{1}{(z-i)(z+4i)} \\, dz",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "is _______ (round off to one decimal place)."
+      }
+    ],
+    "topics": [
+      "me-taylor-and-laurent-series"
+    ],
+    "answer": 0.2,
+    "page": 90
+  },
+  {
+    "n": 50,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A shaft of length "
+      },
+      {
+        "type": "math",
+        "value": "L"
+      },
+      {
+        "type": "text",
+        "text": " is made of two materials, one in the inner core and the other in the outer rim, and the two are perfectly joined together (no slip at the interface) along the entire length of the shaft. The diameter of the inner core is "
+      },
+      {
+        "type": "math",
+        "value": "d_i"
+      },
+      {
+        "type": "text",
+        "text": " and the external diameter of the rim is "
+      },
+      {
+        "type": "math",
+        "value": "d_o"
+      },
+      {
+        "type": "text",
+        "text": ", as shown in the figure. The modulus of rigidity of the core and rim materials are "
+      },
+      {
+        "type": "math",
+        "value": "G_i"
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "G_o"
+      },
+      {
+        "type": "text",
+        "text": ", respectively. It is given that "
+      },
+      {
+        "type": "math",
+        "value": "d_o = 2d_i"
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "G_i = 3G_o"
+      },
+      {
+        "type": "text",
+        "text": ". When the shaft is twisted by application of a torque along the shaft axis, the maximum shear stress developed in the outer rim and the inner core turn out to be "
+      },
+      {
+        "type": "math",
+        "value": "\\tau_o"
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "\\tau_i"
+      },
+      {
+        "type": "text",
+        "text": ", respectively. All the deformations are in the elastic range and stress-strain relations are linear. Then the ratio "
+      },
+      {
+        "type": "math",
+        "value": "\\tau_i / \\tau_o"
+      },
+      {
+        "type": "text",
+        "text": " is ______ (round off to 2 decimal places)."
+      },
+      {
+        "type": "image",
+        "assetId": "me22s2_q50"
+      }
+    ],
+    "topics": [
+      "me-torsion-of-circular-shafts"
+    ],
+    "answer": {
+      "min": 1.48,
+      "max": 1.52
+    },
+    "page": 90
+  },
+  {
+    "n": 51,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A rigid beam AD of length "
+      },
+      {
+        "type": "math",
+        "value": "3a = 6\\ \\mathrm{m}"
+      },
+      {
+        "type": "text",
+        "text": " is hinged at frictionless pin joint A and supported by two strings as shown in the figure. String BC passes over two small frictionless pulleys of negligible radius. All the strings are made of the same material and have equal cross-sectional area. A force "
+      },
+      {
+        "type": "math",
+        "value": "F = 9\\ \\mathrm{kN}"
+      },
+      {
+        "type": "text",
+        "text": " is applied at C and the resulting stresses in the strings are within linear elastic limit. The self-weight of the beam is negligible with respect to the applied load. Assuming small deflections, the tension developed in the string at C is _________ kN (round off to 2 decimal places)."
+      },
+      {
+        "type": "image",
+        "assetId": "me22s2_q51"
+      }
+    ],
+    "topics": [
+      "me-stress-and-strain"
+    ],
+    "answer": {
+      "min": 1.48,
+      "max": 1.52
+    },
+    "page": 91
+  },
+  {
+    "n": 52,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "In the configuration of the planar four-bar mechanism at a certain instant as shown in the figure, the angular velocity of the 2 cm long link is "
+      },
+      {
+        "type": "math",
+        "value": "\\omega_2 = 5\\ \\mathrm{rad/s}"
+      },
+      {
+        "type": "text",
+        "text": ". Given the dimensions as shown, the magnitude of the angular velocity "
+      },
+      {
+        "type": "math",
+        "value": "\\omega_4"
+      },
+      {
+        "type": "text",
+        "text": " of the 4 cm long link is given by _____ rad/s (round off to 2 decimal places)."
+      },
+      {
+        "type": "image",
+        "assetId": "me22s2_q52"
+      }
+    ],
+    "topics": [
+      "me-displacement-velocity-and-acceleration-analysis"
+    ],
+    "answer": {
+      "min": 1.24,
+      "max": 1.26
+    },
+    "page": 91
+  },
+  {
+    "n": 53,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A shaft AC rotating at a constant speed carries a thin pulley of radius "
+      },
+      {
+        "type": "math",
+        "value": "r = 0.4\\ \\mathrm{m}"
+      },
+      {
+        "type": "text",
+        "text": " at the end C which drives a belt. A motor is coupled at the end A of the shaft such that it applies a torque "
+      },
+      {
+        "type": "math",
+        "value": "M_z"
+      },
+      {
+        "type": "text",
+        "text": " about the shaft axis without causing any bending moment. The shaft is mounted on narrow frictionless bearings at A and B where "
+      },
+      {
+        "type": "math",
+        "value": "AB = BC = L = 0.5\\ \\mathrm{m}"
+      },
+      {
+        "type": "text",
+        "text": ". The taut and slack side tensions of the belt are "
+      },
+      {
+        "type": "math",
+        "value": "T_t = 300\\ \\mathrm{N}"
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "T_s = 100\\ \\mathrm{N}"
+      },
+      {
+        "type": "text",
+        "text": ", respectively. The allowable shear stress for the shaft material is 80 MPa. The self-weights of the pulley and the shaft are negligible. Use the value of "
+      },
+      {
+        "type": "math",
+        "value": "\\pi"
+      },
+      {
+        "type": "text",
+        "text": " available in the on-screen virtual calculator. Neglecting shock and fatigue loading and assuming maximum shear stress theory, the minimum required shaft diameter is _______ mm (round off to 2 decimal places)."
+      },
+      {
+        "type": "image",
+        "assetId": "me22s2_q53"
+      }
+    ],
+    "topics": [
+      "me-shafts-gears-and-belt-drives"
+    ],
+    "answer": {
+      "min": 23.6,
+      "max": 24.2
+    },
+    "page": 92
+  },
+  {
+    "n": 54,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A straight-teeth horizontal slab milling cutter is shown in the figure. It has 4 teeth and diameter (D) of 200 mm. The rotational speed of the cutter is 100 rpm and the linear feed given to the workpiece is 1000 mm/minute. The width of the workpiece (w) is 100 mm, and the entire width is milled in a single pass of the cutter. The cutting force/tooth is given by "
+      },
+      {
+        "type": "math",
+        "value": "F = K t_c w"
+      },
+      {
+        "type": "text",
+        "text": ", where specific cutting force "
+      },
+      {
+        "type": "math",
+        "value": "K = 10\\ \\mathrm{N/mm^2}"
+      },
+      {
+        "type": "text",
+        "text": ", w is the width of cut, and "
+      },
+      {
+        "type": "math",
+        "value": "t_c"
+      },
+      {
+        "type": "text",
+        "text": " is the uncut chip thickness."
+      },
+      {
+        "type": "text",
+        "text": "The depth of cut (d) is "
+      },
+      {
+        "type": "math",
+        "value": "D/2"
+      },
+      {
+        "type": "text",
+        "text": ", and hence the assumption of "
+      },
+      {
+        "type": "math",
+        "value": "\\frac{d}{D} \\ll 1"
+      },
+      {
+        "type": "text",
+        "text": " is invalid. The maximum cutting force required is ________ kN (round off to one decimal place)."
+      },
+      {
+        "type": "image",
+        "assetId": "me22s2_q54"
+      }
+    ],
+    "topics": [
+      "me-machining-and-machine-tool-operations"
+    ],
+    "answer": {
+      "min": 2.4,
+      "max": 2.6
+    },
+    "page": 93
+  },
+  {
+    "n": 55,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "In an orthogonal machining operation, the cutting and thrust forces are equal in magnitude. The uncut chip thickness is 0.5 mm and the shear angle is 15°. The orthogonal rake angle of the tool is 0° and the width of cut is 2 mm. The workpiece material is perfectly plastic and its yield shear strength is 500 MPa. The cutting force is _________ N (round off to the nearest integer)."
+      }
+    ],
+    "topics": [
+      "me-mechanics-of-machining"
+    ],
+    "answer": {
+      "min": 2700,
+      "max": 2750
+    },
+    "page": 93
+  },
+  {
+    "n": 56,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "The best size wire is fitted in a groove of a metric screw such that the wire touches the flanks of the thread on the pitch line as shown in the figure. The pitch ("
+      },
+      {
+        "type": "math",
+        "value": "p"
+      },
+      {
+        "type": "text",
+        "text": ") and included angle of the thread are 4 mm and 60º, respectively. The diameter of the best size wire is ___________ mm (round off to 2 decimal places)."
+      },
+      {
+        "type": "image",
+        "assetId": "me22s2_q56"
+      }
+    ],
+    "topics": [
+      "me-metrology-and-inspection"
+    ],
+    "answer": {
+      "min": 2.29,
+      "max": 2.33
+    },
+    "page": 94
+  },
+  {
+    "n": 57,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "In a direct current arc welding process, the power source has an open circuit voltage of 100 V and short circuit current of 1000 A. Assume a linear relationship between voltage and current. The arc voltage (V) varies with the arc length (l) as V = 10 + 5l, where V is in volts and l is in mm. The maximum available arc power during the process is _________ kVA (in integer)."
+      }
+    ],
+    "topics": [
+      "me-principles-of-welding-brazing-and-soldering"
+    ],
+    "answer": 25,
+    "page": 94
+  },
+  {
+    "n": 58,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A cylindrical billet of 100 mm diameter and 100 mm length is extruded by a direct extrusion process to produce a bar of L-section. The cross sectional dimensions of this L-section bar are shown in the figure. The total extrusion pressure ("
+      },
+      {
+        "type": "math",
+        "value": "p"
+      },
+      {
+        "type": "text",
+        "text": ") in MPa for the above process is related to extrusion ratio ("
+      },
+      {
+        "type": "math",
+        "value": "r"
+      },
+      {
+        "type": "text",
+        "text": ") as"
+      },
+      {
+        "type": "math",
+        "value": "p = K_s\\ \\sigma_m \\left[0.8 + 1.5\\ln(r) + \\frac{2l}{d_0}\\right],",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "where "
+      },
+      {
+        "type": "math",
+        "value": "\\sigma_m"
+      },
+      {
+        "type": "text",
+        "text": " is the mean flow strength of the billet material in MPa, "
+      },
+      {
+        "type": "math",
+        "value": "l"
+      },
+      {
+        "type": "text",
+        "text": " is the portion of the billet length remaining to be extruded in mm, "
+      },
+      {
+        "type": "math",
+        "value": "d_0"
+      },
+      {
+        "type": "text",
+        "text": " is the initial diameter of the billet in mm, and "
+      },
+      {
+        "type": "math",
+        "value": "K_s"
+      },
+      {
+        "type": "text",
+        "text": " is the die shape factor."
+      },
+      {
+        "type": "text",
+        "text": "If the mean flow strength of the billet material is 50 MPa and the die shape factor is 1.05, then the maximum force required at the start of extrusion is ________ kN (round off to one decimal place)."
+      },
+      {
+        "type": "image",
+        "assetId": "me22s2_q58"
+      }
+    ],
+    "topics": [
+      "me-load-estimation-in-forming-processes"
+    ],
+    "answer": {
+      "min": 2426,
+      "max": 2432
+    },
+    "page": 95
+  },
+  {
+    "n": 59,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A project consists of five activities (A, B, C, D and E). The duration of each activity follows beta distribution. The three time estimates (in weeks) of each activity and immediate predecessor(s) are listed in the table. The expected time of the project completion is __________ weeks (in integer)."
+      },
+      {
+        "type": "table",
+        "header": [
+          "Activity",
+          "Optimistic time",
+          "Most likely time",
+          "Pessimistic time",
+          "Immediate predecessor(s)"
+        ],
+        "rows": [
+          [
+            "A",
+            "4",
+            "5",
+            "6",
+            "None"
+          ],
+          [
+            "B",
+            "1",
+            "3",
+            "5",
+            "A"
+          ],
+          [
+            "C",
+            "1",
+            "2",
+            "3",
+            "A"
+          ],
+          [
+            "D",
+            "2",
+            "4",
+            "6",
+            "C"
+          ],
+          [
+            "E",
+            "3",
+            "4",
+            "5",
+            "B, D"
+          ]
+        ]
+      }
+    ],
+    "topics": [
+      "me-pert-and-cpm"
+    ],
+    "answer": 15,
+    "page": 96
+  },
+  {
+    "n": 60,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A rigid tank of volume of 8 m³ is being filled up with air from a pipeline connected through a valve. Initially the valve is closed and the tank is assumed to be completely evacuated. The air pressure and temperature inside the pipeline are maintained at 600 kPa and 306 K, respectively. The filling of the tank begins by opening the valve and the process ends when the tank pressure is equal to the pipeline pressure. During the filling process, heat loss to the surrounding is 1000 kJ. The specific heats of air at constant pressure and at constant volume are 1.005 kJ/kg.K and 0.718 kJ/kg.K, respectively. Neglect changes in kinetic energy and potential energy."
+      },
+      {
+        "type": "text",
+        "text": "The final temperature of the tank after the completion of the filling process is _________ K (round off to the nearest integer)."
+      }
+    ],
+    "topics": [
+      "me-analysis-of-closed-and-open-systems"
+    ],
+    "answer": {
+      "min": 385,
+      "max": 405
+    },
+    "page": 96
+  },
+  {
+    "n": 61,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "At steady state, 500 kg/s of steam enters a turbine with specific enthalpy equal to 3500 kJ/kg and specific entropy equal to 6.5 kJ∙kg⁻¹∙K⁻¹. It expands reversibly in the turbine to the condenser pressure. Heat loss occurs reversibly in the turbine at a temperature of 500 K. If the exit specific enthalpy and specific entropy are 2500 kJ/kg and 6.3 kJ∙kg⁻¹∙K⁻¹, respectively, the work output from the turbine is ________ MW (in integer)."
+      }
+    ],
+    "topics": [
+      "me-work-heat-energy-and-entropy-changes"
+    ],
+    "answer": 450,
+    "page": 97
+  },
+  {
+    "n": 62,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A uniform wooden rod (specific gravity = 0.6, diameter = 4 cm and length = 8 m) is immersed in the water and is hinged without friction at point A on the waterline as shown in the figure. A solid spherical ball made of lead (specific gravity = 11.4) is attached to the free end of the rod to keep the assembly in static equilibrium inside the water. For simplicity, assume that the radius of the ball is much smaller than the length of the rod."
+      },
+      {
+        "type": "text",
+        "text": "Assume density of water = 10³ kg/m³ and π = 3.14."
+      },
+      {
+        "type": "text",
+        "text": "Radius of the ball is _______ cm (round off to 2 decimal places)."
+      },
+      {
+        "type": "image",
+        "assetId": "me22s2_q62"
+      }
+    ],
+    "topics": [
+      "me-fluid-statics-and-forces-on-submerged-bodies"
+    ],
+    "answer": {
+      "min": 3.48,
+      "max": 3.7
+    },
+    "page": 97
+  },
+  {
+    "n": 63,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider steady state, one-dimensional heat conduction in an infinite slab of thickness 2L (L = 1 m) as shown in the figure. The conductivity ("
+      },
+      {
+        "type": "math",
+        "value": "k"
+      },
+      {
+        "type": "text",
+        "text": ") of the material varies with temperature as "
+      },
+      {
+        "type": "math",
+        "value": "k = CT"
+      },
+      {
+        "type": "text",
+        "text": ", where T is the temperature in K, and C is a constant equal to 2 W∙m⁻¹∙K⁻². There is a uniform heat generation of 1280 kW/m³ in the slab. If both faces of the slab are maintained at 600 K, then the temperature at "
+      },
+      {
+        "type": "math",
+        "value": "x = 0"
+      },
+      {
+        "type": "text",
+        "text": " is ________ K (in integer)."
+      },
+      {
+        "type": "image",
+        "assetId": "me22s2_q63"
+      }
+    ],
+    "topics": [
+      "me-one-dimensional-heat-conduction"
+    ],
+    "answer": 1000,
+    "page": 98
+  },
+  {
+    "n": 64,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Saturated vapor at 200 ºC condenses to saturated liquid at the rate of 150 kg/s on the shell side of a heat exchanger (enthalpy of condensation "
+      },
+      {
+        "type": "math",
+        "value": "h_{fg} = 2400\\ \\mathrm{kJ/kg}"
+      },
+      {
+        "type": "text",
+        "text": "). A fluid with "
+      },
+      {
+        "type": "math",
+        "value": "c_p = 4\\ \\mathrm{kJ{\\cdot}kg^{-1}{\\cdot}K^{-1}}"
+      },
+      {
+        "type": "text",
+        "text": " enters at 100 ºC on the tube side. If the effectiveness of the heat exchanger is 0.9, then the mass flow rate of the fluid in the tube side is ________ kg/s (in integer)."
+      }
+    ],
+    "topics": [
+      "me-heat-exchanger-performance-lmtd-and-ntu-methods"
+    ],
+    "answer": 1000,
+    "page": 98
+  },
+  {
+    "n": 65,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider a hydrodynamically and thermally fully-developed, steady fluid flow of 1 kg/s in a uniformly heated pipe with diameter of 0.1 m and length of 40 m. A constant heat flux of magnitude 15000 W/m² is imposed on the outer surface of the pipe. The bulk-mean temperature of the fluid at the entrance to the pipe is 200 ºC. The Reynolds number (Re) of the flow is 85000, and the Prandtl number (Pr) of the fluid is 5. The thermal conductivity and the specific heat of the fluid are 0.08 W∙m⁻¹∙K⁻¹ and 2600 J∙kg⁻¹∙K⁻¹, respectively. The correlation"
+      },
+      {
+        "type": "math",
+        "value": "Nu = 0.023\\ Re^{0.8}\\ Pr^{0.4}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "is applicable, where the Nusselt Number (Nu) is defined on the basis of the pipe diameter. The pipe surface temperature at the exit is ________ ºC (round off to the nearest integer)."
+      }
+    ],
+    "topics": [
+      "me-heat-transfer-correlations"
+    ],
+    "answer": {
+      "min": 317,
+      "max": 324
+    },
+    "page": 99
+  }
+]
