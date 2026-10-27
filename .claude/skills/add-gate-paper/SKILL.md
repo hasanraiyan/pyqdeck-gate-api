@@ -76,7 +76,8 @@ The first 10 questions are General Aptitude (topics `ga-...`, shared by every pa
 
 Read the page folders (`work/<name>/page-NN/page.png`, `text.txt`, `ocr.txt`, and detections) with the Read tool, two at a time. Text extraction (`pdf text`) is not enough: math, tables, code and figures need the picture. For each question write an entry in `work/bNN.json` with only: `n`, `content`, `options` (MCQ/MSQ), `topics`, `page`.
 
-- `content`: a flat list of strings and block objects (or a string if purely plain text). **Always prefer explicit block objects (`text`, `math`, `code`, `table`, `image`)**:
+- `content`: a flat list of strings and block objects (or a string if purely plain text). **Always prefer explicit block objects (`text`, `math`, `code`, `table`, `image`, `svg`)**:
+  - **Diagrams in solutions**: use an inline `svg` block for trees, graphs, K-maps, CFG/parse trees, pipelines, Gantt charts and bit fields, instead of describing them in prose. Required `altText`; keep the markup under 20 KB; no `<script>`, `<foreignObject>`, `<style>`, event handlers, external links, `url(...)` or animation. See CONTENT.md for the allowed element set.
   - **Code**: NEVER embed markdown fences (````c ... ````) inside a text string; the normalizer does not parse markdown code fences into code blocks. Always use `{ "type": "code", "language": "c"|"sql"|"python", "value": "..." }`.
   - **Math**: For formulas, generating functions, matrices, equations, or expressions with sets or dots (e.g. `\{a_n\}`, `\dots`), use explicit `{ "type": "math", "value": "...", "display": false/true }` blocks. Avoid relying on `$..$` inside text strings to prevent escaping bugs (`\\\\dots`, `\\\\{`).
   - **Sequences and tuples**: Plain integer sequences (`2, 12, 60, ..., _____`) or disk request tuples are natural text, do NOT wrap them in `$$...$$` with `\text{_____}`.

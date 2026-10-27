@@ -60,8 +60,7 @@ End of table.`;
     expect(blocks).toEqual([{ type: 'text', text: 'Let a, b, d, and $ be indexed.' }]);
   });
 
-  it('normalizes in questionsFile schema', () => {
-    const parsed = questionsFile.parse([
+  it('normalizes in questionsFile schema', () => {    const parsed = questionsFile.parse([
       {
         n: 1,
         type: 'MCQ',
@@ -87,5 +86,57 @@ End of table.`;
       { label: 'A', content: [{ type: 'math', value: 'x = 2', display: false }] },
       { label: 'B', content: [{ type: 'math', value: 'x = 3', display: false }] },
     ]);
+  });
+});
+
+describe('svg blocks', () => {
+  const svg =
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 24"><rect width="48" height="24" fill="#0f766e"/></svg>';
+  const questions = (content: unknown) => [
+    {
+      n: 1,
+      type: 'MCQ',
+      marks: 1,
+      content,
+      options: { A: 'x', B: 'y' },
+      topics: ['ga-basic-vocabulary-words-idioms-and-phrases-in-context'],
+      answer: 'A',
+    },
+  ];
+
+  it('parses an inline svg with alt text, size and caption', () => {
+    const [q] = questionsFile.parse(
+      questions([
+        {
+          type: 'svg',
+          value: svg,
+          altText: 'A teal rectangle',
+          width: 96,
+          height: 48,
+          caption: 'Figure 1',
+        },
+      ]),
+    );
+    expect(q?.content).toEqual([
+      {
+        type: 'svg',
+        value: svg,
+        altText: 'A teal rectangle',
+        width: 96,
+        height: 48,
+        caption: 'Figure 1',
+      },
+    ]);
+  });
+
+  it('requires alt text', () => {
+    expect(() => questionsFile.parse(questions([{ type: 'svg', value: svg }]))).toThrow();
+  });
+
+  it('caps the markup size', () => {
+    const huge = `<svg viewBox="0 0 10 10">${'x'.repeat(20_000)}</svg>`;
+    expect(() =>
+      questionsFile.parse(questions([{ type: 'svg', value: huge, altText: 'Too big' }])),
+    ).toThrow();
   });
 });

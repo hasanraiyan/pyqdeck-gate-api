@@ -278,6 +278,38 @@ function check(c: Omit<Content, 'issues'> & { issues: Issue[] }) {
             'math block contains double-escaped LaTeX (\\\\dots or \\\\{). Use single backslash in LaTeX.',
           );
         }
+      } else if (b.type === 'svg') {
+        const markup = b.value.trim();
+        if (!/^<svg[\s>]/i.test(markup) || !/<\/svg>\s*$/i.test(markup)) {
+          err(where, 'svg block must contain one <svg>...</svg> element');
+        }
+        if (/<!\s*(doctype|entity)|<\?xml/i.test(markup)) {
+          err(where, 'svg block must not contain a DOCTYPE, ENTITY or XML declaration');
+        }
+        if (/<\s*(script|foreignObject|iframe|object|embed|style)\b/i.test(markup)) {
+          err(
+            where,
+            'svg block must not contain <script>, <foreignObject>, <iframe>, <object>, <embed> or <style>',
+          );
+        }
+        if (/\son[a-z]+\s*=/i.test(markup)) {
+          err(where, 'svg block must not use event-handler attributes (onclick, onload, ...)');
+        }
+        if (/\b(?:xlink:)?href\s*=\s*(?:"(?!#)|'(?!#)|[^"'#\s>])/i.test(markup)) {
+          err(
+            where,
+            'svg block must not link outside itself; only href="#id" references are allowed',
+          );
+        }
+        if (/javascript\s*:|url\s*\(|@import/i.test(markup)) {
+          err(where, 'svg block must not contain javascript:, url(...) or @import');
+        }
+        if ((b.width === undefined) !== (b.height === undefined)) {
+          warn(where, 'svg block should give width and height together, or neither');
+        }
+        if (!/viewBox\s*=/i.test(markup) && b.width === undefined) {
+          warn(where, 'svg block has no viewBox and no size, so the app assumes a 16:10 shape');
+        }
       }
     }
     for (const a of imageIds(list)) {

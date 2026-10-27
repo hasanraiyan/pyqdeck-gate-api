@@ -86,13 +86,68 @@ describe('loading', () => {
     ]);
   });
 
-  it('rejects a solution for a question that is not in the file', async () => {
-    const dir = await copyFixture();
+  it('rejects a solution for a question that is not in the file', async () => {    const dir = await copyFixture();
     await editJson(path.join(dir, 'editions/CS-2025/solutions.json'), (s) => {
       s['99'] = { hints: ['Any hint.'] };
     });
     const errors = (await loadContent(dir)).issues.filter((i) => i.level === 'error');
     expect(errors.some((e) => e.message === 'Q99 is not in questions.json')).toBe(true);
+    await rm(dir, { recursive: true });
+  });
+
+  it('accepts a clean inline svg and rejects unsafe markup', async () => {
+    const dir = await copyFixture();
+    const clean =
+      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 24"><rect width="48" height="24" fill="#0f766e"/><text x="4" y="16" font-family="sans-serif" font-size="8" fill="#ffffff">A</text></svg>';
+    await editJson(path.join(dir, 'editions/CS-2025/solutions.json'), (s) => {
+      s['1'].solution = [
+        { type: 'svg', value: clean, altText: 'A teal rectangle labelled A', width: 96, height: 48 },
+        {
+          type: 'svg',
+          value: '<svg viewBox="0 0 10 10"><script>alert(1)</script></svg>',
+          altText: 'Script',
+        },
+        {
+          type: 'svg',
+          value: '<svg viewBox="0 0 10 10"><rect onclick="x()"/></svg>',
+          altText: 'Handler',
+        },
+        {
+          type: 'svg',
+          value: '<svg viewBox="0 0 10 10"><image href="https://evil.test/x.png"/></svg>',
+          altText: 'Link',
+        },
+        {
+          type: 'svg',
+          value: '<svg viewBox="0 0 10 10"><rect fill="url(#g)"/></svg>',
+          altText: 'Url',
+        },
+        {
+          type: 'svg',
+          value: '<svg viewBox="0 0 10 10"><!DOCTYPE svg></svg>',
+          altText: 'Doctype',
+        },
+      ];
+    });
+
+    const content = await loadContent(dir);
+    const loaded = content.editions[0]?.solutions.find((s) => s.n === 1)?.solution;
+    expect(loaded?.[0]).toEqual({
+      type: 'svg',
+      value: clean,
+      altText: 'A teal rectangle labelled A',
+      width: 96,
+      height: 48,
+    });
+    const text = content.issues
+      .filter((i) => i.level === 'error')
+      .map((i) => i.message)
+      .join('\n');
+    expect(text).toContain('svg block must not contain <script>');
+    expect(text).toContain('svg block must not use event-handler attributes');
+    expect(text).toContain('svg block must not link outside itself');
+    expect(text).toContain('svg block must not contain javascript:, url(...) or @import');
+    expect(text).toContain('svg block must not contain a DOCTYPE, ENTITY or XML declaration');
     await rm(dir, { recursive: true });
   });
 

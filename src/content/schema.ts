@@ -21,6 +21,15 @@ const blockObject = z.discriminatedUnion('type', [
     rows: z.array(z.array(z.string())),
   }),
   z.looseObject({ type: z.literal('image'), assetId: z.string(), caption: z.string().optional() }),
+  /** Inline SVG diagram. The markup travels with the block, so it needs no asset and loads offline. */
+  z.looseObject({
+    type: z.literal('svg'),
+    value: z.string().min(1).max(20_000),
+    altText: z.string().min(1).max(160),
+    caption: z.string().max(160).optional(),
+    width: z.number().int().min(40).max(1600).optional(),
+    height: z.number().int().min(40).max(1600).optional(),
+  }),
 ]);
 export type Block = z.infer<typeof blockObject>;
 

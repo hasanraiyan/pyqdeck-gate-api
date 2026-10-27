@@ -169,12 +169,19 @@ A list item can be a plain string (text) or one of:
 { "type": "pseudocode", "value": "for i = 1 to n ..." }
 { "type": "table", "header": ["Input", "Output"], "rows": [["1", "2"]] }
 { "type": "image", "assetId": "fig_cs_2025_q4", "caption": "Figure 1" }
+{ "type": "svg", "value": "<svg viewBox=\"0 0 240 120\" xmlns=\"http://www.w3.org/2000/svg\">...</svg>", "altText": "Tree with root A", "width": 240, "height": 120 }
 ```
 
 - Math is LaTeX without the surrounding `$`. In JSON every backslash is doubled: `"\\log n"`.
 - Mixed text and formulas are written as a list: `["The value of", {"type":"math","value":"x^2"}, "is"]`.
 - Code `language`: `c`, `cpp`, `java` or `python`. Without it the app reads C.
 - Images: list them in `assets.json` and put the file in the API's `public/images/` folder; the url is `/static/images/<file>`.
+- **Inline diagrams (`svg`)** travel inside the JSON, so they need no asset and work offline. Use them for worked-solution diagrams (trees, graphs, K-maps, CFG/parse trees, pipelines, Gantt charts, address bit fields).
+  - Required: `value` (the full `<svg>…</svg>` markup) and `altText` (a short description for screen readers). Optional: `caption`, and `width`/`height` (give both or neither).
+  - Allowed elements: `svg, g, path, line, polyline, polygon, rect, circle, ellipse, text, tspan, defs, title, desc, marker` (prefer explicit arrow polygons over markers). Keep it under 20 KB.
+  - Forbidden (the checker rejects them): `<script>`, `<foreignObject>`, `<iframe>`, `<object>`, `<embed>`, `<style>`, `on*=` handlers, `javascript:`, `url(...)`, `@import`, DOCTYPE/ENTITY/XML declarations, and any `href`/`xlink:href` that is not a local `#id`.
+  - Give the root a `viewBox` (e.g. `viewBox="0 0 320 200"`); the app scales it to the card width. Use solid `fill`/`stroke` colours with a light/dark-safe palette (e.g. `#64748b`, `#0f766e`, `#b91c1c`), `font-family="sans-serif"`, and short labels — `flutter_svg` does not support CSS, filters, animation or `foreignObject`.
+  - Keep diagrams explanatory: label axes/cells/states and highlight the part the solution is talking about. A decorative drawing is worse than none.
 
 ```json
 [
@@ -219,4 +226,4 @@ Write for a student who could not solve the question alone, without padding.
 
 ## What the checker rejects
 
-An answer that is not one of the options; an MCQ with more than one correct option; a NAT with options, or without a number; a topic that is not in any syllabus file of the paper; marks without a rule in the scheme; a question number used twice; bad JSON. It warns (but does not stop) when the number of questions or the marks do not add up to the edition's totals, or when an image is not in `assets.json`.
+An answer that is not one of the options; an MCQ with more than one correct option; a NAT with options, or without a number; a topic that is not in any syllabus file of the paper; marks without a rule in the scheme; a question number used twice; bad JSON; an `svg` block with executable or external content (script, foreignObject, event handlers, off-site links, CSS `url(...)`), or one without `altText`. It warns (but does not stop) when the number of questions or the marks do not add up to the edition's totals, when an image is not in `assets.json`, or when an svg has no `viewBox`/size or only one of width/height.

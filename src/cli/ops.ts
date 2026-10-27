@@ -217,6 +217,8 @@ function blockText(b: Block): string {
       return `\n    [table ${(b.header as string[]).join(' | ')} / ${(b.rows as string[][]).length} rows]\n`;
     case 'image':
       return `[image ${b.assetId}]`;
+    case 'svg':
+      return `[diagram ${String(b.altText ?? b.caption ?? '')}]`;
     default:
       return String(b.text);
   }

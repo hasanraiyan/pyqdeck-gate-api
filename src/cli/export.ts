@@ -36,6 +36,8 @@ function renderBlockMarkdown(b: Block, assetsMap: Map<string, { url: string; alt
       const alt = asset?.altText ?? b.caption ?? String(b.assetId);
       return `\n\n![${alt}](${url})\n\n`;
     }
+    case 'svg':
+      return `\n\n> [diagram: ${String(b.altText ?? b.caption ?? 'see the app')}]\n\n`;
     default:
       return String(b.text ?? '');
   }

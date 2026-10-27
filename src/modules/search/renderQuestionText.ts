@@ -6,6 +6,7 @@ interface Block {
   header?: string[];
   rows?: string[][];
   caption?: string;
+  altText?: string;
 }
 
 /**
@@ -42,6 +43,8 @@ function renderBlock(b: Block): string {
         .join('\n');
     case 'image':
       return clean(b.caption);
+    case 'svg':
+      return clean(b.altText ?? b.caption);
     default:
       return '';
   }
