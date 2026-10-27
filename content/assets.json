@@ -3931,6 +3931,166 @@
     "altText": "Phase-locked-loop block diagram with divide-by-20 counter, phase detector, loop filter, VCO and divide-by-1024 counter"
   },
   {
+    "id": "me21s1_q03",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3wOeyEXBi7gLt38NirKEjZaFUOc1plueknfvP",
+    "altText": "Q3 GA: circle with center O and inscribed right triangle MON"
+  },
+  {
+    "id": "me21s1_q06",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3BDaJ0shj7OavTILinQchsm6Gtd2f89rkx13F",
+    "altText": "Q6 ME: loading and unloading stress-strain response of a metal up to 200 MPa"
+  },
+  {
+    "id": "me21s1_q07",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3YLeAnvKjIsiEeB2SMz1OkJVmoAQa9b5cUhNW",
+    "altText": "Q7 ME: surface generation by cutting tool with directrix perpendicular to generatrix"
+  },
+  {
+    "id": "me21s1_q07a",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3Rljc5Wo1wrVb3ynUtsq8oWeaOhIECNMmFZPv",
+    "altText": "Q7 GA: jigsaw puzzle piece (given part of rectangle)"
+  },
+  {
+    "id": "me21s1_q07b",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3hPSrunFOD9RHUV2I4MmpCSli5daYbN3coBvs",
+    "altText": "Q7 GA option A: missing jigsaw piece candidate"
+  },
+  {
+    "id": "me21s1_q07c",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3qVwPQRfNVOC0zrewJvuSERP9L62GlY4KAayn",
+    "altText": "Q7 GA option B: missing jigsaw piece candidate"
+  },
+  {
+    "id": "me21s1_q07d",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3LN9OK0W2igj6KDT5Rl0vefr8ut1ySC3Bqz7J",
+    "altText": "Q7 GA option C: missing jigsaw piece candidate"
+  },
+  {
+    "id": "me21s1_q07e",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3IJKwfQrukVd0LqzhcvWUbryTZp5Xf4ixlsJj",
+    "altText": "Q7 GA option D: missing jigsaw piece candidate"
+  },
+  {
+    "id": "me21s1_q09",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3qrZ4ZgfNVOC0zrewJvuSERP9L62GlY4KAayn",
+    "altText": "Q9 GA: pie chart of executives across companies C1-C6 with ratio table"
+  },
+  {
+    "id": "me21s1_q10",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3PFsuLClcE2i03zZyfkJ5LpFUso1HT4qj8YQA",
+    "altText": "Q10 ME: surface roughness profile with ordinates y1-y4 over L/4 segments"
+  },
+  {
+    "id": "me21s1_q17",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3wOeb3CYi7gLt38NirKEjZaFUOc1plueknfvP",
+    "altText": "Q17: cantilever beam of length L with end moment M"
+  },
+  {
+    "id": "me21s1_q18",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3qOciQsfNVOC0zrewJvuSERP9L62GlY4KAayn",
+    "altText": "Q18: prismatic bar PQRS T subjected to axial loads 10, 15, 20, 25 kN"
+  },
+  {
+    "id": "me21s1_q19",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3vibBjGmBozHjNdfUqyJIihOQwCGpTbZ84mt9",
+    "altText": "Q19: shear stress distribution on coil wire cross-section of helical spring"
+  },
+  {
+    "id": "me21s1_q24",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3yrulyZH6rRzD9Ug5bTtXCOkN7EaK6mWilpYS",
+    "altText": "Q24: ship propeller shaft side and end views showing rolling motion"
+  },
+  {
+    "id": "me21s1_q30",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3e8uCVWSjsYidfF6y5BJWuxMT3ZvDR0oCIkOE",
+    "altText": "Q30: two degree of freedom system, spring-mass with pendulum rod PQ"
+  },
+  {
+    "id": "me21s1_q32",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3PdqTRSlcE2i03zZyfkJ5LpFUso1HT4qj8YQA",
+    "altText": "Q32: tappet valve rocker arm mechanism with cam, pushrod and valve spring"
+  },
+  {
+    "id": "me21s1_q47",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt39zEHkf4CAP3l2oS1tRcjrhIZJinYK8azF4qN",
+    "altText": "Q47: water jet impinging on flat circular plate resting on linear spring"
+  },
+  {
+    "id": "me21s1_q49",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3ozKcTZXbclhfmMjGS4vrkTOBNJd6s95zQKAE",
+    "altText": "Q49: air-conditioning intake and exit duct with mixing chamber schematic"
+  },
+  {
+    "id": "me21s1_q50",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3JgKcHrpuaXPHNR20GxoDOIQmgfvy7CblcBrs",
+    "altText": "Q50: two spheres of radius 125 mm in a 400 mm wide channel"
+  },
+  {
+    "id": "me21s2_q14",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3kCFVzR5VXvWOZloy40jF3id6x2DeMaCwgJYR",
+    "altText": "Q14: plane truss PQRS with load F at R"
+  },
+  {
+    "id": "me21s2_q15",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3cbAGgB29ZmXfMQ1VN3ev8ro6RUqaCBOLnwKI",
+    "altText": "Q15: rolling disc mechanism with instantaneous centers"
+  },
+  {
+    "id": "me21s2_q16",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3QEQij1WmgkLKfpuyOQJHU5Cs6wntWhGFjRo9",
+    "altText": "Q16: controlling force curves P, Q, R for spring-controlled governor"
+  },
+  {
+    "id": "me21s2_q31",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3UNLLUjtovA5izfyI8ZMUdJqnR4EtmTpjgXaD",
+    "altText": "Q31: plane frame POR fixed at P with horizontal load F at free end R"
+  },
+  {
+    "id": "me21s2_q32",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3Yq1xRIKjIsiEeB2SMz1OkJVmoAQa9b5cUhNW",
+    "altText": "Q32: belt drive and gear train power transmission mechanism"
+  },
+  {
+    "id": "me21s2_q34",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3i33CAX87JnhGEjtUOR6fwurLPMBdieWZ4gF3",
+    "altText": "Q34: pulley-rope-spring system with hanging mass m"
+  },
+  {
+    "id": "me21s2_q46",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3fJ35RDcdjS6xWRhksTa8EICqYGXJmZcO0grp",
+    "altText": "Q46: tank with bottom orifice, water level y=H"
+  },
+  {
+    "id": "me21s2_q47",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt318dXgdzk4nUWCIMwVN3zxdfOKyeqBvA7lP6m",
+    "altText": "Q47: open feed water heater Rankine cycle schematic"
+  },
+  {
+    "id": "me21s2_q48",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt399mMd2CAP3l2oS1tRcjrhIZJinYK8azF4qNV",
+    "altText": "Q48: high velocity water jet entraining water in a pipe"
+  },
+  {
+    "id": "me21s2_q50",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3P8uWLzlcE2i03zZyfkJ5LpFUso1HT4qj8YQA",
+    "altText": "Q50: adiabatic vortex tube with hot and cold air outlets"
+  },
+  {
+    "id": "me21s2_q51",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3O9sy5HQd0f5jcep8R6K2BEsHu3UzSWqmLxgh",
+    "altText": "Q51: block on 30-degree incline with vertical 900 N and horizontal 750 N forces"
+  },
+  {
+    "id": "me21s2_q52",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3pkxU3tjPi2qgy6DBsNfrb90jTe3FwuK8V5CY",
+    "altText": "Q52: wheels and axle system on rough surface with 10 N pull"
+  },
+  {
+    "id": "me21s2_q55",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3isMT6W87JnhGEjtUOR6fwurLPMBdieWZ4gF3",
+    "altText": "Q55: fatigue strength S versus life N plot on log-log axes"
+  },
+  {
     "id": "me22s1_q05",
     "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3zLjnCoT8WMr6vSaxi1AOgCKbspfNuETDdUVG",
     "width": 380,
