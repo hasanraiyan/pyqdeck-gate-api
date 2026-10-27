@@ -293,7 +293,7 @@ export async function addAsset(
     }
   }
 
-  const { upload: _, ...restInfo } = info;
+  const restInfo = { width: info.width, height: info.height, altText: info.altText };
   const assetsPath = path.join(root, 'assets.json');
   const assets = (await readJson(assetsPath).catch(() => [])) as { id: string }[];
   const entry = { id, url, ...restInfo };
@@ -485,7 +485,7 @@ export async function listAssetsDetailed(
     const filename = path.basename(new URL(a.url, 'http://dummy.local').pathname);
     const localFile = path.join(publicDir, 'images', filename);
 
-    let fileExists = false;
+    let fileExists: boolean;
     let fileSize: number | undefined;
     try {
       const s = await stat(localFile);

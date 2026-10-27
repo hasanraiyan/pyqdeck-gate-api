@@ -3,7 +3,7 @@ import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
-import { createWorker, type Worker } from 'tesseract.js';
+import { createWorker, PSM, type Worker } from 'tesseract.js';
 import { ensurePdfFile, imageCrop, parsePages, pdfImage, pdfInfo, pdfText } from './pdf';
 
 const execFileAsync = promisify(execFile);
@@ -17,6 +17,12 @@ export interface IngestOptions {
   detect?: boolean;
   crop?: boolean;
   model?: string;
+  /** White space kept around auto-crops, in page pixels. Default 15. */
+  padding?: number;
+  /** Tesseract page segmentation mode (6 = single uniform block, good for old scans). */
+  psm?: number;
+  /** Stops the pipeline between pages; the pages already written stay on disk. */
+  signal?: AbortSignal;
   onProgress?: (progress: {
     page: number;
     total: number;
@@ -25,6 +31,10 @@ export interface IngestOptions {
     detectionsCount?: number;
     cropsCount?: number;
     folder: string;
+    width: number;
+    height: number;
+    detectError?: string;
+    ocrError?: string;
   }) => void;
 }
 
@@ -39,9 +49,13 @@ export interface IngestPageResult {
   page: number;
   folder: string;
   image: string;
+  width: number;
+  height: number;
   nativeText: string;
   ocrText?: string;
+  ocrError?: string;
   detections: DetectionBox[];
+  detectError?: string;
   annotatedImage?: string;
   crops: string[];
 }
@@ -71,6 +85,7 @@ export async function ingestPdf(
   const runOcr = opts.ocr ?? true;
   const runDetect = opts.detect ?? true;
   const runCrop = opts.crop ?? true;
+  const cropPadding = Math.max(0, Math.round(opts.padding ?? 15));
   const modelPath = opts.model ?? process.env.DIAGRAM_MODEL_PATH ?? 'D:/model/best.pt';
 
   // Extract all native text in one pass
@@ -79,18 +94,29 @@ export async function ingestPdf(
 
   // Initialize Tesseract worker if OCR requested
   let worker: Worker | undefined;
+  let ocrInitError: string | undefined;
   if (runOcr) {
     try {
       worker = await createWorker('eng');
+      if (opts.psm !== undefined) {
+        await worker.setParameters({
+          tessedit_pageseg_mode: String(opts.psm) as PSM,
+        });
+      }
     } catch (err) {
+      ocrInitError = `OCR could not start: ${(err as Error).message}`;
       console.warn(`[ingest] Warning: Failed to initialize Tesseract OCR: ${(err as Error).message}`);
     }
   }
 
   const results: IngestPageResult[] = [];
+  const throwIfAborted = () => {
+    if (opts.signal?.aborted) throw new Error('Ingest cancelled');
+  };
 
   try {
     for (let i = 0; i < selectedPages.length; i++) {
+      throwIfAborted();
       const pageNum = selectedPages[i]!;
       const padPage = String(pageNum).padStart(2, '0');
       const pageFolder = path.join(outdir, `page-${padPage}`);
@@ -109,20 +135,25 @@ export async function ingestPdf(
       await writeFile(path.join(pageFolder, 'text.txt'), nativeText, 'utf8');
 
       // 3. OCR with Tesseract
+      throwIfAborted();
       let ocrText: string | undefined;
+      let ocrError = ocrInitError;
       if (worker) {
         try {
           const ocrRes = await worker.recognize(pageImagePath);
           ocrText = ocrRes.data.text.trim();
           await writeFile(path.join(pageFolder, 'ocr.txt'), ocrText, 'utf8');
         } catch (err) {
-          console.warn(`[ingest] OCR error on page ${pageNum}: ${(err as Error).message}`);
+          ocrError = (err as Error).message;
+          console.warn(`[ingest] OCR error on page ${pageNum}: ${ocrError}`);
         }
       }
 
       // 4. Diagram detection with YOLO
+      throwIfAborted();
       let detections: DetectionBox[] = [];
       let annotatedImage: string | undefined;
+      let detectError: string | undefined;
       const crops: string[] = [];
 
       if (runDetect && existsSync(path.resolve('scripts', 'detect_diagrams.py'))) {
@@ -149,8 +180,10 @@ export async function ingestPdf(
           if (parsed.annotatedImage && existsSync(parsed.annotatedImage)) {
             annotatedImage = parsed.annotatedImage;
           }
-        } catch {
-          // If python or model fails, continue without diagram detection for this page
+        } catch (err) {
+          // Python, ultralytics or the model file can be missing. Keep the page usable, but
+          // surface the reason so the studio can show it instead of silently finding nothing.
+          detectError = (err as Error).message;
         }
       }
 
@@ -177,17 +210,18 @@ export async function ingestPdf(
       );
 
       // 6. Auto-crop detected candidate diagrams if requested
+      throwIfAborted();
       if (runCrop && detections.length > 0) {
         const cropsDir = path.join(pageFolder, 'crops');
         await mkdir(cropsDir, { recursive: true });
 
         for (const det of detections) {
           const [x0, y0, x1, y1] = det.box;
-          // Add 15px safe padding bounded by the page image dimensions
-          const px0 = Math.max(0, Math.floor(x0 - 15));
-          const py0 = Math.max(0, Math.floor(y0 - 15));
-          const px1 = Math.min(renderRes.width, Math.ceil(x1 + 15));
-          const py1 = Math.min(renderRes.height, Math.ceil(y1 + 15));
+          // Keep a little white space so terminals, labels and loops are never clipped.
+          const px0 = Math.max(0, Math.floor(x0 - cropPadding));
+          const py0 = Math.max(0, Math.floor(y0 - cropPadding));
+          const px1 = Math.min(renderRes.width, Math.ceil(x1 + cropPadding));
+          const py1 = Math.min(renderRes.height, Math.ceil(y1 + cropPadding));
 
           const cropFile = path.join(cropsDir, `crop-${det.index}.png`);
           await imageCrop(pageImagePath, {
@@ -202,9 +236,13 @@ export async function ingestPdf(
         page: pageNum,
         folder: pageFolder,
         image: pageImagePath,
+        width: renderRes.width,
+        height: renderRes.height,
         nativeText,
         ocrText,
+        ocrError,
         detections,
+        detectError,
         annotatedImage,
         crops,
       };
@@ -220,6 +258,10 @@ export async function ingestPdf(
           detectionsCount: detections.length,
           cropsCount: crops.length,
           folder: pageFolder,
+          width: renderRes.width,
+          height: renderRes.height,
+          detectError,
+          ocrError,
         });
       }
     }

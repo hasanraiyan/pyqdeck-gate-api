@@ -1,5 +1,6 @@
 import { readFile } from 'node:fs/promises';
-import { execFile } from 'node:child_process';
+import { existsSync } from 'node:fs';
+import { execFile, spawn } from 'node:child_process';
 import { promisify } from 'node:util';
 
 const execFileAsync = promisify(execFile);
@@ -1114,6 +1115,44 @@ appConfig
         c,
         `minimum: ${c.minAppVersion || '(none)'}\nrecommended: ${c.recommendedAppVersion || '(none)'}`,
       );
+    }),
+  );
+
+// --- local asset studio ------------------------------------------------------
+
+program
+  .command('studio')
+  .description('open the local review UI: PDF in, approved question-paper assets out')
+  .option('--port <n>', 'port to listen on', '4317')
+  .option('--host <host>', 'host to bind (keep 127.0.0.1)', '127.0.0.1')
+  .option('--open', 'open the browser when it is ready')
+  .action(
+    run(async (o: { port: string; host: string; open?: boolean }) => {
+      const repoRoot = path.resolve(__dirname, '..', '..');
+      const devScript = path.join(repoRoot, 'src', 'studio', 'dev.ts');
+      if (!existsSync(devScript)) {
+        throw new Error(`Studio source not found at ${devScript}. Run this from the API repo.`);
+      }
+      const tsxCli = path.join(repoRoot, 'node_modules', 'tsx', 'dist', 'cli.mjs');
+      const args = [devScript, '--port', o.port, '--host', o.host];
+      if (o.open) args.push('--open');
+      const command = existsSync(tsxCli)
+        ? { file: process.execPath, args: [tsxCli, ...args] }
+        : { file: 'npx', args: ['tsx', ...args] };
+
+      console.log(`Starting Gate Studio on http://${o.host}:${o.port}`);
+      await new Promise<void>((resolve, reject) => {
+        const child = spawn(command.file, command.args, {
+          stdio: 'inherit',
+          shell: command.file === 'npx',
+          cwd: repoRoot,
+        });
+        child.on('error', reject);
+        child.on('close', (code) => {
+          if (code === 0) resolve();
+          else reject(new Error(`Gate Studio exited with code ${code}`));
+        });
+      });
     }),
   );
 

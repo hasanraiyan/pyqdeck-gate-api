@@ -120,7 +120,7 @@ export async function diffDb(db: Db, root: string): Promise<DbDiffResult> {
     } else {
       const drafts = dbStat?.draft ?? 0;
       const published = dbStat?.published ?? 0;
-      let status: 'in_sync' | 'needs_publish' | 'count_mismatch' = 'in_sync';
+      let status: 'in_sync' | 'needs_publish' | 'count_mismatch';
 
       if (published === contentQCount && drafts === 0) {
         status = 'in_sync';

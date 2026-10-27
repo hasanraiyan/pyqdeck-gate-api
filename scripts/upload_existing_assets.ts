@@ -2,7 +2,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { env } from '../src/config/env';
-import { getUtApi, uploadAssetImagesBatch } from '../src/cli/uploadthing';
+import { uploadAssetImagesBatch } from '../src/cli/uploadthing';
 import { getDb, closeDb } from '../src/db/db';
 
 interface AssetEntry {
