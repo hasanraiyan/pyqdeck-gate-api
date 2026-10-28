@@ -1,0 +1,719 @@
+{
+  "1": {
+    "hints": [
+      "The opening phrase \"Despite his initial hesitation\" sets up a contrast, so the blank must name the opposite of hesitation.",
+      "One candidate means indecision, which would repeat the hesitation instead of opposing it."
+    ],
+    "solution": [
+      { "type": "text", "text": "The blank needs a noun meaning firm determination, because it must contrast with \"initial hesitation\". Resolve is exactly that. Ambivalence is mixed, indecisive feeling (it would agree with the hesitation), satisfaction names a feeling about an outcome, and revolve is a verb." },
+      { "type": "text", "text": "Answer: C." }
+    ]
+  },
+  "2": {
+    "hints": [
+      "The pair is \"creature : the dwelling it makes or occupies\".",
+      "The second word must be built or used by the first animal, not merely a place where some animal lives."
+    ],
+    "solution": [
+      { "type": "text", "text": "A bird lives in a nest it builds; a bee lives in a hive it builds. A kennel houses dogs, a hammock is furniture, and a lair is a wild animal's den — none is the bee's own dwelling." },
+      { "type": "text", "text": "Answer: C (Hive)." }
+    ]
+  },
+  "3": {
+    "hints": [
+      "The equality holds for every real x, so compare the two sides as functions of x rather than solving for one x.",
+      "Multiply by e^x: a constant then has to equal e^{2x} times a constant for all x."
+    ],
+    "solution": [
+      { "type": "math", "value": "Pe^{x}=Qe^{-x}\\ \\forall x \\;\\Longrightarrow\\; Pe^{2x}=Q\\ \\forall x", "display": true },
+      { "type": "text", "text": "If P ≠ 0, e^{2x} takes infinitely many values while Q stays fixed, so the equality cannot hold at every x. Hence P = 0, and then Q = 0 as well. Only the zero coefficients survive an identity in x." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "4": {
+    "hints": [
+      "In a cube net, two squares separated by exactly one square in a straight line become opposite faces.",
+      "A drawn cube shows three faces meeting at one corner, so no two of them can be opposite; then check how the symbols are turned around that shared corner."
+    ],
+    "solution": [
+      { "type": "text", "text": "Two rules decide every option. First, fold the net mentally: faces that end up opposite can never be seen together, so any view showing such a pair is impossible. Second, the three visible faces must meet at one corner, and the symbols on them must keep the orientation they get from folding — a reflected arrangement is not a rotation." },
+      { "type": "text", "text": "Mark the opposite pairs of the net first, then test each cube for an illegal pair and for a mirrored symbol. Only the view in option A keeps both the adjacency and the orientation consistent." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "5": {
+    "hints": [
+      "The primes are arbitrary and need not be distinct, so p₁ = p₂ is allowed.",
+      "\"For all values\" dies on a single counterexample — test small primes in each option.",
+      "A prime has no factor except 1 and itself; look at what p₁p₂ factors into."
+    ],
+    "solution": [
+      { "type": "text", "text": "The primes can be chosen freely, so any statement of the form \"is prime\" must survive every choice. Two immediate failures: p₁ + p₂ = 2 + 3 = 5 is prime (A), p₁ + p₂ + 1 = 2 + 3 + 1 = 6 is not prime (C), and p₁p₂ + 1 = 2·7 + 1 = 15 is not prime (D)." },
+      { "type": "text", "text": "For B, p₁p₂ is divisible by both p₁ and p₂, and each is greater than 1, so the product has a proper factor and cannot be prime." },
+      { "type": "text", "text": "Answer: B." }
+    ]
+  },
+  "6": {
+    "hints": [
+      "\"Even if I had known\" is counterfactual: it describes a situation the speaker implies did not occur.",
+      "Separate what the sentence asserts from what it merely assumes as background."
+    ],
+    "solution": [
+      { "type": "text", "text": "The sentence concedes a hypothetical that the speaker says was not the case: had she known, she still would not have gone. So the background assumption is that Ramya did not know Josephine was in hospital. The sentence is silent about friendship (C) and about the cause of the hospital stay (D), so neither can be inferred." },
+      { "type": "text", "text": "Answer: B." }
+    ]
+  },
+  "7": {
+    "hints": [
+      "Compare IMAGE with its code letter by letter from the right: the last letter of the word becomes the first letter of the code.",
+      "After reversing, check the shift between IMAGE and FHBNJ — the same fixed shift must work for FIELD."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Word", "Reversed", "Code"], "rows": [["IMAGE", "EGAMI", "FHBNJ"], ["FIELD", "DLEIF", "EMFJG"], ["BEACH", "HCAEB", "IDBFC"]] },
+      { "type": "text", "text": "Each letter of the reversed word is moved one step forward in the alphabet: E→F, G→H, A→B, M→N, I→J, and D→E, L→M, E→F, I→J, F→G. Applying the same rule to HCAEB gives IDBFC, which is option B." },
+      { "type": "text", "text": "Answer: B." }
+    ]
+  },
+  "8": {
+    "hints": [
+      "Test one transition at a time: at i = 1, X moves 20 → 16 while the input is −4.",
+      "For Y the sign flips and the magnitude grows by |I| — that is multiplication, not addition."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Rule check", "i = 1", "i = 2", "i = 3"], "rows": [["X(i−1) + I(i)", "20 + (−4) = 16", "16 + 10 = 26", "26 + 15 = 41"], ["Y(i−1) · I(i)", "20 × (−4) = −80", "−80 × 10 = −800", "−800 × 15 = −12000"]] },
+      { "type": "text", "text": "Both columns reproduce the table for every i, so X accumulates by addition while Y accumulates by multiplication with the current input." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "9": {
+    "hints": [
+      "A rectangle's area is base × height: take PL as the base, then the height is the perpendicular distance from line MN (which passes through S) to PL.",
+      "Triangle PSL has two descriptions of its area: ½·PS·(distance of L from PS) and ½·PL·(that same height)."
+    ],
+    "solution": [
+      { "type": "math", "value": "[PSL]=\\tfrac12\\,PS\\cdot d(L,PS)=\\tfrac12\\cdot 2\\cdot 2=2", "display": true },
+      { "type": "text", "text": "Since MN is parallel to PL and passes through S, the height of rectangle PLMN over base PL is the distance from S to PL. Writing the area of triangle PSL with base PL gives the same product:" },
+      { "type": "math", "value": "[PSL]=\\tfrac12\\,PL\\cdot h=2 \\;\\Longrightarrow\\; PL\\cdot h=4", "display": true },
+      { "type": "text", "text": "The rectangle's area equals PL·h regardless of where L sits on QR." },
+      { "type": "text", "text": "Answer: D." }
+    ]
+  },
+  "10": {
+    "hints": [
+      "Five zones need at least four bridges before they can all be in one connected network.",
+      "With exactly four bridges the chosen segments must form a spanning tree of the zone graph: connected and free of cycles."
+    ],
+    "solution": [
+      { "type": "text", "text": "Model each zone as a vertex and each river segment as an edge joining the two zones it separates. Building a bridge on that segment selects the edge, and the zones become mutually reachable exactly when the selected edges connect all 5 vertices." },
+      { "type": "text", "text": "A connected graph on 5 vertices needs at least 4 edges, and 4 edges connect all of them only if they form a tree (no cycle, no isolated zone). So three bridges can never suffice, and among the four-bridge sets only the one where every zone borders at least one chosen segment, with no closed loop, works." },
+      { "type": "text", "text": "Answer: C." }
+    ]
+  },
+  "11": {
+    "hints": [
+      "Compute A² — the off-diagonal entries cancel.",
+      "Once A² is a scalar multiple of I, use A⁸ = (A²)⁴ and pull the scalar out of the power."
+    ],
+    "solution": [
+      { "type": "math", "value": "A^{2}=\\begin{pmatrix}5&0\\\\0&5\\end{pmatrix}=5I", "display": true },
+      { "type": "text", "text": "A power of a scalar matrix is the scalar raised to that power: (5I)⁴ = 5⁴I. Hence A⁸ = 625I, since the exponent 8 is four copies of A²." },
+      { "type": "text", "text": "Answer: C." }
+    ]
+  },
+  "12": {
+    "hints": [
+      "Integrate t ln t by parts, taking u = ln t and dv = t dt.",
+      "The lower limit is 1, where the antiderivative is not zero — its value cancels against the 1/4 on the right."
+    ],
+    "solution": [
+      { "type": "math", "value": "\\int t\\ln t\\,dt=\\frac{t^{2}}{2}\\ln t-\\frac{t^{2}}{4}", "display": true },
+      { "type": "math", "value": "\\left[\\frac{t^{2}}{2}\\ln t-\\frac{t^{2}}{4}\\right]_{1}^{x}=\\frac{x^{2}}{2}\\ln x-\\frac{x^{2}}{4}+\\frac14=\\frac14", "display": true },
+      { "type": "text", "text": "The constant cancels, leaving x²(2 ln x − 1) = 0. Since x > 1, x² ≠ 0, so ln x = 1/2 and x = √e." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "13": {
+    "hints": [
+      "Count edges: a full node contributes exactly two child edges, and a tree on n nodes has n − 1 edges.",
+      "Let I be the number of two-child nodes and L the leaves; then n = I + L and n − 1 = 2I."
+    ],
+    "solution": [
+      { "type": "math", "value": "n-1=2I \\;\\Longrightarrow\\; I=\\frac{n-1}{2}", "display": true },
+      { "type": "text", "text": "Every edge of the tree is a child edge of exactly one node, and only the I full nodes have child edges, two each. The formula also gives an integer only when n is odd, which is forced by n = 2I + 1." },
+      { "type": "text", "text": "Answer: B." }
+    ]
+  },
+  "14": {
+    "hints": [
+      "Multiply L² = L⁻¹ by L to get a small power of L equal to I.",
+      "Reduce the exponent 8 modulo the order you just found."
+    ],
+    "solution": [
+      { "type": "math", "value": "L^{3}=I,\\qquad M=L^{8}=L^{8\\bmod 3}=L^{2}=N", "display": true },
+      { "type": "text", "text": "So M − N is the zero matrix, and its determinant is 0. No size or invertibility assumption beyond L³ = I is needed." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "15": {
+    "hints": [
+      "Induction needs a base case plus a step that moves towards the cases you have not covered.",
+      "P(x) → P(x−1) walks downwards; starting at 0 or at 1000 it never crosses to the other side."
+    ],
+    "solution": [
+      { "type": "text", "text": "Option A is ordinary induction: from P(0) and the upward step you reach 1, then 2, and so on, covering every natural number. In B the step goes downwards from 0, so nothing above 0 is reached. In C the step goes downwards from 1000, covering only 0…1000. In D the step goes upwards from 1000, covering only 1000, 1001, …; nothing below 1000 is proved." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "16": {
+    "hints": [
+      "ARP answers the question \"which link-layer address belongs to this IP address?\".",
+      "A TCP segment has both a data field and an acknowledgement field, so one segment can serve both directions."
+    ],
+    "solution": [
+      { "type": "text", "text": "(i) is the definition of ARP, so it is true. (ii) is false: TCP piggybacks the acknowledgement of received data onto a segment that is itself carrying data in the reverse direction, which is exactly how full-duplex TCP avoids sending pure ACKs." },
+      { "type": "text", "text": "Answer: B." }
+    ]
+  },
+  "17": {
+    "hints": [
+      "Distance-vector routers relax edges repeatedly using distances learnt from neighbours.",
+      "Link-state routers first flood a map of the network, then compute one shortest-path tree from that map."
+    ],
+    "solution": [
+      { "type": "text", "text": "Distance vector is the distributed form of the Bellman-Ford relaxation, so (i)–(a). Link state runs Dijkstra on the topology each router has assembled, so (ii)–(b)." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "18": {
+    "hints": [
+      "The protocol field names the payload carried directly inside the IP datagram, not a port number.",
+      "One of these protocols is transported by UDP rather than sitting directly on IP."
+    ],
+    "solution": [
+      { "type": "text", "text": "ICMP uses protocol number 1, IGMP uses 2, and OSPF uses 89, so all three can appear in the IPv4 protocol field. RIP is an application-layer routing protocol carried in UDP (port 520); its identity is known from the UDP port, never from the IP protocol field." },
+      { "type": "text", "text": "Answer: D." }
+    ]
+  },
+  "19": {
+    "hints": [
+      "The loop stops at the source's terminating '\\0', which has moved two positions left relative to the destination.",
+      "Trace the last two source characters: they are read into positions that are still ahead of the write pointer."
+    ],
+    "solution": [
+      { "type": "code", "language": "text", "value": "a = \"@#Hello World!\"\ncopy from a+2 into a:  a[0..11] = \"Hello World!\"\na[12], a[13] keep their old values 'd', '!'\na[14] still '\\0'" },
+      { "type": "text", "text": "The two pointers stay two cells apart, so every read happens before that cell is overwritten and the copy is not corrupted. But writing stops at the '\\0' of the source, so the destination's terminator now sits at index 14 while the old characters at indices 12 and 13 remain inside the string: \"Hello World!d!\"." },
+      { "type": "text", "text": "Answer: D." }
+    ]
+  },
+  "20": {
+    "hints": [
+      "You do not need the maximum — only one element that is certainly smaller than something else.",
+      "A single comparison between two elements already produces one that cannot be the largest."
+    ],
+    "solution": [
+      { "type": "text", "text": "Compare the first two elements. The smaller of the two has a larger element in the list, so it is not the largest — one comparison suffices. Zero comparisons cannot suffice, because without comparing anything every element could still be the maximum." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "21": {
+    "hints": [
+      "Backpatching leaves jump targets empty and fills them in once the target is known, so code can be emitted before the target address exists.",
+      "Short-circuit Boolean code and if/while/for all need forward jumps whose targets are only known later."
+    ],
+    "solution": [
+      { "type": "text", "text": "Backpatching is precisely the one-pass technique for lists of incomplete jumps: a Boolean expression emits jumps with empty targets and records them in truelist/falselist, and the enclosing control statement patches those lists when its labels are known. The same mechanism handles the jumps of if, while and for. Both statements are therefore correct." },
+      { "type": "text", "text": "Answer: C." }
+    ]
+  },
+  "22": {
+    "hints": [
+      "S-attributed means every attribute is synthesized from the children; L-attributed also allows inherited values only from the parent or from left siblings.",
+      "Look for a rule that reads a right sibling's attribute — that single use breaks L-attributedness."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Rule", "Attribute use", "Verdict"], "rows": [["1", "A.i = B.i reads the right sibling", "neither S nor L"], ["2", "P.i from children, D.i from left sibling C", "L-attributed, not S"], ["3", "Q.i from both children only", "S-attributed and L-attributed"]] },
+      { "type": "text", "text": "Rule 1 defines attributes from a parent and from a right sibling, which L-attributed rules forbid and which no synthesized-only scheme allows. Rule 2 has one inherited attribute (D.i from C, on its left), so it is L but not S. Rule 3 uses only synthesized values, which satisfies both definitions." },
+      { "type": "text", "text": "Answer: C." }
+    ]
+  },
+  "23": {
+    "hints": [
+      "UDP contributes its own 8-byte header; IP fragments the whole UDP segment, not just the 7488 data bytes.",
+      "Each fragment's data must be a multiple of 8 bytes and at most 1480 bytes; the last one is short but still carries a 20-byte IP header."
+    ],
+    "solution": [
+      { "type": "math", "value": "7488+8=7496,\\qquad \\left\\lceil 7496/1480\\right\\rceil=6", "display": true },
+      { "type": "text", "text": "The first five fragments carry 1480 bytes of UDP data each, so 5 × 1480 = 7400 bytes are sent. The remainder is 96 bytes, giving a final fragment of 96 + 20 = 116 bytes including its IP header." },
+      { "type": "text", "text": "Answer: D." }
+    ]
+  },
+  "24": {
+    "hints": [
+      "Compare the power of deterministic and nondeterministic pushdown automata.",
+      "A DPDA can simulate a DFA by leaving its stack untouched."
+    ],
+    "solution": [
+      { "type": "text", "text": "Every regular language is accepted by a DFA, and a DPDA can imitate a DFA by ignoring its stack, so A holds. B fails because CFLs such as {ww^R} need nondeterministic guessing. C fails because NPDAs accept strictly more (the deterministic languages form DCFL ⊂ CFL). D fails because decidable languages include ones no PDA can accept." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "25": {
+    "hints": [
+      "Ask which property can be decided by an algorithm that always halts for every input grammar.",
+      "Emptiness of a CFG reduces to marking nonterminals that can derive a terminal string; equality and disjointness of CFLs cannot be decided."
+    ],
+    "solution": [
+      { "type": "text", "text": "Emptiness is decidable: repeatedly mark every nonterminal that has a production whose right side consists only of terminals or marked nonterminals. L(G) is empty exactly when the start symbol is never marked." },
+      { "type": "text", "text": "A and C ask for equality with a CFG, and B asks whether the intersection of two CFLs is empty; all three are undecidable for arbitrary CFGs (C is undecidable even against a regular language). Only D is decidable." },
+      { "type": "text", "text": "Answer: D." }
+    ]
+  },
+  "26": {
+    "hints": [
+      "Simulate only at arrival times 0, 1, 2 and 8; between arrivals the running process is never preempted.",
+      "At t = 2 compare the remaining times 8, 13 and 6; at t = 8 compare 8, 13 and 9.",
+      "Turnaround is completion time minus arrival time, not waiting time."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Process", "Arrival", "Burst", "Completion", "Turnaround"], "rows": [["P1", "0", "10", "16", "16"], ["P2", "1", "13", "38", "37"], ["P3", "2", "6", "8", "6"], ["P4", "8", "9", "25", "17"]] },
+      { "type": "text", "text": "P1 runs from 0; at t = 2 P3 has the shortest remaining time (6 against 8), so it preempts and finishes at 8. At t = 8, P1 (8) is shortest and finishes at 16; then P4 (9) finishes at 25 and P2 last at 38." },
+      { "type": "math", "value": "\\frac{16+37+6+17}{4}=\\frac{76}{4}=19", "display": true },
+      { "type": "text", "text": "Answer: D." }
+    ]
+  },
+  "27": {
+    "hints": [
+      "Check the invariant \"total money in the bank is unchanged\" after both transfers.",
+      "Both transactions read the same pre-state, so one write overwrote the other's effect — name that anomaly."
+    ],
+    "solution": [
+      { "type": "text", "text": "This is a lost update: the two transfers both read A = 11000, so the second debit overwrote the first instead of seeing it. That is a failure of isolation, because an uncommitted intermediate state was visible to the other transaction." },
+      { "type": "text", "text": "It is also a failure of consistency: B gained 20000 while A lost only 10000, so the total balance grew by 10000 and the sum-preserving rule was broken. Nothing shows a transaction stopping half-way (each debit/credit pair was applied), and there was no crash, so atomicity and durability are not the properties demonstrably violated." },
+      { "type": "text", "text": "Answer: B and C." }
+    ]
+  },
+  "28": {
+    "hints": [
+      "The ISA is the programmer-visible contract: what an instruction can name and what operations exist.",
+      "Cache size, cache levels and clock rate are implementation choices that can change without changing the instruction set."
+    ],
+    "solution": [
+      { "type": "text", "text": "The number of registers is visible to every instruction that names a register, so it is part of the ISA. The three cache properties and the clock frequency belong to the microarchitecture: two processors with the same ISA can differ in all of them and still run the same binaries." },
+      { "type": "text", "text": "Answer: D." }
+    ]
+  },
+  "29": {
+    "hints": [
+      "In an undirected graph DFS has no cross edges: every non-tree edge joins an ancestor and a descendant.",
+      "For BFS, an edge can only join vertices whose levels differ by at most 1, otherwise the deeper endpoint would have been discovered one layer earlier."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Statement", "Verdict", "Reason"], "rows": [["A", "false", "DFS can produce a long path where a shorter route exists"], ["B", "true", "undirected DFS creates only tree and back edges"], ["C", "true", "levels of the endpoints of any edge differ by at most 1"], ["D", "true", "both traversals reach exactly one component from each start"]] },
+      { "type": "text", "text": "For C, if the levels differed by 2 or more, BFS would have discovered the deeper vertex through the edge from the shallower one, giving a shorter distance." },
+      { "type": "text", "text": "Answer: B, C and D." }
+    ]
+  },
+  "30": {
+    "hints": [
+      "Write down which of the three closure properties each class really has.",
+      "CFL: union yes, complement no, intersection no; recursive and regular: all three."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Class", "Union", "Complement", "Intersection"], "rows": [["CFL", "yes", "no", "no"], ["Recursive", "yes", "yes", "yes"], ["Regular", "yes", "yes", "yes"]] },
+      { "type": "text", "text": "A pairs (i) with (a) correctly but (ii) with (b), which is false for recursive languages. B uses only true matches: CFL under complementation (no), recursive under union (yes), regular under intersection (yes). C uses CFL under complementation, recursive under intersection, regular under union — also all true. D claims regular languages are not closed under complementation, which is false." },
+      { "type": "text", "text": "Answer: B and C." }
+    ]
+  },
+  "31": {
+    "hints": [
+      "Simplify B: the term XȲ is already covered by Ȳ, so X̄ + Ȳ + XȲ collapses.",
+      "C contains all of A as one of its terms, and absorption removes the rest."
+    ],
+    "solution": [
+      { "type": "math", "value": "\\bar X+\\bar Y+X\\bar Y=\\bar X+\\bar Y(1+X)=\\bar X+\\bar Y=\\overline{XY}", "display": true },
+      { "type": "text", "text": "So B is the same function as A. In C the whole expression A already appears as a summand, and p + pq = p, so C also reduces to ¬(XY). D is different: at X = Y = 1 it gives 1, while ¬(XY) gives 0. Thus A, B and C all describe the circuit's NAND output, and D does not." },
+      { "type": "text", "text": "Answer: A, B and C." }
+    ]
+  },
+  "32": {
+    "hints": [
+      "Each Booth step inspects the pair (Q₀, Q₋₁) with Q₋₁ initialised to 0; an add or a subtract happens exactly when the pair's two bits differ.",
+      "That means one operation per run of 1s in Q — count the 0→1 and 1→0 boundaries, including the implicit 0 appended at the right."
+    ],
+    "solution": [
+      { "type": "text", "text": "Append 0 on the right of Q = 1010 0100 1010 1010 and scan adjacent bit pairs. A pair 10 triggers a subtraction, a pair 01 triggers an addition, and 00 or 11 triggers nothing." },
+      { "type": "table", "header": ["Pair", "Meaning", "Count"], "rows": [["10", "subtract M", "7"], ["01", "add M", "6"]] },
+      { "type": "text", "text": "The seven 10 pairs occur where a run of 1s ends and the six 01 pairs where one begins, giving 7 + 6 = 13 operations. The multiplicand's value does not affect the count — only the multiplier's bit pattern does." },
+      { "type": "text", "text": "Answer: 13." }
+    ]
+  },
+  "33": {
+    "hints": [
+      "Recognise Euclid's algorithm written with repeated subtraction instead of a mod operation.",
+      "Each pass replaces the larger value by the difference; the loop stops as soon as the two become equal."
+    ],
+    "solution": [
+      { "type": "math", "value": "\\gcd(126,105)=\\gcd(21,105)=\\gcd(21,84)=\\cdots=21", "display": true },
+      { "type": "text", "text": "Subtracting the smaller from the larger keeps the gcd unchanged, so the loop performs Euclid's algorithm and halts at x = y = gcd = 21, which is printed." },
+      { "type": "text", "text": "Answer: 21." }
+    ]
+  },
+  "34": {
+    "hints": [
+      "Each flip-flop halves the frequency, so four stages divide the input frequency by 2⁴.",
+      "The period at the last stage is therefore 16 times the input period."
+    ],
+    "solution": [
+      { "type": "math", "value": "T_{\\text{in}}=\\frac{64\\ \\mu s}{2^{4}}=4\\ \\mu s,\\qquad f_{\\text{in}}=\\frac{1}{4\\ \\mu s}=250\\ \\text{kHz}", "display": true },
+      { "type": "text", "text": "A 4-bit ripple counter is a chain of four divide-by-2 stages, so the output period grows by 2⁴ = 16 while the input clock period is what the question calls the counter's frequency." },
+      { "type": "text", "text": "Answer: 250." }
+    ]
+  },
+  "35": {
+    "hints": [
+      "Insert one key at a time, turning left when the key is smaller and right when it is larger than the current node.",
+      "Follow only the nodes on the search path of 19, and count links rather than nodes."
+    ],
+    "solution": [
+      { "type": "code", "language": "text", "value": "10 -> 15 -> 30 -> 20 -> 19\n   (19>10) (19>15) (19<30) (19<20)" },
+      { "type": "text", "text": "The path from the root 10 to the node 19 has four links, so the number of edges is 4." },
+      { "type": "text", "text": "Answer: 4." }
+    ]
+  },
+  "36": {
+    "hints": [
+      "Utilisation is transmission time divided by the whole cycle time; the cycle includes the frame plus the round trip of the acknowledgement.",
+      "Transmission time is frame size ÷ bit rate, and the propagation delay is counted twice."
+    ],
+    "solution": [
+      { "type": "math", "value": "T_t=\\frac{3000}{2000}=1.5\\ \\text{s},\\qquad U=\\frac{T_t}{T_t+2T_p}=\\frac{1.5}{1.5+0.2}", "display": true },
+      { "type": "text", "text": "The acknowledgement is negligibly small, so the idle time is only the two one-way propagation delays. U = 1.5/1.7 ≈ 0.8824, i.e. 88.24%." },
+      { "type": "text", "text": "Answer: A (88.23%)." }
+    ]
+  },
+  "37": {
+    "hints": [
+      "Every spanning tree of G has exactly n − 1 edges, so adding α raises every spanning tree's weight by the same amount.",
+      "A path's weight gains α per edge, so paths with different hop counts are shifted unequally."
+    ],
+    "solution": [
+      { "type": "math", "value": "w'(T)=w(T)+(n-1)\\alpha \\quad\\text{for every spanning tree }T", "display": true },
+      { "type": "text", "text": "Because the added term is identical for all spanning trees, the ordering by weight is unchanged, so every MST stays an MST. For shortest paths the added term is kα where k is the number of edges, so a two-edge route and a one-edge route move apart: a path that was shorter can become longer. MSTs are safe, shortest paths are not." },
+      { "type": "text", "text": "Answer: C." }
+    ]
+  },
+  "38": {
+    "hints": [
+      "Meld is cheap when there is no ordering to maintain and the boundary of the structure is already exposed.",
+      "An array heap has no pointers to splice, so the two arrays must be combined and then repaired."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Structure", "Meld", "Why"], "rows": [["P: doubly linked list", "Θ(1)", "link the tail of one to the head of the other"], ["Q: array min-heap", "Θ(n)", "concatenate the arrays, then heapify in linear time"], ["R: BST", "Θ(n)", "in-order traversal of both plus a linear merge"]] },
+      { "type": "text", "text": "The list keeps no order, so only two pointers change. The heap and the BST must preserve their ordering property across all n + n elements, which costs linear work in the worst case (and a heap cannot do better without a mergeable-heap structure)." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "39": {
+    "hints": [
+      "Add the field widths: tag + index + block offset gives the address width; a one-byte block means the offset is empty.",
+      "Cache size is one block per index value, not one block per memory address."
+    ],
+    "solution": [
+      { "type": "math", "value": "4+12+0=16\\ \\text{bits} \\;\\Rightarrow\\; 2^{16}=64\\ \\text{KB}", "display": true },
+      { "type": "text", "text": "The cache contains 2¹² blocks of one byte each, so its data storage is 4 KB. The tag bits are bookkeeping and are not counted in the block data size." },
+      { "type": "text", "text": "Answer: A (64 KB and 4 KB)." }
+    ]
+  },
+  "40": {
+    "hints": [
+      "List the short strings the grammar derives — with only four productions, the whole language is small.",
+      "After reading b then d, one item wants to reduce A → d while another wants to shift a; whether SLR fails depends on FOLLOW(A), not on the actual context."
+    ],
+    "solution": [
+      { "type": "text", "text": "The grammar derives exactly da, bdc, dc and bda. In the state reached after b·d the items are A → d· and S → bd·a. SLR reduces on the whole FOLLOW(A) = {a, c}, so on lookahead a it wants both to reduce and to shift — an SLR conflict." },
+      { "type": "text", "text": "With one symbol of lookahead the reduction A → d in that state is only valid when the next symbol is c (the context S → b·Ac). LALR(1) therefore keeps the reduction and the shift apart, so the grammar is LALR(1) but not SLR(1)." },
+      { "type": "text", "text": "Answer: C." }
+    ]
+  },
+  "41": {
+    "hints": [
+      "A bitonic array rises to a single peak and then falls, so each side of the peak is monotone.",
+      "Locate the peak with a binary search, then search the two monotone halves separately."
+    ],
+    "solution": [
+      { "type": "text", "text": "Compare the middle element with its neighbour to decide whether the middle lies on the rising or falling side; this finds the peak index in Θ(log n). Then one ordinary binary search on the non-decreasing part and one on the non-increasing part locate the element, again Θ(log n). Summing gives Θ(log n), and a comparison lower bound of Ω(log n) for n ordered positions makes this optimal." },
+      { "type": "text", "text": "Answer: D." }
+    ]
+  },
+  "42": {
+    "hints": [
+      "Check the three order axioms: reflexive, antisymmetric, transitive — pointwise ≤ inherits all of them.",
+      "A lattice needs a meet and a join for every pair; pointwise minimum and maximum supply them."
+    ],
+    "solution": [
+      { "type": "text", "text": "Reflexivity, antisymmetry and transitivity all hold coordinate by coordinate, so (F, ≼) is a partial order (B true). It is not symmetric: f ≼ g and g ≼ f force f = g, so A and D are false (an equivalence relation would need symmetry)." },
+      { "type": "text", "text": "For any two functions, h(x) = min(f(x), g(x)) and k(x) = max(f(x), g(x)) are again functions in F and are the greatest lower and least upper bounds, so every pair has a meet and a join: it is a lattice (C true)." },
+      { "type": "text", "text": "Answer: B and C." }
+    ]
+  },
+  "43": {
+    "hints": [
+      "Read the 1-cells and the don't-care (X) cells from the map; an X may be used to enlarge a group but never has to be covered.",
+      "Test an option by finding one cell where it is 0 while the map requires 1 — a single mismatch rejects it."
+    ],
+    "solution": [
+      { "type": "text", "text": "Group the 1s of the map: the four cells with x = 1, z = 1 form the group xz, and the remaining 1s lie in the ȳz̄ row. Option A is exactly those ȳz̄ cells (with w and x free) plus xz, so it covers the required 1s." },
+      { "type": "text", "text": "B and C each drop ȳz̄ cells that hold 1 on the map — B lacks both cells with w = 1, C lacks the cells with x = 1 — so both fail. Option D uses x̄z̄ + xz; in the cells where x̄z̄ and ȳz̄ differ the map carries X, so this smaller cover is valid too. A and D both represent F." },
+      { "type": "text", "text": "Answer: A and D." }
+    ]
+  },
+  "44": {
+    "hints": [
+      "Forward substitution solves LY = Q because L is unit lower triangular; back substitution then solves UX = Y.",
+      "Use det(P) = det(L)·det(U) and note det(L) = 1 for a unit triangular matrix."
+    ],
+    "solution": [
+      { "type": "text", "text": "A is the definition of solving by LU: PX = LUX = Q, so set UX = Y and first solve LY = Q. True." },
+      { "type": "text", "text": "B: P invertible means det(P) ≠ 0. Since det(P) = det(L)det(U) = det(U), U is invertible; L is unit lower triangular, so det(L) = 1 and L is invertible too. True." },
+      { "type": "text", "text": "C: P singular means det(U) = 0, and the determinant of a triangular matrix is the product of its diagonal entries, so some u_ii = 0. True. D is false: a unit lower triangular L is symmetric only in special cases, not whenever P is symmetric." },
+      { "type": "text", "text": "Answer: A, B and C." }
+    ]
+  },
+  "45": {
+    "hints": [
+      "A single pointer to the current minimum becomes stale the moment that record is popped.",
+      "Each record can remember the answer for the stack state at the time it was pushed."
+    ],
+    "solution": [
+      { "type": "text", "text": "With every record store a pointer to the smallest record below it (or to itself if it is smaller). PUSH compares the new key with the pointer of the record beneath and stores the winner — O(1). POP simply removes the top record, and the new top already carries the correct minimum for the remaining stack — O(1)." },
+      { "type": "text", "text": "B fails after the minimum is popped (the pointer must be recomputed). C needs an insertion into a sorted array, Θ(n). D needs heap repair after a pop, Θ(log n)." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "46": {
+    "hints": [
+      "Compute attribute closures to find each candidate key before judging the normal form.",
+      "3NF allows X → Y with X not a superkey only if every attribute of Y is prime."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Relation", "Key", "Prime attributes", "Violating FD"], "rows": [["R1", "AD", "A, D", "D → E (E is non-prime)"], ["R2", "C", "C", "A → D and A → B (A not a key)"]] },
+      { "type": "text", "text": "In R1, (AD)⁺ = ADE → ADEB → ADEBC, so AD is the key; D → E has a non-superkey left side and a non-prime right side, so 3NF fails. In R2, C⁺ = CABD, so C is the key; both A → D and A → B have a non-superkey determinant and non-prime dependents, so 3NF fails here as well." },
+      { "type": "text", "text": "Answer: C and D." }
+    ]
+  },
+  "47": {
+    "hints": [
+      "At each * compare the page actually evicted with what LRU and the frequency-based policies would choose.",
+      "At reference 4 the victim is 2, although 1 was used least recently; at reference 6 the victim is 1 just before it is needed again."
+    ],
+    "solution": [
+      { "type": "text", "text": "LRU is eliminated at reference 4: the pages in frames were last used 1 (position 1), 2 (position 2) and 3 (position 3), so LRU evicts 1, while the table evicts 2." },
+      { "type": "text", "text": "At reference 6 the frames hold 1, 4, 5 and the next uses are 4 at position 9, 5 at position 10, 1 at position 11 — page 1 is needed farthest in the future and is the one evicted. Later, page 5 is evicted although page 1 has the highest frequency, which rules out MFU; LFU also disagrees with the counts. The victims consistently match \"evict the page whose next use is farthest away\"." },
+      { "type": "text", "text": "Answer: D." }
+    ]
+  },
+  "48": {
+    "hints": [
+      "Build the wait-for graph: process → the resource it claims → the process holding that resource.",
+      "Two cycles exist in this graph, and they share one process; removing a process outside that intersection leaves the other cycle intact."
+    ],
+    "solution": [
+      { "type": "code", "language": "text", "value": "Cycle 1: P1 -> R2 -> P2 -> R3 -> P3 -> R1 -> P1\nCycle 2: P2 -> R4 -> P4 -> R2 -> P2" },
+      { "type": "text", "text": "P1 waits for R2 (held by P2); P2 waits for R3 (held by P3); P3 waits for R1 (held by P1). Separately P2 also waits for R4, held by P4, and P4 waits for R2, which P2 holds." },
+      { "type": "text", "text": "Aborting P1 breaks only the first cycle, and aborting P3 likewise, because P2 and P4 still deadlock. P2 belongs to both cycles, and killing P1 together with P4 removes both, so only those two options make the system deadlock free." },
+      { "type": "text", "text": "Answer: C and D." }
+    ]
+  },
+  "49": {
+    "hints": [
+      "Decode each pattern: sign bit, 8-bit biased exponent (bias 127), then a mantissa with an implicit leading 1.",
+      "All three values turn out to be small multiples of 3, so the four statements are pure arithmetic checks."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Register", "Sign", "Exponent field", "Value"], "rows": [["X = 0xC1100000", "1 → negative", "1000 0010 → e = 3", "−1.001 × 2³ = −9"], ["Y = 0x40C00000", "0", "1000 0001 → e = 2", "+1.1 × 2² = 6"], ["Z = 0x41400000", "0", "1000 0010 → e = 3", "+1.1 × 2³ = 12"]] },
+      { "type": "math", "value": "4(-9+6)+12=0,\\quad 2(6)-12=0,\\quad 4(-9)+3(12)=0", "display": true },
+      { "type": "text", "text": "A, B and C each evaluate to zero. D asks for −9 + 6 + 12 = 9, which is not zero, so it is false." },
+      { "type": "text", "text": "Answer: A, B and C." }
+    ]
+  },
+  "50": {
+    "hints": [
+      "Use the consensus theorem XY + X̄Z + YZ = XY + X̄Z; the third term is redundant.",
+      "For D, complement the whole product first: De Morgan turns it into a sum of complemented factors, then absorb pairs."
+    ],
+    "solution": [
+      { "type": "math", "value": "AB+\\bar AC+BC=AB+\\bar AC \\quad\\text{(consensus)}", "display": true },
+      { "type": "math", "value": "(A+C)(\\bar A+B)=AB+\\bar AC+BC=AB+\\bar AC", "display": true },
+      { "type": "text", "text": "For D, complementing gives ĀBD + C̄D̄ + AC̄D̄ + ĀB̄D, which absorbs to ĀD + C̄D̄, so D is correct. A fails: at A = 1, B = 0, C = 1 its left side is 1 while the right side BC + B̄C̄ + ĀB̄ = 0." },
+      { "type": "text", "text": "Answer: B, C and D." }
+    ]
+  },
+  "51": {
+    "hints": [
+      "For LL(1) the alternatives of one nonterminal must have disjoint FIRST sets; look at S in both grammars.",
+      "For ambiguity, parse \"if b then if b then c else c\" and see whether the else can attach to either if."
+    ],
+    "solution": [
+      { "type": "text", "text": "In both grammars S has the alternatives S → if E then S and S → … where the second can itself begin with if (G1 directly, G2 through M). The FIRST sets overlap, so a top-down parser cannot choose — neither grammar is LL(1)." },
+      { "type": "text", "text": "Both are also ambiguous. G2 still allows S → if b then S followed by S → M → if b then M else S (else with the inner if), and also S → M with M → if b then M else S (else with the outer if). G1 has exactly the classic dangling-else pair of trees." },
+      { "type": "text", "text": "Answer: C and D." }
+    ]
+  },
+  "52": {
+    "hints": [
+      "A language is regular when membership depends on finitely many counters such as residues, not on comparing two unbounded counts.",
+      "In B, intersecting with {a,b}* removes every string that needs a c, so work out what strings remain."
+    ],
+    "solution": [
+      { "type": "text", "text": "A is a*b*, regular. C tracks #a mod 7 and #b mod 9, a product of 7 and 9 states, so regular." },
+      { "type": "text", "text": "In B a string of {a,b}* can only match if m − n = 0, leaving {aⁿbⁿ}, which needs unbounded counting and is not regular. In D the residue condition still allows #a to grow without bound while #a = #b is required, again an equality of two counts: not regular." },
+      { "type": "text", "text": "Answer: A and C." }
+    ]
+  },
+  "53": {
+    "hints": [
+      "Build a precedence graph: for every pair of conflicting operations on one item, draw an edge from the earlier transaction to the later one.",
+      "The schedule is conflict serializable exactly when that graph has no cycle; check both conflicts on X carefully."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Schedule", "Edges", "Verdict"], "rows": [["A", "R1(X) before W2(X): T1→T2; later R1(X) after W2(X): T2→T1", "cycle"], ["B", "W2(X) before R1(X); W2(Y) before W1(Y): both T2→T1", "acyclic"], ["C", "R1(X), W1(Y) before W2(X), W2(Y), but the second R1(X) follows W2(X)", "cycle"], ["D", "W1(Y) before W2(Y): T1→T2; W2(X) before R1(X): T2→T1", "cycle"]] },
+      { "type": "text", "text": "Only B has all conflicts pointing the same way, so it is equivalent to the serial order T2 then T1. In A and C the transaction reads X both before and after T2 writes it; in D the two items give opposite edges." },
+      { "type": "text", "text": "Answer: B." }
+    ]
+  },
+  "54": {
+    "hints": [
+      "The outer query must return a student exactly when at least one Enrolled row matches that student and course 1470.",
+      "EXISTS and a scalar COUNT both express existence; check whether SIZEOF is SQL, and what NATURAL JOIN joins on."
+    ],
+    "solution": [
+      { "type": "text", "text": "A is a correlated EXISTS: it is true for a student when a matching enrolment row exists, which is exactly the requirement. C does the same with COUNT(*) > 0. B uses SIZEOF, which is not an SQL operator, so it is not valid SQL." },
+      { "type": "text", "text": "D joins Students and Enrolled on their common attribute rollno (NATURAL JOIN uses all common column names) and filters courseno = 1470, so it returns the required names." },
+      { "type": "text", "text": "Answer: A, C and D." }
+    ]
+  },
+  "55": {
+    "hints": [
+      "A miss in L1 costs an L2 access; a miss in L2 then adds the main-memory transfer time on top.",
+      "Only 10% of accesses reach L2, and only 20% of those reach main memory."
+    ],
+    "solution": [
+      { "type": "math", "value": "\\text{AMAT}=1+0.1\\left(10+0.2\\times 100\\right)=1+0.1(30)=4", "display": true },
+      { "type": "text", "text": "The L1 access always costs 1 ns. A tenth of the accesses miss and pay the 10 ns L2 penalty; a fifth of those miss again and pay 100 ns for the memory transfer. The nested product keeps the second-level penalty from being paid on all L1 misses." },
+      { "type": "text", "text": "Answer: 4.0 ns." }
+    ]
+  },
+  "56": {
+    "hints": [
+      "The clock period is set by the slowest stage plus one inter-stage latch delay.",
+      "For a k-stage pipeline, n instructions take (k + n − 1) cycles, not n·k cycles."
+    ],
+    "solution": [
+      { "type": "math", "value": "T=(250+10)\\ \\text{ns}=260\\ \\text{ns},\\qquad (5+1000-1)\\times 260=1004\\times 260=261040\\ \\text{ns}", "display": true },
+      { "type": "text", "text": "The first instruction needs five cycles to fill the pipeline (the 1000th finishes one cycle after the 999th), so 1004 cycles in all. Converting gives 261.04 µs." },
+      { "type": "text", "text": "Answer: 261.04." }
+    ]
+  },
+  "57": {
+    "hints": [
+      "Insert 23 into leaf C: it then holds five keys, so it splits and the smallest key of the new right leaf is copied up.",
+      "That copy makes B overflow; follow where the middle key of B goes and which node ends up directly above 25*."
+    ],
+    "solution": [
+      { "type": "text", "text": "Leaf C becomes (20, 22, 23, 25, 26), which is over the limit of four keys. It splits into (20, 22) and (23, 25, 26), and 23 is copied into the parent B, which becomes (7, 19, 23, 33, 44)." },
+      { "type": "text", "text": "B now has five keys and splits around its median 23, which moves up to the root. The right half (33, 44) becomes the parent of the leaf (23, 25, 26), and its smallest key is 33." },
+      { "type": "text", "text": "Answer: 33." }
+    ]
+  },
+  "58": {
+    "hints": [
+      "Write the address as | outer index b | inner index | page offset | and make the three widths add to 32.",
+      "One page holds 4096/8 = 512 inner entries, so the inner index is 9 bits and the page offset 12 bits."
+    ],
+    "solution": [
+      { "type": "math", "value": "\\underbrace{b}_{\\text{outer}}+\\underbrace{9}_{512\\text{ entries}}+\\underbrace{12}_{4096\\text{ B}}=32 \\;\\Longrightarrow\\; b=11", "display": true },
+      { "type": "text", "text": "The inner page table is itself one page, so it has 4096/8 = 2⁹ entries and needs 9 index bits. The page offset is log₂ 4096 = 12 bits, which leaves 11 bits for the outer index." },
+      { "type": "text", "text": "Answer: 11." }
+    ]
+  },
+  "59": {
+    "hints": [
+      "The two passes are the standard double sweep: BFS from any vertex, then BFS again from the farthest vertex found.",
+      "On a tree the second BFS distance is the longest path in the tree, i.e. its diameter."
+    ],
+    "solution": [
+      { "type": "text", "text": "The first BFS picks a vertex u at maximum distance from an arbitrary start; in a tree such a vertex is always an endpoint of some longest path. Running BFS from u then reaches a vertex z at the other end, so the reported distance is the tree's diameter — the maximum number of edges on any path." },
+      { "type": "text", "text": "Read the tree in the figure by counting edges along its longest path; the algorithm returns that edge count. For the given tree the longest path spans 6 edges." },
+      { "type": "text", "text": "Answer: 6." }
+    ]
+  },
+  "60": {
+    "hints": [
+      "Make the state the current residue of prod(x) mod 7; reading a symbol multiplies the residue by that symbol.",
+      "prod(ε) = 1 is the start state, and a product of nonzero residues is never 0 mod 7 because 7 is prime."
+    ],
+    "solution": [
+      { "type": "text", "text": "The DFA state is r = prod(x) mod 7, with start state 1. From 1 the symbols multiply by 2, 3 or 4 (and 1 changes nothing); since 3 is a primitive root mod 7, its powers 3, 2, 6, 4, 5, 1 visit all six nonzero residues. Residue 0 is unreachable, so at most 6 states are needed." },
+      { "type": "text", "text": "All six are necessary: for residues r ≠ s choose a string w with prod(w) = 2·r⁻¹ mod 7. Then r·prod(w) = 2 (accept) while s·prod(w) = 2·s·r⁻¹ ≠ 2, so the two states are distinguished. The minimum DFA has 6 states." },
+      { "type": "text", "text": "Answer: 6." }
+    ]
+  },
+  "61": {
+    "hints": [
+      "Total cycles = Σ(CPI × count) over the four instruction types; average clock period = total time ÷ total cycles.",
+      "Use each count with its own CPI before adding — the counts alone do not give the cycle total."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Type", "CPI × count", "Cycles"], "rows": [["Branch", "2 × 2.25", "4.5 × 10⁸"], ["Load", "5 × 1.20", "6.0 × 10⁸"], ["Store", "4 × 1.65", "6.6 × 10⁸"], ["Arithmetic", "3 × 1.30", "3.9 × 10⁸"]] },
+      { "type": "math", "value": "\\text{cycles}=2.1\\times 10^{9},\\qquad T_c=\\frac{6.3}{2.1\\times 10^{9}}=3\\ \\text{ns}", "display": true },
+      { "type": "text", "text": "Answer: 3.0." }
+    ]
+  },
+  "62": {
+    "hints": [
+      "Track two things separately: where ptr points, and what value arr[1] holds after each statement.",
+      "(*ptr)++ changes an array cell; ptr++ moves the pointer. The variable a keeps the value read before the increment."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Statement", "Effect"], "rows": [["ptr = &arr[0] + 1", "ptr → arr[1], which holds 50"], ["a = *ptr", "a = 50"], ["(*ptr)++", "arr[1] becomes 51"], ["ptr++", "ptr → arr[2], which holds 10"]] },
+      { "type": "math", "value": "a+(\\ast ptr)+arr[1]=50+10+51=111", "display": true },
+      { "type": "text", "text": "Answer: 111." }
+    ]
+  },
+  "63": {
+    "hints": [
+      "Evaluate inside out: f runs first and g is applied to its result.",
+      "f(n) = 2n + 10, so the outer g adds another 10 — the double call contributes 2n + 20."
+    ],
+    "solution": [
+      { "type": "math", "value": "g(f(n))=f(n)+10=(2n+10)+10=2n+20", "display": true },
+      { "type": "text", "text": "The loop runs for n = 1 and n = 2 only (n < 3), giving 22 + 24 = 46." },
+      { "type": "text", "text": "Answer: 46." }
+    ]
+  },
+  "64": {
+    "hints": [
+      "Compare coefficients: both the sum and the product of the roots must survive squaring both roots.",
+      "The product equation forces αβ ∈ {0, 1}; with αβ = 1 the sum equation becomes s = s² − 2."
+    ],
+    "solution": [
+      { "type": "math", "value": "\\alpha+\\beta=\\alpha^{2}+\\beta^{2},\\qquad \\alpha\\beta=(\\alpha\\beta)^{2}\\Rightarrow \\alpha\\beta\\in\\{0,1\\}", "display": true },
+      { "type": "table", "header": ["αβ", "Sum condition", "Polynomials", "Equal roots?"], "rows": [["0", "β = β² so β ∈ {0,1}", "x², x(x−1)", "x² only"], ["1", "s² − s − 2 = 0 so s = 2 or −1", "(x−1)², x²+x+1", "(x−1)² only"]] },
+      { "type": "text", "text": "With αβ = 1 and s = −1 the roots are the two primitive cube roots of unity, ω and ω², which are distinct; s = 2 gives the repeated root 1. So the set has four polynomials and two of them have equal roots." },
+      { "type": "math", "value": "P=\\frac{2}{4}=0.5", "display": true },
+      { "type": "text", "text": "Answer: 0.5." }
+    ]
+  },
+  "65": {
+    "hints": [
+      "Condition on the cut position U: whether 0.4 falls in the left or the right piece depends on U < 0.4 or U > 0.4.",
+      "For U < 0.4 the piece containing 0.4 is (U, 1) with length 1 − U; for U > 0.4 it is (0, U) with length U."
+    ],
+    "solution": [
+      { "type": "math", "value": "E[L]=\\int_{0}^{0.4}(1-u)\\,du+\\int_{0.4}^{1}u\\,du", "display": true },
+      { "type": "math", "value": "=\\left[u-\\frac{u^{2}}{2}\\right]_{0}^{0.4}+\\left[\\frac{u^{2}}{2}\\right]_{0.4}^{1}=0.32+0.42=0.74", "display": true },
+      { "type": "text", "text": "The first case occurs with probability 0.4 and averages length 0.8, the second with probability 0.6 and averages length 0.7, and the weighted sum is 0.74." },
+      { "type": "text", "text": "Answer: 0.74." }
+    ]
+  }
+}

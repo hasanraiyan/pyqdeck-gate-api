@@ -1,60 +1,1707 @@
 {
   "1": {
     "hints": [
-      "The choice between a, an and the depends on two things: whether the noun is mentioned for the first time, and the sound that follows the blank — not the spelling.",
-      "For each blank, first decide whether the noun is new or already known, then listen to the first sound of the next word.",
-      "\"University\" begins with the consonant sound /j/, and the h in \"honorable\" is silent, so that word begins with a vowel sound."
+      "The article depends on the sound that begins the next word, not on its spelling.",
+      "Three words, three sounds: a consonant, the consonant sound /juː/, and a silent h."
     ],
     "solution": [
-      { "type": "markdown", "text": "**Step 1 — Understand what is being tested.** Three blanks stand before *younger brother*, *university* and *honorable man*. The article depends on two things: whether the noun is mentioned for the first time (a/an versus the) and whether the next word starts with a vowel sound or a consonant sound (an versus a)." },
-      { "type": "markdown", "text": "**Step 2 — State the rules.** A singular countable noun mentioned for the first time takes **a** before a consonant sound and **an** before a vowel sound. **The** points to something already known to the reader. What matters is the sound, not the letter: *a university* (/j/ sound) but *an hour* (silent h)." },
-      { "type": "markdown", "text": "**Step 3 — Apply the rules to each blank.**\n- *younger brother*: first mention, begins with the consonant /j/ sound → **a**.\n- *university*: first mention, begins with the consonant /j/ sound → **a**, not \"an\".\n- *honorable man*: first mention; the h is silent, so the word begins with the vowel sound /ɒ/ → **an**." },
-      { "type": "markdown", "text": "**Step 4 — Check the sentence.** \"Ravi had a younger brother who taught at a university. He was widely regarded as an honorable man.\" Every article matches the sound of the word after it, so the sequence is a; a; an." },
-      { "type": "text", "text": "Therefore the correct option is A." }
+      {
+        "type": "text",
+        "text": "younger starts with a consonant sound, so it takes a. university starts with the consonant sound /juː/ (you-niversity), so it also takes a. honourable begins with a silent h, so its first sound is the vowel o and it takes an. That gives a younger brother, a university, an honourable man."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A (a; a; an)."
+      }
     ]
   },
   "2": {
     "hints": [
-      "The word describes a decision, so its meaning comes from the contrast the sentence draws between two time scales.",
-      "Replace the word with each option and keep only the one that leaves the sentence's meaning unchanged: sacrificing long-term stability for short-term gains.",
-      "Three options describe long-term thinking; the sentence needs the opposite — being unable to see far ahead."
+      "myopic is a medical word about eyesight; work out what it suggests about seeing the future."
     ],
     "solution": [
-      { "type": "markdown", "text": "**Step 1 — Understand the question.** We must replace *myopic* with the option that keeps the sentence's meaning: the CEO's decision sacrificed long-term stability to gain short-term benefits." },
-      { "type": "markdown", "text": "**Step 2 — Establish the meaning from context.** *Myopic* literally means near-sighted. Applied to a decision, it means unable to look far ahead — choosing an immediate gain over a lasting one. The contrast with *long-term stability* fixes that meaning." },
-      { "type": "markdown", "text": "**Step 3 — Test each option in context.**\n- *visionary*, *progressive* and *innovative* describe people or ideas that look forward, which is the opposite of what the sentence says; they would reverse its meaning.\n- *shortsighted* means unable to see far ahead, which is exactly the quality being criticised." },
-      { "type": "markdown", "text": "**Step 4 — Verify by substitution.** \"...was considered shortsighted because it sacrificed long-term stability...\" reads naturally and keeps the cause-and-effect. The other three make the sentence contradict itself." },
-      { "type": "text", "text": "Therefore the correct option is B." }
+      {
+        "type": "text",
+        "text": "Myopia is near-sightedness: a myopic person sees what is close but not what is far away. Applied to a decision, myopic means looking only at short-term gains and ignoring long-term effects. The sentence itself explains the word with sacrificed long-term stability to accommodate short-term gains, so shortsighted fits exactly. Visionary, progressive and innovative all mean the opposite."
+      },
+      {
+        "type": "text",
+        "text": "Answer: B (shortsighted)."
+      }
     ]
   },
   "3": {
     "hints": [
-      "Correcting one student's marks changes the total by a fixed amount, and that change is then shared by every student in the class.",
-      "Start from Average = Total / n. Only the total changes, so the rise in the average equals the change in the total divided by n.",
-      "The total rises by 42 − 24 = 18 and the average rises by 31.4 − 30.8 = 0.6; combine those two facts to find n."
+      "Correcting 24 to 42 adds 18 marks to the class total.",
+      "That extra total is shared equally by all n students, which is why the average moves by only 0.6."
     ],
     "solution": [
-      { "type": "markdown", "text": "**Step 1 — Understand the question.** One student's marks were recorded as 24 instead of 42. Correcting them raises the class average from 30.8 to 31.4. Given: the wrong marks 24, the actual marks 42, the old average 30.8 and the new average 31.4. Find: the number of students n." },
-      { "type": "markdown", "text": "**Step 2 — Relate the change in total to the change in average.** The average is the total marks divided by the number of students. Only one student's marks change, so the total rises by 42 − 24 = 18 while n stays the same. That extra 18 is spread over n students, so the average rises by 18/n." },
-      { "type": "math", "value": "\\text{Average} = \\frac{\\text{total}}{n} \\quad\\Rightarrow\\quad \\frac{18}{n} = 31.4 - 30.8 = 0.6", "display": true },
-      { "type": "markdown", "text": "**Step 3 — Solve for n.** From 18/n = 0.6, we get n = 18 / 0.6 = 30." },
-      { "type": "markdown", "text": "**Step 4 — Verify.** With 30 students, an 18-mark increase raises the average by 18/30 = 0.6, exactly the stated change. The other options would give 18/25 = 0.72, 18/28 ≈ 0.64 and 18/32 ≈ 0.56, none of which match." },
-      { "type": "text", "text": "Therefore the correct option is C: 30 students." }
+      {
+        "type": "math",
+        "value": "0.6=\\frac{42-24}{n}=\\frac{18}{n}\\quad\\Rightarrow\\quad n=30",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "The average rose from 30.8 to 31.4, i.e. by 0.6 marks per student."
+      },
+      {
+        "type": "text",
+        "text": "Answer: C (30)."
+      }
     ]
   },
   "4": {
     "hints": [
-      "Draw the relationships as a tree: R above Q, Q above S and T, and mark each person's gender from the wording.",
-      "For each statement, follow the links one at a time. A statement that says \"only one\" needs direct evidence from the clues, not just silence.",
-      "\"Sister of S\" makes T a daughter of Q as well, and P, being Q's brother, is a brother of the parent of S and T."
+      "Draw the tree downwards from R: R is Q's mother, and S and T are Q's daughters.",
+      "A brother of Q is the uncle of Q's children, and statements about how many sons or daughters someone has need evidence."
     ],
     "solution": [
-      { "type": "markdown", "text": "**Step 1 — Understand the question and draw the tree.** From the clues:\n- P is the brother of Q → P is male and is Q's sibling.\n- R is the mother of Q → R is female and sits one level above Q.\n- S is the daughter of Q → Q is a parent of S, and S is female.\n- T is the sister of S → T is female and, since sisters share parents, T is also a child of Q.\nThe tree is R → Q → (S, T), with P beside Q." },
-      { "type": "markdown", "text": "**Step 2 — Check statement (1): R is the grandmother of S.** R is the mother of Q, and Q is the parent of S. A parent's mother is the grandmother, so (1) is true, whichever gender Q has." },
-      { "type": "markdown", "text": "**Step 3 — Check statement (2): P is the uncle of S and T.** P is the brother of Q, who is the parent of S and T. A brother of one's parent is one's uncle, so P is the uncle of both. This uses the fact that T is also Q's child, which follows from T being S's sister. Statement (2) is true." },
-      { "type": "markdown", "text": "**Step 4 — Check statements (3) and (4).**\n- (3) *R has only one son*: we know P is a son of R, but nothing says whether Q is a son or whether R has other children. The count is not established, so (3) is not supported.\n- (4) *Q has only one daughter*: S and T are both daughters of Q, so Q has at least two daughters. (4) is false." },
-      { "type": "markdown", "text": "**Step 5 — Verify against the options.** Only (1) and (2) are true. Option B wrongly includes (3), while C and D depend on (3) or (4), so only A fits." },
-      { "type": "text", "text": "Therefore the correct option is A." }
+      {
+        "type": "markdown",
+        "text": "- **(1) true:** R is Q's mother and Q is S's parent, so R is S's grandmother.\n- **(2) true:** P is Q's brother, hence the uncle of Q's children S and T.\n- **(3) not forced:** R has at least one son (P), but the data says nothing about other sons.\n- **(4) false:** S and T are both daughters of Q."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A (both (1) and (2) are true)."
+      }
+    ]
+  },
+  "5": {
+    "hints": [
+      "The compass fixes the directions: up is north, right is east, down is south.",
+      "A building is south-east of another if it is both to the right and below it."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "The Physics Lab sits in the upper-left block and the Chemistry Lab in the lower-right block, so the Chemistry Lab is to the right of and below the Physics Lab, i.e. to its south-east. The Library is due west of the Canteen (same level, so not north-west); the Hospital is roughly above the Chemistry Lab, not east of it; and the Classrooms are diagonally across the crossing from the Canteen."
+      },
+      {
+        "type": "text",
+        "text": "Answer: C."
+      }
+    ]
+  },
+  "6": {
+    "hints": [
+      "Only one option restates a comparison that literally appears in the passage.",
+      "Check what the author planned to write about, and what he says about the age of epics."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "The passage calls the pocket-knife the type of all human tools, the infant of the sword — exactly option C. A turns reflected how primeval and poetical into a physical mirror. B confuses the planned book of poems about pocket contents with epics. D says the age of the great epics is past, not that epics are too inconvenient to write."
+      },
+      {
+        "type": "text",
+        "text": "Answer: C."
+      }
+    ]
+  },
+  "7": {
+    "hints": [
+      "ST is parallel to QR, so triangles PST and PQR share the angle at P and are similar.",
+      "The height of PST is half the height of PQR. What does a similarity ratio of 1/2 do to areas?"
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "\\frac{[PST]}{[PQR]}=\\left(\\frac12\\right)^2=\\frac14\\quad\\Rightarrow\\quad [SQRT]=\\frac34[PQR]",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "So the required ratio is (1/4)/(3/4) = 1/3."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A."
+      }
+    ]
+  },
+  "8": {
+    "hints": [
+      "Choose which of the three throws shows the 6; the other two throws must show a non-6.",
+      "The throws are independent, so the probabilities multiply."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "3\\times\\frac16\\times\\left(\\frac56\\right)^2=\\frac{75}{216}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Three positions for the single 6, and each pattern has probability (1/6)(5/6)²."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A."
+      }
+    ]
+  },
+  "9": {
+    "hints": [
+      "Unfolding is folding in reverse: every crease reflects the holes to the other side of that line.",
+      "A valid pattern must therefore be mirror-symmetric about each crease, and the number of holes must double at each unfold."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "Reflect the cut pattern across the last crease, then across the previous one. Candidates that are not mirror images about a crease line, or that contain the wrong number of holes, cannot come from this folding. Only option A reproduces every reflected copy in the right place."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A."
+      }
+    ]
+  },
+  "10": {
+    "hints": [
+      "Scoops of the same flavour are identical and the order of purchase does not matter — this is a stars-and-bars count.",
+      "Let x₁, …, x₄ be the scoops of each flavour; they must satisfy x₁ + x₂ + x₃ + x₄ = 3 with each xᵢ ≥ 0."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "\\binom{3+4-1}{4-1}=\\binom{6}{3}=20",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Answer: B (20)."
+      }
+    ]
+  },
+  "11": {
+    "hints": [
+      "The processor checks for interrupts at an instruction boundary, so the instruction already being executed is not abandoned halfway."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "When the interrupt arrives, the processor first finishes the present instruction (iii). It then saves the program counter so it can resume later (i), and only then loads the program counter with the start address of the ISR (ii)."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A ((iii), (i), (ii))."
+      }
+    ]
+  },
+  "12": {
+    "hints": [
+      "Ask which later phases still need variable names, types and scopes.",
+      "Code generation must resolve every identifier, long after parsing has finished."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "The symbol table is created during lexical analysis and is consulted by the parser, semantic analyser and code generator. It records scope and type information and can be implemented with a hash table or a binary search tree. So statement C, that it is not required after parsing, is false."
+      },
+      {
+        "type": "text",
+        "text": "Answer: C."
+      }
+    ]
+  },
+  "13": {
+    "hints": [
+      "Live variable analysis answers which values will still be used later, and that is exactly what a register allocator must know."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "A variable is live at a point if some later path reads it before redefining it. Two variables that are live at the same time cannot share a register, so liveness drives register assignment. Strength reduction and constant folding are local rewrites that do not need liveness, and run-time call management is not an optimisation."
+      },
+      {
+        "type": "text",
+        "text": "Answer: B."
+      }
+    ]
+  },
+  "14": {
+    "hints": [
+      "Only the page-number part of the logical address indexes the page table.",
+      "Page size 2048 = 2¹¹ leaves 32 − 11 bits for the page number."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "2^{32-11}=2^{21}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "One entry is needed per virtual page."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A (2²¹)."
+      }
+    ]
+  },
+  "15": {
+    "hints": [
+      "When a transaction aborts, every transaction that read a value it wrote must also abort — this is cascading rollback.",
+      "T1 wrote Y; see which transactions read Y after that write."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "T1 writes Y. Later T2 performs R2(Y) and T3 performs R3(Y), so both read a value that T1 never committed. When T1 aborts, that value is invalid, so both T2 and T3 must be rolled back."
+      },
+      {
+        "type": "text",
+        "text": "Answer: C (both T2 and T3)."
+      }
+    ]
+  },
+  "16": {
+    "hints": [
+      "Routing is a network-layer job and framing is a data-link job.",
+      "Host-to-host delivery is the transport layer's responsibility."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "Network layer (a) performs packet routing (I); transport layer (b) provides host-to-host communication (III); data-link layer (c) handles framing and error handling (II)."
+      },
+      {
+        "type": "text",
+        "text": "Answer: B ((a)-(I), (b)-(III), (c)-(II))."
+      }
+    ]
+  },
+  "17": {
+    "hints": [
+      "f∘g being onto only says that every element of C is reached; it says nothing about elements of B that no a maps to.",
+      "Try the smallest example: |A| = |C| = 1 and |B| = 2."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "If f(g(a)) hits every c ∈ C, then in particular f is onto, because every c is the image of g(a). But g only needs to hit enough of B for f to cover C: some b ∈ B may be unused, so g need not be onto, and two different a's may map to the same b, so g need not be one-to-one."
+      },
+      {
+        "type": "text",
+        "text": "Answer: D."
+      }
+    ]
+  },
+  "18": {
+    "hints": [
+      "T is a subgraph of G, so every path in T is also a path in G.",
+      "Can G contain a shorter route between u and v that uses edges outside T?"
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "Any path in T is available in G, so the shortest G-distance can only be smaller or equal: d₁(u, v) ≤ d₂(u, v). Strict inequality is possible — for a triangle with tree edges of weight 5 and 5 and a non-tree edge of weight 1, the tree path costs 10 while G offers the direct edge."
+      },
+      {
+        "type": "text",
+        "text": "Answer: B (d₁ ≤ d₂)."
+      }
+    ]
+  },
+  "19": {
+    "hints": [
+      "The two S-productions are independent cases; handle them separately.",
+      "A generates a run of a's and B generates a run of b's, while the aa and bb in the S-rules are fixed."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "S → aaB gives exactly two a's followed by one or more b's: a²bⁿ with n ≥ 1. S → Abb gives one or more a's followed by exactly two b's: aⁿb² with n ≥ 1. The language is the union of these two families."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A."
+      }
+    ]
+  },
+  "20": {
+    "hints": [
+      "Divide the whole recurrence by 2ⁿ; the unknown becomes T(n)/2ⁿ and the leftover term becomes simple.",
+      "Then T(n)/2ⁿ = T(n−1)/2ⁿ⁻¹ + n, and T(0) = 1, so the right side is a sum of consecutive integers."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "\\frac{T(n)}{2^n}=1+\\sum_{k=1}^{n}k=1+\\frac{n(n+1)}{2}=\\Theta(n^2)",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Multiplying back gives T(n) = Θ(n²2ⁿ)."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A."
+      }
+    ]
+  },
+  "21": {
+    "hints": [
+      "A node holds at most 3 keys, and every leaf in the figure already holds 3.",
+      "23 belongs in the rightmost leaf; when that leaf overflows, the split has to travel up to the root."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "The rightmost leaf (20, 21, 22) is full, so inserting 23 splits it into two leaves and pushes a key up. The root already holds 3 keys (6, 12, 19), so it overflows as well and splits, creating a new root. Hence at least one node splits and redistributes (B), the node count rises above 5 (so C is false), and the height grows by one (D); A is false."
+      },
+      {
+        "type": "text",
+        "text": "Answer: B and D."
+      }
+    ]
+  },
+  "22": {
+    "hints": [
+      "Write out the three packets of the handshake in order and the flags each carries.",
+      "Only the second packet both opens a connection and acknowledges the first."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Packet",
+          "SYN",
+          "ACK",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "P1",
+            "1",
+            "0",
+            "client requests a connection"
+          ],
+          [
+            "P2",
+            "1",
+            "1",
+            "server accepts and acknowledges"
+          ],
+          [
+            "P3",
+            "0",
+            "1",
+            "client acknowledges the server"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "P2 is the only packet with both flags set, and P3 carries only ACK."
+      },
+      {
+        "type": "text",
+        "text": "Answer: B and D."
+      }
+    ]
+  },
+  "23": {
+    "hints": [
+      "Write the coefficient matrix and compute its determinant 1 − k².",
+      "A zero determinant means no solution or infinitely many; substitute k = 1 and k = −1 to see which."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "- **k = 1:** the equations become x + y = 1 and x + y = −1, which are contradictory → no solution.\n- **k = −1:** both equations reduce to x − y = 1 → infinitely many solutions.\n- **any other k:** the determinant 1 − k² ≠ 0, so there is exactly one solution."
+      },
+      {
+        "type": "text",
+        "text": "So exactly one k gives no solution (A) and exactly one k gives infinitely many (D); B and C are false."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A and D."
+      }
+    ]
+  },
+  "24": {
+    "hints": [
+      "X is the majority function: its output is 1 exactly when at least two of its three inputs are 1.",
+      "For the false identities, look for an assignment where the two sides disagree — try a = b = 1 with c = d = 0, or a = b = c = 1 with d = e = 0."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**B is true.** Majority cannot be changed by adding a copy of the majority itself: X(a, b, X(a, b, c)) = X(a, b, c).\n\n**D is true.** X(a, c, c) = c, and then X(a, X(a, b, c), c) = X(a, b, c) by the same absorption.\n\n**A fails** at a = b = c = 1, d = e = 0: the left side is 0 and the right side is 1.\n\n**C fails** at a = b = 1, c = d = 0: the left side is 1 while X(a, b, a) AND X(c, d, c) = 0."
+      },
+      {
+        "type": "text",
+        "text": "Answer: B and D."
+      }
+    ]
+  },
+  "25": {
+    "hints": [
+      "Widening a two's-complement number repeats its sign bit into every new high-order position.",
+      "−6 is 1010 in 4 bits, so every wider version must begin with 1111."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "Sign extension copies the leading 1: −6 becomes 1111 1010 in 8 bits and 1111 1111 1111 1010 in 16 bits. Options A and C pad with zeros, which turns the number into a large negative value, not −6."
+      },
+      {
+        "type": "text",
+        "text": "Answer: B and D."
+      }
+    ]
+  },
+  "26": {
+    "hints": [
+      "Picture the most unbalanced BST possible: a single chain of nodes.",
+      "Inorder traversal of a BST visits left subtree, node, right subtree — which forces increasing order."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "A is true: a chain of n nodes has a root-to-leaf path of n − 1 edges. B is true: the BST ordering makes inorder output sorted. C is false: search is O(log n) only when the tree is balanced; the worst case is O(n). D is false: a min-heap requires parent ≤ children, which a BST does not guarantee."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A and B."
+      }
+    ]
+  },
+  "27": {
+    "hints": [
+      "Each ALU input passes through its own 2:1 multiplexer with its own select line.",
+      "The two selects are independent, so each side can choose register or immediate separately."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Mux_A",
+          "Mux_B",
+          "Operation"
+        ],
+        "rows": [
+          [
+            "RA",
+            "RB",
+            "register with register"
+          ],
+          [
+            "RA",
+            "immediate",
+            "register with immediate"
+          ],
+          [
+            "immediate",
+            "RB",
+            "immediate with register"
+          ],
+          [
+            "immediate",
+            "immediate",
+            "immediate with immediate"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "All three named combinations are possible, so D (only register with immediate) is false."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A, B and C."
+      }
+    ]
+  },
+  "28": {
+    "hints": [
+      "Subset construction turns an n-state NFA into a DFA whose states are sets of NFA states.",
+      "That 2ⁿ bound is a worst case: sometimes the minimal DFA is far smaller, and sometimes the NFA is the smaller machine."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "A is true: an NFA may contain redundant states, so a smaller NFA can accept the same L. B is true: the equivalent DFA may need fewer states than the given NFA. C is true by subset construction. D claims every DFA needs more than 2ⁿ states, which contradicts C."
+      },
+      {
+        "type": "text",
+        "text": "Answer: D."
+      }
+    ]
+  },
+  "29": {
+    "hints": [
+      "Each I/O request causes one switch into the I/O queue, and the return from I/O puts the process back in the ready queue.",
+      "Count the I/O calls: one scanf and one printf per loop iteration."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "1\\ (\\text{scanf}) + 20\\ (\\text{printf}) = 21\\ \\text{ready-queue entries}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "The initial dispatch is excluded, so the process re-enters the ready queue 21 times."
+      },
+      {
+        "type": "text",
+        "text": "Answer: 21."
+      }
+    ]
+  },
+  "30": {
+    "hints": [
+      "It is easier to count the strings with no two equal adjacent symbols and subtract.",
+      "With no equal neighbours the first symbol has 3 choices and every later symbol has only 2."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "3^5-3\\cdot2^4=243-48=195",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Answer: 195."
+      }
+    ]
+  },
+  "31": {
+    "hints": [
+      "Differentiable functions are continuous, so the two branches must meet at x = 1.",
+      "The left derivative is a; on the right, differentiate x³ + x² + 1 and evaluate at 1."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "a+b=1^3+1^2+1=3,\\qquad a=\\left(3x^2+2x\\right)_{x=1}=5\\;\\Rightarrow\\;b=-2",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Answer: −2.0."
+      }
+    ]
+  },
+  "32": {
+    "hints": [
+      "This is Bayes: weigh the chance of picking the fake coin against the chance that a regular coin produces two heads.",
+      "P(two heads | regular) = 1/4, P(two heads | fake) = 1, and the fake coin is chosen with probability 1/5."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "P(\\text{fake}\\mid HH)=\\frac{\\frac15\\cdot1}{\\frac15\\cdot1+\\frac45\\cdot\\frac14}=\\frac{1/5}{2/5}=\\frac12",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Answer: 0.50."
+      }
+    ]
+  },
+  "33": {
+    "hints": [
+      "The nested loops are bubble sort, and on a descending array every comparison performs a swap.",
+      "Count the comparisons: (n−1) + (n−2) + … + 1 for n = 30."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "\\frac{30\\times29}{2}=435",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Answer: 435."
+      }
+    ]
+  },
+  "34": {
+    "hints": [
+      "foo takes a pointer and writes through it, so the caller's variable is modified.",
+      "z holds &a, so the value written is stored in a, not in b."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "z = &a, then foo(z, b) executes *p = x, i.e. a = 25. b is only passed by value. The program prints 25."
+      },
+      {
+        "type": "text",
+        "text": "Answer: 25."
+      }
+    ]
+  },
+  "35": {
+    "hints": [
+      "A heap is a complete binary tree, so its height depends only on how many nodes it has.",
+      "With 32 keys, levels 0 to 4 are completely full (31 nodes) and the 32nd node starts level 5."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "A complete tree of height h holds at most 2^(h+1) − 1 nodes. For 32 nodes the smallest such h is 5, since 2^6 − 1 = 63 ≥ 32 but 2^5 − 1 = 31 < 32."
+      },
+      {
+        "type": "text",
+        "text": "Answer: 5."
+      }
+    ]
+  },
+  "36": {
+    "hints": [
+      "Split the 20-bit address into tag, index and offset.",
+      "Offset = log₂(block size); index = log₂(number of cache blocks)."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "\\text{blocks}=\\frac{2^{14}}{2^4}=2^{10},\\quad \\text{tag}=20-10-4=6,\\quad 6\\times2^{10}\\ \\text{tag bits}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Answer: A."
+      }
+    ]
+  },
+  "37": {
+    "hints": [
+      "Opcode, two register numbers and the immediate must all fit in the same 32 bits.",
+      "64 registers need 6 bits per register; 50 instruction types need 6 bits for the opcode."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "32-6\\ (\\text{opcode})-6\\ (R1)=20",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "The instruction has one register operand (R1) plus the immediate (the #25), so 6 opcode bits and 6 register bits leave 20 bits for the immediate."
+      },
+      {
+        "type": "text",
+        "text": "Answer: B (20)."
+      }
+    ]
+  },
+  "38": {
+    "hints": [
+      "Both processors are free at t = 0, so each takes its own highest-priority waiting process.",
+      "P2 finishes on M2 at 16 ms, which frees M2 for the best remaining process in M2's priority order."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Process",
+          "Processor",
+          "Runs",
+          "Waiting time"
+        ],
+        "rows": [
+          [
+            "P1 (20 ms)",
+            "M1",
+            "0–20",
+            "0"
+          ],
+          [
+            "P2 (16 ms)",
+            "M2",
+            "0–16",
+            "0"
+          ],
+          [
+            "P3 (25 ms)",
+            "M2",
+            "16–41",
+            "16"
+          ],
+          [
+            "P4 (10 ms)",
+            "M1",
+            "20–30",
+            "20"
+          ]
+        ]
+      },
+      {
+        "type": "math",
+        "value": "\\text{average wait}=\\frac{0+0+16+20}{4}=9.00",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Answer: A (9.00)."
+      }
+    ]
+  },
+  "39": {
+    "hints": [
+      "The result is a player name, so the tuple variable must range over players.",
+      "The team condition is existential and must be linked to the player through p.tid = t.tid."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "A binds p to players, then uses ∃t over teams with p.tid = t.tid and t.tname = 'MI'. B and D range p over teams, so p.pname would be a team name. C never connects the team t to the player's team, so the condition is unrelated to p."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A."
+      }
+    ]
+  },
+  "40": {
+    "hints": [
+      "Test the destination against each mask and keep every route that matches.",
+      "When several prefixes match, the longest prefix decides."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Route",
+          "Range",
+          "Matches 145.36.109.70?"
+        ],
+        "rows": [
+          [
+            "145.36.0.0/16",
+            "145.36.0.0 – 145.36.255.255",
+            "yes"
+          ],
+          [
+            "145.36.128.0/17",
+            "128 – 255 in the third octet",
+            "no"
+          ],
+          [
+            "145.36.64.0/18",
+            "64 – 127 in the third octet",
+            "yes"
+          ],
+          [
+            "145.36.255.0/24",
+            "145.36.255.x only",
+            "no"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Both /16 and /18 match, and /18 is longer, so the packet goes to E3."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A (E3)."
+      }
+    ]
+  },
+  "41": {
+    "hints": [
+      "If Av = λv then Aᵏv = λᵏv, so powers only raise the eigenvalues to the same power.",
+      "For a 2 × 2 matrix, trace = sum of eigenvalues and determinant = product."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "\\lambda^2-(\\operatorname{tr}A)\\lambda+\\det A=0\\Rightarrow\\lambda^2-2=0\\Rightarrow\\lambda=\\pm\\sqrt2",
+        "display": true
+      },
+      {
+        "type": "math",
+        "value": "(\\pm\\sqrt2)^{13}=\\pm(\\sqrt2)^{12}\\sqrt2=\\pm 64\\sqrt2",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Answer: D."
+      }
+    ]
+  },
+  "42": {
+    "hints": [
+      "Write every minterm as b₃b₂b₁b₀ and mark them on a four-variable K-map.",
+      "Look for groups of four that share two variables; minterm 11 is the only one left over."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Minterm",
+          "b₃b₂b₁b₀"
+        ],
+        "rows": [
+          [
+            "0",
+            "0000"
+          ],
+          [
+            "2",
+            "0010"
+          ],
+          [
+            "4",
+            "0100"
+          ],
+          [
+            "8",
+            "1000"
+          ],
+          [
+            "10",
+            "1010"
+          ],
+          [
+            "11",
+            "1011"
+          ],
+          [
+            "12",
+            "1100"
+          ]
+        ]
+      },
+      {
+        "type": "markdown",
+        "text": "The four minterms 0, 4, 8, 12 share b₁ = 0, b₀ = 0 → term **b̄₁b̄₀**.\n\nThe four minterms 0, 2, 8, 10 share b₂ = 0, b₀ = 0 → term **b̄₂b̄₀**.\n\nMinterm 11 is adjacent to 10, so it pairs with it in **b₃b₁b̄₂** (b₀ free). No larger group contains 11."
+      },
+      {
+        "type": "text",
+        "text": "F = b̄₁b̄₀ + b̄₂b̄₀ + b₃b₁b̄₂."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A."
+      }
+    ]
+  },
+  "43": {
+    "hints": [
+      "A BFS tree from a source records true graph distances from that source, so its height is that source's eccentricity.",
+      "Take a pair (u, v) at distance 30. For any source s, d(u, v) ≤ d(s, u) + d(s, v)."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "For a diameter pair at distance 30 and any source s, 30 ≤ d(s, u) + d(s, v), so one of the two distances is at least 15. That vertex is at level at least 15 in the BFS tree from s, so every BFS tree has height at least 15. The height can be much larger or smaller than 15, so the exact values in A, B and D are not guaranteed."
+      },
+      {
+        "type": "text",
+        "text": "Answer: C (at least 15)."
+      }
+    ]
+  },
+  "44": {
+    "hints": [
+      "In L₂, α is a run of a's; try α = a and see what β is then allowed to be.",
+      "In L₁, α can be any word — test the strings aⁿbaⁿ."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**L₂ is regular.** Taking α = a gives aβa with β any nonempty word over {a, b}, so L₂ = a(a+b)⁺a — a simple regular expression.\n\n**L₁ is not regular.** It contains aⁿbaⁿ for every n ≥ 1 (take α = aⁿ, β = b). A pumping argument on aⁿbaⁿ forces the pumped block into the first a-run, breaking the equality with the final a-run, so no finite automaton can accept L₁."
+      },
+      {
+        "type": "text",
+        "text": "Answer: C."
+      }
+    ]
+  },
+  "45": {
+    "hints": [
+      "For L₂, the c's only have to account for the total number of a's and b's.",
+      "For L₁, the same m must be checked twice: first a against b, then c against m + n."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**L₂ is context-free.** A pushdown automaton pushes one symbol per a and one per b; each c pops one symbol and the string is accepted when the stack is empty. That checks exactly #c = #a + #b.\n\n**L₁ is not context-free.** After matching aᵐ with bᵐ the count m is needed a second time to check cᵐ⁺ⁿ, so two independent comparisons must be carried out one after the other. A single stack has already been emptied by the b's and cannot remember m, which is the standard obstruction for aᵐbᵐcᵐ-type languages."
+      },
+      {
+        "type": "text",
+        "text": "Answer: C."
+      }
+    ]
+  },
+  "46": {
+    "hints": [
+      "First(X) collects terminals that can begin a string derived from X; Follow(X) collects terminals that can come immediately after X.",
+      "ε is a possible beginning of a derivation, but never a possible next input symbol."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Statement",
+          "Verdict",
+          "Reason"
+        ],
+        "rows": [
+          [
+            "A: A → ε puts ε in First(A)",
+            "true",
+            "ε is a possible derivation start"
+          ],
+          [
+            "B: right end marker in First(S)",
+            "false",
+            "the marker goes to Follow(S)"
+          ],
+          [
+            "C: A → ε puts ε in Follow(A)",
+            "false",
+            "Follow never contains ε"
+          ],
+          [
+            "D: right end marker in Follow(S)",
+            "true",
+            "the input ends after S"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Answer: A and D."
+      }
+    ]
+  },
+  "47": {
+    "hints": [
+      "Find the key of team: which attribute determines the other two?",
+      "A binary decomposition is lossless when the common attribute is a key of at least one of the two parts."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "name → city and name → owner, so name is a key of team and every determinant is a superkey: team is in BCNF (so A and D are false). Each of t1(name, city) and t2(name, owner) also has key name, hence both are in BCNF (B true). Their common attribute is name, a key of both, so the join is lossless (C true)."
+      },
+      {
+        "type": "text",
+        "text": "Answer: B and C."
+      }
+    ]
+  },
+  "48": {
+    "hints": [
+      "Exactly one means at least one, plus no second one.",
+      "The no-second-one part says: any z different from y is not a mother of x."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "**B** asserts a mother y of x and then, for every z ≠ y, ¬mother(z, x) — exactly one mother.\n\n**D** states the same thing in the equivalent form ¬∃z(noteq(z, y) ∧ mother(z, x)).\n\n**A** only demands that some non-mother exists, and **C** is satisfied even by an x that has no mother at all."
+      },
+      {
+        "type": "text",
+        "text": "Answer: B and D."
+      }
+    ]
+  },
+  "49": {
+    "hints": [
+      "Check the group axioms in order: closure, associativity, identity, inverse.",
+      "The constant-zero function is clearly the identity; look for an inverse of a function that takes the value 5."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "Addition of function values is closed, associative and commutative, and the zero function is the identity. But a function with f(n) = 5 has no inverse in F: an inverse would need values −5, which are not in A. So (F, ⊙) is a monoid but not a group, and it is Abelian because integer addition is commutative."
+      },
+      {
+        "type": "text",
+        "text": "Answer: B."
+      }
+    ]
+  },
+  "50": {
+    "hints": [
+      "Name each state by the longest suffix of the input read so far that is a prefix of the pattern bab.",
+      "The accepting state is the one you reach immediately after reading b, a, b in that order."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "Track the longest suffix that is a prefix of bab: state 0 for nothing, state 1 for b, state 2 for ba, state 3 for bab (accepting). On a the machine falls back to the longest matching suffix (state 2 from state 3, state 0 from state 2), on b it advances. A string ends in state 3 exactly when its last three symbols are bab."
+      },
+      {
+        "type": "text",
+        "text": "Answer: C (strings ending with bab)."
+      }
+    ]
+  },
+  "51": {
+    "hints": [
+      "A block reserves 4 bytes for the pointer, so only 64K − 4 bytes carry file data.",
+      "A 1M file does not divide evenly by that; the waste is the unused tail of the last block."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "\\left\\lceil\\frac{2^{20}}{2^{16}-4}\\right\\rceil=17,\\qquad 17\\times65532-2^{20}=65468",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Sixteen blocks hold 1 048 512 bytes, so 17 blocks are needed; the last one is almost empty."
+      },
+      {
+        "type": "text",
+        "text": "Answer: 65468."
+      }
+    ]
+  },
+  "52": {
+    "hints": [
+      "A basic block starts at the first statement, at every jump target, and at the statement after a jump.",
+      "Mark 1001, 1002, 1003, 1010, 1012 and 1013 as leaders."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Block",
+          "Lines"
+        ],
+        "rows": [
+          [
+            "1",
+            "1001"
+          ],
+          [
+            "2",
+            "1002"
+          ],
+          [
+            "3",
+            "1003–1009"
+          ],
+          [
+            "4",
+            "1010–1011"
+          ],
+          [
+            "5",
+            "1012"
+          ],
+          [
+            "6",
+            "1013–1017"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "1003 and 1002 are targets of the two backward jumps, 1010 and 1012 follow conditional jumps, and 1013 is the target of the last jump."
+      },
+      {
+        "type": "text",
+        "text": "Answer: 6."
+      }
+    ]
+  },
+  "53": {
+    "hints": [
+      "Separate the L1 hit path from the L1 miss path, then split the miss path into L2 hit and L2 miss.",
+      "The L2 and main-memory terms are alternatives, so they are weighted by the L2 hit rate."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "0.95(10)+0.05\\left[0.85(20)+0.15(200)\\right]=9.5+0.05(47)=11.85",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Answer: 11.85 ns."
+      }
+    ]
+  },
+  "54": {
+    "hints": [
+      "Simulate the 12 references with 3 frames; a page already present never causes a fault.",
+      "On a fault, evict the page whose next use is farthest away, looking only four references ahead; a page with no use in that window is the best victim."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Reference",
+          "Frames after access",
+          "Fault?"
+        ],
+        "rows": [
+          [
+            "1",
+            "1",
+            "yes"
+          ],
+          [
+            "3",
+            "1, 3",
+            "yes"
+          ],
+          [
+            "2",
+            "1, 3, 2",
+            "yes"
+          ],
+          [
+            "4",
+            "4, 3, 2",
+            "yes (evict 1)"
+          ],
+          [
+            "2",
+            "4, 3, 2",
+            "no"
+          ],
+          [
+            "3",
+            "4, 3, 2",
+            "no"
+          ],
+          [
+            "1",
+            "1, 4, 2",
+            "yes (evict 3)"
+          ],
+          [
+            "2",
+            "1, 4, 2",
+            "no"
+          ],
+          [
+            "4",
+            "1, 4, 2",
+            "no"
+          ],
+          [
+            "3",
+            "3, 1, 4",
+            "yes (evict 2)"
+          ],
+          [
+            "1",
+            "3, 1, 4",
+            "no"
+          ],
+          [
+            "4",
+            "3, 1, 4",
+            "no"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Six faults occur (references 1, 3, 2, 4, 1, 3)."
+      },
+      {
+        "type": "text",
+        "text": "Answer: 6."
+      }
+    ]
+  },
+  "55": {
+    "hints": [
+      "Resolve the subquery from the inside out: Mark → his cid → the team he coaches → that team's players.",
+      "The outer query then takes the minimum age among those players."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Step",
+          "Result"
+        ],
+        "rows": [
+          [
+            "coach Mark",
+            "cid = 102"
+          ],
+          [
+            "team with cid 102",
+            "tid = 10 (MI)"
+          ],
+          [
+            "members of tid 10",
+            "pid 1 and pid 3"
+          ],
+          [
+            "ages of those players",
+            "31 and 26"
+          ],
+          [
+            "MIN(age)",
+            "26"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Answer: 26."
+      }
+    ]
+  },
+  "56": {
+    "hints": [
+      "Error-free delivery means none of the 5 bits is flipped.",
+      "Each bit survives independently with probability 1 − 0.01."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "(0.99)^5=0.950990\\ldots",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Rounded to three decimals: 0.951."
+      },
+      {
+        "type": "text",
+        "text": "Answer: 0.951."
+      }
+    ]
+  },
+  "57": {
+    "hints": [
+      "A fragment carries MTU − 20 bytes of data, and every fragment except the last needs a data length that is a multiple of 8.",
+      "Split 15000 at the first router, then split each 4976-byte fragment again at the second."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "\\left\\lceil\\frac{15000}{4976}\\right\\rceil=4,\\qquad 3\\times2+1=7",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "At MTU 5000 each fragment holds 4976 bytes, so 15000 bytes need 4 fragments (three full and a 72-byte tail). At the second router each 4976-byte fragment becomes 2976 + 2000, i.e. 2 fragments; the 72-byte tail stays one. Total = 3(2) + 1 = 7."
+      },
+      {
+        "type": "text",
+        "text": "Answer: 7."
+      }
+    ]
+  },
+  "58": {
+    "hints": [
+      "First normalise the density: the area under P(x) on [1, 4] must equal 1.",
+      "Then integrate Cx² from 2 to 3 with the C you found."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "C\\int_1^4x^2\\,dx=C\\cdot\\frac{64-1}{3}=21C=1\\Rightarrow C=\\frac1{21}",
+        "display": true
+      },
+      {
+        "type": "math",
+        "value": "P(2\\le x\\le3)=\\frac1{21}\\cdot\\frac{27-8}{3}=\\frac{19}{63}\\approx0.302",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Answer: 0.302."
+      }
+    ]
+  },
+  "59": {
+    "hints": [
+      "States with different output pairs can never be merged.",
+      "Then merge states with the same outputs whose next states land in the same groups; repeat until nothing changes."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Round",
+          "Classes"
+        ],
+        "rows": [
+          [
+            "by output pair",
+            "{A,B,C,E}, {D,H}, {F}, {G}"
+          ],
+          [
+            "after refining",
+            "{A,C}, {B,E}, {D,H}, {F}, {G}"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "A and C both go to F on 0 and into the {B,E} class on 1, so they merge; B and E have identical next states; D and H both go to G and then to A. Nothing else can merge, leaving 5 states."
+      },
+      {
+        "type": "text",
+        "text": "Answer: 5."
+      }
+    ]
+  },
+  "60": {
+    "hints": [
+      "The flip-flops form a shift register: on each clock Q0 moves to Q1, Q1 to Q2 and Q2 to Q3.",
+      "The wire into D0 comes from the complemented last output, so a 1 enters the chain only while Q3 = 0."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Clock",
+          "Q0Q1Q2Q3"
+        ],
+        "rows": [
+          [
+            "0 (initial)",
+            "0000"
+          ],
+          [
+            "1",
+            "1000"
+          ],
+          [
+            "2",
+            "1100"
+          ],
+          [
+            "3",
+            "1110"
+          ],
+          [
+            "4",
+            "1111"
+          ],
+          [
+            "5",
+            "0111"
+          ],
+          [
+            "6",
+            "0011"
+          ],
+          [
+            "7",
+            "0001"
+          ],
+          [
+            "8",
+            "0000"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "This is a Johnson (twisted-ring) counter: the shifted-in bit is the complement of the last stage, so the state visits 8 distinct values before repeating. Counting only the states after the initial one gives 7, which is why the key accepts 7–8."
+      },
+      {
+        "type": "text",
+        "text": "Answer: 8 (the accepted range is 7–8)."
+      }
+    ]
+  },
+  "61": {
+    "hints": [
+      "The recursive call always drops the first element, so the function makes one pass over adjacent pairs.",
+      "A pair that differs adds 1, an equal pair adds 0 — and the size == 1 case adds a final 1."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Adjacent pair",
+          "Equal?",
+          "Contribution"
+        ],
+        "rows": [
+          [
+            "0, 1",
+            "no",
+            "1"
+          ],
+          [
+            "1, 2",
+            "no",
+            "1"
+          ],
+          [
+            "2, 2",
+            "yes",
+            "0"
+          ],
+          [
+            "2, 2",
+            "yes",
+            "0"
+          ],
+          [
+            "2, 0",
+            "no",
+            "1"
+          ],
+          [
+            "0, 0",
+            "yes",
+            "0"
+          ],
+          [
+            "0, 1",
+            "no",
+            "1"
+          ],
+          [
+            "1, 1",
+            "yes",
+            "0"
+          ],
+          [
+            "base case size 1",
+            "—",
+            "1"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Four changes plus the base case give 5."
+      },
+      {
+        "type": "text",
+        "text": "Answer: 5."
+      }
+    ]
+  },
+  "62": {
+    "hints": [
+      "The loop inspects ptr1->next, so the head of L1 is never tested for deletion.",
+      "Collect L2's values, then scan L1 from the second node and delete every node whose value occurs in L2."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "L1 node",
+          "In L2?",
+          "Kept"
+        ],
+        "rows": [
+          [
+            "1 (head, never tested)",
+            "yes",
+            "yes"
+          ],
+          [
+            "7",
+            "no",
+            "yes"
+          ],
+          [
+            "12",
+            "yes",
+            "no"
+          ],
+          [
+            "3",
+            "no",
+            "yes"
+          ],
+          [
+            "9",
+            "yes",
+            "no"
+          ],
+          [
+            "5",
+            "no",
+            "yes"
+          ],
+          [
+            "11",
+            "yes",
+            "no"
+          ],
+          [
+            "15",
+            "yes",
+            "no"
+          ],
+          [
+            "8",
+            "no",
+            "yes"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "L2 contains 1, 11, 6, 9, 15, 12, 4; four nodes of L1 are deleted, leaving 1, 7, 3, 5, 8."
+      },
+      {
+        "type": "text",
+        "text": "Answer: 5."
+      }
+    ]
+  },
+  "63": {
+    "hints": [
+      "The first loop finds the largest power of ten not exceeding n; the second loop peels off digits from the left.",
+      "newnum is updated only when turn = 1, and turn flips after every digit."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Digit",
+          "turn before",
+          "newnum after"
+        ],
+        "rows": [
+          [
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "4",
+            "1",
+            "4"
+          ],
+          [
+            "3",
+            "0",
+            "4"
+          ],
+          [
+            "6",
+            "1",
+            "46"
+          ],
+          [
+            "2",
+            "0",
+            "46"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Only the second and fourth digits are kept, in that order."
+      },
+      {
+        "type": "text",
+        "text": "Answer: 46."
+      }
+    ]
+  },
+  "64": {
+    "hints": [
+      "An edge belongs to every MST exactly when it is strictly cheaper than the best alternative route between its endpoints.",
+      "For BC, compare x with the largest edge on each alternative B-to-C path."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Alternative B–C path",
+          "Bottleneck (largest edge)"
+        ],
+        "rows": [
+          [
+            "B–A–C",
+            "max(7, 1) = 7"
+          ],
+          [
+            "B–D–C",
+            "max(3, 8) = 8"
+          ],
+          [
+            "B–D–A–C",
+            "max(3, 6, 1) = 6"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "BC is forced into every MST by the cheapest alternative, whose bottleneck is 6. So we need x < 6, and the largest integer value is 5."
+      },
+      {
+        "type": "text",
+        "text": "Answer: 5."
+      }
+    ]
+  },
+  "65": {
+    "hints": [
+      "The i-th probe is (h₁(k) + i·h₂(k)) mod 11, with i starting at 0.",
+      "For 24: h₁ = 2 and h₂ = 4, so the probes visit slots 2, 6, 10, …."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Key",
+          "h₁",
+          "h₂",
+          "Stored slot"
+        ],
+        "rows": [
+          [
+            "63",
+            "8",
+            "1",
+            "8"
+          ],
+          [
+            "50",
+            "6",
+            "2",
+            "6"
+          ],
+          [
+            "25",
+            "3",
+            "5",
+            "3"
+          ],
+          [
+            "79",
+            "2",
+            "3",
+            "2"
+          ],
+          [
+            "67",
+            "1",
+            "5",
+            "1"
+          ],
+          [
+            "24",
+            "2",
+            "4",
+            "10"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "24 probes 2 (occupied), then 2 + 4 = 6 (occupied), then 2 + 8 = 10 (free)."
+      },
+      {
+        "type": "text",
+        "text": "Answer: 10."
+      }
     ]
   }
 }

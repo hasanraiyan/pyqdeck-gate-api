@@ -1,0 +1,629 @@
+{
+  "1": {
+    "hints": [
+      "The three given words are synonyms; the blank needs a fourth word from the same meaning-group.",
+      "Ask which option means \"to make something happen sooner\"."
+    ],
+    "solution": [
+      { "type": "text", "text": "Expedite, hasten and hurry all mean to make something happen faster, so the blank needs another \"speed up\" verb. Accelerate means exactly that. Retard is the opposite (slow down), provide means supply, and disable means switch off. Only accelerate can replace the other three words without changing the meaning." },
+      { "type": "text", "text": "Answer: A (Accelerate)." }
+    ]
+  },
+  "2": {
+    "hints": [
+      "The two pieces must rebuild the square PQRS exactly, so the missing piece is the white region left inside the square.",
+      "Only rotation is allowed: a notch in Panel I must be filled by a tab of the same length, and a reflected copy cannot be turned into the right piece."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "**Take the complement.** Removing Panel I's black piece from PQRS leaves the shape of the missing piece. Its landmarks are fixed by the cut: every notch of Panel I becomes a tab of the same length, every tab becomes a notch, and the outer edges of PQRS stay straight.\n\nChecking the candidates against those landmarks after turning them in steps of 90°:\n- (i) the lower arm is too short, leaving a gap;\n- (ii) the stem is on the wrong side (a mirror image, not a rotation);\n- (iv) carries an extra step that would overlap Panel I;\n- (iii) reproduces every tab and notch, so the two pieces tile the square." },
+      { "type": "text", "text": "Answer: C, shape (iii)." }
+    ]
+  },
+  "3": {
+    "hints": [
+      "Four independent days, two equally likely outcomes each: count the ordered patterns that give three cloudy days.",
+      "There are four choices for which day is sunny, and each four-day pattern has probability (1/2)^4."
+    ],
+    "solution": [
+      { "type": "math", "value": "P=\\binom{4}{3}\\left(\\tfrac12\\right)^4=\\frac{4}{16}=\\frac14", "display": true },
+      { "type": "text", "text": "Of the 16 equally likely four-day patterns, exactly 4 (SCCC, CSCC, CCSC, CCCS) have three cloudy days. Answer: A (1/4)." }
+    ]
+  },
+  "4": {
+    "hints": [
+      "Profit is sale value minus cost, and the money invested buys a whole number of shares.",
+      "Stock A buys 100/50 = 2 shares and Stock B buys 80/80 = 1 share; compare their sale value with the Rs. 180 invested."
+    ],
+    "solution": [
+      { "type": "text", "text": "Cost = 100 + 80 = Rs. 180. The investment buys 2 shares of A and 1 share of B." },
+      { "type": "math", "value": "\\text{Sale}=2(55)+1(70)=180\\quad\\Rightarrow\\quad \\text{profit}=180-180=0", "display": true },
+      { "type": "text", "text": "A gains Rs. 10 and B loses Rs. 10, so they cancel. Answer: A (0)." }
+    ]
+  },
+  "5": {
+    "hints": [
+      "Write the sentence as R → D. Which option has the same truth value for every possible situation?",
+      "R → D is equivalent to its contrapositive; statements that begin \"when it is not raining\" go beyond what the sentence says."
+    ],
+    "solution": [
+      { "type": "text", "text": "The sentence is raining → dancing. An implication is equivalent to its contrapositive: not dancing → not raining, which is option C. Options A and B are the converse (dancing → raining) and D is the inverse (not raining → not dancing); neither follows, because peacocks could dance for another reason." },
+      { "type": "text", "text": "Answer: C." }
+    ]
+  },
+  "6": {
+    "hints": [
+      "Match the relationship, not the words: water removes thirst.",
+      "Q must be the need that food removes."
+    ],
+    "solution": [
+      { "type": "text", "text": "Water : thirst is \"thing taken : the need it satisfies\", so food must pair with hunger. B breaks the pattern (drink is a verb, not a need), C names a state after eating, and D is unrelated. Answer: A (P = Thirst, Q = Hunger)." }
+    ]
+  },
+  "7": {
+    "hints": [
+      "The third column repeats a visible column turned by a fixed angle; fix that angle from the top row.",
+      "Apply the same turn to the two tiles beside the empty cells, and keep each tile's number of black dots unchanged."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "Deduce the transformation from the completed tiles first (compare the top row of column 3 with the top row of the column it repeats), then apply it to the two tiles that sit beside the empty cells. Turning never changes the number of black dots, so a candidate with the wrong dot count is out immediately; a mirror image is out because it is not a rotation.\n\nOnly the pair in (i) applies the same turn and preserves the dot counts." },
+      { "type": "text", "text": "Answer: A, pair (i)." }
+    ]
+  },
+  "8": {
+    "hints": [
+      "A closed tour visiting every city once is a Hamiltonian cycle, and every vertex of a cycle uses exactly two of its edges.",
+      "In (ii), the inner vertex and the left vertex have degree 2, so all four of their edges are forced. See what that leaves for the top and bottom vertices."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "**(ii) is impossible.** Name the vertices A (top-left), B (top-right), C (inner), D (bottom), E (left). B and E each have degree 2, so a cycle must use AB, BD, EA and DE. Then A already uses two edges (AB, EA), so AC can never be used — but C has only AC and CD, so C cannot be in any cycle." },
+      { "type": "markdown", "text": "**(i) works.** Number grid points (row, column) and walk:\n(1,1) → (1,2) → (1,3) → (1,4) → (2,4) → (3,4) → (4,4) → (4,3) → (4,2) → (4,1) → (3,1) → (3,2) → (3,3) → (2,3) → (2,2) → (2,1) → (1,1).\nEvery step is between neighbours and all 16 points appear once." },
+      { "type": "text", "text": "Answer: A — possible for (i), not for (ii)." }
+    ]
+  },
+  "9": {
+    "hints": [
+      "Check the shaded count of every row and every column; both totals must be 8.",
+      "Column 4 of option (i) has only one shaded cell although it needs two, so that grid is already wrong."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Row", "Shaded columns", "Count"], "rows": [["1", "1, 3, 4", "3"], ["2", "2", "1"], ["3", "3, 4", "2"], ["4", "1, 2", "2"]] },
+      { "type": "text", "text": "Column sums of this grid: column 1 has rows 1 and 4 (2), column 2 has rows 2 and 4 (2), column 3 has rows 1 and 3 (2), column 4 has rows 1 and 3 (2). All eight numbers match. In (i) column 4 totals 1; (iii) gives row counts 3, 2, 1, 2; (iv) makes column 4 equal 3. Answer: B, grid (ii)." }
+    ]
+  },
+  "10": {
+    "hints": [
+      "List the prime sums of two dice and count the ordered pairs for each.",
+      "For a sum s up to 7 there are s − 1 pairs; the counts then fall symmetrically. There are 36 ordered outcomes in total."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Prime sum", "Ordered pairs", "Count"], "rows": [["2", "(1,1)", "1"], ["3", "(1,2), (2,1)", "2"], ["5", "4 pairs", "4"], ["7", "6 pairs", "6"], ["11", "(5,6), (6,5)", "2"]] },
+      { "type": "math", "value": "P=\\frac{1+2+4+6+2}{36}=\\frac{15}{36}", "display": true },
+      { "type": "text", "text": "Answer: C (15/36)." }
+    ]
+  },
+  "11": {
+    "hints": [
+      "Split the sentence into \"there exists a person y\" and \"for every other person x\".",
+      "Mind the direction of the predicate: M(x, y) means x knows y, so \"y is known by x\" is M(x, y)."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "For a fixed person y the sentence says two things about every other person x: y does not know x, and x knows y. In symbols that is ¬M(y, x) ∧ M(x, y) for all x ≠ y, and the person y is asserted to exist:\n(∃y)(∀x)( x ≠ y → (M(x, y) ∧ ¬M(y, x)) ).\nOptions B, C and D change the quantifier order, so they no longer say \"one special person, all others\"." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "12": {
+    "hints": [
+      "Remember each order by where the node itself is visited: before both subtrees, between them, or after both."
+    ],
+    "solution": [
+      { "type": "text", "text": "In-order visits left subtree, node, right subtree; pre-order visits node, left, right; post-order visits left, right, node. That is I–L, II–M, III–N. Answer: A." }
+    ]
+  },
+  "13": {
+    "hints": [
+      "Deciding needs two things: the machine always halts, and it answers correctly on every input.",
+      "Accepting the strings of L, or rejecting the strings outside L, each covers only half of the requirement."
+    ],
+    "solution": [
+      { "type": "text", "text": "M decides L when, for every input, it halts and says yes exactly on L. That is: accept every string in L and reject every string in its complement (option D). Option A only demands halting (a machine that always says \"no\" would qualify), and B and C each demand only one of the two answers." },
+      { "type": "text", "text": "Answer: D." }
+    ]
+  },
+  "14": {
+    "hints": [
+      "Which standard probability distribution has a squared variable in the exponent?",
+      "Write the general normal density and compare it with the given one; in the exponent the denominator of the squared term is 2σ²."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "A normal random variable with mean μ and standard deviation σ has density\nf(x) = 1/(σ√(2π)) · exp(−(x−μ)²/(2σ²)).\nThe given density has the same form: the coefficient gives σ = 3, the numerator x² = (x − 0)² gives μ = 0, and the denominator 18 = 2σ² confirms σ = 3." },
+      { "type": "math", "value": "\\sigma=3,\\qquad \\mu=0,\\qquad \\operatorname{Var}(X)=9", "display": true },
+      { "type": "text", "text": "Answer: B — X is a normal random variable." }
+    ]
+  },
+  "15": {
+    "hints": [
+      "Order the three schemas from what a user sees to what is stored on disk.",
+      "Views are user-facing, relations are the logical model, and file organisation with indexes is storage-level."
+    ],
+    "solution": [
+      { "type": "text", "text": "External schema → views (L), logical schema → relations (N), physical schema → file organisation and indexes (M). So I–N, II–M, III–L. Answer: C." }
+    ]
+  },
+  "16": {
+    "hints": [
+      "Write the complement law for AND and for OR.",
+      "A variable ANDed with its own complement is always 0."
+    ],
+    "solution": [
+      { "type": "text", "text": "a · a′ = 0 for every a, because a and a′ cannot both be 1. Option B claims a · a′ = 1, which fails for a = 0 and for a = 1. The other options are the commutative laws and the OR form of the complement law. Answer: B." }
+    ]
+  },
+  "17": {
+    "hints": [
+      "Which region is managed by explicit allocation calls rather than by declarations?"
+    ],
+    "solution": [
+      { "type": "text", "text": "A static variable lives in the data segment, a local array and a return address live in the stack frame, and only malloc() takes memory from the heap. Answer: C." }
+    ]
+  },
+  "18": {
+    "hints": [
+      "A vectored interrupt carries a vector number, so the CPU can jump straight to the right ISR.",
+      "Daisy chain resolves priority in hardware along the chain; it is not software polling of every device."
+    ],
+    "solution": [
+      { "type": "text", "text": "S1 is true: a non-vectored interrupt needs the CPU or software to identify the requesting device before the ISR starts, which a vector number avoids. S2 is false: in a daisy chain the acknowledge signal propagates through the devices and the first requester identifies itself — the CPU does not poll each device. Answer: C." }
+    ]
+  },
+  "19": {
+    "hints": [
+      "A name may be reused in an inner scope, but not declared twice in the same scope.",
+      "P1's local a hides the global one; P2 and P3 both declare a twice inside main."
+    ],
+    "solution": [
+      { "type": "text", "text": "P1 declares a at file scope and again inside main — different scopes, so the inner one shadows the outer: legal. P2 declares int a twice in main's body, and P3 declares int a then float a in the same body: both are same-scope redeclarations, which C rejects. Answer: A." }
+    ]
+  },
+  "20": {
+    "hints": [
+      "A conflict needs two different transactions on the same data item, with at least one write."
+    ],
+    "solution": [
+      { "type": "text", "text": "Any combination containing a write (read–write, write–read, write–write) can change the outcome, so it is a conflict. Only read–read leaves A untouched and cannot conflict. Answer: A." }
+    ]
+  },
+  "21": {
+    "hints": [
+      "Convert 4 MB to bits, then look for the link that limits the flow.",
+      "32 Mbit has to pass through a 500 kbps link."
+    ],
+    "solution": [
+      { "type": "math", "value": "t=\\frac{4\\times10^{6}\\times8}{0.5\\times10^{6}}=64\\ \\text{s}", "display": true },
+      { "type": "text", "text": "In a series path the slowest link sets the pace; the 2 Mbps and 1 Mbps links are never the limit, so their times are not added. Answer: B (64 s)." }
+    ]
+  },
+  "22": {
+    "hints": [
+      "Which protocol must contact a server before the host even has an IP address of its own?"
+    ],
+    "solution": [
+      { "type": "text", "text": "A new host has no IP address and does not know the DHCP server's address, so it sends DHCP DISCOVER to 255.255.255.255. SMTP, FTP and HTTP clients already know the server they want. Answer: C." }
+    ]
+  },
+  "23": {
+    "hints": [
+      "Which scheduler never takes the CPU away from a running process?"
+    ],
+    "solution": [
+      { "type": "text", "text": "FCFS runs each process to completion (or until it blocks); it never interrupts a running process, so it cannot preempt. SRTF switches when a shorter job arrives, Round Robin switches when the quantum expires, and priority scheduling switches for a higher-priority process. Answer: B." }
+    ]
+  },
+  "24": {
+    "hints": [
+      "Simplify 2^(log₂ n) and log(n!) before comparing anything.",
+      "The four simplified functions are log n, n^(1/3), n and n log n."
+    ],
+    "solution": [
+      { "type": "text", "text": "2^(log₂ n) = n, and log(n!) = log 1 + … + log n = Θ(n log n). For large n, log n < n^(1/3) < n < n log n, so the original order is log n, n^(1/3), 2^(log n), log(n!). Answer: A." }
+    ]
+  },
+  "25": {
+    "hints": [
+      "Expand each recurrence (or use the master theorem); Θ(n) means exactly linear growth, not n log n.",
+      "For T(n) = a·T(n/b) + f(n), compare f(n) with n^(log_b a) — here a = b = 2 gives n."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Recurrence", "Expanded solution", "Growth"], "rows": [["T(n) = T(n−1) + 1", "n", "Θ(n)"], ["T(n) = 2T(n/2) + 1", "2n − 1", "Θ(n)"], ["T(n) = 2T(n/2) + n", "n log n", "Θ(n log n)"], ["T(n) = T(n−1) + n", "n(n+1)/2", "Θ(n²)"]] },
+      { "type": "text", "text": "Only A and B are linear. Answer: A and B." }
+    ]
+  },
+  "26": {
+    "hints": [
+      "A product xy is a perfect square exactly when x and y have the same parity pattern of prime exponents.",
+      "For antisymmetry, look for two different numbers whose product with each other is a square."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "- **Reflexive**: x·x = x² is always a square.\n- **Symmetric**: x·y = y·x.\n- **Transitive**: if x·y and y·z are squares then y²·(x·z) is a product of two squares, hence a square; dividing by the square y² leaves x·z a square.\n- **Antisymmetric fails**: 1·4 = 4 and 4·1 = 4 are squares, but 1 ≠ 4." },
+      { "type": "text", "text": "Answer: A, B and C." }
+    ]
+  },
+  "27": {
+    "hints": [
+      "Split the integral and use symmetry: over [−1, 1] the integral of the odd function x is 0.",
+      "Only ∫3x² dx and ∫1 dx survive; evaluate x³ + x from −1 to 1."
+    ],
+    "solution": [
+      { "type": "math", "value": "I(a)=\\int_{-1}^{1}(3x^2+1)\\,dx=\\big[x^3+x\\big]_{-1}^{1}=4", "display": true },
+      { "type": "text", "text": "The ax term contributes 0 for every a, so I(a) is independent of a and always equals the positive value 4. Answer: A and C." }
+    ]
+  },
+  "28": {
+    "hints": [
+      "The 4-bit two's-complement range is −8 to +7; decode each pattern by inverting the bits and adding 1.",
+      "Overflow means the exact result lies outside −8 … +7."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Pattern", "Value", "Operation", "Exact result"], "rows": [["N1 = 1011", "−5", "N1 + N2", "−8 (fits)"], ["N2 = 1101", "−3", "N2 + N3", "−9 (overflow)"], ["N3 = 1010", "−6", "N3 − N4", "+1 (fits)"], ["N4 = 1001", "−7", "N1 + N4", "−12 (overflow)"]] },
+      { "type": "text", "text": "−8 is representable as 1000, so A is safe; −9 and −12 are below the minimum. Answer: B and D." }
+    ]
+  },
+  "29": {
+    "hints": [
+      "Ambiguity means one string has two different parse trees.",
+      "Try id + id * id for B, and aa for C."
+    ],
+    "solution": [
+      { "type": "text", "text": "A generates aⁿbⁿ with one forced derivation, and D generates a* with one derivation. B parses id + id * id as (id + id) * id or id + (id * id). C derives aa as S ⇒ aS ⇒ aa or S ⇒ Sa ⇒ aa. Answer: B and C." }
+    ]
+  },
+  "30": {
+    "hints": [
+      "Insertion order does not change chain lengths; you only need how many keys share each remainder.",
+      "Compute k mod 9 for all nine keys."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Bucket", "Keys", "Chain length"], "rows": [["1", "28, 19, 10", "3"], ["3", "12", "1"], ["5", "5", "1"], ["6", "15, 33", "2"], ["8", "26, 17", "2"]] },
+      { "type": "text", "text": "The longest chain has 3 keys. Answer: 3." }
+    ]
+  },
+  "31": {
+    "hints": [
+      "Infinitely many solutions require the two equations to be dependent: determinant 0 and consistent.",
+      "a² = 16 gives two cases; in each, make the second equation a multiple of the first to find b."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "The determinant is a² − 16, so a = 4 or a = −4.\n- a = 4: the equations are 4x + y = b and 16x + 4y = 24 = 4(4x + y), so b = 6.\n- a = −4: −4x + y = b and 16x − 4y = 24 = −4(−4x + y), so b = −6.\nBoth give ab = 24." },
+      { "type": "text", "text": "Answer: 24." }
+    ]
+  },
+  "32": {
+    "hints": [
+      "A merge is void when every element of the left run is smaller than every element of the right run.",
+      "Trace the recursion by levels: pairs, then pairs of runs, then the final merge."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "- Level 1: [10,7] → 7,10 (not void); [8,19] → 8,19 (**void**); [41,35] → 35,41 (not void); [25,31] → 25,31 (**void**).\n- Level 2: [7,10] + [8,19] → interleaves (not void); [35,41] + [25,31] → interleaves (not void).\n- Level 3: [7,8,10,19] + [25,31,35,41] → left entirely before right (**void**)." },
+      { "type": "text", "text": "Three of the seven merges are void. Answer: 3." }
+    ]
+  },
+  "33": {
+    "hints": [
+      "Convert the mask to a prefix length, then count the host bits.",
+      "Remember that the network and broadcast addresses cannot be assigned."
+    ],
+    "solution": [
+      { "type": "math", "value": "255.255.240.0 = /20 \\;\\Rightarrow\\; 2^{32-20}=4096 \\text{ addresses}", "display": true },
+      { "type": "text", "text": "Two of them are reserved (network and broadcast), so 4096 − 2 = 4094 can be assigned to interfaces. Answer: 4094." }
+    ]
+  },
+  "34": {
+    "hints": [
+      "Split 0xC2710000 into sign, 8-bit exponent (bias 127) and 23-bit fraction.",
+      "Value = (−1)^sign × 1.fraction × 2^(stored exponent − 127)."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "0xC2710000 = 1 10000100 11100010000000000000000.\nSign 1 → negative; exponent 10000100₂ = 132, so 2^(132−127) = 2^5; fraction 1110001 gives 1.1110001₂ = 1.8828125." },
+      { "type": "math", "value": "-1.8828125\\times 2^{5}=-60.25", "display": true },
+      { "type": "text", "text": "Answer: −60.25." }
+    ]
+  },
+  "35": {
+    "hints": [
+      "Use maximal munch, and remember that an identifier must start with a letter.",
+      "A run like 23mm splits where the digits end: number 23, then id mm."
+    ],
+    "solution": [
+      { "type": "text", "text": "x1 · 23, mm · 78 · y · 7, z · zz5 · 14, A · 8, H · AaYcD = 13 tokens (whitespace excluded). The four splits are 23mm, 7z, 14A and 8H. Answer: 13." }
+    ]
+  },
+  "36": {
+    "hints": [
+      "Every spanning tree of K_n has n − 1 edges, and Jaccard = |intersection| / |union|.",
+      "Make the intersection as small as possible: can two spanning trees of K_n share no edge when n ≥ 4?"
+    ],
+    "solution": [
+      { "type": "text", "text": "For n = 4, T1 = {12, 23, 34} and T2 = {13, 14, 24} are both spanning trees with no common edge. Then the intersection is empty and the union has 2(n−1) = 6 edges, so the Jaccard coefficient is 0. A Jaccard coefficient is never negative, so 0 is the minimum." },
+      { "type": "text", "text": "Answer: C (0)." }
+    ]
+  },
+  "37": {
+    "hints": [
+      "A DAG can be linearised in topological order.",
+      "After that, relax every edge once; no priority queue is needed."
+    ],
+    "solution": [
+      { "type": "text", "text": "Topological sort costs Θ(m+n), and relaxing each edge once in that order also costs Θ(m+n), giving single-source shortest paths in Θ(m+n). Reading the graph already needs Ω(m+n), so this is optimal. Dijkstra's Θ(m + n log n) is not needed because a DAG has no cycles to worry about. Answer: A." }
+    ]
+  },
+  "38": {
+    "hints": [
+      "Let d_i = A[i+1] − A[i]. What does the condition say about the sequence d_1, d_2, …?",
+      "The condition compares d_i with d_j for every i > j."
+    ],
+    "solution": [
+      { "type": "text", "text": "For all i > j, d_i > d_j means d_1 < d_2 < … < d_{n−1}: the consecutive differences must be strictly increasing. That is checked by comparing neighbouring differences once, in Θ(n). Every element must be read, so Ω(n) is also necessary. Answer: A." }
+    ]
+  },
+  "39": {
+    "hints": [
+      "Which two entries does T[i][j] depend on?",
+      "B1 fills row by row; B2 fills the anti-diagonal i + j = s for s = 2, 3, …, 2n."
+    ],
+    "solution": [
+      { "type": "text", "text": "T[i][j] uses T[i−1][j] (previous row) and T[i][j−1] (previous column). In B1 both are already computed when the loop reaches (i, j). In B2 both have i + j = s − 1, so they were computed in the previous round. Both orders respect the dependencies. Answer: A." }
+    ]
+  },
+  "40": {
+    "hints": [
+      "Write the minterm numbers in binary with A as the most significant bit.",
+      "Look for a variable that is 0 in every minterm of the function."
+    ],
+    "solution": [
+      { "type": "math", "value": "\\Sigma m(0,1,2,3,8,9,10,11):\\ A\\cdot B = 00 \\text{ in } 0\\text{–}3,\\ 10 \\text{ in } 8\\text{–}11", "display": true },
+      { "type": "text", "text": "In all eight minterms B = 0, while A and the other variables change. So the function reduces to B′. Answer: B." }
+    ]
+  },
+  "41": {
+    "hints": [
+      "A shift-reduce conflict occurs in a state that can both shift and reduce on the same terminal.",
+      "The ε-productions A → ε and C → ε put a reduce item wherever A or C is expected."
+    ],
+    "solution": [
+      { "type": "table", "header": ["State", "Items causing the clash", "Terminal"], "rows": [["start", "A → ·aA and A → ·", "a"], ["after A", "C → ·cC and C → ·", "c"], ["after a", "A → a·A, A → ·aA, A → ·", "a"], ["after c", "C → c·C, C → ·cC, C → ·", "c"], ["after b", "B → b·B, B → b·", "b"]] },
+      { "type": "text", "text": "Each row is one shift-reduce conflict, so there are 5. Answer: D." }
+    ]
+  },
+  "42": {
+    "hints": [
+      "Try to derive X → YZ from X → Y and X → Z using only the rules listed in an option.",
+      "Augment X → Y with X on both sides, then bring in X → Z."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "Starting from X → Y, augmentation with X gives XX → XY, i.e. X → XY. Augmenting X → Z with Y gives XY → YZ. Transitivity on X → XY and XY → YZ gives X → YZ, which is Union.\n\nReflexivity is never used, while augmentation and transitivity are both essential, so the necessary and sufficient pair is augmentation with transitivity." },
+      { "type": "text", "text": "Answer: D." }
+    ]
+  },
+  "43": {
+    "hints": [
+      "The generator 1001 has degree 3, so append three zeros before dividing.",
+      "Divide using XOR; the 3-bit remainder is what gets appended."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "Dividing 110001011000 by 1001 with XOR at each step leaves the remainder 100. Appending it gives the transmitted word 110001011100, which is divisible by the generator." },
+      { "type": "text", "text": "Answer: D (100)." }
+    ]
+  },
+  "44": {
+    "hints": [
+      "Count the bits left for the opcode in each instruction type: 16 minus the operand fields.",
+      "M needs 2 opcode bits, R needs 4, C needs 6 — and the codes must be prefix-free."
+    ],
+    "solution": [
+      { "type": "text", "text": "M-type: 16 − (4 + 4 + 6) = 2 opcode bits, so 4 codes exist and 2 are used, leaving 2 prefixes. Each expands to 4 four-bit codes, giving 8 R-type codes; 7 are used, leaving 1 four-bit prefix. That prefix expands to 4 six-bit codes for C-type instructions. Answer: B (4)." }
+    ]
+  },
+  "45": {
+    "hints": [
+      "A variable is live at a point if some path from that point uses it before redefining it.",
+      "Work backwards from the exit. The loop B3 → B1 feeds b and c back into B1, which is why they stay live around the loop."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Block", "Statement", "Uses", "Defines"], "rows": [["B1", "a = b + c", "b, c", "a"], ["B2", "d = a + e", "a, e", "d"], ["B3", "e = a + f", "a, f", "e"], ["B4", "g = d + e", "d, e", "g"]] },
+      { "type": "text", "text": "Exit of B4: ∅ (g is never used). Exit of B2: {d, e}, the uses of B4. Exit of B1: uses of B2 and B3, i.e. {a, e} ∪ {a, b, c, f} = {a, b, c, e, f} — b and c appear because B3 can jump back to B1, which reads them. Exit of B3 is the entry of B1, {b, c, e, f}: a is not live there because B1 assigns a before any use. Answer: A." }
+    ]
+  },
+  "46": {
+    "hints": [
+      "Dense means an index entry for every search-key value.",
+      "A hash index cannot find a record without an entry for its key; a B+ tree can point at a whole block of records."
+    ],
+    "solution": [
+      { "type": "text", "text": "S1 is true: a hash index works by hashing the key, so every search-key value must have an entry, otherwise its record could never be found. S2 is true: a B+ tree can keep one entry per block in its leaf level and still find all records in that block. Answer: A." }
+    ]
+  },
+  "47": {
+    "hints": [
+      "Both automata accept the empty string — check the start states.",
+      "Follow the cycle from the start state: after how many symbols does control return to an accepting state, and what does that give modulo 3?"
+    ],
+    "solution": [
+      { "type": "markdown", "text": "D1 accepts ε and every word whose length is 1 mod 3; D2 accepts ε and every word whose length is 2 mod 3. So the two languages are different (A false) and neither contains the other (B false). Their only common word is ε (C true).\n\nA concatenation of words of lengths ≡ 1 and ≡ 2 (mod 3) has length ≡ 0 (mod 3), and any word of length 3k can be split into k parts of length 1 or 2, so (L(D1) ∪ L(D2))* is exactly the set of words whose length is divisible by 3 (D true)." },
+      { "type": "text", "text": "Answer: C and D." }
+    ]
+  },
+  "48": {
+    "hints": [
+      "A language of this shape is context-free when one stack is enough to check its constraint.",
+      "Two independent equalities that must be matched in crossing order (i with k, j with l) defeat a single stack."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "- **A (i + k = j + l):** a stack gives net height i − j + k − l; accept at height 0. Context-free.\n- **C (i = l, j = k):** the pairs nest — a…b…c…d — so push for a, push for b, pop for c, pop for d. Context-free.\n- **D (i + j = k + l):** push once per a and per b, pop once per c and per d. Context-free.\n- **B (i = k and j = l)** gives a^i b^j c^i d^j, two independent counts in crossing order; this is the standard non-context-free pattern (the same argument as for ww)." },
+      { "type": "text", "text": "Answer: A, C and D." }
+    ]
+  },
+  "49": {
+    "hints": [
+      "The inorder successor of a leaf is the very next key in inorder — no node's key lies strictly between them.",
+      "If leaves L1 < L2 in inorder then Suc(L1) ≤ L2, so the open intervals (Val(L), Val(Suc(L))) of different leaves cannot overlap."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "- **A true:** the intervals are pairwise disjoint, so the chosen keys are distinct.\n- **B false:** the largest leaf has no successor, and a one-node BST has no leaf with a successor, so K can be empty.\n- **C true:** k_i fits between a leaf and its successor, so it becomes either the right child of the leaf or the left child of the successor — one extra level at most.\n- **D false:** K has at most n − 1 keys, so the node count does not double." },
+      { "type": "text", "text": "Answer: A and C." }
+    ]
+  },
+  "50": {
+    "hints": [
+      "The stack part of the output is the reverse of the order in which those elements arrived; the queue part keeps arrival order.",
+      "Test each assignment: pop the stack first, then dequeue the queue, and compare with 4 3 1 2 5."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Option", "Stack output", "Queue output", "Combined"], "rows": [["A", "4 3 1", "2 5", "4 3 1 2 5 ✔"], ["B", "4 3", "1 2 5", "4 3 1 2 5 ✔"], ["C", "5 4", "1 2 3", "5 4 1 2 3 ✘"], ["D", "3 2 1", "4 5", "3 2 1 4 5 ✘"]] },
+      { "type": "text", "text": "Only A and B produce the required output. Answer: A and B." }
+    ]
+  },
+  "51": {
+    "hints": [
+      "Only the process that raises X from 1 to 2 prints $, and it prints * immediately before that increment.",
+      "Count the stars before $: the k-th increment is always preceded by exactly k stars."
+    ],
+    "solution": [
+      { "type": "text", "text": "$ is printed by the second process to increment X, and that process prints * just before incrementing, so exactly two stars can appear before $. Option D has three, so it is impossible. After $ is printed, B is signalled and the processes waiting on B may print # in any order, so both **$### (A), **$#*## (B) and **$##*# (C) are reachable. Answer: A, B and C." }
+    ]
+  },
+  "52": {
+    "hints": [
+      "Cache index = (physical address ÷ block size) mod (number of cache blocks).",
+      "P and R fall in the same 16-byte block; S maps to the same index as P but with a different tag."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "The cache has 4 KB / 16 B = 256 blocks, and the index is bits 4–11 of the address.\n- P = 0x845B32 and R = 0x845B36 are in the same block (0x845B3), index 0xB3, so the access to P loads the block and R then hits.\n- S = 0x846B32 has index 0xB3 too but a different tag, so it evicts P/R's block. The next P therefore misses again, and the cycle repeats.\n- Q = 0x845B26 has index 0xB2 and is never evicted, so only its first access misses." },
+      { "type": "text", "text": "Hence A (P always misses) and B (R always hits) are true; Q hits after the first access and S misses every time. Answer: A and B." }
+    ]
+  },
+  "53": {
+    "hints": [
+      "Find the number of disk blocks from the disk size and block size.",
+      "Each block in the free list stores one 4-byte pointer plus 4-byte block numbers, so it holds (2048 − 4)/4 numbers."
+    ],
+    "solution": [
+      { "type": "math", "value": "\\frac{2^{34}}{2^{11}}=2^{23}\\ \\text{blocks},\\qquad \\left\\lceil\\frac{2^{23}}{511}\\right\\rceil=16417", "display": true },
+      { "type": "text", "text": "Each list block holds 511 block numbers, and 16416 blocks hold 8 388 576 of them — 32 short of 2^23 — so one more block is needed: 16417. Answer: 16417." }
+    ]
+  },
+  "54": {
+    "hints": [
+      "TLB reach ÷ page size gives the number of TLB entries.",
+      "Each entry stores PID, virtual page number, frame number and control bits; round the total up to whole bytes."
+    ],
+    "solution": [
+      { "type": "text", "text": "Entries = 1 MB / 4 KB = 256. Virtual page number = 36 − 12 = 24 bits; frame number = 30 − 12 = 18 bits; entry = 4 + 24 + 18 + 2 = 48 bits = 6 bytes. Size = 256 × 6 = 1536 bytes. Answer: 1536." }
+    ]
+  },
+  "55": {
+    "hints": [
+      "Best fit takes the smallest hole that is at least as large as the process.",
+      "P1 (16 KB) takes the 18 KB hole, leaving 2 KB; P2 (9 KB) then takes the 9 KB hole exactly."
+    ],
+    "solution": [
+      { "type": "text", "text": "Holes after both allocations: 20, 4, 25, 2, 7, 15, 12 KB. Those smaller than 8 KB are 4, 2 and 7, so there are 3. Answer: 3." }
+    ]
+  },
+  "56": {
+    "hints": [
+      "Index = (address ÷ block size) mod (number of blocks), and both quantities are powers of two.",
+      "Try growing block size; the mapping must still give block number 176."
+    ],
+    "solution": [
+      { "type": "math", "value": "0xA2C28=666664,\\quad \\left\\lfloor 666664/64\\right\\rfloor = 10416 = 5\\times 2048+176", "display": true },
+      { "type": "text", "text": "With 64-byte blocks and 2048 blocks the index is 176, giving 2048 × 64 B = 128 KB. Larger blocks fail: 128 B blocks would force only 8 blocks (1 KB) for this address. Answer: 128 KB." }
+    ]
+  },
+  "57": {
+    "hints": [
+      "Time per instruction = cycles per instruction ÷ clock frequency.",
+      "In the pipelined design the average CPI is 1 + 0.3 × 2."
+    ],
+    "solution": [
+      { "type": "math", "value": "t_{\\text{non-pipe}}=\\frac{5}{1.6\\times10^9}=3.125\\ \\text{ns},\\qquad t_{\\text{pipe}}=\\frac{1.6}{1.2\\times10^9}=1.333\\ \\text{ns}", "display": true },
+      { "type": "text", "text": "Speed-up = 3.125 / 1.333 ≈ 2.34. Answer: 2.34." }
+    ]
+  },
+  "58": {
+    "hints": [
+      "Slow start doubles the congestion window every round, starting from one MSS.",
+      "Congestion avoidance begins when the window reaches ssthresh = 16 KB = 8 MSS."
+    ],
+    "solution": [
+      { "type": "text", "text": "The window after each round is 2, 4, 8 and then 16 KB. At 16 KB it has reached the threshold, so congestion avoidance starts after 4 rounds. Answer: 4." }
+    ]
+  },
+  "59": {
+    "hints": [
+      "An active-high 2:4 decoder makes exactly one of D0–D3 equal to 1, chosen by A and B.",
+      "The multiplexer selects input 0 from D0, input 2 from logic 1, input 3 from D3, and input 1 from logic 0."
+    ],
+    "solution": [
+      { "type": "table", "header": ["S1 S0", "MUX input", "Y = 1 when", "Count"], "rows": [["0 0", "D0", "A = 0, B = 0", "1"], ["0 1", "0", "never", "0"], ["1 0", "1", "always", "4"], ["1 1", "D3", "A = 1, B = 1", "1"]] },
+      { "type": "text", "text": "Total combinations with Y = 1: 1 + 0 + 4 + 1 = 6. Answer: 6." }
+    ]
+  },
+  "60": {
+    "hints": [
+      "Track what each assignment writes: *ptr = c changes a, then ptr is repointed and a is overwritten through &b.",
+      "Only c is printed, and c is unchanged at 20."
+    ],
+    "solution": [
+      { "type": "text", "text": "a = 5, b = 11, c = 20. ptr = &a; *ptr = c makes a = 20. Then ptr = &c and a = *(&b) = 11. Finally c = *ptr − a = 20 − 11 = 9. Answer: 9." }
+    ]
+  },
+  "61": {
+    "hints": [
+      "Follow the length only: it decreases by 1 when length ≡ 0 or 1 (mod 3), and by 2 when length ≡ 2.",
+      "A point is scored only when length ≡ 1 (mod 3). What is the length immediately after scoring?"
+    ],
+    "solution": [
+      { "type": "text", "text": "If length ≡ 1, the function returns 1 + func(start, end−1), and the new length is ≡ 0. From ≡ 0 the length becomes ≡ 2 and then ≡ 0 again, never ≡ 1. So at most one point is ever scored, and it is scored whenever the starting length is 1 mod 3 (and the interval is valid). Answer: 1." }
+    ]
+  },
+  "62": {
+    "hints": [
+      "For an n × n matrix, det(kA) = k^n · det(A) — every one of the n rows is multiplied by k."
+    ],
+    "solution": [
+      { "type": "math", "value": "\\det(2A)=2^{4}\\det(A)=16\\times 3=48", "display": true },
+      { "type": "text", "text": "Answer: 48." }
+    ]
+  },
+  "63": {
+    "hints": [
+      "E2 fixes exactly two heads among tosses 1, 2, 3 and 5; tosses 4 and 6 remain free.",
+      "Split on toss 2: given E2 it is a head with probability 1/2."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "Given E2, toss 2 is a head with probability 2/4 = 1/2.\n- If toss 2 is a head, E1 needs at least one head from tosses 4 and 6: probability 1 − 1/4 = 3/4.\n- If toss 2 is a tail, E1 needs both tosses 4 and 6 to be heads: probability 1/4." },
+      { "type": "math", "value": "P(E_1\\mid E_2)=\\tfrac12\\cdot\\tfrac34+\\tfrac12\\cdot\\tfrac14=\\tfrac12", "display": true },
+      { "type": "text", "text": "Answer: 0.5." }
+    ]
+  },
+  "64": {
+    "hints": [
+      "f can change value only where the second decimal digit changes, i.e. at multiples of 1/100.",
+      "Inside one block 0.k0 to 0.k9 the second digit runs 0,1,…,9; count how many times membership of {2,3,6,7} changes."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "Within each decade the second digit steps through 0, 1, …, 9, and the value of f changes when it crosses between {2, 3, 6, 7} and its complement: at 1→2, 3→4, 5→6 and 7→8. That is 4 points per decade, and the 10 points 0.00, 0.10, …, 0.90 are not discontinuities because there the digit jumps 9→0 and both sides have f = 0." },
+      { "type": "math", "value": "10\\ \\text{decades}\\times 4 = 40", "display": true },
+      { "type": "text", "text": "Answer: 40." }
+    ]
+  },
+  "65": {
+    "hints": [
+      "Propagation delay = 5 ns per metre over 3 000 000 m; the round trip is twice that.",
+      "For full utilisation the window must cover bandwidth × round-trip time, and the sequence space must cover 60 seconds of transmission."
+    ],
+    "solution": [
+      { "type": "math", "value": "\\text{RTT}=2\\times3000\\times10^{3}\\times5\\times10^{-9}=30\\ \\text{ms}", "display": true },
+      { "type": "text", "text": "Full utilisation needs a window of 10^8 × 0.03 = 3 × 10^6 bits = 375 000 bytes, which fits easily in 2^30. In 60 s the link can carry 10^8 × 60 / 8 = 7.5 × 10^8 bytes, and 2^29 < 7.5 × 10^8 < 2^30, so 30 bits are needed and sufficient. Answer: 30." }
+    ]
+  }
+}

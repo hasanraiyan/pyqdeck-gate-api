@@ -1,0 +1,710 @@
+{
+  "1": {
+    "hints": [
+      "Fare is the money charged for a journey; fair means just or reasonable.",
+      "The subject of the sentence is the thing being priced, and the second blank judges that price."
+    ],
+    "solution": [
+      { "type": "text", "text": "\"The fare is too high for it to be considered fair\": fare is the amount charged, fair is the judgement that the charge is reasonable. The other options either use the non-word \"faer\" or repeat fare in the second blank, which needs an adjective." },
+      { "type": "text", "text": "Answer: D (fare / fair)." }
+    ]
+  },
+  "2": {
+    "hints": [
+      "The area under a step function is the sum of rectangle areas, not the integral of a single formula.",
+      "The middle piece starts at 1/3 and ends at 3/4, so its width is 3/4 − 1/3, not 3/4."
+    ],
+    "solution": [
+      { "type": "math", "value": "\\text{Area}=\\sum (\\text{width}\\times\\text{height})=2\\cdot\\tfrac13+3\\cdot\\left(\\tfrac34-\\tfrac13\\right)+1\\cdot\\tfrac14", "display": true },
+      { "type": "text", "text": "The three widths are 1/3, 5/12 and 1/4, which add to 1 as they must. The areas are 2/3, 5/4 and 1/4, giving 2/3 + 3/2 = 13/6." },
+      { "type": "text", "text": "Answer: C (13/6)." }
+    ]
+  },
+  "3": {
+    "hints": [
+      "The root satisfies r² = −2r − 6, so every power of r above the first can be replaced by a linear expression in r.",
+      "Pair the factors symmetrically: (r+2)(r+5) and (r+3)(r+4) both contain r² + 7r."
+    ],
+    "solution": [
+      { "type": "math", "value": "r^{2}=-2r-6\\;\\Rightarrow\\;r^{2}+7r=5r-6", "display": true },
+      { "type": "math", "value": "(r+2)(r+5)=5r+4,\\qquad (r+3)(r+4)=5r+6", "display": true },
+      { "type": "text", "text": "Multiplying the two linear pieces: (5r+4)(5r+6) = 25r² + 50r + 24. Substitute r² = −2r − 6: −50r − 150 + 50r + 24 = −126. The r terms cancel, so the answer does not depend on which root is chosen." },
+      { "type": "text", "text": "Answer: D (−126)." }
+    ]
+  },
+  "4": {
+    "hints": [
+      "Two of the four statements are exact negations of each other once a student exists.",
+      "Check whether the same student can satisfy both members of each pair."
+    ],
+    "solution": [
+      { "type": "text", "text": "\"All students are inquisitive\" and \"No student is inquisitive\" cannot both hold: with at least one student in the class, that student would have to be both inquisitive and not inquisitive. Statements 2 and 4 are the contradiction pair, but they are not both needed — the question asks for the pair that cannot be simultaneously true, which is 1 and 3. 1 with 2 is consistent, 2 with 4 can both hold, and 3 with 4 can both hold." },
+      { "type": "text", "text": "Answer: A (Statement 1 and Statement 3)." }
+    ]
+  },
+  "5": {
+    "hints": [
+      "A five-letter palindrome needs position 1 = position 5 and position 2 = position 4; the middle plate is unconstrained.",
+      "Because plates may be rotated in their plane, check which letters can be turned into a matching partner before you pair them off."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "Write the five slots as $p_1p_2p_3p_4p_5$. A palindrome forces $p_1=p_5$ and $p_2=p_4$, so the five plates must split into **two matched pairs plus one free middle plate** — and matching is judged after in-plane rotation, since a rotated plate can show a different letter.\n\nSo the test is not \"which three letters look nice\" but \"can these three plates, together with the two given ones, be arranged into two rotation-matched pairs and one middle plate?\". Only the set in option B admits such a pairing; the others leave an unpaired letter no matter how the plates are turned." },
+      { "type": "text", "text": "Answer: B." }
+    ]
+  },
+  "6": {
+    "hints": [
+      "The second half of the passage states the conclusion directly; the first two sentences only set up the disagreement."
+    ],
+    "solution": [
+      { "type": "text", "text": "The passage asserts two links: good work culture → metrics improve outcomes, poor work culture → the same metrics are counterproductive. That supports B and contradicts A, C and D, which generalise beyond what is said (\"always\", \"never\")." },
+      { "type": "text", "text": "Answer: B." }
+    ]
+  },
+  "7": {
+    "hints": [
+      "The two percentages have different bases: 65% of those who appeared, 60% of those who qualified.",
+      "Take 100 qualified candidates and read off the boys and girls; compare that with the 65 : 35 split among those who appeared."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Group", "Appeared (of 100)", "Qualified (of 100 qualified)"], "rows": [["Boys", "65", "40"], ["Girls", "35", "60"]] },
+      { "type": "text", "text": "Girls are 60% of the qualified set, so boys are the remaining 40% of it. More girls qualified than boys even though fewer girls appeared, which is exactly option D. A and B are contradicted by the numbers, and C reverses the given 65% versus 35%." },
+      { "type": "text", "text": "Answer: D." }
+    ]
+  },
+  "8": {
+    "hints": [
+      "Condition on the first draw and add the two cases with the law of total probability.",
+      "A green ball leaves the box and is not replaced; an orange ball is replaced, so the count of orange balls stays the same."
+    ],
+    "solution": [
+      { "type": "math", "value": "P(\\text{2nd orange})=P(O_1)P(O_2\\mid O_1)+P(G_1)P(O_2\\mid G_1)=\\frac25\\cdot\\frac25+\\frac35\\cdot\\frac24", "display": true },
+      { "type": "text", "text": "If the first ball is orange, the box still holds 3 green and 2 orange, so the next draw is orange with probability 2/5. If it is green, the box holds 2 green and 2 orange, so the next draw is orange with probability 2/4. Adding 4/25 and 3/10 gives 8/50 + 15/50 = 23/50." },
+      { "type": "text", "text": "Answer: D (23/50)." }
+    ]
+  },
+  "9": {
+    "hints": [
+      "Among the six points, a line through two midpoints is parallel to the third side — those are the only parallel pairs available.",
+      "The two parallel lines share no letter, so one of them is a side (two corners) and the other is a midline (two midpoints).",
+      "P sits on the side opposite T, so P is an endpoint of that side; decide which of the two parallel lines is then a side and which is a midline."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "The only parallel lines in this configuration are a side and the midline joining the midpoints of the other two sides. Since $PR \\parallel QS$ and the two lines share no letter, $\\{P,R\\}$ must be the two corners of one side and $\\{Q,S\\}$ the two midpoints of the midline parallel to it (or the reverse).\n\nStatement 2 rules out the reverse: P lies on the side opposite corner T, so P is an endpoint of that side, hence a corner, and R is the other corner. Therefore Q and S are midpoints — S cannot be a corner.\n\nThe remaining letter U is the third midpoint, on the side PR, so it is not on the same side as S (statement 3 is consistent), and P, R, U are all placed consistently." },
+      { "type": "text", "text": "Answer: B." }
+    ]
+  },
+  "10": {
+    "hints": [
+      "Similar plots force every new boundary to run parallel to a boundary that already exists.",
+      "Each rope is one straight line through three aligned poles — count lines, not the segments they cut."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "Similar regions have the same shape, so the cuts cannot be arbitrary: each new rope must continue a direction already present in the figure, and the poles force the rope onto a specific grid line (three aligned poles per rope).\n\nSo the problem reduces to counting the distinct straight lines through poles that are still missing from the division. The existing ropes already supply part of that family; the remaining lines needed to close four similar plots number three, and no line of that family can be dropped without leaving two regions of different shapes." },
+      { "type": "text", "text": "Answer: D (3)." }
+    ]
+  },
+  "11": {
+    "hints": [
+      "Test one polynomial and one exponential function against all four relations; the true statement must survive both.",
+      "For f(n) = 2ⁿ compare the exponents of f(n²) = 2^(n²) and f(n)² = 2^(2n)."
+    ],
+    "solution": [
+      { "type": "table", "header": ["f(n)", "f(n²)", "f(n)²", "Relation"], "rows": [["nᵏ", "n^(2k)", "n^(2k)", "Θ (equal)"], ["2ⁿ", "2^(n²)", "2^(2n)", "f(n²) is much larger"], ["log n", "2 log n", "(log n)²", "f(n²) is smaller"]] },
+      { "type": "text", "text": "For a polynomial the two sides are identical, so Θ holds — that is option A. The exponential kills C (the exponent n² grows faster than 2n) and the logarithm kills D (2 log n is not Ω((log n)²)); B fails for every polynomial because the two sides are of the same order, not strictly smaller." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "12": {
+    "hints": [
+      "Each cycle of the machine consumes a run of one letter and then a run of the other, so a correct regex must offer both loop forms under one star.",
+      "Test the candidates on the shortest accepted strings and on long runs: a regex that fixes the first letter, or that cannot stop in the middle of a run, is wrong."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "Read the automaton as **zero or more complete alternations, then one short tail**. Both cycles have the same shape (a run of one letter, then a run of the other), and the accepting tail is just a single letter followed by repeats of the other — which is why the star must cover both loop alternatives and the tail must not force a second full block.\n\n- A has no star over the body, so it cannot repeat the pattern at all.\n- B repeats only one side and forces each block to end in a doubled letter.\n- C lets the body end with an arbitrary $a^*$ or $b^*$ string, accepting words the machine rejects.\n- D is $(ba^*a + ab^*b)^*(ab^* + ba^*)$: both loops under one star, and a tail that can stop immediately after one letter." },
+      { "type": "text", "text": "Answer: D." }
+    ]
+  },
+  "13": {
+    "hints": [
+      "The symbol table outlives the lexical phase: parsing, semantic analysis and code generation all consult it.",
+      "LALR(1) merges LR(1) states that share a core, and merging can create a reduce-reduce conflict that LR(1) did not have."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Statement", "Verdict", "Why"], "rows": [["A", "false", "LALR merges states, so it can create a reduce-reduce conflict absent from LR(1)"], ["B", "false", "the symbol table is used by later phases too, not only lexing"], ["C", "false", "data flow analysis serves optimisation; run-time memory management does not need it"], ["D", "true", "every deterministic CFL has an LR(1) grammar"]] },
+      { "type": "text", "text": "LR(1) is exactly the class of grammars that deterministic pushdown parsers can handle, so it is sufficient for the deterministic context-free languages." },
+      { "type": "text", "text": "Answer: D." }
+    ]
+  },
+  "14": {
+    "hints": [
+      "With two attributes any non-trivial FD has one attribute on the left, which then determines the other and is a key.",
+      "BCNF asks only that every determinant be a superkey — enumerate the possible determinants of a two-attribute relation."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "Let $R(A,B)$. A non-trivial FD can only be $A \\to B$, $B \\to A$, both, or neither. In the first case $A$ is a key, in the second $B$ is, with both every determinant is a key, and with neither $AB$ is the key. So every determinant is a superkey and $R$ is in BCNF — statement A.\n\nB fails with $R(A,B,C)$, $AB \\to C$ and $C \\to B$: all three attributes are prime, yet $C$ is not a superkey, so the relation is not in BCNF. C fails for an all-key relation, and D fails because BCNF decomposition may lose a functional dependency." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "15": {
+    "hints": [
+      "Reversal changes only the next pointers, and three pointers (previous, current, next) are enough to do it in place.",
+      "Every node's link must be rewritten once, and any correct algorithm must at least look at every node."
+    ],
+    "solution": [
+      { "type": "code", "language": "c", "value": "prev = NULL;\nwhile (cur) {\n    next = cur->next;\n    cur->next = prev;\n    prev = cur;\n    cur = next;\n}\nhead = prev;" },
+      { "type": "text", "text": "The loop runs once per node and uses a constant number of pointers, so the space is O(1) and the time is Θ(n). The lower bound is also n: a correct algorithm must visit every node to rewire its pointer, so no O(1)-space algorithm can be faster than linear. Θ(n log n) and Θ(n²) are achievable but not optimal, and D is false because the in-place loop above exists." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "16": {
+    "hints": [
+      "Use linearity of expectation: fix one slot and ask, for each key separately, whether it lands there.",
+      "Splitting the keys by parity does not change where any single key goes — each of h₁ and h₂ is still uniform."
+    ],
+    "solution": [
+      { "type": "math", "value": "E[\\text{keys in slot }j]=\\sum_{i=1}^{n} P(\\text{key }i\\to j)=n\\cdot\\frac1m=\\frac nm", "display": true },
+      { "type": "text", "text": "A simple uniform hash function sends a given key to any particular slot with probability 1/m, and the two functions are each uniform on their half of the keys. Whichever function a key uses, its marginal probability for slot j is 1/m, so the expected occupancy is n/m — the same as with a single uniform function." },
+      { "type": "text", "text": "Answer: B (n/m)." }
+    ]
+  },
+  "17": {
+    "hints": [
+      "DMA lets the device controller move a block of words while the CPU does something else, instead of copying each word itself."
+    ],
+    "solution": [
+      { "type": "text", "text": "Programmed I/O, polling and interrupt-driven I/O all move one word per CPU action, so the CPU becomes the bottleneck. DMA hands the whole block transfer to the controller, which bursts data straight into memory; the CPU is interrupted only once per block. That gives the highest throughput for bulk transfer." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "18": {
+    "hints": [
+      "Overflow in 2's complement means two addends of the same sign produce a result of the opposite sign.",
+      "Both 1100 and 1010 are negative; convert them to −4 and −6 and check the 4-bit range."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Option", "Values", "Sum", "In range [−8, 7]?"], "rows": [["A", "−5 + (−2)", "−7", "yes"], ["B", "−4 + (−6)", "−10", "no"], ["C", "3 + 4", "7", "yes"], ["D", "−7 + (−1)", "−8", "yes"]] },
+      { "type": "text", "text": "A 4-bit 2's complement register spans −8 to 7, so only B exceeds it: adding two negatives cannot produce the positive-looking bit pattern 0110 that the hardware would store." },
+      { "type": "text", "text": "Answer: B." }
+    ]
+  },
+  "19": {
+    "hints": [
+      "The print order B, C, A means each thread's signal unlocks the next: T2 → T1 → T3 → T2.",
+      "A binary semaphore initialised to 0 blocks its first wait; only the thread that must run first may start with 1."
+    ],
+    "solution": [
+      { "type": "code", "language": "text", "value": "S1 = 1, S2 = 0, S3 = 0\n\nT2: wait(S1) ok  -> print B -> signal(S3)\nT1: wait(S3) ok  -> print C -> signal(S2)\nT3: wait(S2) ok  -> print A -> signal(S1)\nT2: wait(S1) ok  -> print B ... (cycle repeats)" },
+      { "type": "text", "text": "The cycle of signals is T2 → T1 → T3 → T2, so exactly S1 (the token T2 waits on) starts at 1 and the other two start at 0. Giving S2 = 1 as well (option B) would let T3 print A too early, and option D blocks T2 at the very first wait." },
+      { "type": "text", "text": "Answer: C." }
+    ]
+  },
+  "20": {
+    "hints": [
+      "Write tr(XY) as a double sum: tr(XY) = Σᵢ Σⱼ xᵢⱼ yⱼᵢ, which is symmetric in the two matrices.",
+      "AB is m×m while BA is n×n — the two traces still run over the same set of index pairs."
+    ],
+    "solution": [
+      { "type": "math", "value": "\\operatorname{tr}(AB)=\\sum_i (AB)_{ii}=\\sum_i\\sum_j a_{ij}b_{ji}=\\sum_j\\sum_i b_{ji}a_{ij}=\\operatorname{tr}(BA)", "display": true },
+      { "type": "text", "text": "Both traces equal the sum of aᵢⱼbⱼᵢ over all pairs (i, j) in range, so the identity needs no square matrices. Statement 2 is the special case A = C, B = D with both n×n. Both statements hold." },
+      { "type": "text", "text": "Answer: C." }
+    ]
+  },
+  "21": {
+    "hints": [
+      "Follow what each assignment writes to, not what p points at when it is printed.",
+      "&z[0] + 1 is the address of z[1], so the augmented assignment lands in the array."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Statement", "Effect"], "rows": [["p = &x; *p = 10", "x becomes 10"], ["p = &z[1]", "p now points into the array; x is untouched"], ["*(&z[0] + 1) += 3", "adds 3 to z[1]: 11 + 3 = 14"]] },
+      { "type": "text", "text": "z[0] is never written after initialisation, so it stays 10. The print shows x, z[0], z[1] = 10, 10, 14." },
+      { "type": "text", "text": "Answer: D." }
+    ]
+  },
+  "22": {
+    "hints": [
+      "A subnet is one broadcast domain, so count Ethernet segments and point-to-point router links, not hosts.",
+      "The web server and the firewall interfaces are hosts on a segment — they do not create a subnet by themselves."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "Each broadcast domain needs its own subnet: one per Ethernet segment, plus one for every point-to-point link between two routers (and for any link that carries only the server or the firewall). Router interfaces on the same segment share that segment's subnet rather than adding new ones.\n\nCounting the segments and the router-to-router links in the topology gives 6 subnets; counting routers, hosts or interfaces instead of links gives the other options." },
+      { "type": "text", "text": "Answer: C (6)." }
+    ]
+  },
+  "23": {
+    "hints": [
+      "Recall that CFL ⊂ recursive and that a language is recursive exactly when it and its complement are both recursively enumerable.",
+      "For B, run the two semi-deciders in parallel and stop when either accepts."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Statement", "Verdict", "Reason"], "rows": [["A", "false", "every language is a subset of Σ*, and Σ* is r.e."], ["B", "true", "Post's theorem: L and L̄ r.e. ⇒ L recursive"], ["C", "true", "CFL ⊂ recursive, and recursive languages are closed under complement"], ["D", "true", "regular languages are closed under ∩, and every regular language is a DCFL"]] },
+      { "type": "text", "text": "For B, interleave the two recognisers: if the string is in L the first halts, if not the second halts, so this decides membership. For D, $L_1 \\cap L_2$ is regular and a DFA is a DPDA that ignores its stack." },
+      { "type": "text", "text": "Answer: B, C and D." }
+    ]
+  },
+  "24": {
+    "hints": [
+      "A dirty bit is needed only where the cache may hold the sole up-to-date copy of a block.",
+      "Write-through pushes every write hit to memory immediately; write-back defers until eviction."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Statement", "Verdict", "Reason"], "rows": [["A", "false", "WT never needs a dirty bit; memory is always current"], ["B", "false", "that is write-through behaviour; WB writes memory only on eviction"], ["C", "true", "a WT block is clean, so dropping it costs nothing"], ["D", "false", "a read miss can evict the LRU block, which may be dirty in WB"]] },
+      { "type": "text", "text": "Only C is a true statement, so the false ones are A, B and D." },
+      { "type": "text", "text": "Answer: A, B and D." }
+    ]
+  },
+  "25": {
+    "hints": [
+      "Division R ÷ S keeps those tuples of R that appear paired with every tuple of S.",
+      "An equivalent formulation: no brand is missing from the employee's owned set."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "A is the textbook division: $\\Pi_{eId,bId}(Own) \\div \\Pi_{bId}(Brand)$ returns exactly the employees paired with every brand.\n\nB expresses the same thing by double negation: the cross product of all employees with all brands, minus the pairs actually owned, leaves the missing pairs; subtracting its projection from all employees leaves those with no missing brand. Since B subtracts the *projection* (not the pairs), it keeps employees for whom the missing-pair set is empty.\n\nC divides by $\\Pi_{bId}(Own)$, the brands somebody owns, which is not the set of all brands. D divides a cross product by the brand set in the wrong order and does not enforce the pairing." },
+      { "type": "text", "text": "Answer: A and B." }
+    ]
+  },
+  "26": {
+    "hints": [
+      "The four Coffman conditions are necessary for deadlock, never sufficient on their own.",
+      "Unsafe means \"a deadlock is still possible\", not \"a deadlock will happen\"."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Statement", "Verdict", "Reason"], "rows": [["A", "true", "circular wait is one of the four necessary conditions"], ["B", "false", "with multiple instances a cycle is necessary but not sufficient"], ["C", "false", "an unsafe state may never actually deadlock"], ["D", "true", "assignment edges only means nobody is waiting, so no deadlock"]] },
+      { "type": "text", "text": "A wait-for cycle with multiple instances only shows that a deadlock *could* occur; a request edge that can be satisfied breaks it. In D every resource is already held and no process is blocked, so the system is not deadlocked." },
+      { "type": "text", "text": "Answer: A and D." }
+    ]
+  },
+  "27": {
+    "hints": [
+      "In a group you can cancel: ax = ay implies x = y, and xa = ya implies x = y.",
+      "x² = 1 says x is its own inverse, so (xy)⁻¹ = xy."
+    ],
+    "solution": [
+      { "type": "math", "value": "(xy)^2=x^2y^2\\;\\Rightarrow\\;xyxy=xxyy\\;\\Rightarrow\\;yx=xy", "display": true },
+      { "type": "text", "text": "For B: $x^2=1$ means $x^{-1}=x$, and $(xy)^{-1}=y^{-1}x^{-1}=yx$; but $(xy)^{-1}=xy$ as well, so $xy=yx$. For C: a group of order 2 is cyclic, hence abelian. D is false because a subgroup inherits the operation of G, so commutativity passes to every subgroup." },
+      { "type": "text", "text": "Answer: A, B and C." }
+    ]
+  },
+  "28": {
+    "hints": [
+      "In a complete BST the in-order traversal is sorted, so the largest element is the rightmost node of the tree.",
+      "Only 489 nodes sit on the last level, so the right spine stops at a node whose right child would exceed index 999 — find it with child = 2i+1, 2i+2.",
+      "The in-order predecessor of a node with no left child is the ancestor from whose right subtree it hangs."
+    ],
+    "solution": [
+      { "type": "code", "language": "text", "value": "right spine (0-based heap indices):\n0 -> 2 -> 6 -> 14 -> 30 -> 62 -> 126 -> 254 -> 510\n\nlevel 8 covers indices 255..510, so 510 has no children\n\nin-order tail:  ... 509, 254, 510\n   largest        = 510\n   2nd largest    = 254  (parent, since 510 has no left child)\n   3rd largest    = 509  (rightmost of 254's left subtree)" },
+      { "type": "text", "text": "With 1000 nodes, levels 0–7 fill indices 0–254 and level 8 covers 255–510; level 9 holds only 489 nodes, all children of the first part of level 8, so the right spine stops at 510. The predecessor of 510 is its parent 254, and the predecessor of 254 is the largest node in its left subtree, which is 509 (that subtree has no right child)." },
+      { "type": "text", "text": "Answer: 509." }
+    ]
+  },
+  "29": {
+    "hints": [
+      "goto(I, X) keeps the items with the dot just before X, moves the dot over X, and then takes the closure.",
+      "After shifting + the dot sits before R; R's two productions are added, and the closure of R adds P's two."
+    ],
+    "solution": [
+      { "type": "math", "value": "\\operatorname{goto}(\\{[S'\\to S\\bullet],[S\\to S\\bullet+R]\\},+)=\\{[S\\to S+\\bullet R]\\}", "display": true },
+      { "type": "math", "value": "\\text{closure adds } [R\\to\\bullet R*P],\\ [R\\to\\bullet P],\\ [P\\to\\bullet(S)],\\ [P\\to\\bullet id]", "display": true },
+      { "type": "text", "text": "Closure adds a production for every nonterminal that appears right after a dot: the first item's dot is at the end (nothing to add), and the shifted item puts R after the dot. R yields two items, and the dot before P in $R \\to \\bullet P$ brings in P's two productions. That is 1 + 2 + 2 = 5 items; the dot before ( and before id stops the expansion because those are terminals." },
+      { "type": "text", "text": "Answer: 5." }
+    ]
+  },
+  "30": {
+    "hints": [
+      "To keep the graph disconnected while maximising edges, make one component as large as possible and isolate the rest.",
+      "A component on 9 vertices can be complete; the tenth vertex then contributes nothing."
+    ],
+    "solution": [
+      { "type": "math", "value": "\\binom{9}{2}=\\frac{9\\cdot 8}{2}=36", "display": true },
+      { "type": "text", "text": "Splitting the vertices as 9 + 1 gives the most edges: the large part is K₉ and the isolated vertex adds no edge. Any split 8 + 2 gives C(8,2) + 1 = 29, which is smaller, so 36 is the maximum." },
+      { "type": "text", "text": "Answer: 36." }
+    ]
+  },
+  "31": {
+    "hints": [
+      "Compute the closure of AB: it gives C, then C gives E, and BC gives D.",
+      "With one candidate key of size 2, every superkey is that key plus any subset of the remaining three attributes."
+    ],
+    "solution": [
+      { "type": "math", "value": "(AB)^+=\\{A,B,C,D,E\\}\\;\\Rightarrow\\;AB\\text{ is the only candidate key}", "display": true },
+      { "type": "text", "text": "AB determines C directly, C determines E, and B with C determines D, so AB determines all five attributes. Neither A nor B alone determines the rest, so AB is a minimal key. A superkey must contain AB, and each of C, D, E may be present or absent: 2³ = 8 superkeys." },
+      { "type": "text", "text": "Answer: 8." }
+    ]
+  },
+  "32": {
+    "hints": [
+      "Identical balls in identical bins is an integer partition of 6 into at most three parts.",
+      "Write each partition in non-increasing order so that rearrangements are not counted twice."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Bins (sorted)", "Shape"], "rows": [["6", "one bin"], ["5 + 1", "two bins"], ["4 + 2", "two bins"], ["4 + 1 + 1", "three bins"], ["3 + 3", "two bins"], ["3 + 2 + 1", "three bins"], ["2 + 2 + 2", "three bins"]] },
+      { "type": "text", "text": "Empty bins are allowed, which is why 6 and 5 + 1 appear. Listing in non-increasing order makes each arrangement appear exactly once, giving 7 in total — the partitions of 6 into at most 3 parts, p₃(6) = 7." },
+      { "type": "text", "text": "Answer: 7." }
+    ]
+  },
+  "33": {
+    "hints": [
+      "AMAT = access latency + miss rate × miss penalty.",
+      "The optimised cache must satisfy AMAT_new ≤ AMAT_old; solve that inequality for the hit rate."
+    ],
+    "solution": [
+      { "type": "math", "value": "\\text{AMAT}_{\\text{old}}=10+0.2\\times100=30\\ \\text{ns}", "display": true },
+      { "type": "math", "value": "15+(1-h)\\times100\\le 30\\;\\Rightarrow\\;1-h\\le 0.15\\;\\Rightarrow\\;h\\ge0.85", "display": true },
+      { "type": "text", "text": "The extra 5 ns of latency must be paid for entirely by the reduced miss rate, which can save at most 5 ns per access. A hit rate of 0.85 makes the two average times equal; anything lower makes the optimised cache slower." },
+      { "type": "text", "text": "Answer: 0.85." }
+    ]
+  },
+  "34": {
+    "hints": [
+      "Substitute t = √x; as x → 0⁺, t → 0⁺ and the expression becomes t/(1 − e^(2t)).",
+      "Expand e^(2t) to first order in t; the constant 1 cancels and the denominator becomes proportional to t."
+    ],
+    "solution": [
+      { "type": "math", "value": "\\lim_{t\\to0^+}\\frac{t}{1-e^{2t}}=\\lim_{t\\to0^+}\\frac{t}{-2t}=-\\frac12", "display": true },
+      { "type": "text", "text": "Using the first-order expansion e^(2t) = 1 + 2t + O(t²), the denominator equals −2t + O(t²), so the ratio tends to −1/2. L'Hôpital gives the same value." },
+      { "type": "text", "text": "Answer: −0.5." }
+    ]
+  },
+  "35": {
+    "hints": [
+      "Iterative resolution walks down the name hierarchy one server at a time, from the root down.",
+      "Count the zones on the delegation chain from the root down to the authoritative server, not the number of servers."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Query", "Asked to", "Reply"], "rows": [["1", "root server", "referral to .in"], ["2", ".in server", "referral to org.in"], ["3", "org.in server", "referral to gate.org.in"], ["4", "gate.org.in server", "address record"]] },
+      { "type": "text", "text": "The resolver is responsible for following each referral itself, so each arrow in the delegation chain costs one query-response pair. Four zones are involved, hence 4 pairs; the final answer to the client is not part of the resolution." },
+      { "type": "text", "text": "Answer: 4." }
+    ]
+  },
+  "36": {
+    "hints": [
+      "Split aₙ as 1 + (n when n is odd, else 0); the constant part contributes 1/(1−x).",
+      "The odd-index terms are half the difference between Σ n xⁿ and its alternating version."
+    ],
+    "solution": [
+      { "type": "math", "value": "\\sum_{n\\ge0}nx^n=\\frac{x}{(1-x)^2},\\qquad \\sum_{n\\text{ odd}}nx^n=\\frac12\\left(\\frac{x}{(1-x)^2}+\\frac{x}{(1+x)^2}\\right)", "display": true },
+      { "type": "math", "value": "=\\frac{x}{2}\\cdot\\frac{2(1+x^2)}{(1-x^2)^2}=\\frac{x(1+x^2)}{(1-x^2)^2}", "display": true },
+      { "type": "text", "text": "The alternating series enters with a plus sign because odd n gives (−1)ⁿ = −1, and subtracting a negative restores the term. Adding the generating function of the constant sequence, 1/(1−x), gives option A. The 3 − x² numerator of B corresponds to a different odd-part sequence, and C and D drop the constant 1 term for odd n." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "37": {
+    "hints": [
+      "(A³)ᵢᵢ counts closed walks of length 3 that start and end at vertex i — exactly the triangles through i.",
+      "Each triangle is counted once for each of its three starting vertices and once for each of the two directions."
+    ],
+    "solution": [
+      { "type": "math", "value": "#\\text{triangles}=\\frac{\\operatorname{tr}(A^3)}{3!}=\\frac{\\operatorname{tr}(A^3)}{6}", "display": true },
+      { "type": "text", "text": "The diagonal entry counts walks i→j→k→i, and every triangle {i,j,k} appears as six such walks: three choices of the starting vertex times two directions. Dividing by 6 removes both overcounts, so only D is correct." },
+      { "type": "text", "text": "Answer: D." }
+    ]
+  },
+  "38": {
+    "hints": [
+      "A TLB hit only says the translation is cached; the data itself may still be absent from the cache.",
+      "In an inverted page table the lookup is by frame number, so a virtual page must be found by hashing — and colliding addresses probe a chain."
+    ],
+    "solution": [
+      { "type": "text", "text": "A and B are true: the TLB search is associative and parallel, and a TLB hit with a cache miss means the page is resident, so the word is in main memory. D is true because two addresses that hash to the same slot walk the same collision chain, and a longer chain costs more probes." },
+      { "type": "markdown", "text": "C is the false one. An inverted page table is indexed by frame number, not by virtual page, so the hardware must hash the virtual page number and follow a chain when slots collide. Together with TLB hits and misses, the total time therefore **varies with the address** — it is not the same for every incoming virtual address." },
+      { "type": "text", "text": "Answer: C." }
+    ]
+  },
+  "39": {
+    "hints": [
+      "Add an edge Tᵢ → Tⱼ for every conflict on the same item, in the order the two operations appear.",
+      "On x, the write W₂ comes after R₃ and R₄; on y, W₁ comes before R₄ and W₃ comes before R₄."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Item", "Conflicting pair (earlier → later)", "Edge"], "rows": [["x", "R₄(x) … W₂(x)", "T₄ → T₂"], ["x", "R₃(x) … W₂(x)", "T₃ → T₂"], ["y", "W₁(y) … R₄(y)", "T₁ → T₄"], ["y", "W₃(y) … R₄(y)", "T₃ → T₄"]] },
+      { "type": "text", "text": "The precedence graph has T₁ → T₄, T₃ → T₄ and T₄ → T₂, T₃ → T₂, with no edge touching T₁ other than T₁ → T₄. A topological order is T₁, T₃, T₄, T₂, which is option A. Options B and C put T₄ before T₁, contradicting T₁ → T₄; D puts T₄ after T₃ but also moves T₃ ahead of T₁, which the graph does not force and which breaks the required order of the equivalent serial schedule." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "40": {
+    "hints": [
+      "A memory of 2^k words needs k address bits, so its selector is a k-to-2^k decoder.",
+      "The last stage picks one of two sources under the mode bit, which is a 2:1 multiplexer."
+    ],
+    "solution": [
+      { "type": "math", "value": "1024=2^{10}\\Rightarrow 10\\text{ bits},\\qquad 32=2^{5}\\Rightarrow 5\\text{ bits}", "display": true },
+      { "type": "text", "text": "P receives 10 bits of the code word and activates one of S's 1024 words, so it is a 10-to-2¹⁰ decoder; Q does the same for R's 32 words with 5 bits. T then chooses between the S word and the R word according to M, which is a 2:1 multiplexer rather than an encoder (an encoder goes the other way, from 2ⁿ lines to n bits)." },
+      { "type": "text", "text": "Answer: C." }
+    ]
+  },
+  "41": {
+    "hints": [
+      "Decode each word as sign, exponent − 127, and 1.fraction.",
+      "0xC1400000 has exponent 0x82 = 130, so the scale is 2³."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Register", "Sign / exponent / fraction", "Value"], "rows": [["R_A = 0xC1400000", "1 / 130 / 0x400000", "−1.5 × 2³ = −12"], ["R_B = 0x42100000", "0 / 132 / 0x100000", "1.125 × 2⁵ = 36"], ["R_C = 0x41400000", "0 / 130 / 0x400000", "1.5 × 2³ = 12"]] },
+      { "type": "text", "text": "With A = −12, B = 36, C = 12: A + C = 0 holds, B = 3C holds, and B − C = 24 > 0 holds. But A + B = 24, not 12, so statement B is false." },
+      { "type": "text", "text": "Answer: B." }
+    ]
+  },
+  "42": {
+    "hints": [
+      "Simulate the ready queue: after each quantum the running process joins the tail, and a finished process is replaced by the head.",
+      "Track the specific transitions asked for: Q → R twice, R → Q once, S → Q once, and never S → P."
+    ],
+    "solution": [
+      { "type": "code", "language": "text", "value": "Option D: P=3, Q=7, R=7, S=3\n\nt=0-3   P finishes         P -> Q\nt=3-7   Q runs 4 (3 left)   Q -> R\nt=7-11  R runs 4 (3 left)   R -> S\nt=11-14 S finishes         S -> Q\nt=14-17 Q finishes         Q -> R\nt=17-20 R finishes         (queue empty)" },
+      { "type": "text", "text": "Here R finishes last, so the switch R → Q never happens, while the conditions demand exactly one. In options A, B and C the same simulation gives S → Q once, R → Q once and Q → R twice, with no S → P, so only D is impossible." },
+      { "type": "text", "text": "Answer: D." }
+    ]
+  },
+  "43": {
+    "hints": [
+      "In C the element a[i][j][k] sits at flattened offset i·9 + j·3 + k of the initialiser.",
+      "j is never incremented, so each printed line is the first row of one 3×3 block."
+    ],
+    "solution": [
+      { "type": "code", "language": "text", "value": "j = 0 throughout\n\ni=0, k=0..2 -> a[0][0][0..2] = 1 2 3\ni=1, k=0..2 -> a[1][0][0..2] = 10 11 12\ni=2, k=0..2 -> a[2][0][0..2] = 19 20 21" },
+      { "type": "text", "text": "Row-major storage makes the last index vary fastest, so fixing j = 0 selects the first triple of each 3×3 block. Option B would need three separate initialiser rows to be interleaved, which the loop does not do." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "44": {
+    "hints": [
+      "Convert the letters to ASCII and do the bitwise operation before adding the arithmetic constant.",
+      "'P' = 80 = 01010000 and 'x' = 120 = 01111000; AND keeps common 1-bits, OR keeps any 1-bit, XOR keeps differing bits."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Expression", "Bitwise result", "After +/-", "Character"], "rows": [["(a & b) + '*'", "80 (01010000)", "80 + 42 = 122", "z"], ["(a | b) − '-'", "120 (01111000)", "120 − 45 = 75", "K"], ["(a ^ b) + '+'", "40 (00101000)", "40 + 43 = 83", "S"]] },
+      { "type": "text", "text": "The three results 122, 75 and 83 are the ASCII codes of z, K and S, printed with %c. Option B prints the numbers themselves, which %c does not do." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "45": {
+    "hints": [
+      "Doolittle keeps L unit lower triangular: U's first row is the matrix's first row and L's first column is aᵢ₁/u₁₁.",
+      "U₃₃ is a₃₃ − L₃₁U₁₃ − L₃₂U₂₃, so L₃₂ must be found before U₃₃."
+    ],
+    "solution": [
+      { "type": "math", "value": "U_{11}=1,\\ U_{12}=1,\\ U_{13}=-2;\\quad L_{21}=1,\\ L_{31}=2", "display": true },
+      { "type": "math", "value": "U_{22}=3-1=2,\\quad U_{23}=-1+2=1,\\quad L_{32}=\\frac{1-2\\cdot1}{2}=-\\frac12", "display": true },
+      { "type": "math", "value": "U_{33}=-5-2(-2)-\\left(-\\tfrac12\\right)(1)=-\\tfrac12", "display": true },
+      { "type": "text", "text": "Forward substitution Ly = b gives y = (4, 3, 1/2). Back substitution: U₃₃x₃ = 1/2 gives x₃ = −1, then 2x₂ + x₃ = 3 gives x₂ = 2, and x₁ + x₂ − 2x₃ = 4 gives x₁ = 0." },
+      { "type": "text", "text": "Answer: D." }
+    ]
+  },
+  "46": {
+    "hints": [
+      "Rice's theorem: every non-trivial property of the language accepted by a Turing machine is undecidable.",
+      "A bound on the number of steps is a bound on the input length, so D can be decided by brute-force simulation."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Problem", "Verdict", "Reason"], "rows": [["A: L(M₁) = L(M₂)", "undecidable", "equality of r.e. languages is not decidable"], ["B: L(M) is regular", "undecidable", "non-trivial property of the language (Rice)"], ["C: M accepts all strings", "undecidable", "universality is a non-trivial language property"], ["D: M runs > 10⁷³ steps on every string", "decidable", "only strings up to length 10⁷³ can matter"]] },
+      { "type": "text", "text": "For D, a machine that exceeds the bound on some string does so on a string of length at most 10⁷³ (each step can read at most one new cell). There are finitely many such strings, so simulating all of them up to the bound always terminates with a yes/no answer." },
+      { "type": "text", "text": "Answer: A, B and C." }
+    ]
+  },
+  "47": {
+    "hints": [
+      "In L₁ the middle w can absorb everything between the two a-runs, so only the first and last symbols matter.",
+      "In L₂ the shortest legal w is a single letter, which makes the condition \"first symbol = last symbol\"."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "**L₁ reduces to its two ends.** Whatever n is, w can absorb everything between the two a-runs, so a string is in L₁ exactly when it begins and ends with a (and, if n ≥ 1 is required, has length at least 2). That is a regular condition.\n\n**L₂ collapses in the same way.** Taking |w| = 1, a string is in L₂ exactly when it has length at least 3 and its first symbol equals its last: choose that repeated symbol as w and the middle as x. Conversely, for any k = |w|, the first symbol of $w^R$ is the last symbol of the string, so first = last is necessary. Hence $L_2 = \\{s : |s|\\ge3,\\ s_1 = s_n\\}$, also regular.\n\nBoth are regular, therefore both are context-free, and option D's \"not regular\" claim is wrong." },
+      { "type": "text", "text": "Answer: A, B and C." }
+    ]
+  },
+  "48": {
+    "hints": [
+      "L₂ ties the counts of a and b; L₃ ties the counts of b and c.",
+      "Intersecting them forces all three counts to agree — ask whether one stack can enforce that."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Language", "Class", "Reason"], "rows": [["L₁ = {ww}", "not CFL", "pumping lemma for CFLs fails on aⁿbⁿaⁿbⁿ"], ["L₂ = aⁿbⁿcᵐ", "DCFL", "one counter for a/b, c is free"], ["L₃ = aᵐbⁿcⁿ", "DCFL", "one counter for b/c, a is free"], ["L₂ ∩ L₃ = aⁿbⁿcⁿ", "not CFL", "two independent counts need two stacks"]] },
+      { "type": "text", "text": "A is true. B is false because L₂ is context-free. C is false because the intersection is aⁿbⁿcⁿ. D is false because the complement of {ww} *is* context-free: a string fails to be ww only if some position mismatches its mirror, and an NPDA can guess that position." },
+      { "type": "text", "text": "Answer: B, C and D." }
+    ]
+  },
+  "49": {
+    "hints": [
+      "The cut property: the lightest edge crossing any cut belongs to every MST.",
+      "Distinct weights rule out ties, so the MST is unique — that alone settles D."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "With distinct weights the MST is unique: if two spanning trees differed, the standard exchange argument would force two edges of equal weight. So D is false.\n\nA holds because the second-smallest edge e crosses the cut obtained by deleting the smallest edge, and e is the lightest edge across that cut.\n\nC is precisely the cut property, applied to any non-trivial $S$.\n\nB follows from Kruskal. The third-lightest edge is rejected only if it closes a cycle using the two lighter edges — that cycle is a triangle on three vertices. Once that triangle exists, the fourth-lightest edge cannot close a cycle either, because any two of those three vertices are already joined by a lighter edge, so a cycle through the fourth edge would duplicate an edge. At most one of the two is ever rejected, so at least one is in every MST." },
+      { "type": "text", "text": "Answer: A, B and C." }
+    ]
+  },
+  "50": {
+    "hints": [
+      "Petersen contains 5-cycles, so two colours are impossible; decide whether 3 suffice by colouring the outer pentagon and the inner star together.",
+      "Before accepting D's value for the largest independent set, check what a 3-colouring of 10 vertices forces a colour class to be."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "The Petersen graph is 3-regular with girth 5. It is not bipartite (odd cycles), so $\\chi \\ge 3$, and an explicit 3-colouring of the outer pentagon with the inner star sharing colours achieves 3 — so A is true.\n\nIt has no Hamiltonian cycle, but deleting one edge of the standard drawing leaves a Hamiltonian path that visits all ten vertices, so B is true.\n\nC: the second drawing has the same 3-regular structure and the same cycle lengths as the standard drawing, so the two are isomorphic.\n\nD: the largest independent set has size 4, so the stated size 3 is wrong." },
+      { "type": "text", "text": "Answer: A, B and C." }
+    ]
+  },
+  "51": {
+    "hints": [
+      "Look at n in binary: the recurrence strips the leading 1 and doubles what remains, adding ±1.",
+      "Guess f(2^k + m) = 2m + 1 and prove it by induction on k; then substitute each option's argument."
+    ],
+    "solution": [
+      { "type": "math", "value": "f(2^k+m)=2m+1\\quad(0\\le m<2^k)", "display": true },
+      { "type": "table", "header": ["Argument", "k, m", "f value"], "rows": [["2ⁿ − 1", "k = n−1, m = 2ⁿ⁻¹−1", "2ⁿ − 1 ✓ (A)"], ["2ⁿ", "k = n, m = 0", "1 ✓ (B)"], ["5·2ⁿ", "k = n+2, m = 2ⁿ", "2ⁿ⁺¹ + 1 ✓ (C)"], ["2ⁿ + 1", "k = n, m = 1", "3 ✗ (D)"]] },
+      { "type": "text", "text": "The formula follows by induction: doubling n doubles the lower bits and applies f(2n) = 2f(n) − 1, while the +1 case adds 1. Checking the last row for n = 2: f(5) = 2f(2) + 1 = 3, but 2² + 1 = 5, so D fails." },
+      { "type": "text", "text": "Answer: A, B and C." }
+    ]
+  },
+  "52": {
+    "hints": [
+      "(A²)ᵢᵢ counts walks of length 2 from i back to i, which are exactly the two-edge trips through a neighbour.",
+      "The sum of all entries of A is 2|E|, and |E| ≤ n − 1 does not forbid a cycle."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "A is the standard identity: $(A^2)_{ii} = \\sum_j a_{ij}a_{ji} = \\sum_j a_{ij} = \\deg(i)$ because $a_{ji}=a_{ij}$ and $a_{ij}^2=a_{ij}$.\n\nB fails for a path on 3 vertices: $A^2+I$ still has zero entries, because walks of length exactly $n-1$ do not cover every pair.\n\nC fails with a triangle plus an isolated vertex: $2|E| = 6 \\le 2(n-1)$ yet the graph is cyclic.\n\nD fails with two disjoint edges: every row and column contains a 1, but the graph is disconnected." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "53": {
+    "hints": [
+      "A vector v is an eigenvector iff Mv is a scalar multiple of v — you only need to check that one coordinate's ratio matches another's.",
+      "Start with row 1: if the first component of Mv is λv₁, the same λ must reproduce every other component."
+    ],
+    "solution": [
+      { "type": "math", "value": "M\\begin{pmatrix}-1\\\\1\\\\0\\\\1\\end{pmatrix}=\\begin{pmatrix}-1\\\\1\\\\0\\\\1\\end{pmatrix},\\quad M\\begin{pmatrix}-1\\\\0\\\\2\\\\2\\end{pmatrix}=3\\begin{pmatrix}-1\\\\0\\\\2\\\\2\\end{pmatrix},\\quad M\\begin{pmatrix}0\\\\1\\\\-3\\\\0\\end{pmatrix}=3\\begin{pmatrix}0\\\\1\\\\-3\\\\0\\end{pmatrix}", "display": true },
+      { "type": "text", "text": "A has eigenvalue 1, C and D have eigenvalue 3, so all three qualify. For B = (1, 0, −1, 0) the product is (−7, −5, …), while λv would have to be (λ, 0, −λ, 0): the second component must be 0 but is −5, so B is not an eigenvector." },
+      { "type": "text", "text": "Answer: A, C and D." }
+    ]
+  },
+  "54": {
+    "hints": [
+      "Block number = address ÷ 64; cache index = block number mod 32.",
+      "P and S are 26 bytes apart, so they fall in the same block; Q and R differ by 0x800, which is exactly 32 blocks."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Word", "Address", "Offset in block", "Block", "Index"], "rows": [["P", "0xA248", "8", "649", "9"], ["S", "0xA262", "34", "649", "9"], ["Q", "0xC28A", "10", "778", "10"], ["R", "0xCA8A", "10", "810", "10"]] },
+      { "type": "text", "text": "P and S share block 649, so they never evict each other: the first P access misses and every later P and S access hits. Q and R map to the same index but are different blocks, so each R access throws Q out and each Q access throws R out — that makes D true. At the end index 10 holds R and index 9 holds block 649, which contains both P and S, so C's claim that *only* R and S reside is false." },
+      { "type": "text", "text": "Answer: A, B and D." }
+    ]
+  },
+  "55": {
+    "hints": [
+      "Turn each mask into a range of third-octet values; /22 spans 4 values, /23 spans 2, /21 spans 8.",
+      "A valid /21 base must have a third octet divisible by 8, so 164 itself cannot start one."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Entry", "Range covered"], "rows": [["12.20.164.0/22", "164–167"], ["12.20.166.0/23", "166–167"], ["12.20.168.0/23", "168–169"], ["12.20.170.0/23", "170–171"]] },
+      { "type": "text", "text": "The four ranges together cover 164–171. That block splits neatly into 164–167 and 168–171, i.e. 12.20.164.0/22 and 12.20.168.0/22. A single /21 would have to start at 160 or 168 (multiples of 8), so option C is not a valid prefix, and /20 would start at 160 and pull in addresses outside the table." },
+      { "type": "text", "text": "Answer: B and D." }
+    ]
+  },
+  "56": {
+    "hints": [
+      "The inner EXCEPT collects D01 courses the student has *not* registered for; NOT EXISTS keeps students for whom that set is empty.",
+      "D01 offers C11 and C12 — a qualifying student must have both."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Student", "D01 courses taken", "Missing", "Returned?"], "rows": [["S01", "C11, C12", "none", "yes"], ["S02", "C11", "C12", "no"], ["S03", "none (C21, C22, C23)", "C11, C12", "no"], ["S04", "C11, C12", "none", "yes"], ["S05", "C11", "C12", "no"]] },
+      { "type": "text", "text": "Only S01 and S04 registered for every course offered by D01, so the query returns 2 rows. S03 is the trap: it registered for three courses but none of them belongs to D01." },
+      { "type": "text", "text": "Answer: 2." }
+    ]
+  },
+  "57": {
+    "hints": [
+      "After Q–R fails, Q knows the link is down at once; P still believes R is reachable through Q.",
+      "A loop forms only if P's update reaches Q *before* Q's update reaches P."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "Before the failure, P reaches R through Q at cost 2 and Q reaches R directly at cost 1. When Q–R fails, Q immediately sets its route to R to infinity, while P still advertises R at distance 2.\n\nNow the two routers exchange updates at random times, each equally likely to be first:\n\n- **Q speaks first:** P hears the bad news and poisons its route — no loop.\n- **P speaks first:** Q believes R is reachable through P at cost 3, P then learns 4 from Q, and the two keep increasing each other's estimate — count to infinity.\n\nEach ordering has probability $1/2$, so the loop probability is 0.5." },
+      { "type": "text", "text": "Answer: 0.5." }
+    ]
+  },
+  "58": {
+    "hints": [
+      "In a directed spanning tree every vertex except the root has exactly one incoming edge.",
+      "Edges point from a higher index to a lower one, so vertex j must take its parent from j+1 … 5; multiply the four choices."
+    ],
+    "solution": [
+      { "type": "math", "value": "4\\cdot3\\cdot2\\cdot1=24", "display": true },
+      { "type": "text", "text": "Vertex 1 may choose any parent in {2,3,4,5}, vertex 2 any in {3,4,5}, vertex 3 either 4 or 5, and vertex 4 only 5. Following parent pointers from any vertex strictly increases the index, so the chain must end at 5: every vertex is reachable from the root and there are exactly 4 edges among 5 vertices, so the undirected version is a tree. The self-loops A[i][i] = 1 cannot be used, since they would create a cycle." },
+      { "type": "text", "text": "Answer: 24." }
+    ]
+  },
+  "59": {
+    "hints": [
+      "The receiver finishes when the last bit arrives: transmission time plus one propagation delay.",
+      "1000 bytes is 8000 bits, and the distance gives a single one-way propagation hop."
+    ],
+    "solution": [
+      { "type": "math", "value": "T_t=\\frac{8000}{100\\times10^{6}}=80\\ \\mu s,\\qquad T_p=\\frac{2100\\times10^{3}}{3\\times10^{8}}=7\\ \\text{ms}", "display": true },
+      { "type": "text", "text": "Only one propagation delay is counted, because the question asks when the receiver has the whole packet, not when the acknowledgement returns. Total = 0.08 + 7 = 7.08 ms." },
+      { "type": "text", "text": "Answer: 7.08." }
+    ]
+  },
+  "60": {
+    "hints": [
+      "Count the bytes that can be sent during the 60 s lifetime at 1 Gbps.",
+      "Pick the smallest k with 2^k at least that byte count."
+    ],
+    "solution": [
+      { "type": "math", "value": "\\frac{10^{9}\\times60}{8}=7.5\\times10^{9}\\ \\text{bytes}", "display": true },
+      { "type": "text", "text": "2³² ≈ 4.29 × 10⁹ is too small, so a 32-bit sequence number would wrap within the MSL. 2³³ ≈ 8.59 × 10⁹ covers the 7.5 × 10⁹ bytes, so 33 bits are needed." },
+      { "type": "text", "text": "Answer: 33." }
+    ]
+  },
+  "61": {
+    "hints": [
+      "CPI = base CPI + average stall cycles per instruction.",
+      "For X2 only the 20% of branches that are mispredicted still stall 2 cycles."
+    ],
+    "solution": [
+      { "type": "math", "value": "\\text{CPI}_{X1}=1+0.30\\times2=1.6", "display": true },
+      { "type": "math", "value": "\\text{CPI}_{X2}=1+0.30\\times0.20\\times2=1.12", "display": true },
+      { "type": "text", "text": "Both processors run at the same clock and execute the same instruction count, so the speed-up is the ratio of CPIs: 1.6 / 1.12 = 1.4286 ≈ 1.43. Correctly predicted branches cost nothing, and wrong predictions cost exactly what they cost on X1." },
+      { "type": "text", "text": "Answer: 1.43." }
+    ]
+  },
+  "62": {
+    "hints": [
+      "Count only Enqueue operations whose queue argument is Q₁.",
+      "Moving an element between queues costs one Dequeue on the source and one Enqueue on the destination — check which queue each Enqueue names."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "The operation that builds the reversed arrangement is a sequence of `Dequeue(Q₁)` and `Enqueue(Q₂, x)`. Q₁ only ever shrinks; no element is ever inserted into it, so the number of Enqueue operations **on Q₁** is zero.\n\nThis is the trap in the question: the work is real, but it is charged to Q₂, not to Q₁. Any solution that pushes elements back into Q₁ would be answering a different question (and would also need Q₁ to have room)." },
+      { "type": "text", "text": "Answer: 0." }
+    ]
+  },
+  "63": {
+    "hints": [
+      "Contiguous allocation must physically shift every block that follows the insertion point.",
+      "Linked allocation must walk the chain to reach block 50, then rewrite two links."
+    ],
+    "solution": [
+      { "type": "math", "value": "n_A=(50\\ \\text{reads}+50\\ \\text{writes})+1\\ \\text{write}=101", "display": true },
+      { "type": "math", "value": "n_B=50\\ \\text{reads (walk to block 50)}+1\\ \\text{new block}+1\\ \\text{pointer update}=52", "display": true },
+      { "type": "text", "text": "In A the new data occupies the slot after block 50 and blocks 51–100 move one place right: read them all, write them all, then write the new block. In B the block itself is easy to place, but the chain has to be followed from the first block to block 50, since only its pointer can be changed. The total is 101 + 52 = 153 disk accesses." },
+      { "type": "text", "text": "Answer: 153." }
+    ]
+  },
+  "64": {
+    "hints": [
+      "Keep the four frames in order of last use; a fault occurs only when the page is absent.",
+      "The string has 15 references, so the rate is a count out of 15."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Reference", "Frames after access (MRU last)", "Fault?"], "rows": [["7", "7", "yes"], ["2", "7,2", "yes"], ["7", "2,7", "no"], ["3", "2,7,3", "yes"], ["2", "7,3,2", "no"], ["5", "3,2,5", "yes"], ["3", "2,5,3", "no"], ["4", "5,3,4", "yes"], ["6", "3,4,6", "yes"], ["7", "4,6,7", "yes"], ["7", "4,6,7", "no"], ["1", "6,7,1", "yes"], ["5", "7,1,5", "yes"], ["6", "1,5,6", "yes"], ["1", "5,6,1", "no"]] },
+      { "type": "text", "text": "There are 10 faults among 15 accesses, so the fault rate is 10/15 = 0.666… ≈ 0.7. The first four distinct pages inevitably fault, and the later faults come from evicting the least recently used page before it is reused." },
+      { "type": "text", "text": "Answer: 0.7." }
+    ]
+  },
+  "65": {
+    "hints": [
+      "# and % live at different precedence levels: S handles #, T handles %, and both are left-associative.",
+      "Evaluate bottom-up: each T → T % R node divides, each S → S # T node multiplies."
+    ],
+    "solution": [
+      { "type": "math", "value": "20\\ \\#\\ 10\\%5\\ \\#\\ 8\\%2\\%2=20\\times(10/5)\\times((8/2)/2)", "display": true },
+      { "type": "text", "text": "The first T reduces 10 % 5 to 2, so the first S combines 20 and 2 into 40. The second T is left-recursive, so (8 % 2) % 2 = 4 / 2 = 2. The top-level S multiplies 40 by 2." },
+      { "type": "math", "value": "S.val=40\\times2=80", "display": true },
+      { "type": "text", "text": "Answer: 80." }
+    ]
+  }
+}

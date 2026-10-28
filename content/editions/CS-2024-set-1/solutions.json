@@ -1,0 +1,1783 @@
+{
+  "1": {
+    "hints": [
+      "The arrow marks increasing intensity: dry → arid → parched is a ladder of worsening dryness.",
+      "The blank must be the extreme end of the diet → fast ladder, not an unrelated refusal."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "The three words name the same condition at three increasing strengths: dry is mild, arid is strong, parched is extreme. Diet and fast are the first two steps of going without food, so the third step must be the extreme form, starve. Reject, feast and deny are not points on that scale."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A."
+      }
+    ]
+  },
+  "2": {
+    "hints": [
+      "\"Proportional\" means there is a fixed number k with x + y = k(x − y).",
+      "Solve that equation for x/y and ask whether the result still contains x or y."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "x+y=k(x-y)\\;\\Rightarrow\\;x(1-k)=-y(1+k)\\;\\Rightarrow\\;\\frac{x}{y}=\\frac{k+1}{k-1}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "The right-hand side contains only k, the proportionality constant of this pair, so the ratio is fixed. It does not depend on x, on y, or on the product xy separately — it is a constant. (k ≠ 1, otherwise y = 0.)"
+      },
+      {
+        "type": "text",
+        "text": "Answer: D."
+      }
+    ]
+  },
+  "3": {
+    "hints": [
+      "With ten observations the median is the average of the 5th and 6th values after sorting.",
+      "The single large value 69 moves the mean, not the middle of the sorted list."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "Sorted: 9, 10, 11, 11, 13, 14, 15, 17, 18, 69. The two middle values are the 5th and 6th."
+      },
+      {
+        "type": "math",
+        "value": "\\text{median}=\\frac{13+14}{2}=13.5",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Answer: A."
+      }
+    ]
+  },
+  "4": {
+    "hints": [
+      "Convert counts into money by multiplying each count by its denomination.",
+      "The ₹5 contribution is (3 × 5) value parts; compare it with the total of all three value parts."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "5(1):3(5):13(10)=5:15:130,\\qquad 5+15+130=150",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "The ₹5 coins contribute 15 of the 150 value parts, so their share is 15/150 = 10% of the total amount."
+      },
+      {
+        "type": "text",
+        "text": "Answer: C."
+      }
+    ]
+  },
+  "5": {
+    "hints": [
+      "Combine the right-hand side into one logarithm before dropping the logs.",
+      "After exponentiation, divide by pq to get p/q + q/p.",
+      "Squaring p/q + q/p produces the two squared ratios plus a constant."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "\\log(p^2+q^2)=\\log p+\\log q+2\\log 3=\\log(9pq)\\;\\Rightarrow\\;p^2+q^2=9pq",
+        "display": true
+      },
+      {
+        "type": "math",
+        "value": "\\frac{p}{q}+\\frac{q}{p}=9\\;\\Rightarrow\\;\\frac{p^4+q^4}{p^2q^2}=\\left(\\frac{p}{q}+\\frac{q}{p}\\right)^2-2=81-2=79",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Answer: A."
+      }
+    ]
+  },
+  "6": {
+    "hints": [
+      "All four blanks are fixed English expressions, so match idioms rather than literal meanings.",
+      "Two of them are \"head ___ batting\" (meaning talent for) and \"a cool head ___ his shoulders\"."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "The idioms are: keep your head down (stay out of trouble), head out to bat (leave for the field), a head for batting (a talent for it), and a cool head on your shoulders (remain calm). Only option C supplies down, out, for, on."
+      },
+      {
+        "type": "text",
+        "text": "Answer: C."
+      }
+    ]
+  },
+  "7": {
+    "hints": [
+      "When the two 54 cm edges are joined, that seam becomes the tube's height; the 4 cm side wraps around as the circumference.",
+      "For the cube, divide the sheet area by 6 to get one face, then take the square root."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "2\\pi r=4\\Rightarrow r=\\frac{2}{\\pi},\\qquad V_{\\text{tube}}=\\pi r^2(54)=\\frac{216}{\\pi}",
+        "display": true
+      },
+      {
+        "type": "math",
+        "value": "6a^2=54\\times4=216\\Rightarrow a=6,\\qquad V_{\\text{cube}}=216",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "The ratio is (216/π) / 216 = 1/π. Answer: A."
+      }
+    ]
+  },
+  "8": {
+    "hints": [
+      "Add the three fat slices of the pie: saturated, unsaturated and trans.",
+      "Convert the fat energy to grams using 9 kcal per gram."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Slice",
+          "Share of 2000 kcal"
+        ],
+        "rows": [
+          [
+            "Saturated fat",
+            "20%"
+          ],
+          [
+            "Unsaturated fat",
+            "20%"
+          ],
+          [
+            "Trans fat",
+            "5%"
+          ],
+          [
+            "Total fat",
+            "45%"
+          ]
+        ]
+      },
+      {
+        "type": "math",
+        "value": "0.45\\times2000=900\\text{ kcal},\\qquad \\frac{900}{9}=100\\text{ g}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Carbohydrates and proteins do not enter the fat total. Answer: C."
+      }
+    ]
+  },
+  "9": {
+    "hints": [
+      "A fold along a line of symmetry halves the dimension measured across the fold line.",
+      "After two folds the sheet is 5 × 8, so the long edge has changed — the third fold halves the 8, not the 5."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "After fold",
+          "Dimensions (cm)"
+        ],
+        "rows": [
+          [
+            "start",
+            "20 × 8"
+          ],
+          [
+            "1",
+            "10 × 8"
+          ],
+          [
+            "2",
+            "5 × 8"
+          ],
+          [
+            "3",
+            "5 × 4"
+          ]
+        ]
+      },
+      {
+        "type": "math",
+        "value": "P=2(5+4)=18\\text{ cm}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "The first two folds are vertical (perpendicular to the 20 cm edge); the third is horizontal because the 8 cm side is now the long one. Answer: A."
+      }
+    ]
+  },
+  "10": {
+    "hints": [
+      "AB is the mirror line: every square needs a partner at its reflected position.",
+      "Check both halves of the figure — either side may be the one missing mirror squares."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "Treat AB as a mirror. For every existing square, reflect its cell across AB: if the reflected cell is empty, one square must be added there. Squares already paired need nothing.\n\nDo this for the squares on both sides of AB, not just one side. The empty reflected cells total six, so six additions make the whole figure symmetric."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A (6)."
+      }
+    ]
+  },
+  "11": {
+    "hints": [
+      "Factor x³ − x to find where x³ overtakes x; on each interval the max is one fixed formula.",
+      "Breaks can only occur at those crossing points — compare the one-sided slopes there."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Interval",
+          "f(x)"
+        ],
+        "rows": [
+          [
+            "x ≤ −1",
+            "x"
+          ],
+          [
+            "−1 ≤ x ≤ 0",
+            "x³"
+          ],
+          [
+            "0 ≤ x ≤ 1",
+            "x"
+          ],
+          [
+            "x ≥ 1",
+            "x³"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "At x = −1 the slopes are 1 (from x) and 3 (from x³); at 0 they are 0 and 1; at 1 they are 1 and 3. Each is a corner, so f is not differentiable at −1, 0 and 1, and it is smooth everywhere else."
+      },
+      {
+        "type": "text",
+        "text": "Answer: D."
+      }
+    ]
+  },
+  "12": {
+    "hints": [
+      "The product of the eigenvalues equals the determinant, so compute a determinant rather than eigenvalues.",
+      "Before expanding, check whether one row is a linear combination of the other two."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "R_3=2R_2-R_1=(7,8,9)\\;\\Rightarrow\\;\\det A=0",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "A singular matrix has 0 as an eigenvalue, and the product of the eigenvalues is the determinant, so the product is 0. Answer: B."
+      }
+    ]
+  },
+  "13": {
+    "hints": [
+      "Decode 11010 with the two's-complement rule; the 5-bit range is −16 to 15.",
+      "Compare each exact arithmetic result with that range, not the bit patterns."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Expression",
+          "Exact value",
+          "Fits in −16 … 15?"
+        ],
+        "rows": [
+          [
+            "A + B = 10 + (−6)",
+            "4",
+            "yes"
+          ],
+          [
+            "A − B = 10 − (−6)",
+            "16",
+            "no, overflow"
+          ],
+          [
+            "B − A = −6 − 10",
+            "−16",
+            "yes"
+          ],
+          [
+            "2B = 2(−6)",
+            "−12",
+            "yes"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "A = 01010 = 10 and B = 11010 = −(00101 + 1) = −6. Only A − B leaves the representable range. Answer: B."
+      }
+    ]
+  },
+  "14": {
+    "hints": [
+      "Each of the two relative orders is a coin flip: P(X) = P(Y) = 1/2.",
+      "Count the 4! equally likely orders of 1, 2, 3, 4 that satisfy both events."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "P(X\\cap Y)=\\frac{4!/4}{4!}=\\frac{6}{24}=\\frac14=P(X)P(Y)",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Exactly one quarter of the 24 relative orders have 1 before 2 and also 3 before 4, which equals (1/2)(1/2). So X and Y are independent. A fails because both can happen, C fails because an order with 2 before 1 and 4 before 3 makes neither event occur, and D fails because both have probability 1/2."
+      },
+      {
+        "type": "text",
+        "text": "Answer: B."
+      }
+    ]
+  },
+  "15": {
+    "hints": [
+      "Programmed I/O makes the CPU poll the device and wait; interrupt-driven I/O lets it do useful work meanwhile.",
+      "Which option ranks programmed I/O above interrupt-driven I/O?"
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "Programmed I/O ties up the CPU in a polling loop, so its CPU utilisation is worse than interrupt-driven I/O, not better. C is false. The other three are standard facts: cycle stealing moves one word per stolen cycle, burst DMA gives higher throughput for bulk transfer, and a vectored interrupt supplies the ISR address so the CPU starts it sooner."
+      },
+      {
+        "type": "text",
+        "text": "Answer: C."
+      }
+    ]
+  },
+  "16": {
+    "hints": [
+      "The browser cannot contact the server before it knows the server's IP address.",
+      "Image requests come after the index page has arrived, and they reuse the already-open connection."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "DNS lookup (ii) must finish before a TCP SYN (iv) can be sent to the server. The HTTP GET for the index page (i) follows the connection setup, and only after that page is received does the browser request an embedded image (iii). Order: (ii), (iv), (i), (iii)."
+      },
+      {
+        "type": "text",
+        "text": "Answer: C."
+      }
+    ]
+  },
+  "17": {
+    "hints": [
+      "A single pass still compares N − 1 adjacent pairs, in the best case as well as the worst.",
+      "Both an upper bound and a lower bound are being asked for, and both are linear in N."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "The loop performs N − 1 comparisons whatever the data, so the running time is at most cN (O(N)) and at least c′N (Ω(N)). Hence it is both O(N) and Ω(N), i.e. Θ(N)."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A."
+      }
+    ]
+  },
+  "18": {
+    "hints": [
+      "In C, integer division truncates: a/12 is 0 for every a below 12.",
+      "After one iteration both statements have run; check the new value of a against the loop guard."
+    ],
+    "solution": [
+      {
+        "type": "code",
+        "language": "text",
+        "value": "start: a = 6, b = 0\niteration: a = 6/12 + 1 = 0 + 1 = 1\n           a = 1 + b = 1\nnext test: 1 < 10 -> a = 1/12 + 1 = 1 again"
+      },
+      {
+        "type": "text",
+        "text": "Since a/12 stays 0 while a = 1, the assignment always leaves a = 1. The guard 1 < 10 never becomes false, so the loop never ends."
+      },
+      {
+        "type": "text",
+        "text": "Answer: C."
+      }
+    ]
+  },
+  "19": {
+    "hints": [
+      "The recursive call happens before putchar, so printing occurs while the recursion unwinds.",
+      "The terminating newline is consumed by getchar but not printed."
+    ],
+    "solution": [
+      {
+        "type": "code",
+        "language": "text",
+        "value": "reads 1 -> recurse\n  reads 2 -> recurse\n    reads 3 -> recurse\n      reads 4 -> recurse\n        reads \\n -> stop\n      prints 4\n    prints 3\n  prints 2\nprints 1"
+      },
+      {
+        "type": "text",
+        "text": "The characters are printed in the reverse of the order in which they were read, and the newline is suppressed, so the output is 4321. Answer: C."
+      }
+    ]
+  },
+  "20": {
+    "hints": [
+      "The specification names four relationships; each must be a diamond joining exactly the two entity types it relates.",
+      "Watch for diagrams that make Student or Registration the wrong shape, or replace Student by a new entity such as Projects."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "The four relationships are:\n- **Teaches** between Instructor and Course,\n- **Registration** between Student and Course,\n- **Allocation** between Course and Classroom,\n- **Guides** between Instructor and Student.\n\nDiagram (iv) has exactly these four diamonds with the correct endpoints. In (i) Student is drawn as a diamond and Registration as an entity; (ii) replaces Student with Projects; (iii) attaches Classroom directly to Course and also misplaces Registration."
+      },
+      {
+        "type": "text",
+        "text": "Answer: D, diagram (iv)."
+      }
+    ]
+  },
+  "21": {
+    "hints": [
+      "The occupancy rule keeps every node within a range except one, which may hold as little as one key.",
+      "That exception is the node that exists even when the tree is tiny."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "In a B+ tree every internal and leaf node except the root must be at least half full. The root is exempt: it may have a single key and two children (or be the only leaf). Requiring the root to be half full is impossible for small trees."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A (only the root node)."
+      }
+    ]
+  },
+  "22": {
+    "hints": [
+      "1NF only demands that every attribute value be atomic.",
+      "Keys are a separate matter: 1NF says nothing about how many keys exist or where their attributes come from."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "1NF forbids non-atomic (composite or multi-valued) attribute values, so C is true. It places no restriction on keys: a multi-attribute primary key is normal (A true), a foreign key is normal (B false), and a relation may have several candidate keys (D false)."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A and C."
+      }
+    ]
+  },
+  "23": {
+    "hints": [
+      "L1 = L2 needs two inclusions; the condition L1 ∩ L2^c = ∅ gives only one of them.",
+      "For B, remember that L1 could itself be Σ*.",
+      "A language and its complement cannot differ in regularity."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "- **A false:** L1 ∩ L2^c = ∅ means L1 ⊆ L2, not equality; take L2 = Σ*.\n- **B false:** if L1 = Σ* then L1 ∪ L3 = Σ*, which is regular.\n- **C true:** if the complement of L3 were regular, complementing it again would make L3 regular.\n- **D true:** complements of regular languages are regular, and a union of two regular languages is regular."
+      },
+      {
+        "type": "text",
+        "text": "Answer: C and D."
+      }
+    ]
+  },
+  "24": {
+    "hints": [
+      "Threads share the address space, code and open-file table, but each has its own stack and registers.",
+      "Sharing memory also means no automatic protection between threads."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "D is true: threads of one process share memory, so a bad write by one can corrupt another; the OS does not isolate them. A is false (user-level thread libraries exist), B is false (the file descriptor table is shared), and C is false (each thread has its own stack)."
+      },
+      {
+        "type": "text",
+        "text": "Answer: D."
+      }
+    ]
+  },
+  "25": {
+    "hints": [
+      "A process enters Running only when the scheduler picks it from Ready.",
+      "Waiting is entered by requesting an event and left only by moving to Ready."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Transition",
+          "Possible?",
+          "Why"
+        ],
+        "rows": [
+          [
+            "Running → Ready",
+            "yes",
+            "preemption"
+          ],
+          [
+            "Waiting → Running",
+            "no",
+            "must be made Ready first"
+          ],
+          [
+            "Ready → Waiting",
+            "no",
+            "blocking requires running"
+          ],
+          [
+            "Running → Terminated",
+            "yes",
+            "process exits"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Answer: B and C."
+      }
+    ]
+  },
+  "26": {
+    "hints": [
+      "Top-down parsers expand from the start symbol; bottom-up parsers reduce the input back to it.",
+      "The LL family is top-down; LR and shift-reduce belong to the bottom-up family."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "Shift-reduce parsing repeatedly reduces handles, and LR parsing is its table-driven form — both are bottom-up. A predictive parser expands non-terminals using lookahead, and LL(1) is its standard case — both are top-down."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A and D."
+      }
+    ]
+  },
+  "27": {
+    "hints": [
+      "Independence requires P(A ∩ B) = P(A)P(B).",
+      "Use the addition rule for the union, and P(A ∩ B^c) = P(A) − P(A ∩ B) for C.",
+      "For D, take the complement of the union."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "P(A)P(B)=0.15\\ne0.1,\\quad P(A\\cup B)=0.3+0.5-0.1=0.7",
+        "display": true
+      },
+      {
+        "type": "math",
+        "value": "P(A\\cap B^c)=0.3-0.1=0.2,\\qquad P(A^c\\cap B^c)=1-0.7=0.3",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "So A is false, B and C are true, and D is false (0.3, not 0.4). Answer: B and C."
+      }
+    ]
+  },
+  "28": {
+    "hints": [
+      "Write Y as the AND of the upper wire X and the lower wire coming from the NOT gate.",
+      "A transient one needs both AND inputs to be 1 at the same moment — ask which direction of X makes that possible."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "Y=X\\cdot\\overline{X}=0",
+        "display": true
+      },
+      {
+        "type": "markdown",
+        "text": "With zero delays the two AND inputs are always complementary, so Y is always 0. With delays, when X rises 0 → 1 the top input becomes 1 at once while the NOT output is still 1 for one gate delay, so both inputs are 1 briefly and Y glitches to 1. When X falls 1 → 0 the top input becomes 0 immediately, so Y cannot glitch high."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A and C."
+      }
+    ]
+  },
+  "29": {
+    "hints": [
+      "The initial sequence number is chosen by the sender, not fixed at zero.",
+      "The SYN occupies one sequence number even though it carries no data; ask what that does to the acknowledgement."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "P chooses N_P (typically a random initial sequence number) to make old segments from earlier connections less likely to be mistaken for new ones. The SYN occupies one sequence number, so Q acknowledges N_P + 1 in the SYN ACK, i.e. N_Q = N_P + 1."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A and D."
+      }
+    ]
+  },
+  "30": {
+    "hints": [
+      "Forwarding sends a result from a later stage of one instruction to an earlier stage of another.",
+      "A load produces its value only at the end of MEM, so a consumer in EX still waits one cycle."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "- **A true:** that is the definition — a result produced in a later stage is routed back to an earlier stage.\n- **B true:** MEM output can feed the EX input of the next instruction, which is the standard ALU-operand path.\n- **C true:** a load followed immediately by a consumer still needs one stall (load-use hazard).\n- **D false:** forwarding needs extra hardware — multiplexers, comparators and bypass buses."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A, B and C."
+      }
+    ]
+  },
+  "31": {
+    "hints": [
+      "NAT replaces the private source address with the router's public address.",
+      "Any change to a field covered by the IP header checksum forces the checksum to be recomputed."
+    ],
+    "solution": [
+      {
+        "type": "text",
+        "text": "Going from the internal to the external network, the source IP is rewritten and the header checksum must be recalculated to match. The destination IP is untouched (the packet still goes to the same remote host) and the total length does not change."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A and C."
+      }
+    ]
+  },
+  "32": {
+    "hints": [
+      "A bijection between A and B forces |A| = |B| = n.",
+      "The second bijection compares n² with |A ∪ B|, and |A ∪ B| is at most 2n.",
+      "The bound leaves only the two smallest sizes; check whether the smallest and the next one can both be realised."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "n^2=|A\\times A|=|A\\cup B|\\le 2n\\;\\Rightarrow\\;n\\le2",
+        "display": true
+      },
+      {
+        "type": "markdown",
+        "text": "- **n = 1:** A and B are singletons, and since |A ∪ B| = 1 they are the same set; A × A also has one element. Works.\n- **n = 2:** need |A ∪ B| = 4 = 2n, so A ∩ B = ∅. Two disjoint 2-element sets work.\n\nSo |A| can be 1 or 2."
+      },
+      {
+        "type": "text",
+        "text": "Answer: 2."
+      }
+    ]
+  },
+  "33": {
+    "hints": [
+      "The loosest operator becomes the root of the parse: / splits first, then ∗, then −, then +.",
+      "All of −, ∗ and / are right-associative, so a − b − c groups as a − (b − c)."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "E=\\frac{(3+1+5)\\times2}{\\bigl(7+2-(4-(7-6))\\bigr)/2}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "In the numerator, + binds tighter than ∗, so (3+1+5) = 9 and the numerator is 9 × 2 = 18. In the denominator, + binds tighter than −, and − is right-associative, so 7+2 = 9 and 4−(7−6) = 3, giving 9 − 3 = 6; the lowest-precedence / then halves it: 6/2 = 3."
+      },
+      {
+        "type": "math",
+        "value": "E=\\frac{18}{3}=6",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Answer: 6."
+      }
+    ]
+  },
+  "34": {
+    "hints": [
+      "Cayley's formula counts labelled spanning trees of the complete graph K_n directly."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "n^{n-2}=4^{4-2}=4^2=16",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Each spanning tree has 3 of the 6 edges, and Cayley's formula gives all 16 labelled trees. Answer: 16."
+      }
+    ]
+  },
+  "35": {
+    "hints": [
+      "Join only tuples with equal A, then keep the joined rows with B < C.",
+      "R has two tuples with A = 30, so both their S-partners must be tested."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "R.A = S.A",
+          "R.B",
+          "S.C",
+          "B < C?"
+        ],
+        "rows": [
+          [
+            "10",
+            "20",
+            "90",
+            "yes"
+          ],
+          [
+            "30",
+            "40",
+            "45",
+            "yes"
+          ],
+          [
+            "30",
+            "50",
+            "45",
+            "no"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "A = 20 and A = 50 in R have no matching S tuple, and A = 40 in S has no matching R tuple. Two joined tuples satisfy the selection. Answer: 2."
+      }
+    ]
+  },
+  "36": {
+    "hints": [
+      "Convert 10^6 bits/s to bytes per second to get the time needed to place one 1000-byte chunk on a link.",
+      "The first chunk needs both links; each later chunk adds only one more link time."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "\\frac{10^6}{10^3}=1000\\text{ chunks},\\qquad t_{\\text{chunk}}=\\frac{8000}{10^6}=8\\text{ ms}",
+        "display": true
+      },
+      {
+        "type": "math",
+        "value": "T=(1000+1)\\times8\\text{ ms}=8.008\\text{ s}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "R receives the last chunk at time (number of chunks + 1) × per-chunk transmission time, because the first chunk needs one extra link traversal. Answer: B."
+      }
+    ]
+  },
+  "37": {
+    "hints": [
+      "Evaluate bottom-up: D consumes the two M's, H the L, T produces nothing, U the K.",
+      "Each ε rule contributes a negative base, so a chain of repeated symbols can still be worth less than 5 per symbol."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Non-terminal",
+          "Derivation",
+          "Value"
+        ],
+        "rows": [
+          [
+            "D",
+            "M M ε",
+            "5 + (5 − 5) = 5"
+          ],
+          [
+            "H",
+            "L ε",
+            "50 − 10 = 40"
+          ],
+          [
+            "T",
+            "ε",
+            "−5"
+          ],
+          [
+            "U",
+            "K",
+            "5"
+          ]
+        ]
+      },
+      {
+        "type": "math",
+        "value": "S.val=D+H+T+U=5+40-5+5=45",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Answer: A (45)."
+      }
+    ]
+  },
+  "38": {
+    "hints": [
+      "FIRST(S) already contains d from daT, so production (1) must supply c and f.",
+      "A non-terminal can vanish in the middle of a production only if its FOLLOW set allows ε.",
+      "R must be able to start with c and to recurse, while its FOLLOW is f."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "- **(1) S → Rf:** FIRST(Rf) = FIRST(R) ∪ {f} = {c, f}, which together with d gives FIRST(S) = {c, d, f}. The trailing f also matches FOLLOW(S) containing f.\n- **(2) T → ε:** FIRST(T) already has a and b from aS and bT; adding ε makes c, f and $ (its FOLLOW) legal continuations.\n- **(3) R → cTR:** FIRST starts with c as required, and T followed by R lets the recursion generate c-repetitions; f is handled by FOLLOW(R)."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A."
+      }
+    ]
+  },
+  "39": {
+    "hints": [
+      "A leader is the first instruction, a jump target, or the instruction immediately after a jump.",
+      "Find the leaders first; the loop body L4–L9 is one straight-line run, so it can be the largest block."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Block",
+          "Instructions",
+          "Size"
+        ],
+        "rows": [
+          [
+            "B1",
+            "L1–L2",
+            "2"
+          ],
+          [
+            "B2",
+            "L3",
+            "1"
+          ],
+          [
+            "B3",
+            "L4–L9",
+            "6"
+          ],
+          [
+            "B4",
+            "L10",
+            "1"
+          ],
+          [
+            "B5",
+            "L11–L12",
+            "2"
+          ],
+          [
+            "B6",
+            "L13–L14",
+            "2"
+          ],
+          [
+            "B7",
+            "L15",
+            "1"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "The leaders are L1, L3 (target of L14), L4 (target of L12), L10 (after the branch L9), L11 (target of L9), L13 (after L12) and L15 (after L14): seven blocks, the largest with six instructions."
+      },
+      {
+        "type": "text",
+        "text": "Answer: D (7 and 6)."
+      }
+    ]
+  },
+  "40": {
+    "hints": [
+      "Statements inside a thread keep their order; only the interleaving of the four statements changes.",
+      "To get a final 4 in b but 3 in a, b's doubling would have to follow b+1 while a's doubling precedes a+1 — check whether those two orders can coexist."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Interleaving",
+          "a",
+          "b"
+        ],
+        "rows": [
+          [
+            "a+1, b+1, 2b, 2a",
+            "4",
+            "4"
+          ],
+          [
+            "2b, 2a, a+1, b+1",
+            "3",
+            "3"
+          ],
+          [
+            "a+1, 2b, b+1, 2a",
+            "4",
+            "3"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "(a = 3, b = 4) would require b+1 before 2b and 2a before a+1; together with the program orders a+1 < b+1 and 2b < 2a this forms a cycle, so it cannot happen. Answer: A."
+      }
+    ]
+  },
+  "41": {
+    "hints": [
+      "Build a max-heap by sifting down from the last internal node back to the root.",
+      "With 10 elements the internal nodes are indices 1 to 5."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Index",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "rows": [
+          [
+            "After heapify",
+            "131",
+            "111",
+            "90",
+            "101",
+            "93",
+            "75",
+            "33",
+            "11",
+            "44",
+            "82"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Sifting index 4 (11) brings 131 up; sifting the root brings 131 to the top and then 111 above 101 and 93, and 93 above 82. The first three array elements are 131, 111, 90. Answer: D."
+      }
+    ]
+  },
+  "42": {
+    "hints": [
+      "Divide the whole recurrence by n so the additive term becomes 1.",
+      "Substitute n = 2^m and let A(m) = T(2^m)/2^m."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "\\frac{T(n)}{n}=\\frac{T(\\sqrt n)}{\\sqrt n}+1",
+        "display": true
+      },
+      {
+        "type": "math",
+        "value": "A(m)=A(m/2)+1\\;\\Rightarrow\\;A(m)=\\Theta(\\log m)\\;\\Rightarrow\\;T(n)=\\Theta(n\\log\\log n)",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Each halving of m = log₂ n costs one unit, and there are log₂ m = log log n levels. Answer: A."
+      }
+    ]
+  },
+  "43": {
+    "hints": [
+      "In a min-heap no parent is larger than its child, so the maximum must be a leaf.",
+      "In the array, all leaves sit after the last internal node — count them from index ⌊105/2⌋ + 1 onwards."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "\\left\\lfloor\\frac{105}{2}\\right\\rfloor+1=53,\\qquad 105-53+1=53\\text{ leaves}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Because all 105 elements are distinct, the largest can be placed at any leaf and every ancestor is then smaller, so the heap property holds. Any of the 53 leaf indices is possible."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A (53)."
+      }
+    ]
+  },
+  "44": {
+    "hints": [
+      "Use Armstrong's axioms: decomposition, pseudotransitivity and transitivity.",
+      "For A, look for a case where XY determines ZW but X alone does not."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Option",
+          "Rule",
+          "Verdict"
+        ],
+        "rows": [
+          [
+            "A",
+            "would need X → Y, which is not given",
+            "false"
+          ],
+          [
+            "B",
+            "decomposition of the right side",
+            "true"
+          ],
+          [
+            "C",
+            "pseudotransitivity: XY → Z and W → Y give XW → Z",
+            "true"
+          ],
+          [
+            "D",
+            "transitivity",
+            "true"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "For A, take X = A, Y = B, Z = C, W = D with AB → CD but A ↛ C. Answer: B, C and D."
+      }
+    ]
+  },
+  "45": {
+    "hints": [
+      "In a BFS tree every edge joins vertices whose levels differ by at most one.",
+      "A forward edge jumps from an ancestor to a descendant at least two levels down.",
+      "Back and cross edges can sit between adjacent levels, so they are not ruled out."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "In T, levels are BFS distances from v, so no edge of G can join vertices whose depths differ by more than 1. A forward edge is a non-tree edge from an ancestor u to a descendant w; because it is not the tree edge, w is at least two levels below u. That is impossible in a BFS tree, so C is true.\n\nBack edges (a child pointing to its parent, one level up) and cross edges (same level, or adjacent levels) are still allowed, so A and B are false. D is false as soon as G has any non-tree edge."
+      },
+      {
+        "type": "text",
+        "text": "Answer: C."
+      }
+    ]
+  },
+  "46": {
+    "hints": [
+      "Conflict equivalence depends only on the relative order of conflicting operations: same item, at least one write.",
+      "In S only y is touched by two transactions, and T2 reads y after T3 writes it.",
+      "That leaves a single precedence edge; list the serial orders that respect it."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Data item",
+          "Operations in S",
+          "Conflict edge"
+        ],
+        "rows": [
+          [
+            "z",
+            "r1, w1",
+            "none (one transaction)"
+          ],
+          [
+            "x",
+            "r2, w2",
+            "none (one transaction)"
+          ],
+          [
+            "y",
+            "r3, w3, r2, w2",
+            "T3 → T2"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Every serial order with T3 before T2 is conflict equivalent to S: T1T3T2, T3T2T1 and T3T1T2. The order T1T2T3 puts T2 before T3 and is not equivalent."
+      },
+      {
+        "type": "text",
+        "text": "Answer: B, C and D."
+      }
+    ]
+  },
+  "47": {
+    "hints": [
+      "Plot minterms 3, 5, 6, 7 on a 3-variable K-map and group adjacent 1s.",
+      "A pair of minterms differing in one bit removes one variable.",
+      "The Π form lists the minterm numbers where F is 0."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Group",
+          "Minterms",
+          "Term"
+        ],
+        "rows": [
+          [
+            "X = Y = 1",
+            "6, 7",
+            "XY"
+          ],
+          [
+            "Y = Z = 1",
+            "3, 7",
+            "YZ"
+          ],
+          [
+            "X = Z = 1",
+            "5, 7",
+            "XZ"
+          ]
+        ]
+      },
+      {
+        "type": "math",
+        "value": "F=XY+YZ+XZ",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "The zero minterms are 0, 1, 2 and 4, so F = Π(0, 1, 2, 4): A true, B true. F(0,0,1) = 0 but F(0,1,1) = 1, so Y matters; F(0,0,1) = 0 but F(1,0,1) = 1, so X matters — C and D false."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A and B."
+      }
+    ]
+  },
+  "48": {
+    "hints": [
+      "Each loop iteration replaces x by 2x + y.",
+      "Guess the closed form 2^y(x+1) − y and check it against the first iteration."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "x_0=x,\\qquad x_{i+1}=2x_i+y\\;\\Rightarrow\\;x_y=2^y(x+1)-y",
+        "display": true
+      },
+      {
+        "type": "table",
+        "header": [
+          "x, y",
+          "Return value",
+          "Compare"
+        ],
+        "rows": [
+          [
+            "20, 10",
+            "2^10·21 − 10 ≈ 2.1×10^4",
+            "below 2^20"
+          ],
+          [
+            "20, 20",
+            "2^20·21 − 20",
+            "above 2^20"
+          ],
+          [
+            "10, 20",
+            "2^20·11 − 20",
+            "above 2^20"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "The 20, 10 case is well above 2^10 but below 2^20, so A and C are false; B and D are true. Answer: B and D."
+      }
+    ]
+  },
+  "49": {
+    "hints": [
+      "Rank–nullity: the solution space has dimension m − rank(A), and rank(A) ≤ n.",
+      "A basis of exactly m − n vectors would require rank(A) = n, which is not guaranteed.",
+      "For C, test the 1 × 2 matrix [1 1] and look at its non-zero solutions."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "- **A true:** nullity = m − rank(A) ≥ m − n, so at least that many linearly independent solutions exist.\n- **B false:** the basis has m − rank(A) vectors, which may be more than m − n, so m − n vectors need not span.\n- **C false:** for A = [1 1] (m = 2, n = 1) every non-zero solution is (t, −t), with no zero variable, although m − n = 1.\n- **D false:** for A = [1 0 0; 0 1 0] (n = 2) every solution is (0, 0, t), with only one non-zero variable."
+      },
+      {
+        "type": "text",
+        "text": "Answer: A."
+      }
+    ]
+  },
+  "50": {
+    "hints": [
+      "Two states are distinguishable only if some string drives one to the accepting state and the other not.",
+      "Compare the 0- and 1-transitions of 2 and 5; they mirror each other, as do 3 and 4.",
+      "The automaton behaves like counting n0 − n1 modulo 3."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "State",
+          "on 0",
+          "on 1"
+        ],
+        "rows": [
+          [
+            "1 (final)",
+            "2",
+            "4"
+          ],
+          [
+            "2",
+            "3",
+            "1"
+          ],
+          [
+            "3",
+            "1",
+            "2"
+          ],
+          [
+            "4",
+            "1",
+            "5"
+          ],
+          [
+            "5",
+            "4",
+            "1"
+          ]
+        ]
+      },
+      {
+        "type": "markdown",
+        "text": "States 2 and 5 are equivalent: both go to the final state 1 on 1, and their 0-successors 3 and 4 are equivalent in the same way. Likewise 3 and 4 are equivalent. So B and C are the false statements. State 2 is distinguished from 4 because 2 reaches 3 on 0 while 4 reaches the final state 1 — A is true. The merged machine accepts exactly when n0 − n1 is divisible by 3, so every balanced string is accepted — D is true."
+      },
+      {
+        "type": "text",
+        "text": "Answer: B and C."
+      }
+    ]
+  },
+  "51": {
+    "hints": [
+      "A proper k-colouring splits the vertices into k independent sets; the largest has at least n/k vertices.",
+      "If two colour classes had no edge between them, they could be merged into one colour.",
+      "Chromatic number is not clique number — an odd cycle needs 3 colours and has no triangle."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "- **A false:** an odd cycle has k = 3 but no 3-vertex complete subgraph.\n- **B true:** the largest colour class in a k-colouring is independent and has size at least n/k.\n- **C true:** every pair of colour classes must have at least one edge between them, otherwise the two classes merge; hence at least C(k,2) = k(k−1)/2 edges.\n- **D false:** K_k has chromatic number k but every vertex has degree k − 1."
+      },
+      {
+        "type": "text",
+        "text": "Answer: B and C."
+      }
+    ]
+  },
+  "52": {
+    "hints": [
+      "Associativity compares (a◊b)◊c with a◊(b◊c).",
+      "Distributivity of ◊ over □ compares a◊(b□c) with (a◊b)□(a◊c); expand both sides."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Law",
+          "Left side",
+          "Right side",
+          "Holds?"
+        ],
+        "rows": [
+          [
+            "◊ associative",
+            "a+2b+2c",
+            "a+2b+4c",
+            "no"
+          ],
+          [
+            "□ associative",
+            "abc",
+            "abc",
+            "yes"
+          ],
+          [
+            "◊ over □",
+            "a+2bc",
+            "(a+2b)(a+2c)",
+            "no"
+          ],
+          [
+            "□ over ◊",
+            "a(b+2c)",
+            "ab+2ac",
+            "yes"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Multiplication is associative, and □ distributes over ◊ because a(b+2c) = ab+2ac = (a□b)◊(a□c). Answer: B and D."
+      }
+    ]
+  },
+  "53": {
+    "hints": [
+      "Write-back keeps modified blocks dirty in the cache; write-through updates memory on every write.",
+      "A write-through cache never holds a value that main memory lacks, so it never has to save a victim."
+    ],
+    "solution": [
+      {
+        "type": "markdown",
+        "text": "- **A false:** a read miss can choose a dirty victim, which must be written back before the new block is loaded.\n- **B true:** write-through keeps every cached block clean, so evicting one needs no write-back.\n- **C true:** a write hit in a write-back cache sets the block's dirty bit.\n- **D false:** the victim in a write-through cache is clean, so it is simply overwritten; a write miss may not even allocate a block."
+      },
+      {
+        "type": "text",
+        "text": "Answer: B and C."
+      }
+    ]
+  },
+  "54": {
+    "hints": [
+      "One cylinder holds one track on every surface: surfaces × sectors per track × bytes per sector.",
+      "Both the disk size and the cylinder size are powers of two; divide them."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "32\\times4096\\times1024=2^5\\cdot2^{12}\\cdot2^{10}=2^{27}\\text{ B}=128\\text{ MB per cylinder}",
+        "display": true
+      },
+      {
+        "type": "math",
+        "value": "\\frac{512\\text{ GB}}{128\\text{ MB}}=\\frac{2^{39}}{2^{27}}=2^{12}=4096",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Answer: 4096."
+      }
+    ]
+  },
+  "55": {
+    "hints": [
+      "Only the serial 10 ns cannot be split; the other 90 ns is shared among the cores.",
+      "Add 10 ns for every extra core used, then compare a few small core counts."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "T(k)=10+\\frac{90}{k}+10(k-1)",
+        "display": true
+      },
+      {
+        "type": "table",
+        "header": [
+          "Cores k",
+          "Serial",
+          "Parallel",
+          "Overhead",
+          "Total (ns)"
+        ],
+        "rows": [
+          [
+            "2",
+            "10",
+            "45",
+            "10",
+            "65"
+          ],
+          [
+            "3",
+            "10",
+            "30",
+            "20",
+            "60"
+          ],
+          [
+            "4",
+            "10",
+            "22.5",
+            "30",
+            "62.5"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "The total falls to 60 ns at three cores and rises again at four, so three cores minimise the time. Answer: 3."
+      }
+    ]
+  },
+  "56": {
+    "hints": [
+      "Stall cycles per instruction = miss rate × miss penalty, counted separately for fetch and data.",
+      "Only the 25% load/store instructions can produce data-cache misses."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "\\text{CPI}=2+0.02(100)+0.25(0.08)(100)=2+2+2=6",
+        "display": true
+      },
+      {
+        "type": "math",
+        "value": "\\text{speedup}=\\frac{6}{2}=3.00",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "A perfect cache removes both stall terms, leaving the ideal CPI of 2. Answer: 3."
+      }
+    ]
+  },
+  "57": {
+    "hints": [
+      "fork() adds one process, and both parent and child then execute the printf.",
+      "Count the processes at the start of each iteration: the count doubles before each round of printf calls."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "x at start of iteration",
+          "Processes after fork",
+          "printf calls"
+        ],
+        "rows": [
+          [
+            "3",
+            "2",
+            "2"
+          ],
+          [
+            "2",
+            "4",
+            "4"
+          ],
+          [
+            "1",
+            "8",
+            "8"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Every process executes one printf per iteration, and the number of processes doubles at each fork. Total = 2 + 4 + 8 = 14."
+      },
+      {
+        "type": "text",
+        "text": "Answer: 14."
+      }
+    ]
+  },
+  "58": {
+    "hints": [
+      "Apply longest-prefix match: the most specific prefix containing the address wins.",
+      "Convert 10.1.1.128/25 to its address range and check which hosts fall inside."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Host",
+          "Longest matching prefix",
+          "Next hop"
+        ],
+        "rows": [
+          [
+            "10.1.1.16",
+            "10.1.1.0/24",
+            "R1"
+          ],
+          [
+            "10.1.1.72",
+            "10.1.1.64/26",
+            "R3"
+          ],
+          [
+            "10.1.1.132",
+            "10.1.1.128/25",
+            "R2"
+          ],
+          [
+            "10.1.1.191",
+            "10.1.1.128/25",
+            "R2"
+          ],
+          [
+            "10.1.1.205",
+            "10.1.1.192/26",
+            "R4"
+          ]
+        ]
+      },
+      {
+        "type": "math",
+        "value": "2\\text{ hosts}\\times20\\text{ packets}=40",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "The /25 covers .128–.255, but .205 matches the longer /26 (.192–.255) and therefore goes to R4. Answer: 40."
+      }
+    ]
+  },
+  "59": {
+    "hints": [
+      "In CNF every internal node of a parse tree is a binary rule and every leaf is a unary rule to a terminal.",
+      "A parse tree for a string of length n has n − 1 internal nodes."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "\\underbrace{90}_{\\text{terminal rules}}+\\underbrace{89}_{\\text{binary rules}}=179",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "The 10 variable symbols do not change the count; only the length of w and the CNF shape of the tree matter. Answer: 179."
+      }
+    ]
+  },
+  "60": {
+    "hints": [
+      "A DFS forest has exactly one tree per connected component.",
+      "A tree on v vertices has v − 1 edges, so the forest has 100 − c tree edges."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "100-c=40\\;\\Rightarrow\\;c=60",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "The 40 edges of the DFS forest are exactly the tree edges, so 40 = 100 − (number of components). Answer: 60."
+      }
+    ]
+  },
+  "61": {
+    "hints": [
+      "Count all strings of length at most 5 first: 1 + 2 + 4 + 8 + 16 + 32.",
+      "r is the all-0 and all-1 strings; s is 0 followed only by 1s, or 1 followed only by 0s.",
+      "Subtract the words that belong to both r and s; ε is not one of them because s needs at least one symbol."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Language",
+          "Words of length ≤ 5",
+          "Count"
+        ],
+        "rows": [
+          [
+            "r = 0* + 1*",
+            "ε, 0, 00, 000, 0000, 00000, 1, 11, 111, 1111, 11111",
+            "11"
+          ],
+          [
+            "s = 01* + 10*",
+            "0, 01, 011, 0111, 01111, 1, 10, 100, 1000, 10000",
+            "10"
+          ],
+          [
+            "r ∩ s",
+            "0 and 1 only",
+            "2"
+          ]
+        ]
+      },
+      {
+        "type": "math",
+        "value": "|r\\cup s|=11+10-2=19,\\qquad 63-19=44",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "The 63 strings of length 0 to 5 split into 19 inside r or s and 44 outside both. Answer: 44."
+      }
+    ]
+  },
+  "62": {
+    "hints": [
+      "Split 2500 by the page size 2048: the quotient is the page number and the remainder the offset.",
+      "Only the page number is translated; the offset is copied unchanged."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "2500=1\\times2048+452\\;\\Rightarrow\\;\\text{page }1,\\ \\text{offset }452",
+        "display": true
+      },
+      {
+        "type": "math",
+        "value": "\\text{PA}=3\\times2048+452=6144+452=6596",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Page 1 is stored in frame 3. Answer: 6596."
+      }
+    ]
+  },
+  "63": {
+    "hints": [
+      "After a red ball is removed, both the red count and the total count drop by one.",
+      "Conditioning on the first draw being red reduces the question to the chance that the second draw is red."
+    ],
+    "solution": [
+      {
+        "type": "math",
+        "value": "P(\\text{both red}\\mid\\text{first red})=\\frac{9}{24}=0.375",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Only 24 balls remain after the first draw, of which 9 are red. Answer: 0.375."
+      }
+    ]
+  },
+  "64": {
+    "hints": [
+      "A 2-to-1 mux passes input 0 when its select is 0 and input 1 when it is 1.",
+      "M3's select is C; check whether A and B can change what M3 receives."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Mux",
+          "Select",
+          "Inputs",
+          "Output"
+        ],
+        "rows": [
+          [
+            "M1",
+            "A",
+            "X1 = 1, X2 = 1",
+            "Q1 = 1"
+          ],
+          [
+            "M2",
+            "B",
+            "X3 = 0, X4 = 0",
+            "Q2 = 0"
+          ],
+          [
+            "M3",
+            "C",
+            "Q1 = 1, Q2 = 0",
+            "Y = 1 iff C = 0"
+          ]
+        ]
+      },
+      {
+        "type": "math",
+        "value": "2\\times2\\times1=4",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "A and B are irrelevant because both inputs of M1 are 1 and both inputs of M2 are 0; only C = 0 gives Y = 1. Answer: 4."
+      }
+    ]
+  },
+  "65": {
+    "hints": [
+      "Each fragment carries 20 bytes of header, and its data part must be a multiple of 8 bytes.",
+      "The router fragments any fragment still larger than the second link's MTU; it does not reassemble first."
+    ],
+    "solution": [
+      {
+        "type": "table",
+        "header": [
+          "Link",
+          "MTU",
+          "Max data",
+          "Fragments produced"
+        ],
+        "rows": [
+          [
+            "sender → router",
+            "542",
+            "520",
+            "520 + 520 + 360 (from 1400 data)"
+          ],
+          [
+            "router → receiver",
+            "360",
+            "336",
+            "336+184, 336+184, 336+24"
+          ]
+        ]
+      },
+      {
+        "type": "math",
+        "value": "2+2+2=6",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "The 1400-byte payload splits into 520, 520 and 360; each 520-byte fragment splits again into 336 + 184, and the 360-byte fragment into 336 + 24. Answer: 6."
+      }
+    ]
+  }
+}

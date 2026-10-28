@@ -1,0 +1,722 @@
+{
+  "1": {
+    "hints": [
+      "The blank sits before the verb 'missed', so the sentence needs an adverb of degree or manner.",
+      "The intended sense is 'almost missed': test each option in place of the blank."
+    ],
+    "solution": [
+      { "type": "text", "text": "'Nearly missed the train' means the speaker came close to missing it, which matches reaching the station late." },
+      { "type": "markdown", "text": "- **near** is an adjective or preposition, not a verb modifier here.\n- **utterly** means completely, and **mostly** means for the greater part — neither describes a near miss." },
+      { "type": "text", "text": "Answer: B." }
+    ]
+  },
+  "2": {
+    "hints": [
+      "'Kind' has two senses: the adjective meaning caring, and the noun meaning category.",
+      "The right-hand pair 'Often : Frequently' are synonyms, so the left pair must be synonyms too, in one consistent sense of 'kind'."
+    ],
+    "solution": [
+      { "type": "text", "text": "The pair 'Often : Frequently' links two words with the same meaning, so 'kind' must pair with a word that matches one of its senses." },
+      { "type": "text", "text": "Read as a noun, 'kind' means type or category. 'Mean' and 'cruel' belong to the adjective sense, and 'kindly' does not mean category." },
+      { "type": "text", "text": "Answer: B." }
+    ]
+  },
+  "3": {
+    "hints": [
+      "Rearrange the recurrence to run backwards: each earlier term is the difference of the two later terms.",
+      "Step back from F7 and F6 five times to reach F1."
+    ],
+    "solution": [
+      { "type": "math", "value": "F_{n-1} = F_{n+1} - F_n", "display": true },
+      { "type": "table", "header": ["Term", "F7", "F6", "F5", "F4", "F3", "F2", "F1"], "rows": [["Value", "60", "37", "23", "14", "9", "5", "4"]] },
+      { "type": "text", "text": "Each new value is obtained by subtracting the known term on its left from the one on its right, e.g. F5 = 60 − 37." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "4": {
+    "hints": [
+      "The 60% is a share of the 90% who received any care, not of all pregnant women.",
+      "Convert the doctor share into a percentage of all pregnant women and compare it with 50%."
+    ],
+    "solution": [
+      { "type": "math", "value": "0.90 \\times 0.60 = 0.54", "display": true },
+      { "type": "text", "text": "54% of all pregnant women received care at least once from a doctor, so more than half did. The survey records care 'at least once', so options C and D, which talk about 'at most once', cannot be inferred at all." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "5": {
+    "hints": [
+      "'Smooth' only forbids edges and corners; it says nothing about which way the surface bends.",
+      "Picture a doughnut: the outer side bulges outward while the inner ring curves the other way."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "Curvature is a local property: at each point the surface may bend away from the outside (convex) or toward it (concave). A smooth surface has a tangent plane everywhere, but the sign of the curvature may change from point to point.\n\nA torus is the standard example — convex on the outside, saddle-shaped (concave in one direction) around the hole. A sphere is only a special case." },
+      { "type": "text", "text": "D is false because 'smooth' excludes edges as well as corners." },
+      { "type": "text", "text": "Answer: C." }
+    ]
+  },
+  "6": {
+    "hints": [
+      "Ask what the government must assume for its measure to make sense, not what the measure will achieve.",
+      "The stated cause is 'lack of physical exercise', and the incentive targets cycling."
+    ],
+    "solution": [
+      { "type": "text", "text": "The government's measure only makes sense if cycling counts as physical exercise, so D is presupposed by the decision." },
+      { "type": "text", "text": "A is a prediction about behaviour, B claims a guarantee of health, and C invents a recommendation the experts never made. None follows from the passage." },
+      { "type": "text", "text": "Answer: D." }
+    ]
+  },
+  "7": {
+    "hints": [
+      "One function is linear and the other quadratic: compare how fast each grows as t increases.",
+      "Find where the two graphs cross; statement (ii) only looks beyond the larger crossing."
+    ],
+    "solution": [
+      { "type": "math", "value": "0.01t^2 = 4t \\;\\Longrightarrow\\; t(t-400)=0", "display": true },
+      { "type": "table", "header": ["Range of t", "Which is larger", "Consequence"], "rows": [["0 < t < 400", "g(t) = 4t", "(i) holds"], ["t > 400", "f(t) = 0.01t²", "(ii) holds with T = 400"]] },
+      { "type": "text", "text": "The line starts above the parabola because 4t grows faster near 0, and the parabola overtakes it permanently once t is large. Both statements are true." },
+      { "type": "text", "text": "Answer: C." }
+    ]
+  },
+  "8": {
+    "hints": [
+      "Begin with the cause: heavy bags explain why she is out of breath.",
+      "The man is noticed on the terrace, so his description must come after she arrives there."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Position", "Sentence", "Link"], "rows": [["1", "(iii)", "buys vegetables and rice, so the bags are heavy"], ["2", "(ii)", "the heavy bags make her pant on the stairs"], ["3", "(i)", "on the terrace she notices the man"], ["4", "(iv)", "'he' refers to the man just introduced"]] },
+      { "type": "text", "text": "Only (iii) can start the story, and only (iv) can follow the mention of the man." },
+      { "type": "text", "text": "Answer: D." }
+    ]
+  },
+  "9": {
+    "hints": [
+      "Fix one variable and let the other run over all reals; the equality must still hold.",
+      "A function whose value never depends on its argument is constant."
+    ],
+    "solution": [
+      { "type": "text", "text": "Fix y = y0. Then f(x) = g(y0) for every x, so f takes the same value at every point — f is constant. Symmetrically, fixing x shows g is constant, and the two constants are equal because f(x) = g(y)." },
+      { "type": "text", "text": "Nothing forces the common value to be 0, and 'not constant' contradicts what we just proved." },
+      { "type": "text", "text": "Answer: B." }
+    ]
+  },
+  "10": {
+    "hints": [
+      "Follow the one long spike: note where it points in P, Q and R.",
+      "A rotation carries the spike around the centre, while a reflection flips its up/down direction."
+    ],
+    "solution": [
+      { "type": "text", "text": "In P the long spike points up and to the right; in Q it points down and to the right. Turning the spike from 'up-right' to 'down-right' is a quarter turn clockwise." },
+      { "type": "markdown", "text": "In R the spike points up-right again, so Q was flipped top-to-bottom — a reflection in a horizontal line. A vertical reflection would send a down-right spike to down-left, which is not what R shows, and option D's 180° turn would put the spike at down-left in Q." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "11": {
+    "hints": [
+      "The front end reads source text; the back end emits code for a machine.",
+      "Ask separately which side depends on the language and which on the instruction set."
+    ],
+    "solution": [
+      { "type": "text", "text": "The front end does lexical, syntax and semantic analysis of the source; none of that depends on the target machine, so S1 is true." },
+      { "type": "text", "text": "The back end does optimisation for and generation of target code, so it is machine-specific (S2 true) and not language-specific (S3 false) — the same back end can serve several languages." },
+      { "type": "text", "text": "Answer: B." }
+    ]
+  },
+  "12": {
+    "hints": [
+      "With a 1-indexed array, the children of A[i] are A[2i] and A[2i+1].",
+      "One child larger than its parent is enough to reject an option."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Option", "First violation of parent ≥ child"], "rows": [["A", "A[3] = 10 < A[6] = 14"], ["B", "none"], ["C", "A[5] = 13 < A[10] = 15"], ["D", "A[4] = 1 < A[8] = 12"]] },
+      { "type": "text", "text": "Checking A[i] ≥ A[2i] and A[i] ≥ A[2i+1] for i = 1…5 leaves only option B. In B the root 23 dominates 17 and 14, 17 dominates 7 and 13, 14 dominates 10 and 1, and the leaves fit below their parents." },
+      { "type": "text", "text": "Answer: B." }
+    ]
+  },
+  "13": {
+    "hints": [
+      "Deleting a node requires updating the pointer that points to it.",
+      "Ask which list can reach that predecessor starting from the given node."
+    ],
+    "solution": [
+      { "type": "text", "text": "A singly linked list stores only next pointers, so the predecessor of the given node is unknown; finding it means walking from the head, which is O(n) in the worst case. A doubly linked list stores prev, so both neighbours are reachable in O(1) and the two pointers can be spliced immediately." },
+      { "type": "text", "text": "Answer: D." }
+    ]
+  },
+  "14": {
+    "hints": [
+      "p is the only final state and every edge entering it carries a 1.",
+      "From p, a 0 stays at p while the pair 11 returns to p — that is the star of the expression."
+    ],
+    "solution": [
+      { "type": "math", "value": "L = 1\\,(0 + 11)^{*}", "display": true },
+      { "type": "text", "text": "The first symbol must be 1 to leave s and reach p. Once at p, each 0 loops back to p, and each 11 goes p → q → p, so any concatenation of 0 and 11 keeps the run inside the final state. A 0 read in s, or a 0 read in q (after an odd number of 1s), reaches r, which has no way back." },
+      { "type": "text", "text": "Option A allows 0* before a pair and would reject 100, which the automaton accepts." },
+      { "type": "text", "text": "Answer: C." }
+    ]
+  },
+  "15": {
+    "hints": [
+      "Solve the characteristic equation r² = r + 1; the two roots are the golden-ratio pair.",
+      "Fix the two coefficients with L1 = 1 and L2 = 3 — check which combination returns 1 at n = 1."
+    ],
+    "solution": [
+      { "type": "math", "value": "\\phi=\\frac{1+\\sqrt5}{2},\\;\\psi=\\frac{1-\\sqrt5}{2},\\qquad L_n=\\phi^{n}+\\psi^{n}", "display": true },
+      { "type": "table", "header": ["n", "φⁿ + ψⁿ", "Lucas"], "rows": [["1", "1", "1"], ["2", "3", "3"], ["3", "4", "4"]] },
+      { "type": "text", "text": "φ + ψ = 1 matches L1, and φ² + ψ² = 3 matches L2; since both sides satisfy the same recurrence with the same two starting values, they agree for all n. A minus sign would give φ − ψ = √5 at n = 1, and the denominator 3 in options B and C gives the wrong value at n = 2." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "16": {
+    "hints": [
+      "Degree counts the columns of a relation schema, not the rows of a relation.",
+      "An attribute is a named column; two different attributes can draw values from the same domain."
+    ],
+    "solution": [
+      { "type": "text", "text": "The degree (arity) of a relation is the number of attributes in its schema; the number of tuples is the cardinality. Since two attributes may share a domain (e.g. two date columns), 'number of distinct domains' is not the degree either." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "17": {
+    "hints": [
+      "Utilisation of stop-and-wait is Tt / (Tt + 2Tp).",
+      "Make Tp/Tt as large as possible — decide what that requires of link length and bit rate."
+    ],
+    "solution": [
+      { "type": "math", "value": "U=\\frac{T_t}{T_t+2T_p}=\\frac{1}{1+2T_p/T_t}", "display": true },
+      { "type": "text", "text": "A longer link raises the propagation delay Tp, and a higher transmission rate lowers the frame time Tt; both push Tp/Tt up and utilisation down. Shorter links and slower links do the opposite." },
+      { "type": "text", "text": "Answer: B." }
+    ]
+  },
+  "18": {
+    "hints": [
+      "Compare B with A row by row; B is A with rows moved, not a different matrix.",
+      "Swapping two rows multiplies a determinant by −1."
+    ],
+    "solution": [
+      { "type": "text", "text": "Writing r1 = (1,2,3,4), r2 = (4,1,2,3), r3 = (3,4,1,2), r4 = (2,3,4,1), the matrix A has rows r1,r2,r3,r4 and B has rows r3,r2,r1,r4." },
+      { "type": "math", "value": "B = P_{13}A \\;\\Longrightarrow\\; \\det(B) = (-1)\\det(A)", "display": true },
+      { "type": "text", "text": "One transposition of rows is the only difference, so the determinants are equal in size and opposite in sign. C is false because the rows are cyclic shifts of (1,2,3,4) and are linearly independent, and D is false because det(AB) = det(A)det(B) in general." },
+      { "type": "text", "text": "Answer: B." }
+    ]
+  },
+  "19": {
+    "hints": [
+      "An identifier starts with a letter, so no accepting path may read a digit first.",
+      "From the accepting state the automaton must loop on both letters and digits; test each figure with 'a', '9' and 'a9'."
+    ],
+    "solution": [
+      { "type": "text", "text": "The regular expression letter (letter | digit)* says: read exactly one letter, then any mix of letters and digits, and stop anywhere. The NFA therefore needs one letter transition from the start into a final state, plus a self-loop on that final state labelled with both classes." },
+      { "type": "markdown", "text": "Applying that test to the four figures:\n- a figure that lets a digit label an edge leaving the start state accepts '9';\n- a figure whose loop accepts only letters rejects 'a9';\n- a figure with a second, non-final state after the loop rejects identifiers that end in a digit.\n\nOnly one figure accepts 'a' and 'a9' while rejecting '9'." },
+      { "type": "text", "text": "Answer: C." }
+    ]
+  },
+  "20": {
+    "hints": [
+      "The adversary knows the hash function in advance, so any fixed function has a set of keys that all collide.",
+      "Randomise the choice of function at run time so the adversary cannot target the one in use."
+    ],
+    "solution": [
+      { "type": "text", "text": "Division and multiplication hashing are fixed, public functions: the adversary can compute which keys map to the same slot and choose exactly those, so collisions are forced regardless of how well the constant A is chosen." },
+      { "type": "text", "text": "Universal hashing picks h at random from a family where, for any two distinct keys, the probability of a collision is at most 1/m. The choice is made after the keys are fixed, so no adversary can force many collisions; only the expected number stays low, which is the best possible guarantee." },
+      { "type": "text", "text": "Answer: C." }
+    ]
+  },
+  "21": {
+    "hints": [
+      "Write the next-state equation from the wiring: the output is fed back to input 0.",
+      "Decide whether the output changes while the select is high (level-sensitive) or only at a clock edge."
+    ],
+    "solution": [
+      { "type": "math", "value": "Q_{next} = S\\cdot D + \\overline{S}\\cdot Q", "display": true },
+      { "type": "text", "text": "With S = 1 the output follows the external data input; with S = 0 it holds its previous value. Following the input for as long as the select is high is exactly a D latch (transparent latch). A D flip-flop would need edge-triggered storage, and a half-adder or demultiplexer has no feedback path." },
+      { "type": "text", "text": "Answer: B." }
+    ]
+  },
+  "22": {
+    "hints": [
+      "Threads of one process share the same address space, so anything describing that space stays unchanged.",
+      "Only the per-thread execution state differs between T1 and T2."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Item", "Saved?", "Why"], "rows": [["Page table base register", "no", "belongs to the process, identical for both threads"], ["Stack pointer", "yes", "each thread has its own stack"], ["Program counter", "yes", "each thread is at its own instruction"], ["General purpose registers", "yes", "each thread has its own register values"]] },
+      { "type": "text", "text": "A thread switch saves the CPU context (PC, SP, registers) but not the memory-management state shared by the process." },
+      { "type": "text", "text": "Answer: B, C and D." }
+    ]
+  },
+  "23": {
+    "hints": [
+      "Only a trap or an exception changes the privilege level; an ordinary call stays in user mode.",
+      "malloc usually carves memory out of an already-mapped heap inside the library, so no kernel entry is needed."
+    ],
+    "solution": [
+      { "type": "text", "text": "A system call executes a trap instruction, and a page fault is raised by the MMU when a page is not resident; both transfer control to a kernel handler, so both guarantee kernel mode." },
+      { "type": "text", "text": "A function call is just a jump within the current mode, and malloc may return memory from the user-space heap without asking the kernel (only a heap extension would need a system call, so it is not guaranteed)." },
+      { "type": "text", "text": "Answer: C and D." }
+    ]
+  },
+  "24": {
+    "hints": [
+      "Closure under intersection holds when two recognisers can be run together and their answers combined.",
+      "For CFLs the product construction needs two stacks; recall the standard counterexample with matched counts in different orders."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Family", "Closed under ∩?", "Reason"], "rows": [["Regular", "yes", "product of the two DFAs, accepting when both accept"], ["Context-free", "no", "needs two stacks; {aⁿbⁿcᵐ} ∩ {aᵐbⁿcⁿ} = {aⁿbⁿcⁿ}"], ["Recursive", "yes", "run both deciders, answer yes only if both say yes"], ["Recursively enumerable", "yes", "run both machines in parallel, accept when both accept"]] },
+      { "type": "text", "text": "Only the context-free family fails: the intersection of two CFLs can be non-context-free, so B is false." },
+      { "type": "text", "text": "Answer: A, C and D." }
+    ]
+  },
+  "25": {
+    "hints": [
+      "OSPF is a link-state protocol: fix both the algorithm and the routing scope.",
+      "Separate intra-domain (interior gateway) protocols from inter-domain ones such as BGP."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Statement", "True?", "Why"], "rows": [["A", "false", "OSPF runs Dijkstra on the link-state database, not Bellman-Ford"], ["B", "true", "least-cost paths come from Dijkstra's algorithm"], ["C", "false", "OSPF is an interior gateway protocol, used inside one autonomous system"], ["D", "true", "areas give OSPF a two-level hierarchy"]] },
+      { "type": "text", "text": "The question asks for the incorrect statements, which are A and C." },
+      { "type": "text", "text": "Answer: A and C." }
+    ]
+  },
+  "26": {
+    "hints": [
+      "To imply the conjecture, a statement must cover every x that satisfies P, not just one.",
+      "A y that is chosen before x can serve all x at once."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "- **B: ∀x∀y Q(x,y).** For any x with P(x), take any y; Q(x,y) holds, so the inner ∃ is satisfied.\n- **C: ∃y∀x(P(x) → Q(x,y)).** The same y works for every x, so each x with P(x) gets its witness.\n- **A** and **D** assert something only about one particular x, so they say nothing about the other x that satisfy P." },
+      { "type": "text", "text": "Answer: B and C." }
+    ]
+  },
+  "27": {
+    "hints": [
+      "Starvation needs a rule that can keep postponing a ready process indefinitely.",
+      "Ask whether an old, long job can be overtaken again and again by newer or shorter jobs."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Policy", "Starves?", "Why"], "rows": [["FIFO", "no", "waiting time is bounded by the jobs already queued"], ["Round Robin", "no", "every ready process gets the CPU within one round"], ["Priority", "yes", "a steady stream of higher-priority arrivals blocks a low-priority job"], ["SJF", "yes", "a steady stream of shorter jobs blocks a long job"]] },
+      { "type": "text", "text": "Answer: C and D." }
+    ]
+  },
+  "28": {
+    "hints": [
+      "Stationary points come from f′(x) = 0; factor the quadratic before solving.",
+      "The sign of f″ at each stationary point separates a maximum from a minimum."
+    ],
+    "solution": [
+      { "type": "math", "value": "f'(x)=3x^{2}+30x-33=3(x+11)(x-1),\\qquad f''(x)=6x+30", "display": true },
+      { "type": "table", "header": ["Stationary point", "f″", "Nature"], "rows": [["x = −11", "−36", "local maximum"], ["x = 1", "36", "local minimum"]] },
+      { "type": "text", "text": "A cubic with two distinct stationary points has one of each, so it has both a local maximum and a local minimum." },
+      { "type": "text", "text": "Answer: B and D." }
+    ]
+  },
+  "29": {
+    "hints": [
+      "Compare the ratio f(n)/g(n) as n grows.",
+      "A ratio that tends to 0 gives little-o and big-O, but neither Ω nor Θ."
+    ],
+    "solution": [
+      { "type": "math", "value": "\\frac{f(n)}{g(n)}=\\frac{n}{n^{2}}=\\frac1n\\longrightarrow 0", "display": true },
+      { "type": "text", "text": "Since n ≤ 1·n² for n ≥ 1, f ∈ O(g). Since the ratio goes to 0, f grows strictly slower, giving f ∈ o(g). It cannot be Ω(g) or Θ(g), because those require n² ≤ c·n for large n." },
+      { "type": "text", "text": "Answer: A and C." }
+    ]
+  },
+  "30": {
+    "hints": [
+      "The sum of the eigenvalues equals the trace of the matrix.",
+      "In an adjacency matrix, what does a self-loop put on the diagonal?"
+    ],
+    "solution": [
+      { "type": "math", "value": "\\sum_{i=1}^{5}\\lambda_i=\\operatorname{tr}(A)=\\text{number of self-loops}", "display": true },
+      { "type": "text", "text": "The figure has self-loops at vertices 3 and 4 only, so the diagonal of A has exactly two 1s and the trace is 2. The other edges (3–5, 3–2, 2–1, 5–4, 4–2) are off-diagonal and do not affect the trace." },
+      { "type": "text", "text": "Answer: 2." }
+    ]
+  },
+  "31": {
+    "hints": [
+      "Split the integrand into its two terms and test each for symmetry.",
+      "An odd function integrated over a symmetric interval contributes zero — check x²y in y and z³ in z."
+    ],
+    "solution": [
+      { "type": "text", "text": "For the first term, 4x²y is an odd function of y and y runs over the symmetric interval [−2, 2], so its integral is 0. For the second term, z³ is odd in z and z runs over [−1, 1], so that integral is 0 as well." },
+      { "type": "math", "value": "\\int_{-3}^{3}\\!\\!\\int_{-2}^{2}\\!\\!\\int_{-1}^{1}4x^{2}y\\,dz\\,dy\\,dx=0,\\qquad \\int_{-3}^{3}\\!\\!\\int_{-2}^{2}\\!\\!\\int_{-1}^{1}z^{3}\\,dz\\,dy\\,dx=0", "display": true },
+      { "type": "text", "text": "Answer: 0." }
+    ]
+  },
+  "32": {
+    "hints": [
+      "Expand 132₄ by place values 4², 4¹, 4⁰.",
+      "Convert the decimal value by repeated division by 5, reading the remainders upwards."
+    ],
+    "solution": [
+      { "type": "math", "value": "132_4=1\\cdot16+3\\cdot4+2=30_{10},\\qquad 30=1\\cdot25+0\\cdot5+0", "display": true },
+      { "type": "text", "text": "The decimal value is 30, which needs three base-5 digits because 25 ≤ 30 < 125: one 25, no 5s and no units." },
+      { "type": "text", "text": "Answer: 110." }
+    ]
+  },
+  "33": {
+    "hints": [
+      "The pipeline clock period is set by the slowest stage.",
+      "Total time = (stages + instructions − 1) × clock period."
+    ],
+    "solution": [
+      { "type": "math", "value": "T=(3+100-1)\\times 20\\ \\text{ns}=102\\times20\\ \\text{ns}", "display": true },
+      { "type": "text", "text": "One instruction finishes every 20 ns after the pipeline fills, and filling it takes 2 extra cycles." },
+      { "type": "text", "text": "Answer: 2040." }
+    ]
+  },
+  "34": {
+    "hints": [
+      "Polling cost per second = polls per second × time per poll, plus one keystroke's processing time per second.",
+      "Interrupt cost per second = keystrokes per second × service time."
+    ],
+    "solution": [
+      { "type": "math", "value": "T_1=100\\times100\\,\\mu s+200\\,\\mu s=10.2\\ \\text{ms},\\qquad T_2=1\\ \\text{ms}", "display": true },
+      { "type": "text", "text": "Polling every 10 ms gives 100 polls per second, each costing 100 μs, so 10 ms is spent polling; the single keystroke adds 200 μs. Interrupts cost 1 ms per keystroke." },
+      { "type": "text", "text": "Answer: 10.2." }
+    ]
+  },
+  "35": {
+    "hints": [
+      "static inside funcp keeps one copy of x for the life of the program; the x in main is a separate variable.",
+      "Track the returned value and main's x separately at each call."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Point", "funcp's static x", "Returned", "main's x"], "rows": [["start", "1", "—", "—"], ["x = funcp()", "2", "2", "2"], ["y = funcp() + x", "3", "3", "2"], ["printf(x + y)", "3", "—", "2"]] },
+      { "type": "text", "text": "The first call increments 1 to 2 and returns 2. The second increments the same static variable to 3 and returns 3, while main's x is still 2, so y = 3 + 2 = 5 and x + y = 7." },
+      { "type": "text", "text": "Answer: 7." }
+    ]
+  },
+  "36": {
+    "hints": [
+      "Every call creates one node, and a nested call becomes a child of the node that made it.",
+      "f2(2) calls f3 and then f2(1); the inner f2(1) calls f3 and then f1."
+    ],
+    "solution": [
+      { "type": "code", "language": "text", "value": "main\n├── f1\n├── f2(2)\n│   ├── f3\n│   └── f2(1)\n│       ├── f3\n│       └── f1\n└── f3" },
+      { "type": "text", "text": "main makes three calls in order (f1, f2, f3). Inside f2(2) the body first calls f3, then recurses once because X ≠ 1; inside f2(1) the body calls f3 and then returns f1() without recursing again." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "37": {
+    "hints": [
+      "A variable is live at a point if some path from there reads it before writing it.",
+      "Work backwards from EXIT; the B4 → B2 back edge keeps j live around the loop, while B4 redefines i before any use."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Block", "Uses", "Defines"], "rows": [["B1", "—", "i, j, a"], ["B2", "i, j", "i, j"], ["B3", "—", "a"], ["B4", "a", "i"]] },
+      { "type": "markdown", "text": "- **Exit of B4:** the only successor is B2 (plus EXIT), whose uses are i and j; a is read by B4 itself on the next loop and is not redefined, so the set is {a, i, j}.\n- **Exit of B2:** B4 reads a, and j is read by B2 again on the next iteration without any intervening definition. i is not live here, because every path back to a use of i passes through B4, which assigns i = a + 1 first. Set: {a, j}.\n- **Exit of B3:** same reasoning as B2 — {a, j}.\n- **Exit of B1:** B2 needs i and j and B4 needs a, so {a, i, j}." },
+      { "type": "text", "text": "Answer: D." }
+    ]
+  },
+  "38": {
+    "hints": [
+      "For I-1, ask how many times each thread actually changes X.",
+      "For I-2 two threads may be inside at once, so a write based on a stale read can erase an update made in between."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Implementation", "Threads inside", "Effect"], "rows": [["I-1 (binary, 1)", "one", "the eight updates are serialised; every +1 and −1 is applied once"], ["I-2 (counting, 2)", "two", "an update can be overwritten by a write that read the old value, so increments can be lost"]] },
+      { "type": "text", "text": "With the binary semaphore X ends at 10 + 5 − 3 = 12 in every execution. With two threads inside, the five increments can all be overwritten from stale reads while the three decrements stand, which gives the smallest reachable end value 10 − 3 = 7." },
+      { "type": "text", "text": "Answer: C." }
+    ]
+  },
+  "39": {
+    "hints": [
+      "X on its own produces any non-empty block of a's followed by b's.",
+      "S wraps X in matched a…b pairs, but n may be 0, so the wrapping need not add any symbols."
+    ],
+    "solution": [
+      { "type": "text", "text": "X → aX adds a's on the left, X → Xb adds b's on the right, and the base cases a, b end the derivation, so X generates exactly the non-empty strings aⁱbʲ." },
+      { "type": "math", "value": "S \\Rightarrow a^{n} X b^{n} = a^{n+i}b^{j+n},\\quad i+j\\ge 1,\\quad L=\\{a^{p}b^{q}\\mid p+q\\ge1\\}=a^{*}(a+b)b^{*}", "display": true },
+      { "type": "text", "text": "Taking n = 0 shows every aⁱbʲ is generated, so the language is exactly the set of non-empty strings with all a's before all b's — a regular language, which rules out both D and the wider sets in A and C." },
+      { "type": "text", "text": "Answer: B." }
+    ]
+  },
+  "40": {
+    "hints": [
+      "Each a pushes one A; a b pops one A, and b-transitions exist only in state p.",
+      "Emptying the stack needs the ε-transition from p to q, and that transition also consumes an A."
+    ],
+    "solution": [
+      { "type": "text", "text": "Reading aᵐ in s leaves the stack Aᵐ⊥. Moving to p consumes one A with the first b, and each further b in p pops one more A, so n b's leave A^(m−n)⊥." },
+      { "type": "math", "value": "n<m:\\ A^{m-n}\\bot \\xrightarrow{\\varepsilon/A/\\varepsilon} q \\Rightarrow \\text{stack emptied}", "display": true },
+      { "type": "text", "text": "If n = m the stack top is ⊥ in state p, which has no ε-move, so the string is rejected; if n > m the b's run out of A's. At least one a is needed because only an A enables the move into q." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "41": {
+    "hints": [
+      "Multiplying by 8 is a left shift, and one int occupies 4 bytes in a byte-addressed memory.",
+      "The loop body must jump back to the condition test, not to the load."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Operand", "Value", "Reason"], "rows": [["U1", "3", "b[i] * 8 = b[i] << 3"], ["U2", "4", "next element of a is 4 bytes away"], ["U3", "4", "next element of b is 4 bytes away"], ["U4", "L01", "the for-loop re-tests i < 10 each iteration"]] },
+      { "type": "text", "text": "U2 and U3 must both be 4 because the arrays are int arrays, which eliminates A and C; U1 = 3 rather than 8 eliminates A. L02 would skip the test and never terminate." },
+      { "type": "text", "text": "Answer: B." }
+    ]
+  },
+  "42": {
+    "hints": [
+      "A block's starting address has all ten block-internal address lines (IA9–IA0) equal to 0.",
+      "The decoder is driven by (IA4, IA3): Q0 selects 00, Q1 selects 01, Q2 selects 10, Q3 selects 11."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Block", "CS line", "IA4 IA3", "IA11–IA0 at Addr = 0"], "rows": [["X1", "Q0", "0 0", "0"], ["X2", "Q1", "0 1", "8"], ["X3", "Q2", "1 0", "16"], ["X4", "Q3", "1 1", "24"]] },
+      { "type": "text", "text": "Only IA4 and IA3 choose the block; all other address bits are 0 at the start of a block. With IA4 as the more significant decoder input, the four select patterns give the addresses 0, 8, 16 and 24." },
+      { "type": "text", "text": "Answer: C." }
+    ]
+  },
+  "43": {
+    "hints": [
+      "Read the wiring into next-state equations: which flip-flop toggles on what, and which one merely copies a neighbour?",
+      "Start from (0,1,1) and list the states reached one clock at a time until the sequence repeats."
+    ],
+    "solution": [
+      { "type": "math", "value": "Q_1' = Q_1 \\oplus \\overline{Q_3},\\qquad Q_2' = Q_1,\\qquad Q_3' = Q_3 \\oplus Q_2", "display": true },
+      { "type": "table", "header": ["Clock", "Q1 Q2 Q3"], "rows": [["0", "0 1 1"], ["1", "0 0 0"], ["2", "1 0 0"], ["3", "0 1 0"], ["4", "1 0 1"], ["5", "1 1 1"], ["6", "1 1 0"], ["7", "0 1 1"]] },
+      { "type": "text", "text": "The machine cycles through seven states and returns to (0,1,1); (0,0,1) never appears, so it can never be obtained from the given start." },
+      { "type": "text", "text": "Answer: A." }
+    ]
+  },
+  "44": {
+    "hints": [
+      "M1 and M2 share select lines (A, C), so their input index is 2A + C; M3 is controlled by B.",
+      "Simplify the function first: Ā + ĀC̄ collapses to Ā, leaving Ā + AB̄C."
+    ],
+    "solution": [
+      { "type": "math", "value": "F=\\overline{A}+\\overline{A}\\,\\overline{C}+A\\overline{B}C=\\overline{A}+A\\overline{B}C", "display": true },
+      { "type": "table", "header": ["A B C", "F", "Selected input"], "rows": [["0 0 0", "1", "X0"], ["0 0 1", "1", "X1"], ["0 1 0", "1", "X4"], ["0 1 1", "1", "X5"], ["1 0 0", "0", "X2"], ["1 0 1", "1", "X3"], ["1 1 0", "0", "X6"], ["1 1 1", "0", "X7"]] },
+      { "type": "text", "text": "When B = 0 the output comes from M1 with index 2A + C; when B = 1 it comes from M2 with index 4 + 2A + C. Reading the F column in that order gives 1,1,0,1,1,1,0,0." },
+      { "type": "text", "text": "Answer: C." }
+    ]
+  },
+  "45": {
+    "hints": [
+      "P has an all-zero mantissa, so it is a signed power of two and multiplication only shifts the exponent.",
+      "Decode Q's exponent, apply P's power of two to it, and keep Q's mantissa bits and flip the sign."
+    ],
+    "solution": [
+      { "type": "math", "value": "P=0\\text{x}C1800000=-1.0\\times2^{4}=-16,\\qquad Q=0\\text{x}3F5C2EF4=(1+0.72019)\\times2^{-1}", "display": true },
+      { "type": "text", "text": "Q's exponent field is 0x7E = 126, i.e. 2^(126−127) = 2⁻¹, and its mantissa is 0x5C2EF4. Multiplying by −2⁴ adds 4 to the exponent (126 → 130 = 0x82 = 1000 0010), keeps the mantissa, and flips the sign bit, giving 1 10000010 10111000010111011110100." },
+      { "type": "text", "text": "Answer: C." }
+    ]
+  },
+  "46": {
+    "hints": [
+      "Both operations touch only one root-to-leaf path of the heap.",
+      "EXTRACT-MAX moves the last element to the root and sifts it down; INSERT appends at the end and sifts it up."
+    ],
+    "solution": [
+      { "type": "text", "text": "A max-heap is a complete binary tree of height ⌊log₂n⌋. EXTRACT-MAX deletes the root, moves the last element there and sifts down one level per comparison, so it is O(log n) — the O(1) alternative would only hold if the heap needed no repair. INSERT appends at the next free position and sifts up at most to the root, also O(log n)." },
+      { "type": "text", "text": "Answer: B." }
+    ]
+  },
+  "47": {
+    "hints": [
+      "printf runs only after both recursive calls return, so values come out in post-order.",
+      "Each call prints the sum of its whole subtree; the root is printed last."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Printed value", "Node", "Subtree sum"], "rows": [["3", "3", "3"], ["8", "8", "8"], ["16", "5", "5 + 3 + 8"], ["13", "13", "13"], ["24", "11", "11 + 13"], ["50", "10", "10 + 16 + 24"]] },
+      { "type": "text", "text": "The left subtree is finished before the right one, and each node's value is printed after its children, so the output is 3 8 16 13 24 50." },
+      { "type": "text", "text": "Answer: C." }
+    ]
+  },
+  "48": {
+    "hints": [
+      "Choose the 2k positions occupied by A ∪ B, then arrange each group inside those positions.",
+      "The two directions 'all A first' and 'all B first' are disjoint because both sets are non-empty."
+    ],
+    "solution": [
+      { "type": "math", "value": "\\binom{n}{2k}\\,k!\\,k!\\,(n-2k)! \\;\\text{per direction},\\qquad \\times 2 \\;\\text{for the two directions}", "display": true },
+      { "type": "text", "text": "Pick which 2k positions hold A ∪ B; the first k of them must be the members of A in any order and the rest the members of B, while the remaining n − 2k elements fill the other positions freely. The two cases cannot overlap, so the count doubles." },
+      { "type": "text", "text": "Answer: D." }
+    ]
+  },
+  "49": {
+    "hints": [
+      "Well-defined means the value does not depend on which representative of [x] is chosen — that is exactly what the relation encodes.",
+      "Surjectivity is inherited from f; injectivity follows from f(a₁) = f(a₂) forcing a₁ ~ a₂."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "- **Well-defined:** if [x] = [y] then x ~ y, i.e. f(x) = f(y), so F([x]) = F([y]) is independent of the representative. A is false.\n- **Onto:** for any b ∈ B, surjectivity of f gives a with f(a) = b, so F([a]) = b. B is true.\n- **One-to-one:** if F([x]) = F([y]) then f(x) = f(y), hence x ~ y and [x] = [y]. C is true.\n- Since F is both onto and one-to-one, it is a bijection, so D is true." },
+      { "type": "text", "text": "Answer: B, C and D." }
+    ]
+  },
+  "50": {
+    "hints": [
+      "The sequence space must not wrap around within twice the maximum segment lifetime, or old duplicates could be accepted.",
+      "Compute the bytes sent in 2 × MSL = 240 s at 100 Mbps and ask how many bits are needed to number them."
+    ],
+    "solution": [
+      { "type": "math", "value": "\\frac{100\\times10^{6}}{8}\\times240\\ \\text{s}=3\\times10^{9}\\ \\text{bytes}", "display": true },
+      { "type": "text", "text": "The sequence number must be able to count every byte sent within 240 s without repeating, and log₂(3×10⁹) ≈ 31.5, so at least 32 bits are required. The bandwidth-delay product (about 1.9 MB) is a much weaker requirement and is already covered." },
+      { "type": "text", "text": "Fields of 32, 34 and 36 bits all work; 30 bits would wrap too soon." },
+      { "type": "text", "text": "Answer: B, C and D." }
+    ]
+  },
+  "51": {
+    "hints": [
+      "Check the group axioms: identity, associativity, and an inverse for every element.",
+      "A Δ A = ∅ for every A, and the complement gives A Δ Aᶜ = X."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "Symmetric difference is associative and commutative, ∅ is the identity (A Δ ∅ = A), and every element is its own inverse because A Δ A = ∅. So H is an abelian group — A true, B false.\n\nThe inverse of A is therefore A, not its complement: A Δ Aᶜ = X ≠ ∅ whenever X is non-empty. D true, C false." },
+      { "type": "text", "text": "Answer: A and D." }
+    ]
+  },
+  "52": {
+    "hints": [
+      "Count one RTT per DNS server contacted in iterative mode, then add TCP and one HTTP round trip for the base page.",
+      "For the ten objects: non-persistent HTTP needs a connection per object, five at a time; pipelining sends all requests on the existing connection."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Phase", "Cost"], "rows": [["Iterative DNS resolution (root, TLD, authoritative)", "3 RTT"], ["TCP handshake + HTTP request/response for the base page", "2 RTT"], ["10 objects, non-persistent, 5 parallel (2 batches × 2 RTT)", "4 RTT"], ["10 objects, persistent with pipelining (one request round)", "1 RTT"]] },
+      { "type": "text", "text": "The base page is on screen after 5 RTT. Non-persistent HTTP adds two batches of connection-plus-request time, giving 9 RTT; persistent HTTP with pipelining adds a single round trip, giving 6 RTT." },
+      { "type": "text", "text": "Answer: C and D." }
+    ]
+  },
+  "53": {
+    "hints": [
+      "Two events are independent when P(X ∩ Y) = P(X)·P(Y).",
+      "A ⊆ B, so P(A ∩ B) = P(A); the two single-toss events are decided by different coins."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Check", "Value", "Independent?"], "rows": [["P(A)P(B) vs P(A ∩ B)", "⅛ vs ¼", "no"], ["P(A)P(C) vs P(A ∩ C)", "⅛ vs ¼", "no"], ["P(B)P(C) vs P(B ∩ C)", "¼ vs ¼", "yes"], ["P(B | C) vs P(B)", "½ vs ½", "yes"]] },
+      { "type": "text", "text": "Both heads is more likely once the first toss is known to be a head, so A is not independent of B or C; the two tosses themselves are independent, which makes C and D true." },
+      { "type": "text", "text": "Answer: C and D." }
+    ]
+  },
+  "54": {
+    "hints": [
+      "Sum the work over the halvings: n + n/2 + n/4 + …",
+      "A sum bounded by a constant multiple of n puts both functions in the same Θ class."
+    ],
+    "solution": [
+      { "type": "math", "value": "f_1(n)=n+\\frac n2+\\frac n4+\\cdots<2n, \\qquad f_2(n)=100n", "display": true },
+      { "type": "text", "text": "The loop runs ⌊log₂n⌋ + 1 times with a geometrically shrinking inner loop, so f₁ is Θ(n); f₂ is exactly 100n, also Θ(n). Hence f₁ ∈ Θ(f₂) and f₁ ∈ O(n), but neither little-o nor ω holds because the two are within constant factors." },
+      { "type": "text", "text": "Answer: A and D." }
+    ]
+  },
+  "55": {
+    "hints": [
+      "When vᵢ is coloured, only its already-coloured neighbours matter — how many colours can they occupy?",
+      "Ask separately whether greedy can be forced to use more colours than the chromatic number."
+    ],
+    "solution": [
+      { "type": "markdown", "text": "- **A true:** the colour chosen is missing from every coloured neighbour, and later neighbours also avoid it, so no edge joins two equal colours.\n- **B true:** vᵢ has at most Δ neighbours, so they use at most Δ colours and one of the Δ + 1 colours is always free.\n- **C false:** Kₙ has Δ = n − 1 but needs n colours, so the bound Δ can be exceeded.\n- **D false:** greedy never reconsiders an earlier choice. On the crown graph (K₄,₄ minus a perfect matching) an order that colours aᵢ just before its non-neighbour bᵢ forces a fourth colour although two suffice." },
+      { "type": "text", "text": "Answer: A and B." }
+    ]
+  },
+  "56": {
+    "hints": [
+      "∅ is comparable with every other subset, so all seven non-empty subsets sit at distance 1 from it.",
+      "A BFS fixes the first vertex and then allows the rest of the first level in any order."
+    ],
+    "solution": [
+      { "type": "text", "text": "The vertices are the eight subsets of {1,2,3}. An edge joins A and B exactly when one is a proper subset of the other, so ∅ is adjacent to all seven non-empty subsets, and every non-empty subset is at distance 1 from ∅." },
+      { "type": "math", "value": "|\\mathcal{B}(\\emptyset)| = 1\\times 7! = 5040", "display": true },
+      { "type": "text", "text": "The BFS order is ∅ followed by the seven remaining vertices in any permutation, since all of them are unvisited neighbours of ∅." },
+      { "type": "text", "text": "Answer: 5040." }
+    ]
+  },
+  "57": {
+    "hints": [
+      "One row of D holds 128 ints, so a 512-element page spans four consecutive rows.",
+      "The loop walks one column per outer iteration, touching 32 different pages; compare that with the 30 frames."
+    ],
+    "solution": [
+      { "type": "math", "value": "\\frac{512}{128}=4\\ \\text{rows per page},\\qquad \\frac{128\\ \\text{rows}}{4}=32\\ \\text{pages touched per column}", "display": true },
+      { "type": "text", "text": "For a fixed i the inner loop reads D[0][i], D[1][i], …, D[127][i], i.e. one element from each of the 32 pages. With only 30 frames, the scan keeps evicting the page it will need two steps later, so every one of the 128 accesses in a column misses — not just the first." },
+      { "type": "math", "value": "128\\ \\text{columns}\\times32\\ \\text{faults}=4096", "display": true },
+      { "type": "text", "text": "Answer: 4096." }
+    ]
+  },
+  "58": {
+    "hints": [
+      "Split the virtual address into page offset and virtual page number.",
+      "Each level indexes one page of page-table entries: how many 8-byte entries fit in a 4 KB page?"
+    ],
+    "solution": [
+      { "type": "math", "value": "\\text{VPN}=57-12=45,\\qquad \\frac{4\\text{ KB}}{8\\text{ B}}=512=2^{9}\\ \\text{entries per level}", "display": true },
+      { "type": "text", "text": "Each level consumes 9 bits of the VPN, and ⌈45/9⌉ = 5 levels are needed (the top level then holds 45 − 36 = 9 bits as well)." },
+      { "type": "text", "text": "Answer: 5." }
+    ]
+  },
+  "59": {
+    "hints": [
+      "Write S and Q after each operation: push/pop act at the top of the stack, enqueue and dequeue at opposite ends of the queue.",
+      "The three repetitions of VII add three more values on top of the stack before the final two pops."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Step", "S (bottom → top)", "Q (front → rear)"], "rows": [["I, II", "1 5 7 8 9 2", "1 5 7 8 9 2"], ["III", "1 5 7 8 9", "1 5 7 8 9 2"], ["IV", "1 5 7 8 9", "5 7 8 9 2"], ["V", "1 5 7 8", "5 7 8 9 2"], ["VI", "1 5 7 8", "7 8 9 2"], ["VII", "1 5 7 8 7", "8 9 2"], ["VIII (×3)", "1 5 7 8 7 8 9 2", "empty"], ["IX, X", "1 5 7 8 7 8", "empty"]] },
+      { "type": "text", "text": "The last three pushes put 8, 9 and 2 on top in that order; the two pops remove 2 and 9, leaving 8 on top." },
+      { "type": "text", "text": "Answer: 8." }
+    ]
+  },
+  "60": {
+    "hints": [
+      "I is read as a binary integer (double and add), while F is read as a fraction (halve and add).",
+      "Evaluate bottom-up: F for 011 uses F for 11, which uses F for 1."
+    ],
+    "solution": [
+      { "type": "math", "value": "I(\\texttt{10})=2;\\quad F(\\texttt{1})=\\tfrac12(1)=0.5;\\quad F(\\texttt{11})=\\tfrac12(1+0.5)=0.75;\\quad F(\\texttt{011})=\\tfrac12(0+0.75)=0.375", "display": true },
+      { "type": "text", "text": "Each digit of F halves the running value, which is why 0.011₂ = 0.375. The rule N → I # F adds the integer part to the fraction part: 2 + 0.375." },
+      { "type": "text", "text": "Answer: 2.375." }
+    ]
+  },
+  "61": {
+    "hints": [
+      "Both conditions must hold at once: gender = 'F' and marks > 65.",
+      "The comparison is strict, so a row with marks exactly 65 does not qualify."
+    ],
+    "solution": [
+      { "type": "table", "header": ["rollNum", "name", "gender", "marks", "Selected"], "rows": [["1", "Naman", "M", "62", "no"], ["2", "Aliya", "F", "70", "yes"], ["3", "Aliya", "F", "80", "yes"], ["4", "James", "M", "82", "no"], ["5", "Swati", "F", "65", "no"]] },
+      { "type": "text", "text": "Rows 2 and 3 pass both predicates; row 5 fails because 65 is not greater than 65, so only two rows qualify." },
+      { "type": "text", "text": "Answer: 2." }
+    ]
+  },
+  "62": {
+    "hints": [
+      "Records per data block = floor(block size / record size); from that get the number of data blocks.",
+      "A primary index has one entry per data block, and each entry is a key plus a block pointer."
+    ],
+    "solution": [
+      { "type": "math", "value": "\\left\\lfloor\\frac{1024}{100}\\right\\rfloor=10\\ \\text{records/block},\\quad \\frac{25000}{10}=2500\\ \\text{blocks},\\quad \\left\\lfloor\\frac{1024}{15+5}\\right\\rfloor=51\\ \\text{entries/block}", "display": true },
+      { "type": "text", "text": "The index file needs ⌈2500/51⌉ = 50 blocks. Binary search over 50 blocks takes ⌈log₂50⌉ = 6 block accesses in the worst case." },
+      { "type": "text", "text": "Answer: 6." }
+    ]
+  },
+  "63": {
+    "hints": [
+      "The automaton must remember the length of the current run of 1s, capped at three.",
+      "A run of three 1s is a permanent reject, so it needs its own sink state."
+    ],
+    "solution": [
+      { "type": "table", "header": ["State", "Meaning", "on 0", "on 1"], "rows": [["q0", "no trailing 1", "q0", "q1"], ["q1", "one trailing 1", "q0", "q2"], ["q2", "two trailing 1s", "q0", "q3"], ["q3", "three 1s seen", "q3", "q3"]] },
+      { "type": "text", "text": "q0, q1, q2 are final and q3 is not. The four states are pairwise distinguishable (ε separates q0 from q1, 1 separates q1 from q2, 11 separates q2 from q3, 111 separates q3 from the rest), so four is also the minimum." },
+      { "type": "text", "text": "Answer: 4." }
+    ]
+  },
+  "64": {
+    "hints": [
+      "The cache holds sets × ways × block size bytes; index and offset are the bits below the tag.",
+      "Take log₂(64 KB / 8): that is the combined size of the INDEX and BLOCK OFFSET fields, whatever the block size."
+    ],
+    "solution": [
+      { "type": "math", "value": "\\text{sets}\\times B=\\frac{2^{16}}{8}=2^{13}\\;\\Longrightarrow\\; \\text{INDEX}+\\text{OFFSET}=13\\ \\text{bits}", "display": true },
+      { "type": "text", "text": "The address is 32 bits, so TAG = 32 − 13 = 19. The block size cancels out of the calculation, which is why it need not be given." },
+      { "type": "text", "text": "Answer: 19." }
+    ]
+  },
+  "65": {
+    "hints": [
+      "Routers forward by longest prefix match, so test the most specific mask first.",
+      "For each entry, AND the destination with the mask and compare with the subnet number; the /27 entry requires the fourth octet to lie in 64–95."
+    ],
+    "solution": [
+      { "type": "table", "header": ["Subnet", "Mask", "AND with 200.150.68.118", "Match?"], "rows": [["200.150.0.0", "/16", "200.150.0.0", "yes"], ["200.150.64.0", "/19", "200.150.64.0", "yes"], ["200.150.68.0", "/24", "200.150.68.0", "yes"], ["200.150.68.64", "/27", "200.150.68.96", "no"]] },
+      { "type": "text", "text": "Three entries match; the longest of them is the /24 prefix, which uses interface 3. The /27 subnet ends at 200.150.68.95, so .118 falls outside it." },
+      { "type": "text", "text": "Answer: 3." }
+    ]
+  }
+}
