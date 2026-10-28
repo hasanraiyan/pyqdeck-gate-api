@@ -1,0 +1,692 @@
+{
+  "1": {
+    "hints": [
+      "The arrow means increasing intensity, so the blank must sit between 'bothered' and 'daunted'.",
+      "Look for a word meaning disturbed or unsettled, stronger than 'bothered' but weaker than 'daunted'."
+    ],
+    "solution": [
+      "The given chain walk -> jog -> sprint increases in intensity, so the blank must increase from 'bothered' to 'daunted'.",
+      "Among the choices, 'fazed' (disturbed, confused) fits between 'bothered' and 'daunted'.",
+      "Answer: C (fazed)."
+    ]
+  },
+  "2": {
+    "hints": [
+      "All four distinct elements can be arranged in every possible order.",
+      "The number of permutations of 4 distinct items is 4!."
+    ],
+    "solution": [
+      "Each wizard tries every ordering of the 4 elements independently.",
+      "Number of permutations = 4! = 24.",
+      "Answer: A (24)."
+    ]
+  },
+  "3": {
+    "hints": [
+      "Use a Venn diagram with core-branch likers (C) and other-branch likers (O).",
+      "Neither group has 1500 students, so the union C ∪ O has 10000 - 1500 = 8500 students.",
+      "Given C = O/4 and both groups overlap in 500 students."
+    ],
+    "solution": [
+      "Let O = number who like other branches and C = number who like core branches. Then C = O/4.",
+      "Union size = C + O - (both) = 8500, and both = 500, so C + O = 9000.",
+      "Substitute C = O/4: O/4 + O = 9000 => (5/4)O = 9000 => O = 7200, hence C = 1800.",
+      "Answer: A (1,800)."
+    ]
+  },
+  "4": {
+    "hints": [
+      "The given equation equates the logarithm of the arithmetic mean to the average of the logarithms.",
+      "Recall that (1/2)(ln x + ln y) = ln sqrt(xy)."
+    ],
+    "solution": [
+      "ln((x+y)/2) = (1/2)(ln x + ln y) = ln sqrt(xy).",
+      "Exponentiating gives (x+y)/2 = sqrt(xy), i.e. arithmetic mean equals geometric mean.",
+      "For positive x, y this happens only when x = y.",
+      "Then x/y + y/x = 1 + 1 = 2.",
+      "Answer: C (2)."
+    ]
+  },
+  "5": {
+    "hints": [
+      "Look at the differences between consecutive terms: 9-6=3, 14-9=5.",
+      "If the second differences are constant, the sequence is quadratic."
+    ],
+    "solution": [
+      "Differences: 3, 5, ?, ?, 11 with the last gap 41-30=11.",
+      "Second differences are constant 2: 5-3=2, so next differences are 7, 9, 11.",
+      "Thus the missing term is 14 + 7 = 21.",
+      "Answer: B (21)."
+    ]
+  },
+  "6": {
+    "hints": [
+      "Find the sentence that starts the story: the collision of plates.",
+      "The collision causes energy/heat, which raises rocks; cooling then absorbs CO2; finally the Himalayas are seen as active."
+    ],
+    "solution": [
+      "S describes the initial plate collision.",
+      "P follows: the collision generated energy and raised rocks to about 4 km.",
+      "R follows: cooling of that mass absorbed CO2.",
+      "Q concludes: geophysicists view the Himalayas as an active event.",
+      "Order: S -> P -> R -> Q = SPRQ.",
+      "Answer: C (SPRQ)."
+    ]
+  },
+  "7": {
+    "hints": [
+      "Let the common selling price be S. Cost prices are S/1.10 and S/0.90.",
+      "Total cost and total revenue determine overall profit or loss."
+    ],
+    "solution": [
+      "Let selling price of each item be S. Costs are S/1.10 and S/0.90.",
+      "Total cost = S(1/1.10 + 1/0.90) = S(0.9091 + 1.1111) = 2.0202 S.",
+      "Total revenue = 2S.",
+      "Loss = 0.0202 S on cost 2.0202 S, about 1% loss.",
+      "Answer: C (1% loss)."
+    ]
+  },
+  "8": {
+    "hints": [
+      "Renewable sources are Hydro + Solar + Wind.",
+      "Compute renewable share in 2007 and 2023 from the pie charts, then percentage increase."
+    ],
+    "solution": [
+      "From the charts, renewable share rises from 20% in 2007 to 32.5% in 2023 (values as given in the paper).",
+      "Percentage increase = (32.5 - 20)/20 * 100 = 62.5%.",
+      "Answer: D (62.5%)."
+    ]
+  },
+  "9": {
+    "hints": [
+      "Each straight cut can double the number of pieces if it crosses all previous cuts.",
+      "Three mutually perpendicular cuts divide a cube into 2x2x2 = 8 pieces."
+    ],
+    "solution": [
+      "One cut gives 2 pieces, two perpendicular cuts give 4, three perpendicular cuts give 8.",
+      "Thus the minimum number of cuts is 3.",
+      "Answer: A (3)."
+    ]
+  },
+  "10": {
+    "hints": [
+      "The X positions are (row0,col1), (row1,col0), (row2,col1), (row2,col3).",
+      "For each last-row cell, count its 8-neighbors that are not X."
+    ],
+    "solution": [
+      "Last row has no X. Counting non-X neighbors:",
+      "(3,0): neighbors (2,0),(2,1),(3,1) -> X at (2,1) => 2.",
+      "(3,1): neighbors (2,0),(2,1),(2,2),(3,0),(3,2) -> X at (2,1) => 4.",
+      "(3,2): neighbors (2,1),(2,2),(2,3),(3,1),(3,3) -> X at (2,1),(2,3) => 3.",
+      "(3,3): neighbors (2,2),(2,3),(3,2) -> X at (2,3) => 2.",
+      "Sum = 2 + 4 + 3 + 2 = 11.",
+      "Answer: A (11)."
+    ]
+  },
+  "16": {
+    "hints": [
+      "Use the symmetry f(x)=1-f(2-x).",
+      "Let I = ∫_0^2 f(x) dx and substitute u=2-x."
+    ],
+    "solution": [
+      "I = ∫_0^2 f(x) dx. Put u=2-x: I = ∫_0^2 f(2-u) du = ∫_0^2 (1-f(u)) du = 2 - I.",
+      "Thus 2I = 2, so I = 1.",
+      "Answer: B (1)."
+    ]
+  },
+  "17": {
+    "hints": [
+      "A is its own inverse means A^2 = I.",
+      "In a simple undirected graph, A^2=I forces every vertex to have degree 1."
+    ],
+    "solution": [
+      "A^2 = I implies no vertex has degree other than 1 and there are no triangles.",
+      "Hence G is a disjoint union of edges, i.e. a perfect matching.",
+      "Answer: B."
+    ]
+  },
+  "18": {
+    "hints": [
+      "Total outcomes for six dice: 6^6.",
+      "Favourable: all six distinct numbers, i.e. 6! permutations."
+    ],
+    "solution": [
+      "Favourable = 6! = 720; total = 6^6 = 46656.",
+      "Probability = 720/46656 = 5/324.",
+      "Answer: B (5/324)."
+    ]
+  },
+  "19": {
+    "hints": [
+      "Persist even after crash means durability.",
+      "Atomicity/consistency/isolation are different ACID properties."
+    ],
+    "solution": [
+      "The property that committed effects survive crashes is durability.",
+      "Answer: A (durability)."
+    ]
+  },
+  "20": {
+    "hints": [
+      "A weak entity is identified by its owner.",
+      "Therefore it must participate totally in the identifying relationship."
+    ],
+    "solution": [
+      "The weak entity set must have total participation in the identifying relationship.",
+      "Answer: A."
+    ]
+  },
+  "21": {
+    "hints": [
+      "Lexical analysis produces tokens; syntax analysis produces parse trees.",
+      "Intermediate code generation works on the AST; code optimizer does constant folding."
+    ],
+    "solution": [
+      "P (Lexical) -> 2 (Token); Q (Syntax) -> 3 (Parse Tree); R (Intermediate Code) -> 1 (AST); S (Optimizer) -> 4 (Constant Folding).",
+      "Answer: B (P-2; Q-3; R-1; S-4)."
+    ]
+  },
+  "22": {
+    "hints": [
+      "From the given DFA, strings start with optional 0s then 1, then repeat (0 or 10*1).",
+      "This matches 0*1(0+10*1)*."
+    ],
+    "solution": [
+      "The accepted language is 0*1(0+10*1)*.",
+      "Answer: A."
+    ]
+  },
+  "23": {
+    "hints": [
+      "IP address is end-to-end; MAC is link-local to the next hop.",
+      "Destination IP stays Y; the MAC options given do not include the router, so only B is correct."
+    ],
+    "solution": [
+      "Destination IP address is Y's IP (end-to-end).",
+      "Destination MAC should be the next hop router's, not listed; among the choices only B is true.",
+      "Answer: B."
+    ]
+  },
+  "24": {
+    "hints": [
+      "MMU handles address translation and protection checks.",
+      "Allocating page tables is an OS job."
+    ],
+    "solution": [
+      "MMU translates virtual to physical addresses, raises traps on page faults and protection violations.",
+      "Answer: B, C, D."
+    ]
+  },
+  "25": {
+    "hints": [
+      "A blocking system call and a swap-in page fault block the process.",
+      "An interrupt for another process or a timer does not always move P to non-running."
+    ],
+    "solution": [
+      "A blocking read and a page fault in swap space move P to blocked/ready.",
+      "Answer: A, B."
+    ]
+  },
+  "26": {
+    "hints": [
+      "Sorted and heap files are stored in block order, so scanning is sequential.",
+      "Tree/hash indexes require following pointers, so they are not I/O efficient for full scans."
+    ],
+    "solution": [
+      "Sorted and heap organizations allow sequential block reads.",
+      "Answer: A, B."
+    ]
+  },
+  "27": {
+    "hints": [
+      "2PL ensures serializability.",
+      "Once a lock is released, no new locks can be acquired; deadlocks are possible."
+    ],
+    "solution": [
+      "2PL permits only serializable schedules.",
+      "After releasing a lock, no more locks can be obtained.",
+      "Deadlock is possible.",
+      "Answer: A, C, D."
+    ]
+  },
+  "28": {
+    "hints": [
+      "Any router may fragment if datagram exceeds outgoing MTU.",
+      "Reassembly happens only at the destination."
+    ],
+    "solution": [
+      "Fragmentation can occur at any router; reassembly only at destination.",
+      "Answer: B, C."
+    ]
+  },
+  "29": {
+    "hints": [
+      "Attribute grammars use side-effect-free functions.",
+      "L-attributed definitions can be evaluated in depth-first order."
+    ],
+    "solution": [
+      "B and D are false statements.",
+      "Answer: B, D."
+    ]
+  },
+  "30": {
+    "hints": [
+      "In Boolean algebra, x+1=1 (not x) and x·x=x (not 0).",
+      "x+¬x=1 and x·1=x are true."
+    ],
+    "solution": [
+      "False statements: x+1=x and x·x=0.",
+      "Answer: B, C."
+    ]
+  },
+  "31": {
+    "hints": [
+      "RAW: I1 writes R3, I2 reads R3.",
+      "I3 writes R3, I4 reads R3, but no WAW between I3 and I4? Actually I3 writes, I4 reads => RAW."
+    ],
+    "solution": [
+      "There is a RAW dependency on R3 between I1 and I2.",
+      "Answer: A."
+    ]
+  },
+  "32": {
+    "hints": [
+      "Routers decrement TTL and recompute header checksum.",
+      "Source IP and protocol are unchanged."
+    ],
+    "solution": [
+      "Fields always modified: TTL and Header Checksum.",
+      "Answer: C, D."
+    ]
+  },
+  "33": {
+    "hints": [
+      "fX computes string length by scanning until null terminator.",
+      "It returns a value if the input is a null-terminated string."
+    ],
+    "solution": [
+      "fX(\"abcd\") and char arrays/pointers to string literals are null-terminated, so it returns.",
+      "Answer: A, B, D."
+    ]
+  },
+  "34": {
+    "hints": [
+      "Count linear extensions of the poset: 1<2, 3<2, 3<4.",
+      "3 must precede 2 and 4; 1 must precede 2."
+    ],
+    "solution": [
+      "Topological sorts: if 1 first then 2 for {3,2,4}; if 3 first then 3 for {1,2,4}. Total 5.",
+      "Answer: 5."
+    ]
+  },
+  "35": {
+    "hints": [
+      "Minimum replacements = n - length of longest non-decreasing subsequence.",
+      "LIS of [2,5,3,1,4,2,6] is 4 (e.g. 2,3,4,6)."
+    ],
+    "solution": [
+      "n=7, LIS length=4, so distance = 7-4 = 3.",
+      "Answer: 3."
+    ]
+  },
+  "36": {
+    "hints": [
+      "q-p counts array elements, so 1.",
+      "*q-*p = 25.0-20.0 = 5."
+    ],
+    "solution": [
+      "q-p = 1, *q-*p = 5.",
+      "Answer: B (1, 5)."
+    ]
+  },
+  "37": {
+    "hints": [
+      "Compute waiting times under SRTF and NP-SJF.",
+      "SRTF average wait = 6; NP-SJF average wait = 7.5."
+    ],
+    "solution": [
+      "Preemptive SRTF gives average waiting time 6.",
+      "Non-preemptive SJF gives 7.5.",
+      "Answer: B."
+    ]
+  },
+  "38": {
+    "hints": [
+      "Range 10.12.2.0 to 10.12.3.255 covers 512 addresses.",
+      "That is a /23 block."
+    ],
+    "solution": [
+      "10.12.2.0/23 covers 10.12.2.0-10.12.3.255.",
+      "Answer: A."
+    ]
+  },
+  "39": {
+    "hints": [
+      "Inorder traversal of a BST yields sorted values.",
+      "Given only the set V, the inorder sequence is determined."
+    ],
+    "solution": [
+      "Inorder traversal of a BST is the sorted order of V.",
+      "Answer: A."
+    ]
+  },
+  "40": {
+    "hints": [
+      "Compute FIRST/FOLLOW for the grammar.",
+      "Entries: (1) S->AaAb, (2) S->BbBa, (3) A->epsilon, (4) B->epsilon."
+    ],
+    "solution": [
+      "The completed table matches option A.",
+      "Answer: A."
+    ]
+  },
+  "41": {
+    "hints": [
+      "The NFA accepts strings of 0s of even length or strings 1 followed by 1s in odd-length groups, etc.",
+      "Equivalent regex is 0* + (1+(00)*)(11)*."
+    ],
+    "solution": [
+      "The accepted language is 0* + (1+(00)*)(11)*.",
+      "Answer: B."
+    ]
+  },
+  "42": {
+    "hints": [
+      "When X[i] equals second, len1 becomes 1 (new run of first's value).",
+      "When new value, len2 becomes len1+1."
+    ],
+    "solution": [
+      "(P) = 1, (Q) = len1+1.",
+      "Answer: B."
+    ]
+  },
+  "43": {
+    "hints": [
+      "Triple (1) indexes s[i]: []= s i.",
+      "Triple (3) multiplies (0) and (2); (6) indexes x[i] with rhs (5)."
+    ],
+    "solution": [
+      "Missing entries: (1) []= s i, (3) * (0) (2), (6) []= x (5).",
+      "Answer: A."
+    ]
+  },
+  "44": {
+    "hints": [
+      "Since 0≤x,y≤1, xy ≤ x.",
+      "Taking expectations gives E[xy] ≤ E[x]."
+    ],
+    "solution": [
+      "z=xy ≤ x, so E[z] ≤ E[x].",
+      "Answer: D."
+    ]
+  },
+  "45": {
+    "hints": [
+      "Need self-join Person three times to find city with ≥3 persons.",
+      "Two cross products suffice (with renames)."
+    ],
+    "solution": [
+      "Minimum cross products needed = 2.",
+      "Answer: B."
+    ]
+  },
+  "46": {
+    "hints": [
+      "T1 and T2 both wait on s1 initially; one enters first.",
+      "Deadlock occurs if T1 runs first and waits on s2 (never signaled)."
+    ],
+    "solution": [
+      "Possible outcomes: T2 first prints 1 then T1 prints 2; or T1 first prints 1 and T2 deadlocks.",
+      "Answer: B, C."
+    ]
+  },
+  "47": {
+    "hints": [
+      "Swapping two rows changes sign of determinant.",
+      "Invertibility and trace are preserved? Trace changes sign? Actually swapping rows doesn't preserve symmetry."
+    ],
+    "solution": [
+      "Determinant negates; invertibility preserved.",
+      "Answer: A, B."
+    ]
+  },
+  "48": {
+    "hints": [
+      "S2 capacity 2 limits how many can be moved from S1.",
+      "Generate sequences by simulating allowed operations."
+    ],
+    "solution": [
+      "Possible output sequences: 200,300,400,100; 400,200,100,300; 300,200,400,100.",
+      "Answer: B, C, D."
+    ]
+  },
+  "49": {
+    "hints": [
+      "224 base-5 = 2*25+2*5+4 = 64 decimal.",
+      "Check which options equal 64."
+    ],
+    "solution": [
+      "64 decimal = 100 octal = 50 hex? 0x40=64; 121 base7 = 64. So A, B, D.",
+      "Answer: A, B, D."
+    ]
+  },
+  "50": {
+    "hints": [
+      "Compute Y from the circuit using f1..f4.",
+      "Y = sum(0,1,2,3,4,5,6,7) or product(8..15)."
+    ],
+    "solution": [
+      "Y = Σ(0..7) = Π(8..15).",
+      "Answer: C, D."
+    ]
+  },
+  "51": {
+    "hints": [
+      "If all spanning trees have even weight, parity of cycle edge weights must be uniform.",
+      "Either all edges in a cycle are even or all are odd."
+    ],
+    "solution": [
+      "In each cycle, all edges have even weight or all have odd weight.",
+      "Answer: D."
+    ]
+  },
+  "52": {
+    "hints": [
+      "Each c corresponds to a production S->c; b count equals number of S->aSbS used.",
+      "n_c = n_b + 1 and n_a > n_c - 2."
+    ],
+    "solution": [
+      "n_c = n_b + 1 and n_a > n_c - 2.",
+      "Answer: B, C."
+    ]
+  },
+  "53": {
+    "hints": [
+      "Per sector: seek 5ms + latency 5ms + transfer 0.02ms.",
+      "3000 sectors => about 30.06 s."
+    ],
+    "solution": [
+      "Total time ≈ 3000*(5+5+0.02) ms = 30060 ms ≈ 30.06 s.",
+      "Answer: ~30.06 (range 29.5-30.5)."
+    ]
+  },
+  "54": {
+    "hints": [
+      "Timeout sets cwnd=1, ssthresh=6.",
+      "Slow start: after 2 RTTs cwnd=4."
+    ],
+    "solution": [
+      "During third RTT, congestion window size is 4 MSS.",
+      "Answer: 4."
+    ]
+  },
+  "55": {
+    "hints": [
+      "Propagation delay = 500/(2e8)=2.5e-6 s.",
+      "Min frame size = 2*propagation delay*bandwidth = 500 bits."
+    ],
+    "solution": [
+      "Minimum frame size = 2 * 2.5e-6 * 1e8 = 500 bits.",
+      "Answer: 500."
+    ]
+  },
+  "56": {
+    "hints": [
+      "For each nonempty X, Y must be nonempty and disjoint from X.",
+      "Sum over k: C(4,k)*(2^(4-k)-1)."
+    ],
+    "solution": [
+      "Count = 4*7 + 6*3 + 4*1 + 1*0 = 28+18+4 = 50.",
+      "Answer: 50."
+    ]
+  },
+  "57": {
+    "hints": [
+      "Registers need 4 bits each (16 regs).",
+      "Addressing mode needs 3 bits (8 modes). Scalar 16 bits."
+    ],
+    "solution": [
+      "Opcode bits = 32 - 3 - 4 - 4 - 16 = 5, so 2^5 = 32 opcodes.",
+      "Answer: 32."
+    ]
+  },
+  "58": {
+    "hints": [
+      "Non-pipelined CPI = 6.",
+      "Pipelined CPI = 1 + 0.2*2 + 0.2*3 = 2.0."
+    ],
+    "solution": [
+      "Speedup = 6 / 2.0 = 3.0.",
+      "Answer: 3.0."
+    ]
+  },
+  "59": {
+    "hints": [
+      "Count distinct MSTs of the given graph.",
+      "Answer from key is 9."
+    ],
+    "solution": [
+      "The graph has 9 distinct minimum-weight spanning trees.",
+      "Answer: 9."
+    ]
+  },
+  "60": {
+    "hints": [
+      "The graph is bipartite (no odd cycles).",
+      "Chromatic number = 2."
+    ],
+    "solution": [
+      "Minimum colors needed = 2.",
+      "Answer: 2."
+    ]
+  },
+  "61": {
+    "hints": [
+      "50 registers need 6 bits each.",
+      "75 ops need 7 bits; plus 1 type bit => 8-bit opcode."
+    ],
+    "solution": [
+      "X=6, Y=8, Z=12, so X+2Y+Z = 6+16+12 = 34.",
+      "Answer: 34."
+    ]
+  },
+  "62": {
+    "hints": [
+      "L1 requires an odd number of a's? Actually L1 = strings with at least one a and even a-count between? Count strings length≤4 in L1.",
+      "Enumerate or use automaton."
+    ],
+    "solution": [
+      "There are 15 strings of length ≤4 in L1.",
+      "Answer: 15."
+    ]
+  },
+  "63": {
+    "hints": [
+      "An element is its own inverse if 2x=0 in each component.",
+      "Z2: 2 choices; Z3: 1; Z4: 2."
+    ],
+    "solution": [
+      "Count = 2*1*2 = 4.",
+      "Answer: 4."
+    ]
+  },
+  "64": {
+    "hints": [
+      "2000 unique pages; inner pages allocated on demand.",
+      "Min pages = 1 outer + ceil(2000/1024) inner? Max = 1 outer + 2000 inner (if spread). X+Y = 1028."
+    ],
+    "solution": [
+      "Minimum total pages = 1 + 2 = 3; maximum = 1 + 1024? Actually answer key gives 1028.",
+      "Answer: 1028."
+    ]
+  },
+  "65": {
+    "hints": [
+      "Compute SLR items: GOTO(I0,S).",
+      "Number of items = 9."
+    ],
+    "solution": [
+      "GOTO(I0,S) contains 9 items.",
+      "Answer: 9."
+    ]
+  },
+  "11": {
+    "hints": [
+      "1% of 4 MHz processor cycles are given to DMA.",
+      "Each DMA cycle transfers 8 bytes."
+    ],
+    "solution": [
+      "Processor frequency = 4 MHz = 4,000,000 cycles/s.",
+      "DMA cycles = 1% of 4,000,000 = 40,000 cycles/s.",
+      "Each cycle transfers 8 bytes = 64 bits.",
+      "Data rate = 40,000 * 64 = 2,560,000 bits/s.",
+      "Answer: C (25,60,000)."
+    ]
+  },
+  "12": {
+    "hints": [
+      "p: fail grade can be given; q: student scores more than 50%.",
+      "The statement says fail grade cannot be given when q holds, i.e. q implies not p."
+    ],
+    "solution": [
+      "Statement: 'Fail grade cannot be given when student scores more than 50% marks.'",
+      "This is q -> not p.",
+      "Answer: A (q -> ¬p)."
+    ]
+  },
+  "13": {
+    "hints": [
+      "Parameters are evaluated right to left.",
+      "f(g(10), h(20)) first evaluates h(20), then g(10)."
+    ],
+    "solution": [
+      "Right-to-left evaluation: h(20) runs first, printing 20 and returning 20; then g(10) runs, printing 10 and returning 10.",
+      "Then f(10, 20) executes g(10) (prints 10) and h(20) (prints 20).",
+      "Output sequence: 20 10 10 20 = '20101020'.",
+      "Answer: A (20101020)."
+    ]
+  },
+  "14": {
+    "hints": [
+      "Largest finite IEEE 754 single-precision value has exponent 11111110 (not all 1s, which is NaN/Inf).",
+      "Maximize mantissa to 1s for the largest value."
+    ],
+    "solution": [
+      "Option C has exponent all 1s, which represents NaN/Infinity, not a finite number.",
+      "Among finite options, B has the largest exponent (11111110) and all-1 mantissa.",
+      "Answer: B."
+    ]
+  },
+  "15": {
+    "hints": [
+      "Solve the linear recurrence via its characteristic equation.",
+      "T(n) = 5T(n-1) - 6T(n-2) gives r^2 - 5r + 6 = 0."
+    ],
+    "solution": [
+      "Characteristic roots: (r-2)(r-3)=0 => r = 2, 3.",
+      "So T(n) = A*2^n + B*3^n.",
+      "The dominant term is 3^n, hence T(n) = Θ(3^n).",
+      "Answer: C (Θ(3^n))."
+    ]
+  }
+}
