@@ -1,0 +1,23 @@
+{
+  "paper": "ME",
+  "year": 2019,
+  "session": "Set 1",
+  "organisingInstitute": "IIT Madras",
+  "durationMinutes": 180,
+  "totalQuestions": 65,
+  "totalMarks": 100,
+  "documents": [
+    {
+      "kind": "question_paper",
+      "title": "ME 2019 question paper (Set 1)",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/2019/me_2019.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    },
+    {
+      "kind": "answer_key",
+      "title": "ME 2019 answer key (Set 1) - appended in the question paper PDF",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/2019/me_2019.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    }
+  ]
+}

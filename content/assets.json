@@ -5309,5 +5309,100 @@
     "width": 943,
     "height": 531,
     "altText": "Concentric tube heat exchanger showing Fluid 1 flowing inside the inner tube and Fluid 2 in the outer annulus"
+  },
+  {
+    "id": "me2019s1_q09",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3TdefIxbCJZpfiyxzHRrbgL9AavOKjN75QqIl",
+    "altText": "Pie chart titled Percentage share of skills in 2010: P 20, Q 25, R 25, S 25, T 5"
+  },
+  {
+    "id": "me2019s1_q12",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3ZNFgxLYM2QrAeyEoWTpHV6In3xRvj7GuLPZk",
+    "altText": "Graph of the parabola x = y squared from x = 0 to x = 1, with the area under the curve shaded"
+  },
+  {
+    "id": "me2019s1_q15",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3YWvG13KjIsiEeB2SMz1OkJVmoAQa9b5cUhNW",
+    "altText": "Circular eccentric cam with a flat-faced follower; the cam centre is offset by e from the follower axis and the follower displacement is y(t)"
+  },
+  {
+    "id": "me2019s1_q16",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3O6KKpaQd0f5jcep8R6K2BEsHu3UzSWqmLxgh",
+    "altText": "Two spring-mass systems: System I has two springs of stiffness k in series with mass M; System II has two springs of stiffness k in parallel with mass M"
+  },
+  {
+    "id": "me2019s1_q26",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3X8RxBaXqdp0ZSubI3kMLxhwEHgO71An8Yorm",
+    "altText": "X-Y plane showing position vector OP of point P, rotated counter-clockwise by angle theta to point Q"
+  },
+  {
+    "id": "me2019s1_q29",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3flrMYgcdjS6xWRhksTa8EICqYGXJmZcO0grp",
+    "altText": "Block of mass 10 kg resting on a horizontal floor with a horizontal force of 10 N applied to the right"
+  },
+  {
+    "id": "me2019s1_q35",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3WLUh7TGjA8RfOlG4XJmMFvdu7HLcgwBb2nae",
+    "altText": "Stress-strain curve for an ideal elastic-plastic strain hardening metal: initial yield at P (180 MPa), strain hardening to Q (210 MPa), unloading to zero stress at R"
+  },
+  {
+    "id": "me2019s1_q39",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt35TQ2JbRCOqpPjlcFVGszdWQib06RvDnUYfuN",
+    "altText": "Car moving with acceleration a; centre of gravity at height h, wheelbase l, with front reaction R_f and rear reaction R_r marked"
+  },
+  {
+    "id": "me2019s1_q40",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3qbv2kVfNVOC0zrewJvuSERP9L62GlY4KAayn",
+    "altText": "Four-bar planar mechanism ABCD with AB perpendicular to AD and DC perpendicular to AD; bar AB rotates at 10 rad/s"
+  },
+  {
+    "id": "me2019s1_q42",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3PdHq9VlcE2i03zZyfkJ5LpFUso1HT4qj8YQA",
+    "altText": "Pipe of length 1 m heated by constant wall flux, with thermocouple points P, Q and R marked at 0.2 m intervals; fluid inlet at 0 degrees C and exit at 50 degrees C"
+  },
+  {
+    "id": "me2019s1_q44",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3ebtiZuSjsYidfF6y5BJWuxMT3ZvDR0oCIkOE",
+    "altText": "Plane-strain compression of a block between a moving platen and a fixed platen, with x-y axes and origin O at the block centre"
+  },
+  {
+    "id": "me2019s1_q48",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3cCWtgfc29ZmXfMQ1VN3ev8ro6RUqaCBOLnwK",
+    "altText": "Truss with joints A, B, C on the base and D at the apex, members AB, BC, CD, AD and BD, with a 10 kN vertical load at D and 45 degree angles at A and C"
+  },
+  {
+    "id": "me2019s1_q49",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3oxV0ekXbclhfmMjGS4vrkTOBNJd6s95zQKAE",
+    "altText": "Straight beam of length L bent so that its ends meet, forming a circle of mean radius R"
+  },
+  {
+    "id": "me2019s1_q50",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3tcVuMPnVGOQLYxsNe7WC5R293hfgHn4zrUZk",
+    "altText": "Prismatic beam of length L pinned at both ends"
+  },
+  {
+    "id": "me2019s1_q53",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3o5jvvrXbclhfmMjGS4vrkTOBNJd6s95zQKAE",
+    "altText": "Disk of radius with centre A rolling on a surface between two walls, connected to spring k1 at A and spring k2 at point B on the circumference"
+  },
+  {
+    "id": "me2019s1_q54",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3jSHVQENpRi9UunTWlOVygKXkz4YfmxjwqZIP",
+    "altText": "Single block brake with a short shoe on a brake drum; actuating force P applied at a lever with dimensions 1.5a and a, and drum radius a"
+  },
+  {
+    "id": "me2019s1_q55",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3ltLfdqKRb9oBPLa2CiMpf7vq3tlUeH1kEjF5",
+    "altText": "Two viscous fluid layers between parallel plates 2 m apart: upper layer of viscosity mu1 next to a moving top plate, lower layer of viscosity mu2 = 2 mu1 above a fixed bottom plate"
+  },
+  {
+    "id": "me2019s1_q57",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3T2cswCbCJZpfiyxzHRrbgL9AavOKjN75QqIl",
+    "altText": "Three slabs each 1 m thick joined together, with the left extreme face at T1 = 100 degrees C and the right extreme face at T2, both exposed to fluid at 30 degrees C with heat transfer coefficient 100 W per square metre per kelvin"
+  },
+  {
+    "id": "me2019s1_q59",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3aqT65IuP91tJlwbBznkXSZGYc50PHpNOqysQ",
+    "altText": "Temperature-entropy diagram of a steam power cycle with regeneration, with states 1 to 6 marked"
   }
 ]
