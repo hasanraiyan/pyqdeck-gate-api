@@ -19,9 +19,13 @@ lines = [
     l
     for l in lines
     if not l.startswith(
-        ("GATE 20", "Page ", "Answer Key", "Final Answer Key", "Computer Science", "Data Science", "Biomedical Engineering", "Instrumentation Engineering", "*MTA", "* MTA")
+        ("GATE 20", "Page ", "Answer Key", "Final Answer Key", "Computer Science", "Data Science", "Biomedical Engineering", "Instrumentation Engineering", "Mechanical Engineering", "*MTA", "* MTA")
     )
 ]
+# The page title is also printed mid-table as "<Paper name> (<CODE>)", e.g.
+# "Mechanical Engineering (ME)"; it would otherwise be read as part of the last
+# key on the page.
+lines = [l for l in lines if not re.match(r"^[A-Z][A-Za-z ,&/-]+\([A-Z]{2,3}\)$", l)]
 # The table header is repeated on every page, between two rows.
 HEADER = {"Q. No.", "Session", "Question Type", "Section", "Key/Range", "Marks"}
 lines = [l for l in lines if l not in HEADER]

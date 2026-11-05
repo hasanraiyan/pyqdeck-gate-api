@@ -4836,6 +4836,151 @@
     "altText": "Hemispherical blast wave front of radius R expanding outward from ground explosion"
   },
   {
+    "id": "me24_q08",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3Ra1syrDo1wrVb3ynUtsq8oWeaOhIECNMmFZP",
+    "altText": "Bar chart of yearly batting averages of VK and RS from 2012 to 2022"
+  },
+  {
+    "id": "me24_q09",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3BR5Ba2hj7OavTILinQchsm6Gtd2f89rkx13F",
+    "altText": "Planar rectangular paper strip with two V-shaped pieces attached"
+  },
+  {
+    "id": "me24_q09_b",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3tprhs4nVGOQLYxsNe7WC5R293hfgHn4zrUZk",
+    "altText": "Folded V-shaped closed three-dimensional object made from the paper"
+  },
+  {
+    "id": "me24_q17",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3Q7u3P4WmgkLKfpuyOQJHU5Cs6wntWhGFjRo9",
+    "altText": "Slab of thickness L with T(0)=0 and T(L)=T0, x axis along thickness"
+  },
+  {
+    "id": "me24_q17_a",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3AhsxTlef76jL5GzA9VPQlruMqhct2d3an0BH",
+    "altText": "Plot A: straight line temperature profile rising linearly from 0 to T0 over 0 to L"
+  },
+  {
+    "id": "me24_q17_b",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3aGpdmbP91tJlwbBznkXSZGYc50PHpNOqysQF",
+    "altText": "Plot B: temperature rising steeply then flattening towards T0 at x = L"
+  },
+  {
+    "id": "me24_q17_c",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt38p6dopOnipx4HMjIKskdZ6eyB9obUJOvtXm5",
+    "altText": "Plot C: temperature rising slowly then steeply towards T0 at x = L"
+  },
+  {
+    "id": "me24_q17_d",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3QVBwI0WmgkLKfpuyOQJHU5Cs6wntWhGFjRo9",
+    "altText": "Plot D: temperature rises with a bump then dips and rises sharply to T0 at x = L"
+  },
+  {
+    "id": "me24_q24",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3L3Mn9V0W2igj6KDT5Rl0vefr8ut1ySC3Bqz7",
+    "altText": "Ram of length l hung by two 7 m ropes at angle theta; dashed outline shows striking position of block P"
+  },
+  {
+    "id": "me24_q27",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3azEzsoP91tJlwbBznkXSZGYc50PHpNOqysQF",
+    "altText": "Massless tetrahedron with vertex O at origin and vertices A, B, C on the x, y and z axes"
+  },
+  {
+    "id": "me24_q37",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3aq9IOWcP91tJlwbBznkXSZGYc50PHpNOqysQ",
+    "altText": "Pipe network: flow Q enters at W, junction J with pipes of length L to W, N and S, and a pipe of length 10L from E to J"
+  },
+  {
+    "id": "me24_q40",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3q2GrY9fNVOC0zrewJvuSERP9L62GlY4KAayn",
+    "altText": "Adiabatic converging-diverging nozzle with a stationary normal shock between sections E and F"
+  },
+  {
+    "id": "me24_q41_a",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3YoYUdUKjIsiEeB2SMz1OkJVmoAQa9b5cUhNW",
+    "altText": "Simply supported beam with a pin at one end, a roller at mid-span and loads P1 and P2"
+  },
+  {
+    "id": "me24_q41_b",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3cWYaNc29ZmXfMQ1VN3ev8ro6RUqaCBOLnwKI",
+    "altText": "Beam with a pin, a mid-span roller and a moment M applied at the overhanging end"
+  },
+  {
+    "id": "me24_q41_c",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt32SXBCX97L4Uvj8i6ybGCXKBleSFmsMTfqpcx",
+    "altText": "Beam on a pin and two rollers with loads P1 and P2"
+  },
+  {
+    "id": "me24_q41_d",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3MsBgipynfhaGxtr2Rud6pODBHwyEmjIoJASz",
+    "altText": "Cantilever beam fixed at one end with a roller, a moment M and load P"
+  },
+  {
+    "id": "me24_q45",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3NPyaUiMlz9UvQ3EHkm1oN0rAT74DRXJ8bKSj",
+    "altText": "Brayton cycle with compressor, regenerator, combustion chamber and turbine, states 1 to 6"
+  },
+  {
+    "id": "me24_q46",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt369hpGoINOaxWdHLIFk5yA8nQczeDw79qpUMK",
+    "altText": "Piston-cylinder with stops, piston 1 m above stops and stops 2 m above the base"
+  },
+  {
+    "id": "me24_q47",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3l4CZ3XqKRb9oBPLa2CiMpf7vq3tlUeH1kEjF",
+    "altText": "Heat engine between 1000 K source and 300 K room driving a heat pump that draws from 280 K ambient"
+  },
+  {
+    "id": "me24_q48",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3lcQ8XmNqKRb9oBPLa2CiMpf7vq3tlUeH1kEj",
+    "altText": "Slab of 20 mm thickness with uniform heat generation, left face at 150 C and right face at 110 C"
+  },
+  {
+    "id": "me24_q50",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt39jEXS3CAP3l2oS1tRcjrhIZJinYK8azF4qNV",
+    "altText": "Hemispherical furnace with flat base, diameter D = 6 m, dome and base labelled"
+  },
+  {
+    "id": "me24_q52",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3z52aJJT8WMr6vSaxi1AOgCKbspfNuETDdUVG",
+    "altText": "Levai type-A gear train with arm 1, gear 2, gear 3 and internal gear 4"
+  },
+  {
+    "id": "me24_q53",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt364hRc5INOaxWdHLIFk5yA8nQczeDw79qpUMK",
+    "altText": "Simply supported beam of 1200 mm with a linearly varying distributed load peaking at 100 N/m at the right end"
+  },
+  {
+    "id": "me24_q54",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt35XPxBY7RCOqpPjlcFVGszdWQib06RvDnUYfu",
+    "altText": "Mechanism with link OD rotating about O, pin P sliding in slot BC of link ABC hinged at A, 60 degree angle and 150 mm dimensions"
+  },
+  {
+    "id": "me24_q55",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3JEEWkZpuaXPHNR20GxoDOIQmgfvy7CblcBrs",
+    "altText": "Mass m hung over two pulleys, horizontal spring k driven by xA = a sin wt and vertical spring 2k below the mass"
+  },
+  {
+    "id": "me24_q56",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3oDMAy7XbclhfmMjGS4vrkTOBNJd6s95zQKAE",
+    "altText": "Cylindrical member fixed at a wall, loaded by axial force P and torque T at the free end"
+  },
+  {
+    "id": "me24_q57",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3R0B0Zpo1wrVb3ynUtsq8oWeaOhIECNMmFZPv",
+    "altText": "Thin cylindrical pressure vessel with a helical weld line at angle alpha to the horizontal"
+  },
+  {
+    "id": "me24_q58",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3TJoWzYbCJZpfiyxzHRrbgL9AavOKjN75QqIl",
+    "altText": "Three-hinge semicircular arch ABC with vertical loads P and Q, dimensions 3 m, 3 m, 6 m"
+  },
+  {
+    "id": "me24_q59",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3eDD0LKSjsYidfF6y5BJWuxMT3ZvDR0oCIkOE",
+    "altText": "Band brake with drum, lever of 200 mm and 800 mm arms and braking force F"
+  },
+  {
     "id": "me25_q08",
     "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3Q3EoM21WmgkLKfpuyOQJHU5Cs6wntWhGFjRo",
     "altText": "Square containing four shapes with a horizontal dashed line above it"
