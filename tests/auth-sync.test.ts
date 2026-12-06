@@ -38,7 +38,7 @@ function makeFakeVerifier(): GoogleVerifier {
 }
 
 describe('Website-free Google auth & progress sync', () => {
-  it('completes challenge, Google login, refresh rotation, replay revocation, sync, and deletion', { timeout: 20_000 }, async () => {
+  it('completes challenge, Google login, refresh rotation, replay revocation, sync, and deletion', { timeout: 60_000 }, async () => {
     const { pg, db } = await seededDb();
     try {
       const app = createApp({

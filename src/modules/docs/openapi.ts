@@ -247,7 +247,7 @@ const list = (name: string) => ({ type: 'array', items: ref(name) });
 // ---- The operations ----------------------------------------------------------------------------
 
 interface Operation {
-  method: 'get' | 'post';
+  method: 'get' | 'post' | 'delete';
   path: string;
   tag: string;
   summary: string;
@@ -598,6 +598,95 @@ export const operations: Operation[] = [
     admin: true,
     data: { type: 'object', additionalProperties: true },
   },
+  {
+    method: 'post',
+    path: '/auth/challenge',
+    tag: 'Auth',
+    summary: 'Issue a signed challenge nonce for Google sign-in',
+    errors: [400, 403, 503],
+    data: { type: 'object', additionalProperties: true },
+  },
+  {
+    method: 'post',
+    path: '/auth/google',
+    tag: 'Auth',
+    summary: 'Exchange a Google ID token for Dialo-style session tokens',
+    errors: [400, 401, 403, 503],
+    data: { type: 'object', additionalProperties: true },
+  },
+  {
+    method: 'post',
+    path: '/auth/refresh',
+    tag: 'Auth',
+    summary: 'Rotate a refresh token and issue a new access JWT',
+    errors: [400, 401, 403, 503],
+    data: { type: 'object', additionalProperties: true },
+  },
+  {
+    method: 'post',
+    path: '/auth/logout',
+    tag: 'Auth',
+    summary: 'Revoke the current device session',
+    errors: [401, 403, 503],
+    data: { type: 'object', additionalProperties: true },
+  },
+  {
+    method: 'post',
+    path: '/auth/deletion-challenge',
+    tag: 'Auth',
+    summary: 'Issue a fresh challenge nonce bound to account deletion',
+    errors: [401, 403, 503],
+    data: { type: 'object', additionalProperties: true },
+  },
+  {
+    method: 'get',
+    path: '/me',
+    tag: 'Auth',
+    summary: 'Get the signed-in user profile',
+    errors: [401, 503],
+    data: { type: 'object', additionalProperties: true },
+  },
+  {
+    method: 'delete',
+    path: '/me',
+    tag: 'Auth',
+    summary: 'Delete the signed-in user account and cloud progress',
+    errors: [400, 401, 403, 503],
+    data: { type: 'object', additionalProperties: true },
+  },
+  {
+    method: 'get',
+    path: '/sessions',
+    tag: 'Auth',
+    summary: 'List device sessions for the signed-in user',
+    errors: [400, 401, 503],
+    data: { type: 'array', items: { type: 'object', additionalProperties: true } },
+  },
+  {
+    method: 'delete',
+    path: '/sessions/{id}',
+    tag: 'Auth',
+    summary: 'Revoke a device session by ID',
+    params: idParam,
+    errors: [400, 401, 403, 404, 503],
+    data: { type: 'object', additionalProperties: true },
+  },
+  {
+    method: 'get',
+    path: '/sync/pull',
+    tag: 'Sync',
+    summary: 'Pull cloud study progress snapshot or delta',
+    errors: [400, 401, 503],
+    data: { type: 'object', additionalProperties: true },
+  },
+  {
+    method: 'post',
+    path: '/sync/push',
+    tag: 'Sync',
+    summary: 'Push local study progress changes to the cloud',
+    errors: [400, 401, 503],
+    data: { type: 'object', additionalProperties: true },
+  },
 ];
 
 const errorResponse = (description: string, headers?: Json) => ({
@@ -699,6 +788,8 @@ export function buildOpenApi(): Json {
       'Documents',
       'Search',
       'Admin',
+      'Auth',
+      'Sync',
     ].map((name) => ({ name })),
     paths,
     components: {
