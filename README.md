@@ -149,3 +149,14 @@ Then mount the router in `src/routes.ts`.
 ## Not built yet
 
 Database layer, authentication, OpenAPI docs and deployment come after the SRS.
+
+### Email sign-in and Play review
+
+Set the server-only `AUTH_EMAIL_API_KEY` and `AUTH_EMAIL_FROM` to a Resend API key and verified sender. The Docker entry point applies the email-code migration on startup. Email sign-in uses short-lived codes and the same device sessions and sync API as Google sign-in. The two sign-in methods create separate cloud accounts even if the addresses match.
+
+Before submitting an Android release:
+
+- On a fresh release install, test guest access, Google sign-in, email sign-in with a delivered code, and cloud sync.
+- Use disposable accounts with sample progress to verify deletion from Settings and from `https://api.gate.pyqdeck.in/static/delete-account.html`. Check that old sessions stop working and cloud progress is gone.
+- In Play Console, complete **App content → Data safety**, declare the actual data collected for optional sync, and enter the public deletion URL. Confirm the published privacy policy at `/static/privacy.md` matches those declarations.
+- In **App content → Sign-in details**, give reviewers a dedicated test Google account and instructions for opening **Settings → Sync now**. Include how they can access the test mailbox to read the email sign-in code without contacting you for a verification prompt. Keep reviewer credentials in Play Console.

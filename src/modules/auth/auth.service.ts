@@ -1,12 +1,8 @@
 import { randomUUID } from 'node:crypto';
 import { AppError } from '@/common/errors/app-error';
 import type { Db } from '@/db/db';
-import {
-  generateRefreshToken,
-  REFRESH_PATTERN,
-  sha256Digest,
-  Tokens,
-} from '@/modules/auth/tokens';
+import { consumeEmailCode } from './email';
+import { generateRefreshToken, REFRESH_PATTERN, sha256Digest, Tokens } from '@/modules/auth/tokens';
 import type {
   ChallengePurpose,
   ClientType,
@@ -59,11 +55,7 @@ export class AuthService {
     );
   }
 
-  private async issueTokens(
-    tx: Db,
-    session: DeviceSessionRecord,
-    now: Date,
-  ): Promise<TokenPair> {
+  private async issueTokens(tx: Db, session: DeviceSessionRecord, now: Date): Promise<TokenPair> {
     const refreshToken = generateRefreshToken();
     const sessionExpiry = new Date(session.expires_at);
     const accessExpiryMs = Math.min(
@@ -145,16 +137,74 @@ export class AuthService {
         );
       }
 
-      const sessionId = randomUUID();
-      const expiresAt = new Date(now.getTime() + this.tokens.config.refreshDays * 86_400_000);
-      const sessionRes = await tx.query<DeviceSessionRecord>(
-        `INSERT INTO device_sessions (id, user_id, client, device_label, created_at, last_activity_at, expires_at)
+      return this.createSession(tx, userId, client, deviceLabel, now);
+    });
+  }
+
+  async signInWithEmail(
+    db: Db,
+    email: string,
+    code: string,
+    client: ClientType,
+    deviceLabel: string | null,
+  ): Promise<TokenPair> {
+    const result = await db.transaction(async (tx) => {
+      if (!(await consumeEmailCode(tx, this.tokens, email, 'sign_in', code))) return null;
+      const subject = this.tokens.googleSubject('email', email);
+      const user = await tx.query<{ id: string }>(
+        `INSERT INTO users (id, issuer, subject_digest, email)
+         VALUES ($1, 'email', $2, $3)
+         ON CONFLICT (issuer, subject_digest) DO UPDATE SET updated_at = now()
+         WHERE users.status = 'active' RETURNING id`,
+        [randomUUID(), subject, email],
+      );
+      const id = user.rows[0]?.id;
+      return id ? this.createSession(tx, id, client, deviceLabel, new Date()) : null;
+    });
+    if (!result) throw AppError.unauthorized();
+    return result;
+  }
+
+  async deleteAccountsWithEmail(
+    db: Db,
+    email: string,
+    code: string,
+    accountId?: string,
+  ): Promise<void> {
+    const confirmed = await db.transaction(async (tx) => {
+      if (!(await consumeEmailCode(tx, this.tokens, email, 'delete_account', code))) return false;
+      await tx.query('DELETE FROM email_auth_codes WHERE email_digest = $1', [
+        this.tokens.googleSubject('email:address', email),
+      ]);
+      if (accountId) {
+        await tx.query(
+          "DELETE FROM users WHERE id = $1 AND issuer = 'email' AND lower(email) = $2",
+          [accountId, email],
+        );
+      } else {
+        await tx.query('DELETE FROM users WHERE lower(email) = $1', [email]);
+      }
+      return true;
+    });
+    if (!confirmed) throw AppError.unauthorized();
+  }
+
+  private async createSession(
+    tx: Db,
+    userId: string,
+    client: ClientType,
+    deviceLabel: string | null,
+    now: Date,
+  ): Promise<TokenPair> {
+    const sessionId = randomUUID();
+    const expiresAt = new Date(now.getTime() + this.tokens.config.refreshDays * 86_400_000);
+    const sessionRes = await tx.query<DeviceSessionRecord>(
+      `INSERT INTO device_sessions (id, user_id, client, device_label, created_at, last_activity_at, expires_at)
          VALUES ($1, $2, $3, $4, $5, $5, $6)
          RETURNING *`,
-        [sessionId, userId, client, deviceLabel, now, expiresAt],
-      );
-      return this.issueTokens(tx, sessionRes.rows[0]!, now);
-    });
+      [sessionId, userId, client, deviceLabel, now, expiresAt],
+    );
+    return this.issueTokens(tx, sessionRes.rows[0]!, now);
   }
 
   async refresh(db: Db, refreshToken: string, client: ClientType): Promise<TokenPair> {
@@ -177,10 +227,9 @@ export class AuthService {
         }
         const { user_id: userId, session_id: sessionId } = ownerRes.rows[0]!;
 
-        const userRes = await tx.query<UserRecord>(
-          `SELECT * FROM users WHERE id = $1 FOR UPDATE`,
-          [userId],
-        );
+        const userRes = await tx.query<UserRecord>(`SELECT * FROM users WHERE id = $1 FOR UPDATE`, [
+          userId,
+        ]);
         const user = userRes.rows[0];
         if (!user || user.status !== 'active') {
           return { kind: 'unauthorized' };
@@ -219,10 +268,10 @@ export class AuthService {
           return { kind: 'unauthorized' };
         }
 
-        await tx.query(
-          `UPDATE refresh_credentials SET used_at = $2 WHERE token_digest = $1`,
-          [tokenDigest, now],
-        );
+        await tx.query(`UPDATE refresh_credentials SET used_at = $2 WHERE token_digest = $1`, [
+          tokenDigest,
+          now,
+        ]);
         const updatedSessionRes = await tx.query<DeviceSessionRecord>(
           `UPDATE device_sessions SET last_activity_at = $2 WHERE id = $1 RETURNING *`,
           [session.id, now],
@@ -302,11 +351,7 @@ export class AuthService {
     return { user, session };
   }
 
-  async revokeSession(
-    db: Db,
-    userId: string,
-    targetSessionId: string,
-  ): Promise<boolean> {
+  async revokeSession(db: Db, userId: string, targetSessionId: string): Promise<boolean> {
     const now = new Date();
     const res = await db.query<{ id: string }>(
       `UPDATE device_sessions
@@ -346,10 +391,9 @@ export class AuthService {
 
     await db.transaction(async (tx) => {
       await this.consumeChallenge(tx, identity.nonce, client, 'delete_account', sessionId);
-      const userRes = await tx.query<UserRecord>(
-        `SELECT * FROM users WHERE id = $1 FOR UPDATE`,
-        [userId],
-      );
+      const userRes = await tx.query<UserRecord>(`SELECT * FROM users WHERE id = $1 FOR UPDATE`, [
+        userId,
+      ]);
       const user = userRes.rows[0];
       if (!user || user.status !== 'active') {
         throw AppError.unauthorized();
@@ -361,32 +405,7 @@ export class AuthService {
         throw AppError.unauthorized();
       }
 
-      const now = new Date();
-      await tx.query(
-        `UPDATE users
-         SET status = 'deleted', email = NULL, display_name = NULL, picture_url = NULL, updated_at = $2
-         WHERE id = $1`,
-        [userId, now],
-      );
-      await tx.query(
-        `UPDATE device_sessions
-         SET revoked_at = COALESCE(revoked_at, $2), device_label = NULL
-         WHERE user_id = $1`,
-        [userId, now],
-      );
-      await tx.query(
-        `DELETE FROM refresh_credentials
-         WHERE session_id IN (SELECT id FROM device_sessions WHERE user_id = $1)`,
-        [userId],
-      );
-      // Remove all cloud-synced study progress for the deleted user.
-      await tx.query(`DELETE FROM user_exam_responses WHERE user_id = $1`, [userId]);
-      await tx.query(`DELETE FROM user_exam_sessions WHERE user_id = $1`, [userId]);
-      await tx.query(`DELETE FROM user_attempts WHERE user_id = $1`, [userId]);
-      await tx.query(`DELETE FROM user_review_flags WHERE user_id = $1`, [userId]);
-      await tx.query(`DELETE FROM user_topic_progress WHERE user_id = $1`, [userId]);
-      await tx.query(`DELETE FROM user_bookmarks WHERE user_id = $1`, [userId]);
-      await tx.query(`DELETE FROM user_preferences WHERE user_id = $1`, [userId]);
+      await tx.query('DELETE FROM users WHERE id = $1', [userId]);
     });
   }
 }

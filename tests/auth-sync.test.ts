@@ -1,7 +1,8 @@
 import { generateKeyPairSync, randomBytes } from 'node:crypto';
 import request from 'supertest';
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { createApp } from '@/app';
+import { env } from '@/config/env';
 import type { AuthConfig, GoogleIdentity, GoogleVerifier } from '@/modules/auth/types';
 import { seededDb } from './test-db';
 
@@ -220,4 +221,57 @@ describe('Website-free Google auth & progress sync', () => {
       await pg.close();
     }
   });
+});
+
+
+it('verifies email once and deletes synced accounts in-app and on the web', { timeout: 60_000 }, async () => {
+  const { pg, db } = await seededDb();
+  const previousKey = env.AUTH_EMAIL_API_KEY;
+  const previousFrom = env.AUTH_EMAIL_FROM;
+  env.AUTH_EMAIL_API_KEY = 'test-key';
+  env.AUTH_EMAIL_FROM = 'test@example.com';
+  const delivered: string[] = [];
+  const send = vi.spyOn(globalThis, 'fetch').mockImplementation(async (url, init) => {
+    expect(url).toBe('https://api.resend.com/emails');
+    const mail = JSON.parse(init?.body as string);
+    expect(mail.to).toEqual(['student@example.com']);
+    delivered.push(mail.text.match(/\b\d{6}\b/)[0]);
+    return new Response(null, { status: 200 });
+  });
+  try {
+    const app = createApp({ db, authConfig: makeAuthConfig(), googleVerifier: makeFakeVerifier() });
+    const email = 'Student@example.com';
+    const api = request(app);
+    const auth = '/api/v1/auth';
+    expect((await api.get('/static/delete-account.html')).status).toBe(200);
+    expect((await api.post(auth + '/email/request').send({ email })).status).toBe(204);
+    expect((await api.post(auth + '/email/request').send({ email })).status).toBe(429);
+    const wrong = delivered[0] === '000000' ? '000001' : '000000';
+    expect((await api.post(auth + '/email/verify').send({ email, code: wrong })).status).toBe(401);
+    const login = await api.post(auth + '/email/verify').send({ email, code: delivered[0] });
+    expect(login.status).toBe(200);
+    const bearer = 'Bearer ' + login.body.data.access_token;
+    const me = await api.get('/api/v1/me').set('Authorization', bearer);
+    expect(me.body.data).toMatchObject({ email: 'student@example.com', auth_method: 'email' });
+    expect((await api.post(auth + '/email/verify').send({ email, code: delivered[0] })).status).toBe(401);
+    expect((await api.post(auth + '/account-deletion/request').send({ email })).status).toBe(204);
+    expect((await api.delete('/api/v1/me').set('Authorization', bearer).send({ code: delivered[1] })).status).toBe(204);
+    expect((await api.get('/api/v1/me').set('Authorization', bearer)).status).toBe(401);
+    expect((await db.query('SELECT id FROM users')).rows).toHaveLength(0);
+    expect((await db.query('SELECT id FROM device_sessions')).rows).toHaveLength(0);
+
+    const challenge = await api.post(auth + '/challenge').send({ client: 'android' });
+    const google = await api.post(auth + '/google').send({
+      id_token: 'google-test|' + challenge.body.data.nonce + '|student@example.com',
+    });
+    expect(google.status).toBe(200);
+    expect((await api.post(auth + '/account-deletion/request').send({ email })).status).toBe(204);
+    expect((await api.post(auth + '/account-deletion/confirm').send({ email, code: delivered[2] })).status).toBe(204);
+    expect((await db.query('SELECT id FROM users')).rows).toHaveLength(0);
+  } finally {
+    send.mockRestore();
+    env.AUTH_EMAIL_API_KEY = previousKey;
+    env.AUTH_EMAIL_FROM = previousFrom;
+    await pg.close();
+  }
 });
