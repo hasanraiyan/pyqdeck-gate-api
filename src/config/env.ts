@@ -70,8 +70,6 @@ const schema = z.object({
     .transform((v) => v?.replace(/^['"]|['"]$/g, '').trim()),
   /** Optional website-free Google auth + cloud sync configuration. */
   AUTH_JWT_SIGNING_KEY: z.string().optional(),
-  AUTH_EMAIL_API_KEY: z.string().optional(),
-  AUTH_EMAIL_FROM: z.string().optional(),
   AUTH_IDENTITY_KEY: z.string().optional(),
   AUTH_JWT_ISSUER: z.string().default('https://api.pyqdeck.in'),
   AUTH_JWT_AUDIENCE: z.string().default('pyqdeck-gate-api'),

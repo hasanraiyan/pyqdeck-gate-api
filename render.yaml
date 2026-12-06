@@ -13,7 +13,3 @@ services:
         sync: false
       - key: DATABASE_POOL_MAX
         value: '5'
-      - key: AUTH_EMAIL_API_KEY
-        sync: false
-      - key: AUTH_EMAIL_FROM
-        sync: false
