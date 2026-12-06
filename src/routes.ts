@@ -16,6 +16,12 @@ import { ClientVersionStore } from '@/common/metrics/client-version-store';
 import { clientVersion } from '@/common/middlewares/client-version';
 import { createDocsRouter } from '@/modules/docs/docs.routes';
 import { healthRouter } from '@/modules/health/health.routes';
+import { AuthService } from '@/modules/auth/auth.service';
+import { createAuthRouter } from '@/modules/auth/auth.routes';
+import { LiveGoogleVerifier } from '@/modules/auth/google';
+import { Tokens } from '@/modules/auth/tokens';
+import type { AuthConfig, GoogleVerifier } from '@/modules/auth/types';
+import { createSyncRouter } from '@/modules/sync/sync.routes';
 
 /** Mounts every module under /api/v1. Add new module routers here. */
 export type ApiRouter = Router & {
@@ -37,6 +43,8 @@ export function createApiRouter(
     adminToken?: string;
     metrics?: ClientVersionStore;
     searchService?: SearchService;
+    authConfig?: AuthConfig | null;
+    googleVerifier?: GoogleVerifier;
   } = {},
 ): ApiRouter {
   const apiRouter = Router();
@@ -79,6 +87,31 @@ export function createApiRouter(
   );
   apiRouter.use(createContentRouter(lazyDb, { ...options, service: contentService }));
   apiRouter.use(createAppConfigRouter(lazyDb));
+  const resolvedAuthConfig: AuthConfig | null =
+    options.authConfig !== undefined
+      ? options.authConfig
+      : env.AUTH_JWT_SIGNING_KEY && env.AUTH_IDENTITY_KEY
+        ? {
+            jwtSigningKeyPem: env.AUTH_JWT_SIGNING_KEY,
+            identityKeyBase64: env.AUTH_IDENTITY_KEY,
+            jwtIssuer: env.AUTH_JWT_ISSUER,
+            jwtAudience: env.AUTH_JWT_AUDIENCE,
+            googleAndroidAudiences: env.GOOGLE_ANDROID_AUDIENCES,
+            googleAndroidClientIds: env.GOOGLE_ANDROID_CLIENT_IDS,
+            accessSeconds: env.AUTH_ACCESS_SECONDS,
+            refreshDays: env.AUTH_REFRESH_DAYS,
+            challengeSeconds: env.AUTH_CHALLENGE_SECONDS,
+          }
+        : null;
+  const authService = resolvedAuthConfig
+    ? new AuthService(
+        new Tokens(resolvedAuthConfig),
+        options.googleVerifier ?? new LiveGoogleVerifier(resolvedAuthConfig),
+      )
+    : null;
+  const getAuth = () => authService;
+  apiRouter.use(createAuthRouter(lazyDb, getAuth));
+  apiRouter.use(createSyncRouter(lazyDb, getAuth));
   const flushMetrics = () => metrics.flush(lazyDb);
   const mcp = createMcpRouter(contentService, searchService);
   return Object.assign(apiRouter, { warm, flushMetrics, mcp });

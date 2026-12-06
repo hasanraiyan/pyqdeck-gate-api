@@ -18,6 +18,7 @@ import { serverTiming } from '@/common/middlewares/server-timing';
 import type { EmbedJob } from '@/modules/search/embed-job';
 import type { SearchService } from '@/modules/search/search.service';
 import { genRequestId } from '@/common/utils/request-id';
+import type { AuthConfig, GoogleVerifier } from '@/modules/auth/types';
 
 /** `db` and `embedder` are injectable so tests run on an in-process Postgres with no provider. */
 export function createApp(
@@ -35,6 +36,8 @@ export function createApp(
     /** Host that serves MCP; defaults to MCP_DOMAIN. */
     mcpDomain?: string;
     searchService?: SearchService;
+    authConfig?: AuthConfig | null;
+    googleVerifier?: GoogleVerifier;
   } = {},
 ) {
   const app = express();

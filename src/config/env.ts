@@ -68,6 +68,32 @@ const schema = z.object({
     .string()
     .optional()
     .transform((v) => v?.replace(/^['"]|['"]$/g, '').trim()),
+  /** Optional website-free Google auth + cloud sync configuration. */
+  AUTH_JWT_SIGNING_KEY: z.string().optional(),
+  AUTH_IDENTITY_KEY: z.string().optional(),
+  AUTH_JWT_ISSUER: z.string().default('https://api.pyqdeck.in'),
+  AUTH_JWT_AUDIENCE: z.string().default('pyqdeck-gate-api'),
+  GOOGLE_ANDROID_AUDIENCES: z
+    .string()
+    .default('')
+    .transform((v) =>
+      v
+        .split(',')
+        .map((s) => s.trim())
+        .filter(Boolean),
+    ),
+  GOOGLE_ANDROID_CLIENT_IDS: z
+    .string()
+    .default('')
+    .transform((v) =>
+      v
+        .split(',')
+        .map((s) => s.trim())
+        .filter(Boolean),
+    ),
+  AUTH_ACCESS_SECONDS: z.coerce.number().int().min(60).max(900).default(300),
+  AUTH_REFRESH_DAYS: z.coerce.number().int().min(1).max(90).default(30),
+  AUTH_CHALLENGE_SECONDS: z.coerce.number().int().min(60).max(600).default(300),
 });
 
 const parsed = schema.safeParse(process.env);
