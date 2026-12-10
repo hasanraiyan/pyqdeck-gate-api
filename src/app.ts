@@ -65,6 +65,7 @@ export function createApp(
         'If-None-Match',
         'X-App-Version',
         'X-App-Build',
+        'X-Inline-Assets',
         'Mcp-Session-Id',
         'Mcp-Protocol-Version',
       ],
