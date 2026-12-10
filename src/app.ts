@@ -48,7 +48,12 @@ export function createApp(
   app.use(closeOnShutdown);
   app.use(serverTiming);
   app.use(pinoHttp({ logger, genReqId: genRequestId }));
-  app.use(helmet());
+  app.use(
+    helmet({
+      // Allow gate.pyqdeck.in (cross-origin web client) to load static images/assets.
+      crossOriginResourcePolicy: { policy: 'cross-origin' },
+    }),
+  );
   app.use(
     cors({
       origin: env.CORS_ORIGINS === '*' ? true : env.CORS_ORIGINS.split(',').map((o) => o.trim()),
