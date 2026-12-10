@@ -42,6 +42,8 @@ export interface UserRecord {
   email: string | null;
   display_name: string | null;
   picture_url: string | null;
+  password_hash?: string | null;
+  has_password?: boolean;
   status: 'active' | 'suspended' | 'deleted';
   created_at: Date;
   updated_at: Date;

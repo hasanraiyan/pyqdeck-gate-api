@@ -32,6 +32,26 @@ const desktopCodeBodySchema = z.object({
   device_label: z.string().trim().min(1).max(120).optional(),
 });
 
+const passwordRegisterBodySchema = z.object({
+  client: clientSchema.default('android'),
+  email: z.string().trim().email().max(320),
+  password: z.string().min(8).max(128),
+  display_name: z.string().trim().min(1).max(120).optional(),
+  device_label: z.string().trim().min(1).max(120).optional(),
+});
+
+const passwordLoginBodySchema = z.object({
+  client: clientSchema.default('android'),
+  email: z.string().trim().email().max(320),
+  password: z.string().min(1).max(128),
+  device_label: z.string().trim().min(1).max(120).optional(),
+});
+
+const changePasswordBodySchema = z.object({
+  current_password: z.string().min(1).max(128).optional(),
+  new_password: z.string().min(8).max(128),
+});
+
 const refreshBodySchema = z.object({
   client: clientSchema.default('android'),
   refresh_token: z.string().min(1).max(256),
@@ -45,6 +65,9 @@ const deleteAccountBodySchema = z.union([
     code: z.string().min(1).max(2048),
     code_verifier: z.string().min(43).max(128),
     redirect_uri: z.string().url().max(512),
+  }),
+  z.object({
+    password: z.string().min(1).max(128),
   }),
 ]);
 
@@ -141,6 +164,64 @@ export function createAuthRouter(
   );
 
   router.post(
+    '/auth/register',
+    validate({ body: passwordRegisterBodySchema }),
+    async (req, res) => {
+      const auth = ensureAuth();
+      const { client, email, password, display_name, device_label } = res.locals.validated.body as {
+        client: ClientType;
+        email: string;
+        password: string;
+        display_name?: string;
+        device_label?: string;
+      };
+      checkNativeTransport(req, client);
+      const tokens = await auth.registerWithPassword(
+        db,
+        email,
+        password,
+        client,
+        device_label ?? null,
+        display_name ?? null,
+      );
+      return ok(res, {
+        session_id: tokens.sessionId,
+        access_token: tokens.accessToken,
+        expires_in: tokens.expiresIn,
+        refresh_token: tokens.refreshToken,
+      });
+    },
+  );
+
+  router.post(
+    '/auth/login',
+    validate({ body: passwordLoginBodySchema }),
+    async (req, res) => {
+      const auth = ensureAuth();
+      const { client, email, password, device_label } = res.locals.validated.body as {
+        client: ClientType;
+        email: string;
+        password: string;
+        device_label?: string;
+      };
+      checkNativeTransport(req, client);
+      const tokens = await auth.signInWithPassword(
+        db,
+        email,
+        password,
+        client,
+        device_label ?? null,
+      );
+      return ok(res, {
+        session_id: tokens.sessionId,
+        access_token: tokens.accessToken,
+        expires_in: tokens.expiresIn,
+        refresh_token: tokens.refreshToken,
+      });
+    },
+  );
+
+  router.post(
     '/auth/refresh',
     validate({ body: refreshBodySchema }),
     async (req, res) => {
@@ -178,6 +259,23 @@ export function createAuthRouter(
     });
   });
 
+  router.post(
+    '/auth/password',
+    authMiddleware,
+    validate({ body: changePasswordBodySchema }),
+    async (req, res) => {
+      const auth = ensureAuth();
+      const principal = getPrincipal(res);
+      checkNativeTransport(req, principal.session.client);
+      const { current_password, new_password } = res.locals.validated.body as {
+        current_password?: string;
+        new_password: string;
+      };
+      await auth.setOrChangePassword(db, principal.user.id, current_password, new_password);
+      return noContent(res);
+    },
+  );
+
   router.get('/me', authMiddleware, (_req, res) => {
     res.setHeader('Cache-Control', 'no-store');
     const { user } = getPrincipal(res);
@@ -186,6 +284,7 @@ export function createAuthRouter(
       email: user.email,
       display_name: user.display_name,
       picture_url: user.picture_url,
+      has_password: Boolean(user.has_password),
       created_at: user.created_at,
     });
   });
@@ -201,7 +300,12 @@ export function createAuthRouter(
       checkNativeTransport(req, principal.session.client);
       const body = res.locals.validated.body as
         | { id_token: string }
-        | { code: string; code_verifier: string; redirect_uri: string };
+        | { code: string; code_verifier: string; redirect_uri: string }
+        | { password: string };
+      if ('password' in body) {
+        await auth.deletePasswordAccount(db, principal.user.id, body.password);
+        return noContent(res);
+      }
       const idToken =
         'id_token' in body
           ? body.id_token

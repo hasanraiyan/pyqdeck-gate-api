@@ -1,6 +1,7 @@
 import { randomUUID } from 'node:crypto';
 import { AppError } from '@/common/errors/app-error';
 import type { Db } from '@/db/db';
+import { hashPassword, verifyPassword } from '@/modules/auth/password';
 import {
   generateRefreshToken,
   REFRESH_PATTERN,
@@ -137,31 +138,163 @@ export class AuthService {
           [userId, identity.email, identity.displayName, identity.pictureUrl, now],
         );
       } else {
-        userId = randomUUID();
-        await tx.query(
-          `INSERT INTO users (id, issuer, subject_digest, email, display_name, picture_url, status, created_at, updated_at)
-           VALUES ($1, $2, $3, $4, $5, $6, 'active', $7, $7)`,
-          [
-            userId,
-            identity.issuer,
-            subjectDigest,
-            identity.email,
-            identity.displayName,
-            identity.pictureUrl,
-            now,
-          ],
+        const byEmail = identity.email
+          ? await tx.query<UserRecord>(
+              `SELECT * FROM users WHERE lower(email) = lower($1) AND status = 'active' FOR UPDATE`,
+              [identity.email],
+            )
+          : null;
+        if (byEmail && byEmail.rows.length > 0) {
+          const linked = byEmail.rows[0]!;
+          userId = linked.id;
+          await tx.query(
+            `UPDATE users
+             SET issuer = $2,
+                 subject_digest = $3,
+                 email = COALESCE($4, email),
+                 display_name = COALESCE($5, display_name),
+                 picture_url = COALESCE($6, picture_url),
+                 updated_at = $7
+             WHERE id = $1`,
+            [
+              userId,
+              identity.issuer,
+              subjectDigest,
+              identity.email,
+              identity.displayName,
+              identity.pictureUrl,
+              now,
+            ],
+          );
+        } else {
+          userId = randomUUID();
+          await tx.query(
+            `INSERT INTO users (id, issuer, subject_digest, email, display_name, picture_url, status, created_at, updated_at)
+             VALUES ($1, $2, $3, $4, $5, $6, 'active', $7, $7)`,
+            [
+              userId,
+              identity.issuer,
+              subjectDigest,
+              identity.email,
+              identity.displayName,
+              identity.pictureUrl,
+              now,
+            ],
+          );
+        }
+      }
+
+      const tokens = await this.createSessionAndIssueTokens(tx, userId, client, deviceLabel, now);
+      return tokens;
+    });
+  }
+
+  private async createSessionAndIssueTokens(
+    tx: Db,
+    userId: string,
+    client: ClientType,
+    deviceLabel: string | null,
+    now: Date,
+  ): Promise<TokenPair> {
+    const sessionId = randomUUID();
+    const expiresAt = new Date(now.getTime() + this.tokens.config.refreshDays * 86_400_000);
+    const sessionRes = await tx.query<DeviceSessionRecord>(
+      `INSERT INTO device_sessions (id, user_id, client, device_label, created_at, last_activity_at, expires_at)
+       VALUES ($1, $2, $3, $4, $5, $5, $6)
+       RETURNING *`,
+      [sessionId, userId, client, deviceLabel, now, expiresAt],
+    );
+    return this.issueTokens(tx, sessionRes.rows[0]!, now);
+  }
+
+  async registerWithPassword(
+    db: Db,
+    email: string,
+    password: string,
+    client: ClientType,
+    deviceLabel: string | null,
+    displayName?: string | null,
+  ): Promise<TokenPair> {
+    const normalizedEmail = email.trim().toLowerCase();
+    const subjectDigest = this.tokens.googleSubject('password', normalizedEmail);
+    const passwordHash = await hashPassword(password);
+
+    return db.transaction(async (tx) => {
+      const existing = await tx.query<{ id: string }>(
+        `SELECT id FROM users WHERE lower(email) = lower($1) AND status = 'active' FOR UPDATE`,
+        [normalizedEmail],
+      );
+      if (existing.rows.length > 0) {
+        throw new AppError(
+          409,
+          'An account with this email already exists. Sign in with Google or your password.',
+          'EMAIL_ALREADY_EXISTS',
         );
       }
 
-      const sessionId = randomUUID();
-      const expiresAt = new Date(now.getTime() + this.tokens.config.refreshDays * 86_400_000);
-      const sessionRes = await tx.query<DeviceSessionRecord>(
-        `INSERT INTO device_sessions (id, user_id, client, device_label, created_at, last_activity_at, expires_at)
-         VALUES ($1, $2, $3, $4, $5, $5, $6)
-         RETURNING *`,
-        [sessionId, userId, client, deviceLabel, now, expiresAt],
+      const now = new Date();
+      const userId = randomUUID();
+      await tx.query(
+        `INSERT INTO users (id, issuer, subject_digest, email, display_name, password_hash, status, created_at, updated_at)
+         VALUES ($1, 'password', $2, $3, $4, $5, 'active', $6, $6)`,
+        [userId, subjectDigest, normalizedEmail, displayName?.trim() || null, passwordHash, now],
       );
-      return this.issueTokens(tx, sessionRes.rows[0]!, now);
+      return this.createSessionAndIssueTokens(tx, userId, client, deviceLabel, now);
+    });
+  }
+
+  async signInWithPassword(
+    db: Db,
+    email: string,
+    password: string,
+    client: ClientType,
+    deviceLabel: string | null,
+  ): Promise<TokenPair> {
+    const normalizedEmail = email.trim().toLowerCase();
+
+    return db.transaction(async (tx) => {
+      const res = await tx.query<UserRecord>(
+        `SELECT * FROM users WHERE lower(email) = lower($1) AND status = 'active' FOR UPDATE`,
+        [normalizedEmail],
+      );
+      const user = res.rows[0];
+      if (!user || !user.password_hash) {
+        throw new AppError(401, 'Invalid email or password', 'INVALID_CREDENTIALS');
+      }
+      const valid = await verifyPassword(password, user.password_hash);
+      if (!valid) {
+        throw new AppError(401, 'Invalid email or password', 'INVALID_CREDENTIALS');
+      }
+      const now = new Date();
+      return this.createSessionAndIssueTokens(tx, user.id, client, deviceLabel, now);
+    });
+  }
+
+  async setOrChangePassword(
+    db: Db,
+    userId: string,
+    currentPassword: string | undefined,
+    newPassword: string,
+  ): Promise<void> {
+    const newHash = await hashPassword(newPassword);
+    await db.transaction(async (tx) => {
+      const res = await tx.query<UserRecord>(
+        `SELECT * FROM users WHERE id = $1 FOR UPDATE`,
+        [userId],
+      );
+      const user = res.rows[0];
+      if (!user || user.status !== 'active') {
+        throw AppError.unauthorized();
+      }
+      if (user.password_hash) {
+        if (!currentPassword || !(await verifyPassword(currentPassword, user.password_hash))) {
+          throw new AppError(401, 'Current password is incorrect', 'INVALID_CREDENTIALS');
+        }
+      }
+      await tx.query(
+        `UPDATE users SET password_hash = $2, updated_at = $3 WHERE id = $1`,
+        [userId, newHash, new Date()],
+      );
     });
   }
 
@@ -255,6 +388,7 @@ export class AuthService {
       u_email: string | null;
       u_display_name: string | null;
       u_picture_url: string | null;
+      u_has_password: boolean;
       u_status: 'active' | 'suspended' | 'deleted';
       u_created_at: Date;
       u_updated_at: Date;
@@ -270,6 +404,7 @@ export class AuthService {
       `SELECT
          u.id AS u_id, u.issuer AS u_issuer, u.subject_digest AS u_subject_digest,
          u.email AS u_email, u.display_name AS u_display_name, u.picture_url AS u_picture_url,
+         (u.password_hash IS NOT NULL) AS u_has_password,
          u.status AS u_status, u.created_at AS u_created_at, u.updated_at AS u_updated_at,
          s.id AS s_id, s.user_id AS s_user_id, s.client AS s_client, s.device_label AS s_device_label,
          s.created_at AS s_created_at, s.last_activity_at AS s_last_activity_at,
@@ -290,6 +425,7 @@ export class AuthService {
       email: row.u_email,
       display_name: row.u_display_name,
       picture_url: row.u_picture_url,
+      has_password: row.u_has_password,
       status: row.u_status,
       created_at: row.u_created_at,
       updated_at: row.u_updated_at,
@@ -369,6 +505,28 @@ export class AuthService {
         throw AppError.unauthorized();
       }
 
+      await tx.query('DELETE FROM users WHERE id = $1', [userId]);
+    });
+  }
+
+  async deletePasswordAccount(
+    db: Db,
+    userId: string,
+    password: string,
+  ): Promise<void> {
+    await db.transaction(async (tx) => {
+      const userRes = await tx.query<UserRecord>(
+        `SELECT * FROM users WHERE id = $1 FOR UPDATE`,
+        [userId],
+      );
+      const user = userRes.rows[0];
+      if (!user || user.status !== 'active' || !user.password_hash) {
+        throw AppError.unauthorized();
+      }
+      const valid = await verifyPassword(password, user.password_hash);
+      if (!valid) {
+        throw AppError.unauthorized();
+      }
       await tx.query('DELETE FROM users WHERE id = $1', [userId]);
     });
   }

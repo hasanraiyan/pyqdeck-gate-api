@@ -278,4 +278,139 @@ describe('Website-free Google auth & progress sync', () => {
       await pg.close();
     }
   });
+
+  it('supports email and password registration, login, refresh, and account deletion', { timeout: 60_000 }, async () => {
+    const { pg, db } = await seededDb();
+    try {
+      const app = createApp({
+        db,
+        authConfig: makeAuthConfig(),
+        googleVerifier: makeFakeVerifier(),
+      });
+
+      const regRes = await request(app).post('/api/v1/auth/register').send({
+        client: 'android',
+        email: 'reviewer@pyqdeck.in',
+        password: 'PlayStoreReviewPassword123!',
+        display_name: 'Play Reviewer',
+        device_label: 'pixel',
+      });
+      expect(regRes.status).toBe(200);
+      const rt1 = regRes.body.data.refresh_token as string;
+
+      const dupRes = await request(app).post('/api/v1/auth/register').send({
+        client: 'android',
+        email: 'REVIEWER@pyqdeck.in',
+        password: 'AnotherPassword123!',
+      });
+      expect(dupRes.status).toBe(409);
+
+      const badLogin = await request(app).post('/api/v1/auth/login').send({
+        client: 'desktop',
+        email: 'reviewer@pyqdeck.in',
+        password: 'wrong-password',
+      });
+      expect(badLogin.status).toBe(401);
+
+      const loginRes = await request(app).post('/api/v1/auth/login').send({
+        client: 'desktop',
+        email: 'reviewer@pyqdeck.in',
+        password: 'PlayStoreReviewPassword123!',
+        device_label: 'windows',
+      });
+      expect(loginRes.status).toBe(200);
+      const atDesktop = loginRes.body.data.access_token as string;
+      const rtDesktop = loginRes.body.data.refresh_token as string;
+
+      const refDesktop = await request(app).post('/api/v1/auth/refresh').send({
+        client: 'desktop',
+        refresh_token: rtDesktop,
+      });
+      expect(refDesktop.status).toBe(200);
+
+      const refAndroid = await request(app).post('/api/v1/auth/refresh').send({
+        client: 'android',
+        refresh_token: rt1,
+      });
+      expect(refAndroid.status).toBe(200);
+
+      const badDel = await request(app)
+        .delete('/api/v1/me')
+        .set('Authorization', `Bearer ${atDesktop}`)
+        .send({ password: 'wrong-password' });
+      expect(badDel.status).toBe(401);
+
+      const delRes = await request(app)
+        .delete('/api/v1/me')
+        .set('Authorization', `Bearer ${atDesktop}`)
+        .send({ password: 'PlayStoreReviewPassword123!' });
+      expect(delRes.status).toBe(204);
+    } finally {
+      await pg.close();
+    }
+  });
+
+  it('links Google and email/password accounts by verified email and supports changing password', { timeout: 60_000 }, async () => {
+    const { pg, db } = await seededDb();
+    try {
+      const app = createApp({
+        db,
+        authConfig: makeAuthConfig(),
+        googleVerifier: makeFakeVerifier(),
+      });
+
+      // 1. Register with email/password
+      const regRes = await request(app).post('/api/v1/auth/register').send({
+        client: 'android',
+        email: 'linked@example.com',
+        password: 'InitialPassword123!',
+      });
+      expect(regRes.status).toBe(200);
+      const atEmail = regRes.body.data.access_token as string;
+      const me1 = await request(app).get('/api/v1/me').set('Authorization', `Bearer ${atEmail}`);
+      expect(me1.status).toBe(200);
+      expect(me1.body.data.has_password).toBe(true);
+      const userId = me1.body.data.id as string;
+
+      // 2. Sign in with Google using the same verified email -> links to the same user id
+      const chRes = await request(app).post('/api/v1/auth/challenge').send({ client: 'android' });
+      const gRes = await request(app).post('/api/v1/auth/google').send({
+        client: 'android',
+        id_token: `google-sub-linked|${chRes.body.data.nonce}|linked@example.com`,
+      });
+      expect(gRes.status).toBe(200);
+      const atGoogle = gRes.body.data.access_token as string;
+      const me2 = await request(app).get('/api/v1/me').set('Authorization', `Bearer ${atGoogle}`);
+      expect(me2.status).toBe(200);
+      expect(me2.body.data.id).toBe(userId);
+      expect(me2.body.data.has_password).toBe(true);
+
+      // 3. Change password from Settings
+      const badChange = await request(app)
+        .post('/api/v1/auth/password')
+        .set('Authorization', `Bearer ${atGoogle}`)
+        .send({ current_password: 'wrong', new_password: 'NewPassword456!' });
+      expect(badChange.status).toBe(401);
+
+      const okChange = await request(app)
+        .post('/api/v1/auth/password')
+        .set('Authorization', `Bearer ${atGoogle}`)
+        .send({ current_password: 'InitialPassword123!', new_password: 'NewPassword456!' });
+      expect(okChange.status).toBe(204);
+
+      // 4. Login with the new password -> same user id
+      const loginNew = await request(app).post('/api/v1/auth/login').send({
+        client: 'desktop',
+        email: 'linked@example.com',
+        password: 'NewPassword456!',
+      });
+      expect(loginNew.status).toBe(200);
+      const me3 = await request(app)
+        .get('/api/v1/me')
+        .set('Authorization', `Bearer ${loginNew.body.data.access_token}`);
+      expect(me3.body.data.id).toBe(userId);
+    } finally {
+      await pg.close();
+    }
+  });
 });
