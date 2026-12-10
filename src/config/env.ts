@@ -91,6 +91,8 @@ const schema = z.object({
         .map((s) => s.trim())
         .filter(Boolean),
     ),
+  GOOGLE_DESKTOP_CLIENT_ID: z.string().trim().optional(),
+  GOOGLE_DESKTOP_CLIENT_SECRET: z.string().trim().optional(),
   AUTH_ACCESS_SECONDS: z.coerce.number().int().min(60).max(900).default(300),
   AUTH_REFRESH_DAYS: z.coerce.number().int().min(1).max(90).default(30),
   AUTH_CHALLENGE_SECONDS: z.coerce.number().int().min(60).max(600).default(300),

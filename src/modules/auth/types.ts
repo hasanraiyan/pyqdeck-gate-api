@@ -8,9 +8,17 @@ export interface AuthConfig {
   jwtAudience: string;
   googleAndroidAudiences: string[];
   googleAndroidClientIds: string[];
+  googleDesktopClientId?: string;
+  googleDesktopClientSecret?: string;
   accessSeconds: number;
   refreshDays: number;
   challengeSeconds: number;
+}
+
+export interface DesktopCodeExchangeParams {
+  code: string;
+  codeVerifier: string;
+  redirectUri: string;
 }
 
 export interface GoogleIdentity {
@@ -24,6 +32,7 @@ export interface GoogleIdentity {
 
 export interface GoogleVerifier {
   verify(idToken: string, client: ClientType): Promise<GoogleIdentity>;
+  exchangeDesktopCode?(params: DesktopCodeExchangeParams): Promise<string>;
 }
 
 export interface UserRecord {

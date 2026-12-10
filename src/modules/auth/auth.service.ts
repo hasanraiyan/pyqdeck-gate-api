@@ -10,6 +10,7 @@ import {
 import type {
   ChallengePurpose,
   ClientType,
+  DesktopCodeExchangeParams,
   DeviceSessionRecord,
   GoogleVerifier,
   Principal,
@@ -93,6 +94,13 @@ export class AuthService {
       expiresIn,
       refreshExpiresAt: sessionExpiry,
     };
+  }
+
+  async exchangeDesktopCode(params: DesktopCodeExchangeParams): Promise<string> {
+    if (!this.google.exchangeDesktopCode) {
+      throw new AppError(503, 'Desktop Google sign-in is not configured', 'AUTH_NOT_CONFIGURED');
+    }
+    return this.google.exchangeDesktopCode(params);
   }
 
   async signIn(

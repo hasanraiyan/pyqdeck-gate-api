@@ -1,5 +1,28 @@
 import { AppError } from '@/common/errors/app-error';
-import type { AuthConfig, ClientType, GoogleIdentity, GoogleVerifier } from '@/modules/auth/types';
+import type {
+  AuthConfig,
+  ClientType,
+  DesktopCodeExchangeParams,
+  GoogleIdentity,
+  GoogleVerifier,
+} from '@/modules/auth/types';
+
+export const GOOGLE_TOKEN_URL = 'https://oauth2.googleapis.com/token';
+
+function isLoopbackRedirectUri(raw: string): boolean {
+  try {
+    const url = new URL(raw);
+    return (
+      url.protocol === 'http:' &&
+      (url.hostname === '127.0.0.1' || url.hostname === 'localhost') &&
+      Boolean(url.port) &&
+      !url.username &&
+      !url.password
+    );
+  } catch {
+    return false;
+  }
+}
 
 interface JwksPayload {
   keys: Record<string, unknown>[];
@@ -110,7 +133,12 @@ export class LiveGoogleVerifier implements GoogleVerifier {
       throw AppError.unauthorized();
     }
 
-    const audiences = this.config.googleAndroidAudiences;
+    const audiences =
+      client === 'desktop'
+        ? this.config.googleDesktopClientId
+          ? [this.config.googleDesktopClientId]
+          : []
+        : this.config.googleAndroidAudiences;
     if (audiences.length === 0) {
       throw new AppError(503, 'Google audiences not configured', 'AUTH_NOT_CONFIGURED');
     }
@@ -162,5 +190,57 @@ export class LiveGoogleVerifier implements GoogleVerifier {
       if (err instanceof AppError) throw err;
       throw AppError.unauthorized();
     }
+  }
+
+  async exchangeDesktopCode(params: DesktopCodeExchangeParams): Promise<string> {
+    const clientId = this.config.googleDesktopClientId;
+    const clientSecret = this.config.googleDesktopClientSecret;
+    if (!clientId || !clientSecret) {
+      throw new AppError(503, 'Desktop Google sign-in is not configured', 'AUTH_NOT_CONFIGURED');
+    }
+    if (!isLoopbackRedirectUri(params.redirectUri)) {
+      throw new AppError(400, 'Invalid desktop loopback redirect_uri', 'INVALID_REDIRECT_URI');
+    }
+
+    const body = new URLSearchParams({
+      client_id: clientId,
+      client_secret: clientSecret,
+      code: params.code,
+      code_verifier: params.codeVerifier,
+      redirect_uri: params.redirectUri,
+      grant_type: 'authorization_code',
+    });
+
+    let res: Response;
+    try {
+      res = await fetch(GOOGLE_TOKEN_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: body.toString(),
+        signal: AbortSignal.timeout(6000),
+      });
+    } catch {
+      throw new AppError(503, 'Identity provider unavailable', 'IDENTITY_UNAVAILABLE');
+    }
+
+    if (!res.ok) {
+      throw AppError.unauthorized();
+    }
+
+    let payload: unknown;
+    try {
+      payload = await res.json();
+    } catch {
+      throw new AppError(503, 'Identity provider unavailable', 'IDENTITY_UNAVAILABLE');
+    }
+
+    const idToken =
+      typeof payload === 'object' && payload !== null
+        ? (payload as Record<string, unknown>).id_token
+        : undefined;
+    if (typeof idToken !== 'string' || idToken.length === 0 || idToken.length > 8192) {
+      throw AppError.unauthorized();
+    }
+    return idToken;
   }
 }

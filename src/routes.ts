@@ -98,6 +98,8 @@ export function createApiRouter(
             jwtAudience: env.AUTH_JWT_AUDIENCE,
             googleAndroidAudiences: env.GOOGLE_ANDROID_AUDIENCES,
             googleAndroidClientIds: env.GOOGLE_ANDROID_CLIENT_IDS,
+            googleDesktopClientId: env.GOOGLE_DESKTOP_CLIENT_ID,
+            googleDesktopClientSecret: env.GOOGLE_DESKTOP_CLIENT_SECRET,
             accessSeconds: env.AUTH_ACCESS_SECONDS,
             refreshDays: env.AUTH_REFRESH_DAYS,
             challengeSeconds: env.AUTH_CHALLENGE_SECONDS,

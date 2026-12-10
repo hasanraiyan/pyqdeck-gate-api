@@ -25,14 +25,28 @@ const googleLoginBodySchema = z.object({
   device_label: z.string().trim().min(1).max(120).optional(),
 });
 
+const desktopCodeBodySchema = z.object({
+  code: z.string().min(1).max(2048),
+  code_verifier: z.string().min(43).max(128),
+  redirect_uri: z.string().url().max(512),
+  device_label: z.string().trim().min(1).max(120).optional(),
+});
+
 const refreshBodySchema = z.object({
   client: clientSchema.default('android'),
   refresh_token: z.string().min(1).max(256),
 });
 
-const deleteAccountBodySchema = z.object({
-  id_token: z.string().min(1).max(8192),
-});
+const deleteAccountBodySchema = z.union([
+  z.object({
+    id_token: z.string().min(1).max(8192),
+  }),
+  z.object({
+    code: z.string().min(1).max(2048),
+    code_verifier: z.string().min(43).max(128),
+    redirect_uri: z.string().url().max(512),
+  }),
+]);
 
 const sessionsQuerySchema = z.object({
   limit: z.coerce.number().int().min(1).max(100).default(50),
@@ -90,6 +104,33 @@ export function createAuthRouter(
       };
       checkNativeTransport(req, client);
       const tokens = await auth.signIn(db, id_token, client, device_label ?? null);
+      return ok(res, {
+        session_id: tokens.sessionId,
+        access_token: tokens.accessToken,
+        expires_in: tokens.expiresIn,
+        refresh_token: tokens.refreshToken,
+      });
+    },
+  );
+
+  router.post(
+    '/auth/google/desktop-code',
+    validate({ body: desktopCodeBodySchema }),
+    async (req, res) => {
+      const auth = ensureAuth();
+      const { code, code_verifier, redirect_uri, device_label } = res.locals.validated.body as {
+        code: string;
+        code_verifier: string;
+        redirect_uri: string;
+        device_label?: string;
+      };
+      checkNativeTransport(req, 'desktop');
+      const idToken = await auth.exchangeDesktopCode({
+        code,
+        codeVerifier: code_verifier,
+        redirectUri: redirect_uri,
+      });
+      const tokens = await auth.signIn(db, idToken, 'desktop', device_label ?? null);
       return ok(res, {
         session_id: tokens.sessionId,
         access_token: tokens.accessToken,
@@ -158,13 +199,23 @@ export function createAuthRouter(
       const auth = ensureAuth();
       const principal = getPrincipal(res);
       checkNativeTransport(req, principal.session.client);
-      const { id_token } = res.locals.validated.body as { id_token: string };
+      const body = res.locals.validated.body as
+        | { id_token: string }
+        | { code: string; code_verifier: string; redirect_uri: string };
+      const idToken =
+        'id_token' in body
+          ? body.id_token
+          : await auth.exchangeDesktopCode({
+              code: body.code,
+              codeVerifier: body.code_verifier,
+              redirectUri: body.redirect_uri,
+            });
       await auth.deleteAccount(
         db,
         principal.user.id,
         principal.session.id,
         principal.session.client,
-        id_token,
+        idToken,
       );
       return noContent(res);
     },

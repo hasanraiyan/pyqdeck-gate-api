@@ -34,6 +34,10 @@ function makeFakeVerifier(): GoogleVerifier {
         pictureUrl: 'https://lh3.googleusercontent.com/a/avatar',
       };
     },
+    async exchangeDesktopCode({ code }): Promise<string> {
+      // Test code format passes the fake id_token directly through
+      return code;
+    },
   };
 }
 
@@ -216,6 +220,60 @@ describe('Website-free Google auth & progress sync', () => {
         .get('/api/v1/me')
         .set('Authorization', `Bearer ${at3}`);
       expect(afterDelMe.status).toBe(401);
+    } finally {
+      await pg.close();
+    }
+  });
+
+  it('supports desktop OAuth code exchange for sign-in, refresh, and deletion', { timeout: 60_000 }, async () => {
+    const { pg, db } = await seededDb();
+    try {
+      const app = createApp({
+        db,
+        authConfig: makeAuthConfig(),
+        googleVerifier: makeFakeVerifier(),
+      });
+
+      const chRes = await request(app).post('/api/v1/auth/challenge').send({ client: 'desktop' });
+      expect(chRes.status).toBe(200);
+      const nonce = chRes.body.data.nonce as string;
+
+      const codeVerifier = 'a'.repeat(43);
+      const loginRes = await request(app)
+        .post('/api/v1/auth/google/desktop-code')
+        .send({
+          code: `sub-win-1|${nonce}|win@example.com`,
+          code_verifier: codeVerifier,
+          redirect_uri: 'http://127.0.0.1:54321/callback',
+          device_label: 'windows',
+        });
+      expect(loginRes.status).toBe(200);
+      const at = loginRes.body.data.access_token as string;
+      const rt = loginRes.body.data.refresh_token as string;
+
+      const refRes = await request(app)
+        .post('/api/v1/auth/refresh')
+        .send({ client: 'desktop', refresh_token: rt });
+      expect(refRes.status).toBe(200);
+      const at2 = refRes.body.data.access_token as string;
+
+      const delCh = await request(app)
+        .post('/api/v1/auth/deletion-challenge')
+        .set('Authorization', `Bearer ${at2}`);
+      expect(delCh.status).toBe(200);
+
+      const delRes = await request(app)
+        .delete('/api/v1/me')
+        .set('Authorization', `Bearer ${at2}`)
+        .send({
+          code: `sub-win-1|${delCh.body.data.nonce}|win@example.com`,
+          code_verifier: codeVerifier,
+          redirect_uri: 'http://127.0.0.1:54321/callback',
+        });
+      expect(delRes.status).toBe(204);
+
+      const afterDel = await request(app).get('/api/v1/me').set('Authorization', `Bearer ${at}`);
+      expect(afterDel.status).toBe(401);
     } finally {
       await pg.close();
     }
