@@ -413,4 +413,44 @@ describe('Website-free Google auth & progress sync', () => {
       await pg.close();
     }
   });
+
+  it('allows web client with Origin header for challenge, Google login, and refresh', { timeout: 60_000 }, async () => {
+    const { pg, db } = await seededDb();
+    try {
+      const app = createApp({
+        db,
+        authConfig: makeAuthConfig(),
+        googleVerifier: makeFakeVerifier(),
+      });
+
+      const origin = 'https://gate.pyqdeck.in';
+      const chRes = await request(app)
+        .post('/api/v1/auth/challenge')
+        .set('Origin', origin)
+        .send({ client: 'web' });
+      expect(chRes.status).toBe(200);
+      const nonce = chRes.body.data.nonce as string;
+
+      const loginRes = await request(app)
+        .post('/api/v1/auth/google')
+        .set('Origin', origin)
+        .send({
+          client: 'web',
+          id_token: `web-sub-1|${nonce}|web@pyqdeck.in`,
+          device_label: 'Web',
+        });
+      expect(loginRes.status).toBe(200);
+
+      const refRes = await request(app)
+        .post('/api/v1/auth/refresh')
+        .set('Origin', origin)
+        .send({
+          client: 'web',
+          refresh_token: loginRes.body.data.refresh_token as string,
+        });
+      expect(refRes.status).toBe(200);
+    } finally {
+      await pg.close();
+    }
+  });
 });

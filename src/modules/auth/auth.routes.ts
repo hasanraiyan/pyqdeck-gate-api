@@ -13,7 +13,7 @@ import {
 import type { AuthService } from '@/modules/auth/auth.service';
 import type { ClientType } from '@/modules/auth/types';
 
-const clientSchema = z.enum(['android', 'desktop']);
+const clientSchema = z.enum(['android', 'desktop', 'web']);
 
 const challengeBodySchema = z.object({
   client: clientSchema.default('android'),
