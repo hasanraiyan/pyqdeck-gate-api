@@ -1006,6 +1006,101 @@
     "altText": "Steel T-beam cross-section with flange 100 mm by 20 mm and web 100 mm deep by 20 mm wide"
   },
   {
+    "id": "ce26s2_q03",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3tesS8MnVGOQLYxsNe7WC5R293hfgHn4zrUZk",
+    "altText": "Sequence of three 3x4 grids with moving black circle and triangle leading to missing fourth figure (?)"
+  },
+  {
+    "id": "ce26s2_q03_a",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3yYaBA16rRzD9Ug5bTtXCOkN7EaK6mWilpYSh",
+    "altText": "Grid option A with black circle at row 2 col 1 and triangle at row 4 col 3"
+  },
+  {
+    "id": "ce26s2_q03_b",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3NjXQpgMlz9UvQ3EHkm1oN0rAT74DRXJ8bKSj",
+    "altText": "Grid option B with triangle at row 2 col 1 and circle at row 4 col 3"
+  },
+  {
+    "id": "ce26s2_q03_c",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3WAoRAwGjA8RfOlG4XJmMFvdu7HLcgwBb2nae",
+    "altText": "Grid option C with triangle at row 1 col 3 and circle at row 3 col 2"
+  },
+  {
+    "id": "ce26s2_q03_d",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3oPC50H0XbclhfmMjGS4vrkTOBNJd6s95zQKA",
+    "altText": "Grid option D with triangle at row 1 col 3 and circle at row 4 col 1"
+  },
+  {
+    "id": "ce26s2_q08",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt38W4rdCtOnipx4HMjIKskdZ6eyB9obUJOvtXm",
+    "altText": "Figure (i) showing straight string P of length l as diameter of semicircular string K, and Figure (ii) showing shortened string K forming full circle around shortened string P"
+  },
+  {
+    "id": "ce26s2_q09",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3R1RsMuo1wrVb3ynUtsq8oWeaOhIECNMmFZPv",
+    "altText": "2x2 Seating Arrangement grid with Row 1, Row 2, Column 1, Column 2"
+  },
+  {
+    "id": "ce26s2_q10",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3qNwXztfNVOC0zrewJvuSERP9L62GlY4KAayn",
+    "altText": "Tiled black-and-white pattern and four candidate generator tiles P, Q, R, S"
+  },
+  {
+    "id": "ce26s2_q17_a",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3LhmXcN30W2igj6KDT5Rl0vefr8ut1ySC3Bqz",
+    "altText": "Stress element A with tensile horizontal 40, compressive vertical 40, and shear 40"
+  },
+  {
+    "id": "ce26s2_q17_b",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3nYKY8DLLV2Ai4Shk3X8NOZz7omuwPE5pFfB0",
+    "altText": "Stress element B with tensile horizontal and vertical 40 and shear 40"
+  },
+  {
+    "id": "ce26s2_q17_c",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3RbrFXMo1wrVb3ynUtsq8oWeaOhIECNMmFZPv",
+    "altText": "Stress element C with compressive horizontal and vertical 40 and shear 40"
+  },
+  {
+    "id": "ce26s2_q17_d",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3InJmGxrukVd0LqzhcvWUbryTZp5Xf4ixlsJj",
+    "altText": "Stress element D with tensile horizontal and vertical 40 and zero shear"
+  },
+  {
+    "id": "ce26s2_q18",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3IZD03bPrukVd0LqzhcvWUbryTZp5Xf4ixlsJ",
+    "altText": "Horizontal beam FL with fixed supports at F and L, internal hinges at G and J, 5 kN/m UDL on FG, 20 kN at G, 30 kN at H, and 4 kN/m UDL on KL"
+  },
+  {
+    "id": "ce26s2_q38",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3OFngAtQd0f5jcep8R6K2BEsHu3UzSWqmLxgh",
+    "altText": "Simply supported beam AB of length L with unit load at distance x from A and rotation theta_B(x) at support B"
+  },
+  {
+    "id": "ce26s2_q39",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3LdLLom0W2igj6KDT5Rl0vefr8ut1ySC3Bqz7",
+    "altText": "Two-story plane truss with hinge supports at E and F, 40 kN horizontal load at G, and 20 kN downward load at R"
+  },
+  {
+    "id": "ce26s2_q41",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3zJaKRKT8WMr6vSaxi1AOgCKbspfNuETDdUVG",
+    "altText": "Levelling traverse from L to N with instrument stations S1 and S2 and staff readings 1.5 m, 2.0 m, 1.8 m, 1.0 m"
+  },
+  {
+    "id": "ce26s2_q49",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3gQZ83SH25empFOstWNkGB7P1rSjJKThXfuoC",
+    "altText": "Portal frame of member lengths L with fixed support at left base, roller support at right base, UDL w on beam, and lateral load P"
+  },
+  {
+    "id": "ce26s2_q50",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3aOOQXQP91tJlwbBznkXSZGYc50PHpNOqysQF",
+    "altText": "Two bars BCD and FG with fixed supports at B and G, 2 mm gap between D and F, and axial force P at C"
+  },
+  {
+    "id": "ce26s2_q53",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3JwDg0LpuaXPHNR20GxoDOIQmgfvy7CblcBrs",
+    "altText": "Vertical gate holding 0.5 m depth of oil above 1.0 m depth of water"
+  },
+  {
     "id": "cs07_q05",
     "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3pslXXVjPi2qgy6DBsNfrb90jTe3FwuK8V5CY",
     "width": 190,
