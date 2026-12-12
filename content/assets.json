@@ -931,6 +931,146 @@
     "altText": "Digital circuit: the input goes directly to one NAND gate and through a NOT gate to a second NAND gate; the two NAND gates are cross-coupled, and the output is taken at the first NAND gate"
   },
   {
+    "id": "ce25s1_q05",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt38WV5ADsOnipx4HMjIKskdZ6eyB9obUJOvtXm",
+    "altText": "Three circles I, II, III with shaded sectors rotating and expanding in sequence leading to IV (?)"
+  },
+  {
+    "id": "ce25s1_q05_a",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3RaTJk24o1wrVb3ynUtsq8oWeaOhIECNMmFZP",
+    "altText": "Circle option A with top half shaded"
+  },
+  {
+    "id": "ce25s1_q05_b",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3f9GVdnocdjS6xWRhksTa8EICqYGXJmZcO0gr",
+    "altText": "Circle option B with 5/8 sector shaded from bottom to top-right"
+  },
+  {
+    "id": "ce25s1_q05_c",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3cDoKFJ29ZmXfMQ1VN3ev8ro6RUqaCBOLnwKI",
+    "altText": "Circle option C with 3/8 sector shaded from top to bottom-left"
+  },
+  {
+    "id": "ce25s1_q05_d",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3HnDdOTFUS2NFBfUX79QrZLVzAlk15dJiwjyc",
+    "altText": "Circle option D with 5/8 sector shaded from top clockwise to bottom-left"
+  },
+  {
+    "id": "ce25s1_q08",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt396X29eCAP3l2oS1tRcjrhIZJinYK8azF4qNV",
+    "altText": "Three-circle Venn diagram color model showing Y, M, Cy and intersections R, G, Bl, K"
+  },
+  {
+    "id": "ce25s1_q08_a",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt30EhfOzBqKAc46gzZJibeVE31tWXymkloQN07",
+    "altText": "Color model option A"
+  },
+  {
+    "id": "ce25s1_q08_b",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3lvEKSzqKRb9oBPLa2CiMpf7vq3tlUeH1kEjF",
+    "altText": "Color model option B"
+  },
+  {
+    "id": "ce25s1_q08_c",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3cC3vJuo29ZmXfMQ1VN3ev8ro6RUqaCBOLnwK",
+    "altText": "Color model option C"
+  },
+  {
+    "id": "ce25s1_q08_d",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt36uLiVKiINOaxWdHLIFk5yA8nQczeDw79qpUM",
+    "altText": "Color model option D"
+  },
+  {
+    "id": "ce25s1_q10_a",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3yP8crk6rRzD9Ug5bTtXCOkN7EaK6mWilpYSh",
+    "altText": "Cross-shaped figure option A with four dots"
+  },
+  {
+    "id": "ce25s1_q10_b",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt32fUgmo97L4Uvj8i6ybGCXKBleSFmsMTfqpcx",
+    "altText": "Cross-shaped figure option B with four dots"
+  },
+  {
+    "id": "ce25s1_q10_c",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3QX4Sy6WmgkLKfpuyOQJHU5Cs6wntWhGFjRo9",
+    "altText": "Cross-shaped figure option C with four dots"
+  },
+  {
+    "id": "ce25s1_q10_d",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3pswekqjPi2qgy6DBsNfrb90jTe3FwuK8V5CY",
+    "altText": "Cross-shaped figure option D with four dots"
+  },
+  {
+    "id": "ce25s1_q17",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt35edBELRCOqpPjlcFVGszdWQib06RvDnUYfuN",
+    "altText": "Mohr circle from 50 kPa to 100 kPa on sigma-tau axes"
+  },
+  {
+    "id": "ce25s1_q18",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3uBszmQZonlZs3cwBd4NALvItGmPYiJb9kFSg",
+    "altText": "Plasticity chart showing A-Line, Liquid Limit 20, 35, 50, and region X above A-Line above 50"
+  },
+  {
+    "id": "ce25s1_q29",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3YTZrvZKjIsiEeB2SMz1OkJVmoAQa9b5cUhNW",
+    "altText": "Two-bay portal frame AB-CD-GF with 100 kN.m couples at B and G"
+  },
+  {
+    "id": "ce25s1_q35",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3tR94NlnVGOQLYxsNe7WC5R293hfgHn4zrUZk",
+    "altText": "Circular horizontal curve joining Road A and Road B at tangent points C and D with intersection E and angle theta"
+  },
+  {
+    "id": "ce25s1_q37",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt30FkiyjFBqKAc46gzZJibeVE31tWXymkloQN0",
+    "altText": "Rigid-jointed frame with joint A and members AB, AC, AD, AF"
+  },
+  {
+    "id": "ce25s1_q40",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3497uFaJjIMPTZ9RCABxkHD5aSXs3NKLzlWyo",
+    "altText": "Speed-density relation u vs k: constant 90 from k=0 to 10, linear to k=100"
+  },
+  {
+    "id": "ce25s1_q41",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt35xOxmTRCOqpPjlcFVGszdWQib06RvDnUYfuN",
+    "altText": "Beam ACDEB with fixed end A, internal hinge C, roller E, and applied loads"
+  },
+  {
+    "id": "ce25s1_q50",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3fSjY1EcdjS6xWRhksTa8EICqYGXJmZcO0grp",
+    "altText": "Simply supported stepped beam ACB with flexural rigidities 2EI and EI and moment M_o at A"
+  },
+  {
+    "id": "ce25s1_q51",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3Slsnvh4Z8wU0KfPy6DiaXh3BNCSdrzH1o5q7",
+    "altText": "Rigid bar ABC supported by pin-jointed links BD and CE with load P at A"
+  },
+  {
+    "id": "ce25s1_q53",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3fL4aBpcdjS6xWRhksTa8EICqYGXJmZcO0grp",
+    "altText": "T-beam cross section 60 mm flange by 5 mm thick and 60 mm web by 5 mm thick"
+  },
+  {
+    "id": "ce25s1_q54",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3HOlrwWUS2NFBfUX79QrZLVzAlk15dJiwjycb",
+    "altText": "Built-up column of two I-sections with batten plates bolted through 6 bolts"
+  },
+  {
+    "id": "ce25s1_q55",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3kokFBE5VXvWOZloy40jF3id6x2DeMaCwgJYR",
+    "altText": "Cut slope in silty clay showing GWT, potential failure surface, and point A"
+  },
+  {
+    "id": "ce25s1_q56",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3hcbYs9FOD9RHUV2I4MmpCSli5daYbN3coBvs",
+    "altText": "6 m square footing embedded 2 m below ground surface under 2500 kN load"
+  },
+  {
+    "id": "ce25s1_q59",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3oYraKDXbclhfmMjGS4vrkTOBNJd6s95zQKAE",
+    "altText": "Horizontal flow apparatus with Soil 1 (k1, L1) and Soil 2 (k2, L2) under head difference delta h"
+  },
+  {
     "id": "ce26s1_q02",
     "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3Xllj0WzaXqdp0ZSubI3kMLxhwEHgO71An8Yo",
     "altText": "Incomplete oval and two triangles with missing center region (?) and four candidate pieces P, Q, R, S"

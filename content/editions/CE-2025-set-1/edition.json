@@ -1,0 +1,23 @@
+{
+  "paper": "CE",
+  "year": 2025,
+  "session": "Set 1",
+  "organisingInstitute": "IIT Roorkee",
+  "durationMinutes": 180,
+  "totalQuestions": 65,
+  "totalMarks": 100,
+  "documents": [
+    {
+      "kind": "question_paper",
+      "title": "CE 2025 Set 1 question paper",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/2025/CE12025.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    },
+    {
+      "kind": "answer_key",
+      "title": "CE 2025 Set 1 answer key",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/2025_Key/CE1_Keys.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    }
+  ]
+}
