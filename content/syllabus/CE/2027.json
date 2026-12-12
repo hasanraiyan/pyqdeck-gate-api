@@ -1,0 +1,963 @@
+{
+  "paper": "CE",
+  "id": "sv_ce_2027",
+  "label": "GATE 2027 syllabus",
+  "fromYear": 2021,
+  "toYear": 2027,
+  "documentUrl": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/CE_GATE2027_Syllabus.pdf",
+  "sections": [
+    {
+      "name": "Subjects",
+      "subjects": [
+        {
+          "id": "engineering-mathematics",
+          "name": "Engineering Mathematics",
+          "topics": [
+            {
+              "id": "ce-linear-algebra",
+              "name": "Linear Algebra",
+              "subtopics": [
+                { "id": "ce-matrix-algebra", "name": "Matrix algebra" },
+                { "id": "ce-systems-of-linear-equations", "name": "Systems of linear equations" },
+                { "id": "ce-eigenvalues-and-eigenvectors", "name": "Eigenvalues and eigenvectors" }
+              ]
+            },
+            {
+              "id": "ce-calculus",
+              "name": "Calculus",
+              "subtopics": [
+                { "id": "ce-functions-of-single-variable", "name": "Functions of single variable" },
+                {
+                  "id": "ce-limit-continuity-and-differentiability",
+                  "name": "Limit, continuity and differentiability"
+                },
+                { "id": "ce-mean-value-theorems", "name": "Mean value theorems" },
+                { "id": "ce-local-maxima-and-minima", "name": "Local maxima and minima" },
+                { "id": "ce-taylor-series", "name": "Taylor series" },
+                {
+                  "id": "ce-definite-and-indefinite-integrals",
+                  "name": "Evaluation of definite and indefinite integrals"
+                },
+                {
+                  "id": "ce-area-and-volume-by-definite-integrals",
+                  "name": "Application of definite integral to obtain area and volume"
+                },
+                { "id": "ce-partial-derivatives", "name": "Partial derivatives" },
+                { "id": "ce-total-derivative", "name": "Total derivative" },
+                {
+                  "id": "ce-gradient-divergence-and-curl",
+                  "name": "Gradient, divergence and curl"
+                },
+                { "id": "ce-vector-identities", "name": "Vector identities" },
+                { "id": "ce-directional-derivatives", "name": "Directional derivatives" },
+                {
+                  "id": "ce-line-surface-and-volume-integrals",
+                  "name": "Line, surface and volume integrals"
+                }
+              ]
+            },
+            {
+              "id": "ce-ordinary-differential-equations",
+              "name": "Ordinary Differential Equations",
+              "subtopics": [
+                { "id": "ce-first-order-linear-equations", "name": "First order linear equations" },
+                {
+                  "id": "ce-first-order-non-linear-equations",
+                  "name": "First order non-linear equations"
+                },
+                {
+                  "id": "ce-higher-order-linear-equations-constant-coefficients",
+                  "name": "Higher order linear equations with constant coefficients"
+                },
+                { "id": "ce-euler-cauchy-equations", "name": "Euler-Cauchy equations" },
+                {
+                  "id": "ce-initial-and-boundary-value-problems",
+                  "name": "Initial and boundary value problems"
+                }
+              ]
+            },
+            {
+              "id": "ce-partial-differential-equations",
+              "name": "Partial Differential Equations",
+              "subtopics": [
+                { "id": "ce-fourier-series", "name": "Fourier series" },
+                { "id": "ce-separation-of-variables", "name": "Separation of variables" },
+                {
+                  "id": "ce-one-dimensional-diffusion-equation",
+                  "name": "Solutions of one-dimensional diffusion equation"
+                },
+                {
+                  "id": "ce-one-dimensional-wave-equation",
+                  "name": "First and second order one-dimensional wave equation"
+                },
+                {
+                  "id": "ce-two-dimensional-laplace-equation",
+                  "name": "Two-dimensional Laplace equation"
+                }
+              ]
+            },
+            {
+              "id": "ce-probability-and-statistics",
+              "name": "Probability and Statistics",
+              "subtopics": [
+                {
+                  "id": "ce-axioms-and-theorems-of-probability",
+                  "name": "Basic concepts of probability - axioms and theorems"
+                },
+                { "id": "ce-statistical-independence", "name": "Statistical independence" },
+                { "id": "ce-conditional-probability", "name": "Conditional probability" },
+                {
+                  "id": "ce-descriptive-statistics",
+                  "name": "Descriptive statistics - mean, median, mode and standard deviation"
+                },
+                { "id": "ce-random-variables", "name": "Random variables" },
+                {
+                  "id": "ce-probability-mass-function",
+                  "name": "Probability mass function"
+                },
+                {
+                  "id": "ce-probability-density-function",
+                  "name": "Probability density function"
+                },
+                {
+                  "id": "ce-cumulative-distribution-function",
+                  "name": "Cumulative distribution function"
+                },
+                { "id": "ce-poisson-distribution", "name": "Poisson distribution" },
+                { "id": "ce-normal-distribution", "name": "Normal distribution" },
+                { "id": "ce-linear-regression", "name": "Linear regression" }
+              ]
+            },
+            {
+              "id": "ce-numerical-methods",
+              "name": "Numerical Methods",
+              "subtopics": [
+                { "id": "ce-error-analysis", "name": "Error analysis" },
+                {
+                  "id": "ce-numerical-solutions-linear-algebraic-equations",
+                  "name": "Numerical solutions of linear algebraic equations"
+                },
+                {
+                  "id": "ce-numerical-solutions-nonlinear-algebraic-equations",
+                  "name": "Numerical solutions of nonlinear algebraic equations"
+                },
+                {
+                  "id": "ce-newton-and-lagrange-polynomials",
+                  "name": "Newton's and Lagrange polynomials"
+                },
+                { "id": "ce-numerical-differentiation", "name": "Numerical differentiation" },
+                {
+                  "id": "ce-trapezoidal-and-simpsons-rule",
+                  "name": "Integration by trapezoidal and Simpson's rule"
+                },
+                {
+                  "id": "ce-multi-step-methods-first-order-ode",
+                  "name": "Single and multi-step methods for first-order differential equations"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "structural-engineering",
+          "name": "Structural Engineering",
+          "topics": [
+            {
+              "id": "ce-engineering-mechanics",
+              "name": "Engineering Mechanics",
+              "subtopics": [
+                { "id": "ce-system-of-forces", "name": "System of forces" },
+                { "id": "ce-free-body-diagrams", "name": "Free-body diagrams" },
+                { "id": "ce-equilibrium-equations", "name": "Equilibrium equations" },
+                {
+                  "id": "ce-internal-forces-in-structures",
+                  "name": "Internal forces in structures"
+                },
+                { "id": "ce-friction-and-its-applications", "name": "Friction and its applications" },
+                { "id": "ce-centre-of-mass", "name": "Centre of mass" }
+              ]
+            },
+            {
+              "id": "ce-solid-mechanics",
+              "name": "Solid Mechanics",
+              "subtopics": [
+                {
+                  "id": "ce-bending-moment-and-shear-force",
+                  "name": "Bending moment and shear force in statically determinate beams"
+                },
+                {
+                  "id": "ce-transformation-of-stress-mohrs-circle",
+                  "name": "Transformation of stress (Mohr's circle)"
+                },
+                {
+                  "id": "ce-simple-stress-and-strain-relationships",
+                  "name": "Simple stress and strain relationships"
+                },
+                { "id": "ce-simple-bending-theory", "name": "Simple bending theory" },
+                { "id": "ce-flexural-and-shear-stresses", "name": "Flexural and shear stresses" },
+                { "id": "ce-shear-centre", "name": "Shear centre" },
+                { "id": "ce-uniform-torsion", "name": "Uniform torsion" },
+                { "id": "ce-combined-stresses", "name": "Combined stresses" },
+                { "id": "ce-column-buckling", "name": "Column buckling" }
+              ]
+            },
+            {
+              "id": "ce-structural-analysis",
+              "name": "Structural Analysis",
+              "subtopics": [
+                { "id": "ce-principle-of-superposition", "name": "Principle of superposition" },
+                { "id": "ce-principle-of-virtual-work", "name": "Principle of virtual work" },
+                {
+                  "id": "ce-castiglianos-second-theorem",
+                  "name": "Castigliano's second theorem"
+                },
+                {
+                  "id": "ce-deflections-of-determinate-structures",
+                  "name": "Deflections of statically determinate beams, frames and trusses"
+                },
+                {
+                  "id": "ce-method-of-consistent-deformations",
+                  "name": "Method of consistent deformations"
+                },
+                { "id": "ce-slope-deflection-method", "name": "Slope-deflection method" },
+                { "id": "ce-moment-distribution-method", "name": "Moment distribution method" },
+                {
+                  "id": "ce-influence-lines-and-moving-loads",
+                  "name": "Influence lines and moving loads"
+                },
+                { "id": "ce-stiffness-matrix-method", "name": "Stiffness matrix method" },
+                {
+                  "id": "ce-analysis-of-determinate-arches-and-cables",
+                  "name": "Analysis of determinate arches and cables"
+                }
+              ]
+            },
+            {
+              "id": "ce-concrete-structures",
+              "name": "Concrete Structures",
+              "subtopics": [
+                {
+                  "id": "ce-working-stress-design-concepts",
+                  "name": "Working stress design concepts"
+                },
+                { "id": "ce-limit-state-design-concepts", "name": "Limit state design concepts" },
+                {
+                  "id": "ce-design-and-detailing-of-beams",
+                  "name": "Design and detailing of beams"
+                },
+                {
+                  "id": "ce-design-and-detailing-of-slabs",
+                  "name": "Design and detailing of slabs"
+                },
+                {
+                  "id": "ce-design-and-detailing-of-columns",
+                  "name": "Design and detailing of columns"
+                },
+                {
+                  "id": "ce-design-of-isolated-footings",
+                  "name": "Design and detailing of isolated footings"
+                },
+                { "id": "ce-bond-and-development-length", "name": "Bond and development length" }
+              ]
+            },
+            {
+              "id": "ce-steel-structures",
+              "name": "Steel Structures",
+              "subtopics": [
+                {
+                  "id": "ce-steel-working-stress-and-limit-state-design",
+                  "name": "Working stress and limit state design concepts"
+                },
+                {
+                  "id": "ce-design-of-tension-members",
+                  "name": "Design of tension members"
+                },
+                {
+                  "id": "ce-design-of-compression-members",
+                  "name": "Design of compression members"
+                },
+                {
+                  "id": "ce-design-of-beams-and-beam-columns",
+                  "name": "Design of beams and beam-columns"
+                },
+                { "id": "ce-column-bases", "name": "Column bases" },
+                {
+                  "id": "ce-simple-and-eccentric-connections",
+                  "name": "Connections - simple and eccentric"
+                },
+                {
+                  "id": "ce-beam-column-connections",
+                  "name": "Beam-column connections"
+                },
+                {
+                  "id": "ce-plastic-analysis-of-beams-and-portal-frames",
+                  "name": "Concept of plastic analysis - beams and portal frames"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geotechnical-engineering",
+          "name": "Geotechnical Engineering",
+          "topics": [
+            {
+              "id": "ce-soil-properties-and-classification",
+              "name": "Soil Properties and Classification",
+              "subtopics": [
+                {
+                  "id": "ce-three-phase-system-and-phase-relationships",
+                  "name": "Three-phase system and phase relationships"
+                },
+                { "id": "ce-index-properties-of-soils", "name": "Index properties" },
+                {
+                  "id": "ce-unified-soil-classification-system",
+                  "name": "Unified soil classification system"
+                },
+                {
+                  "id": "ce-indian-standard-soil-classification",
+                  "name": "Indian standard soil classification system"
+                }
+              ]
+            },
+            {
+              "id": "ce-permeability-and-seepage",
+              "name": "Permeability and Seepage",
+              "subtopics": [
+                { "id": "ce-one-dimensional-flow", "name": "Permeability - one dimensional flow" },
+                {
+                  "id": "ce-two-dimensional-flow-and-flow-nets",
+                  "name": "Seepage through soils - two-dimensional flow and flow nets"
+                },
+                { "id": "ce-uplift-pressure", "name": "Uplift pressure" },
+                { "id": "ce-piping", "name": "Piping" },
+                { "id": "ce-capillarity", "name": "Capillarity" },
+                { "id": "ce-seepage-force", "name": "Seepage force" },
+                {
+                  "id": "ce-effective-stress-and-quicksand",
+                  "name": "Principle of effective stress and quicksand condition"
+                }
+              ]
+            },
+            {
+              "id": "ce-compaction-and-consolidation",
+              "name": "Compaction and Consolidation",
+              "subtopics": [
+                { "id": "ce-compaction-of-soils", "name": "Compaction of soils" },
+                {
+                  "id": "ce-one-dimensional-consolidation",
+                  "name": "One-dimensional consolidation"
+                },
+                {
+                  "id": "ce-time-rate-of-consolidation",
+                  "name": "Time rate of consolidation"
+                }
+              ]
+            },
+            {
+              "id": "ce-shear-strength-of-soils",
+              "name": "Shear Strength of Soils",
+              "subtopics": [
+                { "id": "ce-mohrs-circle-for-soils", "name": "Mohr's circle" },
+                {
+                  "id": "ce-effective-and-total-shear-strength-parameters",
+                  "name": "Effective and total shear strength parameters"
+                },
+                {
+                  "id": "ce-stress-strain-characteristics-of-clays-and-sand",
+                  "name": "Stress-strain characteristics of clays and sand"
+                },
+                { "id": "ce-stress-paths", "name": "Stress paths" }
+              ]
+            },
+            {
+              "id": "ce-sub-surface-investigation",
+              "name": "Sub-surface Investigation",
+              "subtopics": [
+                { "id": "ce-drilling-bore-holes", "name": "Drilling bore holes" },
+                { "id": "ce-sampling", "name": "Sampling" },
+                { "id": "ce-plate-load-test", "name": "Plate load test" },
+                { "id": "ce-standard-penetration-test", "name": "Standard penetration test" },
+                { "id": "ce-cone-penetration-test", "name": "Cone penetration test" }
+              ]
+            },
+            {
+              "id": "ce-earth-pressure-and-slope-stability",
+              "name": "Earth Pressure and Slope Stability",
+              "subtopics": [
+                { "id": "ce-rankine-earth-pressure-theory", "name": "Rankine earth pressure theory" },
+                { "id": "ce-coulomb-earth-pressure-theory", "name": "Coulomb earth pressure theory" },
+                {
+                  "id": "ce-stability-of-finite-and-infinite-slopes",
+                  "name": "Stability of slopes - finite and infinite slopes"
+                },
+                { "id": "ce-bishops-method", "name": "Bishop's method" },
+                { "id": "ce-sheet-piles", "name": "Sheet piles" }
+              ]
+            },
+            {
+              "id": "ce-stress-distribution-and-shallow-foundations",
+              "name": "Stress Distribution and Shallow Foundations",
+              "subtopics": [
+                { "id": "ce-boussinesqs-theory", "name": "Boussinesq's theory" },
+                { "id": "ce-pressure-bulbs", "name": "Pressure bulbs" },
+                {
+                  "id": "ce-terzaghi-and-meyerhof-bearing-capacity",
+                  "name": "Terzaghi's and Meyerhof's bearing capacity theories"
+                },
+                { "id": "ce-effect-of-water-table", "name": "Effect of water table" },
+                {
+                  "id": "ce-combined-footing-and-raft-foundation",
+                  "name": "Combined footing and raft foundation"
+                },
+                { "id": "ce-contact-pressure", "name": "Contact pressure" },
+                {
+                  "id": "ce-settlement-analysis-in-sands-and-clays",
+                  "name": "Settlement analysis in sands and clays"
+                }
+              ]
+            },
+            {
+              "id": "ce-deep-foundations",
+              "name": "Deep Foundations",
+              "subtopics": [
+                { "id": "ce-static-formulae-for-piles", "name": "Static formulae" },
+                {
+                  "id": "ce-axial-load-capacity-of-piles",
+                  "name": "Axial load capacity of piles in sands and clays"
+                },
+                { "id": "ce-pile-load-test", "name": "Pile load test" },
+                { "id": "ce-pile-under-lateral-loading", "name": "Pile under lateral loading" },
+                { "id": "ce-pile-group-efficiency", "name": "Pile group efficiency" },
+                { "id": "ce-negative-skin-friction", "name": "Negative skin friction" },
+                {
+                  "id": "ce-ground-improvement-techniques",
+                  "name": "Ground improvement techniques"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "water-resources-engineering",
+          "name": "Water Resources Engineering",
+          "topics": [
+            {
+              "id": "ce-fluid-mechanics",
+              "name": "Fluid Mechanics",
+              "subtopics": [
+                { "id": "ce-properties-of-fluids", "name": "Properties of fluids" },
+                { "id": "ce-fluid-statics", "name": "Fluid statics" },
+                {
+                  "id": "ce-continuity-momentum-and-energy-equations",
+                  "name": "Continuity, momentum and energy equations and their applications"
+                },
+                { "id": "ce-potential-flow", "name": "Potential flow" },
+                { "id": "ce-laminar-and-turbulent-flow", "name": "Laminar and turbulent flow" },
+                { "id": "ce-flow-in-pipes-and-pipe-networks", "name": "Flow in pipes and pipe networks" },
+                {
+                  "id": "ce-boundary-layer-and-its-growth",
+                  "name": "Concept of boundary layer and its growth"
+                },
+                { "id": "ce-concept-of-lift-and-drag", "name": "Concept of lift and drag" }
+              ]
+            },
+            {
+              "id": "ce-hydraulics",
+              "name": "Hydraulics",
+              "subtopics": [
+                { "id": "ce-forces-on-immersed-bodies", "name": "Forces on immersed bodies" },
+                {
+                  "id": "ce-flow-measurement-in-channels-and-pipes",
+                  "name": "Flow measurement in channels and pipes"
+                },
+                {
+                  "id": "ce-dimensional-analysis-and-hydraulic-similitude",
+                  "name": "Dimensional analysis and hydraulic similitude"
+                },
+                {
+                  "id": "ce-energy-depth-relationships-and-specific-energy",
+                  "name": "Energy-depth relationships and specific energy"
+                },
+                { "id": "ce-critical-flow", "name": "Critical flow" },
+                { "id": "ce-hydraulic-jump", "name": "Hydraulic jump" },
+                { "id": "ce-uniform-flow", "name": "Uniform flow" },
+                {
+                  "id": "ce-gradually-varied-flow-and-water-surface-profiles",
+                  "name": "Gradually varied flow and water surface profiles"
+                },
+                {
+                  "id": "ce-prismatic-and-mobile-channels",
+                  "name": "Prismatic and mobile channels"
+                },
+                {
+                  "id": "ce-steady-and-unsteady-flows",
+                  "name": "Steady and unsteady flows, rapidly varied flow"
+                },
+                {
+                  "id": "ce-flow-past-sharp-crested-weirs",
+                  "name": "Flow past sharp crested weirs"
+                }
+              ]
+            },
+            {
+              "id": "ce-hydrology",
+              "name": "Hydrology",
+              "subtopics": [
+                { "id": "ce-hydrologic-cycle", "name": "Hydrologic cycle" },
+                { "id": "ce-precipitation", "name": "Precipitation" },
+                {
+                  "id": "ce-evaporation-and-evapotranspiration",
+                  "name": "Evaporation and evapo-transpiration"
+                },
+                { "id": "ce-watershed", "name": "Watershed" },
+                { "id": "ce-infiltration", "name": "Infiltration" },
+                { "id": "ce-streamflow-measurements", "name": "Streamflow measurements" },
+                { "id": "ce-unit-hydrographs", "name": "Unit hydrographs" },
+                { "id": "ce-hydrograph-analysis", "name": "Hydrograph analysis" },
+                { "id": "ce-reservoir-capacity", "name": "Reservoir capacity" },
+                {
+                  "id": "ce-flood-estimation-and-routing",
+                  "name": "Flood estimation and routing"
+                },
+                { "id": "ce-surface-runoff-models", "name": "Surface runoff models" },
+                {
+                  "id": "ce-ground-water-hydrology-and-well-hydraulics",
+                  "name": "Ground water hydrology - steady state well hydraulics and aquifers"
+                },
+                { "id": "ce-application-of-darcys-law", "name": "Application of Darcy's Law" }
+              ]
+            },
+            {
+              "id": "ce-irrigation",
+              "name": "Irrigation",
+              "subtopics": [
+                {
+                  "id": "ce-types-of-irrigation-systems-and-methods",
+                  "name": "Types of irrigation systems and methods"
+                },
+                {
+                  "id": "ce-crop-water-requirements",
+                  "name": "Crop water requirements - duty, delta, evapo-transpiration"
+                },
+                { "id": "ce-gravity-dams-and-spillways", "name": "Gravity dams and spillways" },
+                {
+                  "id": "ce-lined-and-unlined-canals",
+                  "name": "Lined and unlined canals"
+                },
+                {
+                  "id": "ce-design-of-weirs-on-permeable-foundation",
+                  "name": "Design of weirs on permeable foundation"
+                },
+                {
+                  "id": "ce-cross-drainage-structures",
+                  "name": "Cross drainage structures"
+                },
+                {
+                  "id": "ce-river-training-structures",
+                  "name": "River training structures"
+                },
+                { "id": "ce-earthen-dams", "name": "Earthen dams" },
+                { "id": "ce-seepage-through-dams", "name": "Seepage through dams" },
+                { "id": "ce-well-irrigation", "name": "Well irrigation" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "environmental-engineering",
+          "name": "Environmental Engineering",
+          "topics": [
+            {
+              "id": "ce-water-quality-and-treatment",
+              "name": "Water Quality and Treatment",
+              "subtopics": [
+                { "id": "ce-water-quality-standards", "name": "Basics of water quality standards" },
+                {
+                  "id": "ce-physical-chemical-and-biological-parameters",
+                  "name": "Physical, chemical and biological parameters"
+                },
+                { "id": "ce-water-quality-index", "name": "Water quality index" },
+                {
+                  "id": "ce-unit-processes-and-operations",
+                  "name": "Unit processes and operations"
+                },
+                { "id": "ce-water-requirement", "name": "Water requirement" },
+                { "id": "ce-water-distribution-system", "name": "Water distribution system" },
+                { "id": "ce-drinking-water-treatment", "name": "Drinking water treatment" }
+              ]
+            },
+            {
+              "id": "ce-wastewater-treatment",
+              "name": "Wastewater Treatment",
+              "subtopics": [
+                { "id": "ce-sewerage-system-design", "name": "Sewerage system design" },
+                {
+                  "id": "ce-quantity-of-domestic-wastewater",
+                  "name": "Quantity of domestic wastewater"
+                },
+                { "id": "ce-primary-treatment", "name": "Primary treatment" },
+                { "id": "ce-secondary-treatment", "name": "Secondary treatment" },
+                { "id": "ce-tertiary-treatment", "name": "Tertiary treatment" },
+                { "id": "ce-effluent-discharge-standards", "name": "Effluent discharge standards" },
+                {
+                  "id": "ce-sludge-treatment-and-disposal",
+                  "name": "Sludge treatment and disposal"
+                },
+                {
+                  "id": "ce-reuse-of-treated-sewage",
+                  "name": "Reuse of treated sewage for different applications"
+                }
+              ]
+            },
+            {
+              "id": "ce-air-pollution",
+              "name": "Air Pollution",
+              "subtopics": [
+                {
+                  "id": "ce-types-of-pollutants-and-sources",
+                  "name": "Types of pollutants and their sources"
+                },
+                { "id": "ce-impacts-of-air-pollution", "name": "Impacts of air pollutants" },
+                { "id": "ce-air-pollution-control", "name": "Air pollution control" },
+                { "id": "ce-air-quality-standards", "name": "Air quality standards" },
+                { "id": "ce-air-quality-index-and-limits", "name": "Air quality index and limits" }
+              ]
+            },
+            {
+              "id": "ce-municipal-solid-waste",
+              "name": "Municipal Solid Wastes",
+              "subtopics": [
+                {
+                  "id": "ce-solid-waste-characteristics-and-generation",
+                  "name": "Characteristics and generation"
+                },
+                {
+                  "id": "ce-collection-and-transportation-of-solid-waste",
+                  "name": "Collection and transportation of solid wastes"
+                },
+                { "id": "ce-reuse-and-recycle", "name": "Reuse and recycle" },
+                { "id": "ce-energy-recovery", "name": "Energy recovery" },
+                {
+                  "id": "ce-solid-waste-treatment-and-disposal",
+                  "name": "Treatment and disposal"
+                },
+                { "id": "ce-landfill-design-and-operation", "name": "Basics of landfill design and operation" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "transportation-engineering",
+          "name": "Transportation Engineering",
+          "topics": [
+            {
+              "id": "ce-transportation-infrastructure",
+              "name": "Transportation Infrastructure",
+              "subtopics": [
+                {
+                  "id": "ce-geometric-design-of-roadways",
+                  "name": "Geometric design of roadways using IRC codes"
+                },
+                {
+                  "id": "ce-cross-sectional-elements",
+                  "name": "Cross-sectional elements"
+                },
+                { "id": "ce-sight-distances", "name": "Sight distances" },
+                { "id": "ce-classification-of-roadways", "name": "Classifications of roadways" },
+                { "id": "ce-design-vehicle", "name": "Design vehicle" },
+                {
+                  "id": "ce-horizontal-and-vertical-alignments",
+                  "name": "Horizontal and vertical alignments"
+                },
+                {
+                  "id": "ce-geometric-design-of-railway-track",
+                  "name": "Geometric design of railway track - speed and cant"
+                },
+                {
+                  "id": "ce-airport-runway-length-and-taxiway-design",
+                  "name": "Airport runway length, taxiway and exit taxiway design"
+                }
+              ]
+            },
+            {
+              "id": "ce-highway-pavements",
+              "name": "Highway Pavements",
+              "subtopics": [
+                {
+                  "id": "ce-highway-materials-properties-and-tests",
+                  "name": "Highway materials - desirable properties and tests"
+                },
+                {
+                  "id": "ce-bituminous-paving-mixes",
+                  "name": "Desirable properties of bituminous paving mixes"
+                },
+                {
+                  "id": "ce-design-factors-flexible-and-rigid-pavements",
+                  "name": "Design factors for flexible and rigid pavements"
+                },
+                {
+                  "id": "ce-flexible-and-rigid-pavement-design-irc",
+                  "name": "Design of flexible and rigid pavement using IRC codes"
+                }
+              ]
+            },
+            {
+              "id": "ce-traffic-engineering",
+              "name": "Traffic Engineering",
+              "subtopics": [
+                {
+                  "id": "ce-traffic-studies-on-flow-and-speed",
+                  "name": "Traffic studies on flow and speed"
+                },
+                { "id": "ce-peak-hour-factor", "name": "Peak hour factor" },
+                { "id": "ce-accident-study", "name": "Accident study" },
+                {
+                  "id": "ce-statistical-analysis-of-traffic-data",
+                  "name": "Statistical analysis of traffic data"
+                },
+                {
+                  "id": "ce-microscopic-and-macroscopic-traffic-flow-parameters",
+                  "name": "Microscopic and macroscopic parameters of traffic flow"
+                },
+                {
+                  "id": "ce-fundamental-relationships-of-traffic-flow",
+                  "name": "Fundamental relationships of traffic flow"
+                },
+                { "id": "ce-traffic-signs", "name": "Traffic signs" },
+                {
+                  "id": "ce-signal-design-websters-method",
+                  "name": "Signal design by Webster's method"
+                },
+                {
+                  "id": "ce-types-of-intersections-and-interchanges",
+                  "name": "Types of intersections and interchanges"
+                },
+                {
+                  "id": "ce-highway-capacity-and-level-of-service",
+                  "name": "Highway capacity and level of service"
+                }
+              ]
+            },
+            {
+              "id": "ce-transportation-planning",
+              "name": "Transportation Planning",
+              "subtopics": [
+                {
+                  "id": "ce-four-step-travel-demand-modelling",
+                  "name": "Four step travel demand modelling"
+                },
+                { "id": "ce-trip-generation", "name": "Trip generation" },
+                { "id": "ce-trip-distribution", "name": "Trip distribution" },
+                { "id": "ce-mode-choice", "name": "Mode choice" },
+                { "id": "ce-traffic-assignment", "name": "Traffic assignment and its applications" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geomatics-engineering",
+          "name": "Geomatics Engineering",
+          "topics": [
+            {
+              "id": "ce-surveying",
+              "name": "Surveying",
+              "subtopics": [
+                { "id": "ce-principles-of-surveying", "name": "Principles of surveying" },
+                {
+                  "id": "ce-plane-and-geodetic-surveying",
+                  "name": "Plane and geodetic surveying"
+                },
+                { "id": "ce-gnss-surveying", "name": "GNSS surveying" },
+                {
+                  "id": "ce-errors-and-their-adjustment",
+                  "name": "Errors and their adjustment"
+                },
+                {
+                  "id": "ce-maps-scale-and-coordinate-system",
+                  "name": "Maps - scale and coordinate system"
+                },
+                {
+                  "id": "ce-distance-and-angle-measurement",
+                  "name": "Distance and angle measurement"
+                },
+                {
+                  "id": "ce-levelling-and-trigonometric-levelling",
+                  "name": "Levelling and trigonometric levelling"
+                },
+                {
+                  "id": "ce-traversing-and-triangulation-survey",
+                  "name": "Traversing and triangulation survey"
+                },
+                { "id": "ce-total-station", "name": "Total station" },
+                {
+                  "id": "ce-topographic-cadastral-and-engineering-surveys",
+                  "name": "Principles of topographic, cadastral and engineering surveys"
+                },
+                {
+                  "id": "ce-cartography-and-map-projections",
+                  "name": "Introduction to cartography, map projections"
+                }
+              ]
+            },
+            {
+              "id": "ce-photogrammetry",
+              "name": "Photogrammetry",
+              "subtopics": [
+                {
+                  "id": "ce-introduction-to-photogrammetry",
+                  "name": "Introduction to photogrammetry"
+                },
+                { "id": "ce-digital-photogrammetry", "name": "Digital photogrammetry" },
+                { "id": "ce-photographic-scale", "name": "Photographic scale" },
+                { "id": "ce-flying-height", "name": "Flying height" },
+                { "id": "ce-space-resection", "name": "Space resection" },
+                { "id": "ce-parallax-equations", "name": "Parallax equations" },
+                {
+                  "id": "ce-elevations-by-parallax-differences",
+                  "name": "Elevations by parallax differences"
+                },
+                { "id": "ce-camera-calibration", "name": "Camera calibration" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "construction-materials-and-management",
+          "name": "Construction Materials and Management",
+          "topics": [
+            {
+              "id": "ce-construction-materials",
+              "name": "Construction Materials",
+              "subtopics": [
+                {
+                  "id": "ce-steel-composition-and-properties",
+                  "name": "Steel - composition, material properties and behaviour"
+                },
+                {
+                  "id": "ce-cement-composition-and-hydration",
+                  "name": "Cement - composition, hydration and microstructure"
+                },
+                {
+                  "id": "ce-chemical-and-mineral-admixtures",
+                  "name": "Chemical and mineral admixtures"
+                },
+                {
+                  "id": "ce-concrete-constituents-and-mix-design",
+                  "name": "Concrete - constituents and mix design"
+                },
+                {
+                  "id": "ce-short-and-long-term-concrete-properties",
+                  "name": "Short-term and long-term properties of concrete"
+                }
+              ]
+            },
+            {
+              "id": "ce-construction-management",
+              "name": "Construction Management",
+              "subtopics": [
+                {
+                  "id": "ce-types-of-construction-projects",
+                  "name": "Types of construction projects"
+                },
+                {
+                  "id": "ce-estimation-and-costing",
+                  "name": "Estimation and costing - analysis of rates"
+                },
+                {
+                  "id": "ce-quantity-estimation-long-wall-short-wall-method",
+                  "name": "Quantity estimation using long wall and short wall method"
+                },
+                { "id": "ce-centre-line-method", "name": "Centre line method" },
+                {
+                  "id": "ce-aoa-and-aon-network-analysis",
+                  "name": "AOA and AON network analysis"
+                },
+                { "id": "ce-pert-and-cpm", "name": "PERT and CPM" },
+                {
+                  "id": "ce-project-updating-and-monitoring",
+                  "name": "Project updating and monitoring"
+                },
+                {
+                  "id": "ce-construction-equipment",
+                  "name": "Construction equipment - earthwork, concreting, hoisting and transportation"
+                },
+                { "id": "ce-types-of-contracts", "name": "Types of contracts" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "general-aptitude",
+          "name": "General Aptitude",
+          "topics": [
+            {
+              "id": "ga-verbal-aptitude",
+              "name": "Verbal Aptitude",
+              "subtopics": [
+                {
+                  "id": "ga-basic-english-grammar-tenses-articles-adjectives-preposition",
+                  "name": "Basic English grammar (tenses, articles, adjectives, prepositions, conjunctions, verb-noun agreement)"
+                },
+                {
+                  "id": "ga-basic-vocabulary-words-idioms-and-phrases-in-context",
+                  "name": "Basic vocabulary: words, idioms and phrases in context"
+                },
+                {
+                  "id": "ga-reading-and-comprehension",
+                  "name": "Reading and comprehension"
+                },
+                { "id": "ga-narrative-sequencing", "name": "Narrative sequencing" }
+              ]
+            },
+            {
+              "id": "ga-quantitative-aptitude",
+              "name": "Quantitative Aptitude",
+              "subtopics": [
+                {
+                  "id": "ga-data-interpretation-graphs-plots-maps-and-tables",
+                  "name": "Data interpretation (graphs, plots, maps and tables)"
+                },
+                {
+                  "id": "ga-numerical-computation-and-estimation",
+                  "name": "Numerical computation and estimation"
+                },
+                { "id": "ga-mensuration-and-geometry", "name": "Mensuration and geometry" },
+                {
+                  "id": "ga-elementary-statistics-and-probability",
+                  "name": "Elementary statistics and probability"
+                }
+              ]
+            },
+            {
+              "id": "ga-analytical-aptitude",
+              "name": "Analytical Aptitude",
+              "subtopics": [
+                { "id": "ga-logic-deduction-and-induction", "name": "Logic: deduction and induction" },
+                { "id": "ga-analogy", "name": "Analogy" },
+                {
+                  "id": "ga-numerical-relations-and-reasoning",
+                  "name": "Numerical relations and reasoning"
+                }
+              ]
+            },
+            {
+              "id": "ga-spatial-aptitude",
+              "name": "Spatial Aptitude",
+              "subtopics": [
+                {
+                  "id": "ga-transformation-of-shapes-translation-rotation-scaling-mirror",
+                  "name": "Transformation of shapes (translation, rotation, scaling, mirroring, assembling, grouping)"
+                },
+                {
+                  "id": "ga-paper-folding-cutting-and-patterns-in-2-and-3-dimensions",
+                  "name": "Paper folding, cutting, and patterns in 2 and 3 dimensions"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

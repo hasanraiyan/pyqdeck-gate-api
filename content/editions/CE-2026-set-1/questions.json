@@ -1,0 +1,2090 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "‘The shopkeeper sells lemons.’\n\nIn this sentence, the word ‘lemons’ is the ________."
+    ],
+    "options": {
+      "A": "object",
+      "B": "subject",
+      "C": "predicate",
+      "D": "verb"
+    },
+    "topics": [
+      "ga-basic-english-grammar-tenses-articles-adjectives-preposition"
+    ],
+    "answer": "A",
+    "page": 1
+  },
+  {
+    "n": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The figure below is supposed to show three non-overlapping shapes – one oval and two triangles. Which one of the following figures P, Q, R, or S fits the missing portion indicated by ‘?’ and completes the oval and the two triangles?",
+      {
+        "type": "image",
+        "assetId": "ce26s1_q02"
+      }
+    ],
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    },
+    "topics": [
+      "ga-transformation-of-shapes-translation-rotation-scaling-mirror"
+    ],
+    "answer": "A",
+    "page": 2
+  },
+  {
+    "n": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "At how many points will the curves",
+      {
+        "type": "math",
+        "value": "y = x^2",
+        "display": false
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "y = -x^2 - 2x - 1",
+        "display": false
+      },
+      "intersect in the real",
+      {
+        "type": "math",
+        "value": "(x, y)",
+        "display": false
+      },
+      "plane?"
+    ],
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "2",
+      "D": "3"
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "A",
+    "page": 3
+  },
+  {
+    "n": 4,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "‘If Anish had scored hundred runs in today’s match, he would have been made the captain of his team. He would have then become the youngest captain in his team’s history. Unfortunately, he got out without scoring any runs. Hence, there won’t be any change in the captaincy for now.’\n\nBased on the paragraph above, which one of the following statements is true?"
+    ],
+    "options": {
+      "A": "Anish made hundred runs but was denied captaincy.",
+      "B": "Anish was the captain of his team before the game today.",
+      "C": "The current captain is older than Anish.",
+      "D": "Anish is the youngest player in his team."
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "C",
+    "page": 4
+  },
+  {
+    "n": 5,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which one of the following figures P, Q, R, or S, correctly shows the 45° clockwise-rotated version of figure (I)?",
+      {
+        "type": "image",
+        "assetId": "ce26s1_q05"
+      }
+    ],
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    },
+    "topics": [
+      "ga-transformation-of-shapes-translation-rotation-scaling-mirror"
+    ],
+    "answer": "B",
+    "page": 5
+  },
+  {
+    "n": 6,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Match the words in Column I with their synonyms in Column II.",
+      {
+        "type": "table",
+        "header": [
+          "Column I",
+          "Column II"
+        ],
+        "rows": [
+          [
+            "(i) Lonely",
+            "(p) Verbatim"
+          ],
+          [
+            "(ii) Literal",
+            "(q) Solitary"
+          ],
+          [
+            "(iii) Lousy",
+            "(r) Deadly"
+          ],
+          [
+            "(iv) Lethal",
+            "(s) Terrible"
+          ]
+        ]
+      }
+    ],
+    "options": {
+      "A": "(i)-(q); (ii)-(p); (iii)-(s); (iv)-(r)",
+      "B": "(i)-(q); (ii)-(s); (iii)-(r); (iv)-(p)",
+      "C": "(i)-(s); (ii)-(p); (iii)-(q); (iv)-(r)",
+      "D": "(i)-(r); (ii)-(s); (iii)-(p); (iv)-(q)"
+    },
+    "topics": [
+      "ga-basic-vocabulary-words-idioms-and-phrases-in-context"
+    ],
+    "answer": "A",
+    "page": 6
+  },
+  {
+    "n": 7,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "In the given figure,",
+      {
+        "type": "math",
+        "value": "\\overline{PQ}",
+        "display": false
+      },
+      "is the diameter of a circle with center",
+      {
+        "type": "math",
+        "value": "O",
+        "display": false
+      },
+      ". Two points",
+      {
+        "type": "math",
+        "value": "R",
+        "display": false
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "S",
+        "display": false
+      },
+      "are chosen on the circle such that",
+      {
+        "type": "math",
+        "value": "\\angle ROS = 80^\\circ",
+        "display": false
+      },
+      ". When",
+      {
+        "type": "math",
+        "value": "\\overline{PR}",
+        "display": false
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "\\overline{QS}",
+        "display": false
+      },
+      "are extended, they meet at",
+      {
+        "type": "math",
+        "value": "T",
+        "display": false
+      },
+      ". The value of",
+      {
+        "type": "math",
+        "value": "\\angle RTS",
+        "display": false
+      },
+      "is ________",
+      {
+        "type": "image",
+        "assetId": "ce26s1_q07"
+      }
+    ],
+    "options": {
+      "A": "40°",
+      "B": "50°",
+      "C": "60°",
+      "D": "80°"
+    },
+    "topics": [
+      "ga-mensuration-and-geometry"
+    ],
+    "answer": "B",
+    "page": 7
+  },
+  {
+    "n": 8,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Based on the relationship between each polygon and the number inside it, the value of ‘X’ is ____",
+      {
+        "type": "image",
+        "assetId": "ce26s1_q08"
+      }
+    ],
+    "options": {
+      "A": "720",
+      "B": "596",
+      "C": "24",
+      "D": "240"
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "A",
+    "page": 8
+  },
+  {
+    "n": 9,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider a linear arrangement of seven bulbs, each of which can be in the ON or OFF states. The initial configuration of the bulbs is shown in the figure. In every Step, the states of the bulbs are changed based on the following rules:\n\n- Any OFF bulb with exactly one ON neighbor at the end of the previous Step is turned ON.\n- Any ON bulb with both neighbors ON at the end of the previous Step is turned OFF.\n- The state of any bulb not meeting the conditions above is left unchanged.\n\nThe state of bulbs at the end of Step 1 and Step 2 are also shown in the figure.\n\nThe number of bulbs which are ON at the end of Step 8 is ______",
+      {
+        "type": "image",
+        "assetId": "ce26s1_q09"
+      }
+    ],
+    "options": {
+      "A": "5",
+      "B": "4",
+      "C": "3",
+      "D": "0"
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "B",
+    "page": 9
+  },
+  {
+    "n": 10,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "math",
+        "value": "P",
+        "display": false
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "Q",
+        "display": false
+      },
+      "are two positive integers such that",
+      {
+        "type": "math",
+        "value": "P^2 = Q^2 + 13",
+        "display": false
+      },
+      ". The product of the numbers",
+      {
+        "type": "math",
+        "value": "P",
+        "display": false
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "Q",
+        "display": false
+      },
+      "is ________"
+    ],
+    "options": {
+      "A": "13",
+      "B": "26",
+      "C": "39",
+      "D": "42"
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "D",
+    "page": 10
+  },
+  {
+    "n": 11,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Matrix",
+      {
+        "type": "math",
+        "value": "P",
+        "display": false
+      },
+      "is given as",
+      {
+        "type": "math",
+        "value": "P = \\begin{bmatrix} 1 & 0 & 1 \\\\ 0 & 1 & 0 \\\\ 1 & 0 & 1 \\end{bmatrix}",
+        "display": true
+      },
+      "The TRUE option is"
+    ],
+    "options": {
+      "A": [
+        "Trace of",
+        {
+          "type": "math",
+          "value": "P",
+          "display": false
+        },
+        "is equal to the sum of the Eigen values of",
+        {
+          "type": "math",
+          "value": "P",
+          "display": false
+        },
+        "."
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "P^T P",
+          "display": false
+        },
+        "is an identity matrix."
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "P",
+          "display": false
+        },
+        "is a skew-symmetric matrix."
+      ],
+      "D": "Absolute magnitude of each Eigen value is 1."
+    },
+    "topics": [
+      "ce-eigenvalues-and-eigenvectors",
+      "ce-matrix-algebra"
+    ],
+    "answer": "A",
+    "page": 11
+  },
+  {
+    "n": 12,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Given:",
+      {
+        "type": "math",
+        "value": "\\begin{bmatrix} 1 & 1 & 1 \\\\ 1 & 0 & 2 \\end{bmatrix} \\begin{Bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{Bmatrix} = \\begin{Bmatrix} 0 \\\\ 0 \\end{Bmatrix}",
+        "display": true
+      },
+      "The above system of equations represents a"
+    ],
+    "options": {
+      "A": "plane",
+      "B": "line",
+      "C": "volume",
+      "D": "point"
+    },
+    "topics": [
+      "ce-systems-of-linear-equations"
+    ],
+    "answer": "B",
+    "page": 12
+  },
+  {
+    "n": 13,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A thin-walled spherical gas balloon of radius",
+      {
+        "type": "math",
+        "value": "R",
+        "display": false
+      },
+      "and wall thickness",
+      {
+        "type": "math",
+        "value": "t",
+        "display": false
+      },
+      "(",
+      {
+        "type": "math",
+        "value": "t \\ll R",
+        "display": false
+      },
+      ") is subjected to an internal (gauge) pressure",
+      {
+        "type": "math",
+        "value": "p",
+        "display": false
+      },
+      ". The maximum tensile and shear stresses in the balloon wall are, respectively:"
+    ],
+    "options": {
+      "A": [
+        "Zero and",
+        {
+          "type": "math",
+          "value": "pR/2t",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "pR/2t",
+          "display": false
+        },
+        "and Zero"
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "pR/2t",
+          "display": false
+        },
+        "and",
+        {
+          "type": "math",
+          "value": "pR/4t",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "pR/4t",
+          "display": false
+        },
+        "and Zero"
+      ]
+    },
+    "topics": [
+      "ce-combined-stresses"
+    ],
+    "answer": "B",
+    "page": 12
+  },
+  {
+    "n": 14,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Black dot shown in the figure qualitatively represents the shear centre of the angle section. The option which represents the position of the shear centre is:"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "ce26s1_q14_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "ce26s1_q14_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "ce26s1_q14_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "ce26s1_q14_d"
+        }
+      ]
+    },
+    "topics": [
+      "ce-shear-centre"
+    ],
+    "answer": "D",
+    "page": 13
+  },
+  {
+    "n": 15,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which one of the following is utilized to determine the long-term deformation of concrete under sustained loading?"
+    ],
+    "options": {
+      "A": "Creep",
+      "B": "Shrinkage",
+      "C": "Modulus of rupture",
+      "D": "Split tensile strength"
+    },
+    "topics": [
+      "ce-short-and-long-term-concrete-properties"
+    ],
+    "answer": "A",
+    "page": 14
+  },
+  {
+    "n": 16,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Two reservoirs having different water levels are connected by two long parallel pipelines of same length and same material but having diameters of 600 mm and 400 mm. Using Darcy-Weisbach equation, the ratio of flowrate of water in the bigger diameter pipe to that in the smaller diameter pipe is"
+    ],
+    "options": {
+      "A": "0.54",
+      "B": "1.22",
+      "C": "1.84",
+      "D": "2.76"
+    },
+    "topics": [
+      "ce-flow-in-pipes-and-pipe-networks"
+    ],
+    "answer": "D",
+    "page": 14
+  },
+  {
+    "n": 17,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "An irrigation canal is to be designed to deliver 10 cumec to meet the peak demand of 7500 hectare of cropped area. The estimated canal losses are 50 % of the head discharge. The duty (in hectare/cumec) on capacity of this canal is"
+    ],
+    "options": {
+      "A": "375",
+      "B": "1125",
+      "C": "1500",
+      "D": "1875"
+    },
+    "topics": [
+      "ce-crop-water-requirements"
+    ],
+    "answer": "A",
+    "page": 15
+  },
+  {
+    "n": 18,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The name of a person in Column 1 is to be matched with the test mentioned in Column 2.",
+      {
+        "type": "table",
+        "header": [
+          "Column 1",
+          "Column 2"
+        ],
+        "rows": [
+          [
+            "(I) Menard",
+            "(P) Dilatometer test"
+          ],
+          [
+            "(II) Marchetti",
+            "(Q) Pressuremeter test"
+          ],
+          [
+            "(III) Casagrande",
+            "(R) Compaction test"
+          ],
+          [
+            "(IV) Proctor",
+            "(S) Liquid limit test"
+          ]
+        ]
+      },
+      "Option giving the CORRECT match between Column 1 and Column 2 is:"
+    ],
+    "options": {
+      "A": "(I) – (Q) ; (II) – (P) ; (III) – (S) ; (IV) – (R)",
+      "B": "(I) – (R) ; (II) – (S) ; (III) – (Q) ; (IV) – (P)",
+      "C": "(I) – (P) ; (II) – (Q) ; (III) – (S) ; (IV) – (R)",
+      "D": "(I) – (R) ; (II) – (S) ; (III) – (P) ; (IV) – (Q)"
+    },
+    "topics": [
+      "ce-compaction-of-soils",
+      "ce-index-properties-of-soils"
+    ],
+    "answer": "A",
+    "page": 16
+  },
+  {
+    "n": 19,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Corrections are applied to the basic length of the runway strip considering:\n\n(i) The elevation H (in m) of the airport above Mean Sea Level (MSL)\n(ii) Corrected air temperature T (in °C) with respect to the standard temperature at elevation H\n(iii) The effective gradient G (in %) along the length of the runway\n\nRespective correction applied to the basic length of the runway is:"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "0.07 \\times \\frac{H}{300}; \\; 0.01 \\times T; \\; 0.10 \\times G",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "0.01 \\times \\frac{H}{300}; \\; 0.07 \\times T; \\; 0.10 \\times G",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "0.07 \\times \\frac{H}{300}; \\; 0.10 \\times T; \\; 0.01 \\times G",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "0.10 \\times \\frac{H}{300}; \\; 0.07 \\times T; \\; 0.01 \\times G",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ce-airport-runway-length-and-taxiway-design"
+    ],
+    "answer": "A",
+    "page": 17
+  },
+  {
+    "n": 20,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The Whole Circle Bearing (WCB) of line AB is 150°. The length of AB is 100 m. The latitude and departure values, respectively, for this line are:"
+    ],
+    "options": {
+      "A": "+86.60 ; +50.00",
+      "B": "+86.60 ; −50.00",
+      "C": "−86.60 ; +50.00",
+      "D": "−86.60 ; −50.00"
+    },
+    "topics": [
+      "ce-traversing-and-triangulation-survey"
+    ],
+    "answer": "C",
+    "page": 17
+  },
+  {
+    "n": 21,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A rapid sand filter bed of depth 0.8 m has 40 % porosity during service cycle. It is recommended that during backwash operation, the expanded filter bed should have 70 % porosity. The uniform expanded depth (in m) of the filter bed during backwash is"
+    ],
+    "options": {
+      "A": "1.0",
+      "B": "1.2",
+      "C": "1.4",
+      "D": "1.6"
+    },
+    "topics": [
+      "ce-drinking-water-treatment"
+    ],
+    "answer": "D",
+    "page": 18
+  },
+  {
+    "n": 22,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The settling velocity of inorganic particles in the sedimentation tank of a water treatment plant is governed by"
+    ],
+    "options": {
+      "A": "Darcy’s law",
+      "B": "Stokes’ law",
+      "C": "Dupuit’s law",
+      "D": "Bernoulli’s law"
+    },
+    "topics": [
+      "ce-drinking-water-treatment"
+    ],
+    "answer": "B",
+    "page": 18
+  },
+  {
+    "n": 23,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      "Gradually Varied Flow (GVF) profiles in open channels given in Column 1 are to be matched with the water surface slopes in Column 2 in the table below.",
+      {
+        "type": "table",
+        "header": [
+          "Column 1 (GVF Profile)",
+          "Column 2 (Water Surface Slope)"
+        ],
+        "rows": [
+          [
+            "(P) M1",
+            "(I) Positive"
+          ],
+          [
+            "(Q) M2",
+            "(II) Negative"
+          ],
+          [
+            "(R) M3",
+            "(III) Zero"
+          ]
+        ]
+      },
+      "Which of the following options is/are NOT correct?"
+    ],
+    "options": {
+      "A": "(P) – (I) ; (Q) – (II) ; (R) – (I)",
+      "B": "(P) – (I) ; (Q) – (II) ; (R) – (III)",
+      "C": "(P) – (II) ; (Q) – (I) ; (R) – (I)",
+      "D": "(P) – (I) ; (Q) – (III) ; (R) – (II)"
+    },
+    "topics": [
+      "ce-gradually-varied-flow-and-water-surface-profiles"
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "page": 19
+  },
+  {
+    "n": 24,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      "Cant",
+      {
+        "type": "math",
+        "value": "C",
+        "display": false
+      },
+      "on a Broad Gauge railway track is calculated for an equilibrium speed",
+      {
+        "type": "math",
+        "value": "V",
+        "display": false
+      },
+      "(in km/h), dynamic gauge",
+      {
+        "type": "math",
+        "value": "G",
+        "display": false
+      },
+      "(in mm) and radius of curve",
+      {
+        "type": "math",
+        "value": "R",
+        "display": false
+      },
+      "(in m) using formula/formulae:"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "C = \\frac{G V^2}{127 R}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "C = \\frac{13.76 V^2}{R}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "C = \\frac{13.20 V^2}{R}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "C = \\frac{8.33 V^2}{R}",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ce-geometric-design-of-railway-track"
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "page": 20
+  },
+  {
+    "n": 25,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      "Which of the following components is/are NOT removed in the secondary treatment of sewage?"
+    ],
+    "options": {
+      "A": "Suspended settleable organic solids",
+      "B": "Colloids including dissolved organic matter",
+      "C": "Pathogens",
+      "D": "Fat and grease"
+    },
+    "topics": [
+      "ce-secondary-treatment"
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "page": 20
+  },
+  {
+    "n": 26,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Bag I contains 4 white and 6 black balls.\n\nBag II contains 4 white and 3 black balls.\n\nOne ball is drawn at random from any one of the two bags and it is found to be a black ball. The probability that the black ball was drawn from Bag I is ______ *(rounded off to two decimal places)*."
+    ],
+    "topics": [
+      "ce-conditional-probability"
+    ],
+    "answer": {
+      "min": 0.5,
+      "max": 0.66
+    },
+    "page": 21
+  },
+  {
+    "n": 27,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "A matrix is given as:",
+      {
+        "type": "math",
+        "value": "\\begin{bmatrix} 9 & 15 \\\\ 15 & 50 \\end{bmatrix}",
+        "display": true
+      },
+      "By performing Cholesky decomposition,",
+      {
+        "type": "math",
+        "value": "|l_{22}|",
+        "display": false
+      },
+      "of the lower triangular matrix is ______ *(in integer)*."
+    ],
+    "topics": [
+      "ce-numerical-solutions-linear-algebraic-equations"
+    ],
+    "answer": 5,
+    "page": 21
+  },
+  {
+    "n": 28,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "It is given that",
+      {
+        "type": "math",
+        "value": "x",
+        "display": false
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "y",
+        "display": false
+      },
+      "are integers in the following equation:",
+      {
+        "type": "math",
+        "value": "(x + y - 7)^2 + (y + 3x - 13)^2 = 0",
+        "display": true
+      },
+      "The value of",
+      {
+        "type": "math",
+        "value": "(x^3 + y^3)",
+        "display": false
+      },
+      "is ________ *(in integer)*."
+    ],
+    "topics": [
+      "ce-systems-of-linear-equations"
+    ],
+    "answer": 91,
+    "page": 21
+  },
+  {
+    "n": 29,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The required centre-to-centre spacing of 10 mm diameter bars is 150 mm to resist the design moment in a concrete slab. Instead of 10 mm diameter bars, if 12 mm diameter bars of the same grade are used, the required centre-to-centre spacing (in mm) to resist the same design moment becomes ________ *(rounded off to the nearest integer)*."
+    ],
+    "topics": [
+      "ce-design-and-detailing-of-slabs"
+    ],
+    "answer": {
+      "min": 214,
+      "max": 218
+    },
+    "page": 21
+  },
+  {
+    "n": 30,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Two steel plates are to be connected together by a 5 mm fillet weld of length 150 mm to transfer a design load. If the size of the fillet weld used to connect the same two plates is changed to 6 mm, the weld length (in mm) needed for transferring the same design load is ________ *(in integer)*."
+    ],
+    "topics": [
+      "ce-simple-and-eccentric-connections"
+    ],
+    "answer": {
+      "min": 120,
+      "max": 130
+    },
+    "page": 21
+  },
+  {
+    "n": 31,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "For a liquid, the permeability of a sandy soil having a void ratio of 0.60 was determined as 0.14 cm/s. Considering the same liquid and by using Taylor’s equation, the permeability (in cm/s) of this soil corresponding to the void ratio of 0.80 is _____ *(rounded off to two decimal places)*."
+    ],
+    "topics": [
+      "ce-one-dimensional-flow"
+    ],
+    "answer": {
+      "min": 0.28,
+      "max": 0.32
+    },
+    "page": 21
+  },
+  {
+    "n": 32,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "To obtain undisturbed clay soil sample, an Area Ratio of 10 % needs to be achieved for a thin walled sampling tube. If the outer diameter of the tube is 50.8 mm, the inner diameter (in mm) is __________________ *(rounded off to one decimal place)*."
+    ],
+    "topics": [
+      "ce-sampling"
+    ],
+    "answer": {
+      "min": 48.2,
+      "max": 48.6
+    },
+    "page": 21
+  },
+  {
+    "n": 33,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The travel times of three vehicles on a 2 km stretch of road are 4, 5, and 8 minutes. Assuming the speed of each vehicle to be constant in this stretch, the Space Mean Speed (in km/h) of the vehicles is ___________ *(rounded off to two decimal places)*."
+    ],
+    "topics": [
+      "ce-microscopic-and-macroscopic-traffic-flow-parameters"
+    ],
+    "answer": {
+      "min": 20,
+      "max": 21.9
+    },
+    "page": 22
+  },
+  {
+    "n": 34,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "A 30 m long tape is standardized at 25 °C. It was used to measure the length of a line which came out to be 200 m. The temperature during the measurement was 35 °C. The coefficient of expansion of the tape was",
+      {
+        "type": "math",
+        "value": "11 \\times 10^{-6}",
+        "display": false
+      },
+      "per °C. The correction in the measured length (in mm) due to change in temperature is ______ *(in integer)*."
+    ],
+    "topics": [
+      "ce-distance-and-angle-measurement"
+    ],
+    "answer": 22,
+    "page": 22
+  },
+  {
+    "n": 35,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The height of the plane of collimation of a levelling instrument is 100.000 m from a datum. The levelling instrument measures a Back Sight of 1.500 m on a vertically held staff at a ground point",
+      {
+        "type": "math",
+        "value": "P",
+        "display": false
+      },
+      ". The reduced level (in m) of the ground point",
+      {
+        "type": "math",
+        "value": "P",
+        "display": false
+      },
+      "with respect to the datum is ________________ *(rounded off to three decimal places)*."
+    ],
+    "topics": [
+      "ce-levelling-and-trigonometric-levelling"
+    ],
+    "answer": 98.5,
+    "page": 22
+  },
+  {
+    "n": 36,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Let",
+      {
+        "type": "math",
+        "value": "f(x)",
+        "display": false
+      },
+      "be a continuous function defined in",
+      {
+        "type": "math",
+        "value": "[0, 2] \\to \\mathbb{R}",
+        "display": false
+      },
+      "and satisfying the equation",
+      {
+        "type": "math",
+        "value": "\\int_0^2 f(x)[x - f(x)]\\,dx = \\frac{2}{3}.",
+        "display": true
+      },
+      "The value of",
+      {
+        "type": "math",
+        "value": "f(1)",
+        "display": false
+      },
+      "is"
+    ],
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{2}",
+          "display": false
+        }
+      ],
+      "D": "0"
+    },
+    "topics": [
+      "ce-definite-and-indefinite-integrals"
+    ],
+    "answer": "C",
+    "page": 23
+  },
+  {
+    "n": 37,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "An ordinary differential equation is given below.",
+      {
+        "type": "math",
+        "value": "x^2 \\frac{d^2 y}{dx^2} = 6y",
+        "display": true
+      },
+      "Considering",
+      {
+        "type": "math",
+        "value": "a",
+        "display": false
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "b",
+        "display": false
+      },
+      "as arbitrary constants, the general solution of the equation is"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "y(x) = a x^3 + \\frac{b}{x^2}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "y(x) = a x^2 + \\frac{b}{x^3}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "y(x) = a x^2 + b \\ln x",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "y(x) = a x^3 + b \\ln x",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ce-euler-cauchy-equations"
+    ],
+    "answer": "A",
+    "page": 24
+  },
+  {
+    "n": 38,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A plane truss consists of two linearly elastic, homogeneous, identical members, namely PQ and QR. Both members have length (L), cross-sectional area (A), and modulus of elasticity (E). The members are inclined at 45° as shown in the figure. The truss has hinge supports at P and R. The translational degrees-of-freedom (u and v) are shown at joint Q.",
+      {
+        "type": "image",
+        "assetId": "ce26s1_q38"
+      },
+      "After application of the boundary conditions, the stiffness matrix of the truss becomes:"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{AE}{L} \\begin{bmatrix} 1 & 1 \\\\ 1 & 1 \\end{bmatrix}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{AE}{L} \\begin{bmatrix} 1 & 0.5 \\\\ 0.5 & 1 \\end{bmatrix}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{AE}{L} \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{AE}{L} \\begin{bmatrix} 1 & -1 \\\\ -1 & 1 \\end{bmatrix}",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ce-stiffness-matrix-method"
+    ],
+    "answer": "C",
+    "page": 25
+  },
+  {
+    "n": 39,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The plane frame has a hinge and a roller support, and is loaded as shown in the figure. Both the columns have same height.",
+      {
+        "type": "image",
+        "assetId": "ce26s1_q39"
+      },
+      "What is the absolute value of the maximum bending moment (in kN-m) in the frame?"
+    ],
+    "options": {
+      "A": "165",
+      "B": "150",
+      "C": "240",
+      "D": "195"
+    },
+    "topics": [
+      "ce-bending-moment-and-shear-force"
+    ],
+    "answer": "A",
+    "page": 26
+  },
+  {
+    "n": 40,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "For a hydraulic jump formed in a rectangular horizontal channel, the sequent depth ratio is 2. The Froude number of supercritical stream is"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\sqrt{3}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\sqrt{5}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\sqrt{6}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\sqrt{8}",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ce-hydraulic-jump"
+    ],
+    "answer": "A",
+    "page": 27
+  },
+  {
+    "n": 41,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "In a laminar flow of a Newtonian fluid through a circular pipe of radius 5 cm, the maximum velocity is found to be 2 m/s. The velocity (in m/s) at a radial distance of 2.50 cm from the axis of the pipe is"
+    ],
+    "options": {
+      "A": "1.00",
+      "B": "1.25",
+      "C": "1.50",
+      "D": "1.75"
+    },
+    "topics": [
+      "ce-laminar-and-turbulent-flow"
+    ],
+    "answer": "C",
+    "page": 27
+  },
+  {
+    "n": 42,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A road is divided into four sections having varying widths as shown in the figure. Section-2 (S2) represents a capacity constrained condition with respect to the traffic flow passing through Section-1 (S1). Section-3 (S3) and Section-4 (S4) do not face any such capacity constraint with respect to the flow. A flow-density relationship for unconstrained and constrained flow conditions is shown in the figure.",
+      {
+        "type": "image",
+        "assetId": "ce26s1_q42"
+      },
+      "If Section-1 observes density D2, the option representing the correct state of density in Sections 2, 3 and 4 is:"
+    ],
+    "options": {
+      "A": "S2 − D4 ; S3 − D3 ; S4 − D2",
+      "B": "S2 − D3 ; S3 − D2 ; S4 − D1",
+      "C": "S2 − D3 ; S3 − D4 ; S4 − D2",
+      "D": "S2 − D4 ; S3 − D3 ; S4 − D1"
+    },
+    "topics": [
+      "ce-fundamental-relationships-of-traffic-flow"
+    ],
+    "answer": "D",
+    "page": 28
+  },
+  {
+    "n": 43,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Locations",
+      {
+        "type": "math",
+        "value": "P",
+        "display": false
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "Q",
+        "display": false
+      },
+      "are separated by a wide valley. The difference in levels of locations",
+      {
+        "type": "math",
+        "value": "P",
+        "display": false
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "Q",
+        "display": false
+      },
+      "measured by a levelling instrument stationed near",
+      {
+        "type": "math",
+        "value": "P",
+        "display": false
+      },
+      "is 3.0 m. The same instrument stationed near",
+      {
+        "type": "math",
+        "value": "Q",
+        "display": false
+      },
+      "measures the difference in levels of locations",
+      {
+        "type": "math",
+        "value": "P",
+        "display": false
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "Q",
+        "display": false
+      },
+      "as −1.0 m. Assume that the atmospheric refraction is same during the measurements. The true difference in levels (in m) of locations",
+      {
+        "type": "math",
+        "value": "P",
+        "display": false
+      },
+      "and",
+      {
+        "type": "math",
+        "value": "Q",
+        "display": false
+      },
+      "is"
+    ],
+    "options": {
+      "A": "1.0",
+      "B": "1.5",
+      "C": "2.0",
+      "D": "4.0"
+    },
+    "topics": [
+      "ce-levelling-and-trigonometric-levelling"
+    ],
+    "answer": "A",
+    "page": 29
+  },
+  {
+    "n": 44,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The average sewage from a city is 90 million litres per day and the average 5-day Biochemical Oxygen Demand (",
+      {
+        "type": "math",
+        "value": "\\text{BOD}_5",
+        "display": false
+      },
+      ") is 300 mg/l. Average standard",
+      {
+        "type": "math",
+        "value": "\\text{BOD}_5",
+        "display": false
+      },
+      "of the domestic sewage is 0.08 kg/day/person. The population equivalent of the city is"
+    ],
+    "options": {
+      "A": "337500",
+      "B": "216000",
+      "C": "270000",
+      "D": "168750"
+    },
+    "topics": [
+      "ce-quantity-of-domestic-wastewater"
+    ],
+    "answer": "A",
+    "page": 29
+  },
+  {
+    "n": 45,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Select ALL CORRECT option(s) which can be considered to check whether the flexural stresses in a prestressed concrete beam are within the allowable stresses at the transfer and the service stages."
+    ],
+    "options": {
+      "A": "Limiting zone for prestressing",
+      "B": "Magnel’s graph",
+      "C": "Hoyer effect",
+      "D": "Load balancing method"
+    },
+    "topics": [
+      "ce-limit-state-design-concepts"
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "page": 30
+  },
+  {
+    "n": 46,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "As per the Rankine’s earth pressure theory, which of the following statements is/are FALSE?"
+    ],
+    "options": {
+      "A": [
+        "For the active earth pressure, the inclination of failure plane is",
+        {
+          "type": "math",
+          "value": "(45^\\circ + \\phi/2)",
+          "display": false
+        },
+        "with respect to the major principal plane."
+      ],
+      "B": [
+        "For the active earth pressure, the inclination of failure plane is",
+        {
+          "type": "math",
+          "value": "(45^\\circ - \\phi/2)",
+          "display": false
+        },
+        "with respect to the major principal plane."
+      ],
+      "C": [
+        "For the passive earth pressure, the inclination of failure plane is",
+        {
+          "type": "math",
+          "value": "(45^\\circ + \\phi/2)",
+          "display": false
+        },
+        "with respect to the major principal plane."
+      ],
+      "D": [
+        "For the passive earth pressure, the inclination of failure plane is",
+        {
+          "type": "math",
+          "value": "(45^\\circ - \\phi/2)",
+          "display": false
+        },
+        "with respect to the major principal plane."
+      ]
+    },
+    "topics": [
+      "ce-rankine-earth-pressure-theory"
+    ],
+    "answer": [
+      "B",
+      "D"
+    ],
+    "page": 30
+  },
+  {
+    "n": 47,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      "Which of the following statements is/are TRUE in the context of the geometric design of highways?"
+    ],
+    "options": {
+      "A": "The coefficient of friction used for the design of horizontal curves is lower than the coefficient of friction used in the computation of the sight distances.",
+      "B": "Centrifugal force at horizontal curve is counteracted by raising the middle of the pavement with respect to the edges.",
+      "C": "Grade compensation is achieved by increasing the gradient of the horizontal curve.",
+      "D": "Under identical conditions, the design length of the summit curve of a road having unidirectional flow will be greater than that of the same road having bidirectional flow."
+    },
+    "topics": [
+      "ce-geometric-design-of-roadways",
+      "ce-horizontal-and-vertical-alignments"
+    ],
+    "answer": [
+      "A"
+    ],
+    "page": 31
+  },
+  {
+    "n": 48,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Starting with the first approximation as",
+      {
+        "type": "math",
+        "value": "x = 0.5",
+        "display": false
+      },
+      ", the second approximation for the root of the following function by the Newton-Raphson method is ______ *(rounded off to two decimal places)*.",
+      {
+        "type": "math",
+        "value": "f(x) = e^{-x} - x",
+        "display": true
+      }
+    ],
+    "topics": [
+      "ce-numerical-solutions-nonlinear-algebraic-equations"
+    ],
+    "answer": {
+      "min": 0.55,
+      "max": 0.58
+    },
+    "page": 31
+  },
+  {
+    "n": 49,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Values of",
+      {
+        "type": "math",
+        "value": "y",
+        "display": false
+      },
+      "for different values of",
+      {
+        "type": "math",
+        "value": "x",
+        "display": false
+      },
+      "are tabulated below.",
+      {
+        "type": "table",
+        "header": [
+          "x",
+          "-2",
+          "1",
+          "2"
+        ],
+        "rows": [
+          [
+            "y",
+            "28",
+            "4",
+            "16"
+          ]
+        ]
+      },
+      "If a second-degree interpolating polynomial",
+      {
+        "type": "math",
+        "value": "P_2(x)",
+        "display": false
+      },
+      "is used to represent",
+      {
+        "type": "math",
+        "value": "y",
+        "display": false
+      },
+      ", the value of",
+      {
+        "type": "math",
+        "value": "P_2(0)",
+        "display": false
+      },
+      "is ___________ *(rounded off to the nearest integer)*."
+    ],
+    "topics": [
+      "ce-newton-and-lagrange-polynomials"
+    ],
+    "answer": 2,
+    "page": 31
+  },
+  {
+    "n": 50,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Two identical blocks A and B are connected by a rigid rod. The blocks rest against vertical and horizontal planes, as shown in the figure. The coefficient of static friction at the vertical and horizontal planes is the same. If the sliding impends when",
+      {
+        "type": "math",
+        "value": "\\theta = 45^\\circ",
+        "display": false
+      },
+      ", the value of the coefficient of static friction is ______ *(rounded off to two decimal places)*.",
+      {
+        "type": "image",
+        "assetId": "ce26s1_q50"
+      }
+    ],
+    "topics": [
+      "ce-friction-and-its-applications"
+    ],
+    "answer": {
+      "min": 0.39,
+      "max": 0.44
+    },
+    "page": 32
+  },
+  {
+    "n": 51,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A homogenous, linearly elastic rod AB is connected to a linearly elastic spring BC in between the fixed supports at A and C, as shown in the figure. The cross-sectional area, modulus of elasticity, and the coefficient of thermal expansion of the rod AB are",
+      {
+        "type": "math",
+        "value": "500 \\text{ mm}^2",
+        "display": false
+      },
+      ",",
+      {
+        "type": "math",
+        "value": "60 \\times 10^3 \\text{ MPa}",
+        "display": false
+      },
+      ", and",
+      {
+        "type": "math",
+        "value": "12 \\times 10^{-6}",
+        "display": false
+      },
+      "per °C, respectively. The stiffness (",
+      {
+        "type": "math",
+        "value": "k",
+        "display": false
+      },
+      ") of spring BC is 2500 N/mm.",
+      {
+        "type": "image",
+        "assetId": "ce26s1_q51"
+      },
+      "The internal force (in kN) that will develop in the spring BC when the temperature of rod AB is increased by 100 °C is _________ *(rounded off to one decimal place)*."
+    ],
+    "topics": [
+      "ce-simple-stress-and-strain-relationships"
+    ],
+    "answer": {
+      "min": 7,
+      "max": 7.4
+    },
+    "page": 32
+  },
+  {
+    "n": 52,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The cross-section of a steel T-beam is shown in the figure where all dimensions are in mm.",
+      {
+        "type": "image",
+        "assetId": "ce26s1_q52"
+      },
+      "The plastic section modulus of the given cross-section is _________",
+      {
+        "type": "math",
+        "value": "\\times 10^4 \\text{ mm}^3",
+        "display": false
+      },
+      "*(in integer)*."
+    ],
+    "topics": [
+      "ce-plastic-analysis-of-beams-and-portal-frames"
+    ],
+    "answer": 12,
+    "page": 33
+  },
+  {
+    "n": 53,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A fully-penetrating well of 20 cm diameter is provided in an unconfined aquifer. The height of the ground water table is 30 m from the bottom of the aquifer. After a long period of pumping at a rate of",
+      {
+        "type": "math",
+        "value": "63 \\text{ m}^3/\\text{s}",
+        "display": false
+      },
+      ", the drawdown in the observation wells at 10 m and 100 m from the pumped well is 12 m and 11 m, respectively. The transmissibility (in",
+      {
+        "type": "math",
+        "value": "\\text{m}^2/\\text{s}",
+        "display": false
+      },
+      ") of the aquifer is ______ *(rounded off to one decimal place)*."
+    ],
+    "topics": [
+      "ce-ground-water-hydrology-and-well-hydraulics"
+    ],
+    "answer": {
+      "min": 35,
+      "max": 40
+    },
+    "page": 33
+  },
+  {
+    "n": 54,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A wide unlined channel carries sediment-free water. The depth of water is 1 m. The specific weight of water is",
+      {
+        "type": "math",
+        "value": "10 \\text{ kN/m}^3",
+        "display": false
+      },
+      ". To prevent scouring, the maximum permissible tractive stress on bed is",
+      {
+        "type": "math",
+        "value": "10 \\text{ N/m}^2",
+        "display": false
+      },
+      ". The maximum slope of the channel bed to prevent scouring is 1 in",
+      {
+        "type": "math",
+        "value": "n",
+        "display": false
+      },
+      ". The value of",
+      {
+        "type": "math",
+        "value": "n",
+        "display": false
+      },
+      "is ______ *(in integer)*."
+    ],
+    "topics": [
+      "ce-lined-and-unlined-canals"
+    ],
+    "answer": 1000,
+    "page": 33
+  },
+  {
+    "n": 55,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A bridge with an expected life of 50 years is designed for a flood of",
+      {
+        "type": "math",
+        "value": "10000 \\text{ m}^3/\\text{s}",
+        "display": false
+      },
+      "corresponding to the return period of 100 years. The risk associated with this design is _____________ *(rounded off to two decimal places)*."
+    ],
+    "topics": [
+      "ce-flood-estimation-and-routing"
+    ],
+    "answer": {
+      "min": 0.38,
+      "max": 0.41
+    },
+    "page": 33
+  },
+  {
+    "n": 56,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "An infinite slope with slope angle",
+      {
+        "type": "math",
+        "value": "\\beta = 22^\\circ",
+        "display": false
+      },
+      "consists of soil with the following properties:\n\nUnit weight",
+      {
+        "type": "math",
+        "value": "\\gamma = 15.72 \\text{ kN/m}^3",
+        "display": false
+      },
+      "\nCohesion",
+      {
+        "type": "math",
+        "value": "c' = 12 \\text{ kPa}",
+        "display": false
+      },
+      "\nAngle of internal friction",
+      {
+        "type": "math",
+        "value": "\\phi' = 15^\\circ",
+        "display": false
+      },
+      "\n\nThe critical height of the slope (in m) is ______ *(rounded off to two decimal places)*."
+    ],
+    "topics": [
+      "ce-stability-of-finite-and-infinite-slopes"
+    ],
+    "answer": {
+      "min": 6.4,
+      "max": 6.8
+    },
+    "page": 34
+  },
+  {
+    "n": 57,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A circular pile of 600 mm diameter and 6 m length is embedded in a saturated clayey soil. Undrained cohesion of the soil is 80 kPa. Unit weight of the soil is",
+      {
+        "type": "math",
+        "value": "19.20 \\text{ kN/m}^3",
+        "display": false
+      },
+      ". The adhesion factor is 0.54. If the diameter of the pile is doubled to 1200 mm (keeping the length constant), the ratio of pile capacity of 1200 mm diameter pile to that of 600 mm diameter pile is ______ *(rounded off to two decimal places)*."
+    ],
+    "topics": [
+      "ce-axial-load-capacity-of-piles"
+    ],
+    "answer": {
+      "min": 2.5,
+      "max": 2.65
+    },
+    "page": 34
+  },
+  {
+    "n": 58,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A group of 25 circular piles is arranged in",
+      {
+        "type": "math",
+        "value": "5 \\times 5",
+        "display": false
+      },
+      "uniform pattern in a soft clay soil with equal spacing in both the directions. These are friction piles with negligible end bearing.\n\nConsider the following details:\n\nDiameter of each pile = 1 m\nLength of each pile = 15 m\nCohesion of the soil =",
+      {
+        "type": "math",
+        "value": "20 \\text{ kN/m}^2",
+        "display": false
+      },
+      "\nUnit weight of the soil =",
+      {
+        "type": "math",
+        "value": "16 \\text{ kN/m}^3",
+        "display": false
+      },
+      "\nAdhesion factor = 0.75\n\nConsidering the efficiency of the pile group as unity, the optimum value of the ratio of the pile spacing to pile diameter is __________________ *(rounded off to one decimal place)*."
+    ],
+    "topics": [
+      "ce-pile-group-efficiency"
+    ],
+    "answer": {
+      "min": 3.2,
+      "max": 3.6
+    },
+    "page": 34
+  },
+  {
+    "n": 59,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A shallow strip footing of width 2 m is embedded at a depth of 1.5 m below the ground surface in a homogeneous pure clay with an angle of internal friction zero. Consider unit weight of soil as",
+      {
+        "type": "math",
+        "value": "20 \\text{ kN/m}^3",
+        "display": false
+      },
+      "and undrained cohesion of soil as",
+      {
+        "type": "math",
+        "value": "20 \\text{ kN/m}^2",
+        "display": false
+      },
+      ".\n\nDue to rise of ground water table from far below the founding depth to the ground surface in monsoon season, the magnitude of percentage change in the net ultimate bearing capacity as per Terzaghi’s theory is __________________ *(rounded off to two decimal places)*."
+    ],
+    "topics": [
+      "ce-effect-of-water-table",
+      "ce-terzaghi-and-meyerhof-bearing-capacity"
+    ],
+    "answer": 0,
+    "page": 34
+  },
+  {
+    "n": 60,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Traffic is moving on a 6-lane dual carriageway road. Traffic volume per direction during peak hour (08:00 am to 09:00 am) is 6000 veh/h. It is assumed that the traffic is distributed uniformly across the lanes in each direction. Just at 08:00 am, a truck goes out of order on the middle lane of one side, thus disrupting the traffic on that lane in one direction. The lane capacity under normal conditions is 2000 veh/h/ln and under queue formation it is 1600 veh/h/ln. The traffic resumes at 08:30 am on removing the truck from the middle lane. Hourly traffic volume after 09:00 am reduces to 5000 veh/h/dir.\n\nThe number of vehicles in the queue at 10:00 am is ______ *(in integer)*."
+    ],
+    "topics": [
+      "ce-highway-capacity-and-level-of-service"
+    ],
+    "answer": 2200,
+    "page": 35
+  },
+  {
+    "n": 61,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "In a bituminous mix, the percentage by weight of coarse aggregate, fine aggregate, filler, and bituminous binder is 58, 25, 12, and 5, respectively. The corresponding specific gravity of these materials is 2.68, 2.45, 2.42, and 1.15. The bulk specific gravity of the mix is 2.2.\n\nThe Voids Filled with Bitumen (VFB, in percentage) is __________ *(rounded off to the nearest integer)*."
+    ],
+    "topics": [
+      "ce-bituminous-paving-mixes"
+    ],
+    "answer": {
+      "min": 48,
+      "max": 52
+    },
+    "page": 35
+  },
+  {
+    "n": 62,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The following consecutive readings (in m) were taken with a dumpy level and a levelling staff at a common interval of 20 m:\n\n0.385; 1.030; 1.925; 2.825; 3.730; 4.850; 1.045; 2.005; 3.330; 4.580\n\nThe dumpy level was shifted after taking the sixth reading.\n\nThe gradient (in %) of the ground between the first and the last location of the reading is ______ *(in integer)*."
+    ],
+    "topics": [
+      "ce-levelling-and-trigonometric-levelling"
+    ],
+    "answer": -5,
+    "page": 35
+  },
+  {
+    "n": 63,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "An Activated Sludge Process (ASP) has an inlet wastewater flowrate of",
+      {
+        "type": "math",
+        "value": "20000 \\text{ m}^3/\\text{day}",
+        "display": false
+      },
+      "with a Biochemical Oxygen Demand (BOD) concentration of 250 mg/l. It produces treated wastewater containing 20 mg/l BOD. The aeration tank has a working volume of",
+      {
+        "type": "math",
+        "value": "6000 \\text{ m}^3",
+        "display": false
+      },
+      "and a biomass concentration of 3000 mg/l. Biological Sludge Residence Time (BSRT) of the system is 6 days. The influent wastewater and the treated effluent from the system have negligible concentrations of biomass. The sludge recycle line from the bottom of the Secondary Sedimentation Tank (SST) to the inlet of the aeration tank has a flowrate of",
+      {
+        "type": "math",
+        "value": "6000 \\text{ m}^3/\\text{day}",
+        "display": false
+      },
+      ".\n\nTo maintain equilibrium, the flowrate (in",
+      {
+        "type": "math",
+        "value": "\\text{m}^3/\\text{day}",
+        "display": false
+      },
+      ") of sludge that is to be wasted from the system is ______ *(in integer)*."
+    ],
+    "topics": [
+      "ce-secondary-treatment"
+    ],
+    "answer": {
+      "min": 230,
+      "max": 250
+    },
+    "page": 35
+  },
+  {
+    "n": 64,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The intensity-duration relationship for a rainfall on a rectangular plot ABCD of area 7 ha (",
+      {
+        "type": "math",
+        "value": "1 \\text{ ha} = 10^4 \\text{ m}^2",
+        "display": false
+      },
+      ") can be modelled by the following equation:",
+      {
+        "type": "math",
+        "value": "I = \\frac{25}{(t + 10)}",
+        "display": true
+      },
+      "where",
+      {
+        "type": "math",
+        "value": "I",
+        "display": false
+      },
+      "is rainfall intensity (in cm/h), and",
+      {
+        "type": "math",
+        "value": "t",
+        "display": false
+      },
+      "is the duration (in minutes) of rainfall. The average runoff coefficient over the area is 0.60. The time of entry (in minutes) to the outfall from the corners A, B, C, and D is 10, 20, 15 and 25, respectively.\n\nThe design flowrate (in",
+      {
+        "type": "math",
+        "value": "\\text{m}^3/\\text{h}",
+        "display": false
+      },
+      ") of the storm-sewer at the outfall is _____ *(in integer)*."
+    ],
+    "topics": [
+      "ce-sewerage-system-design"
+    ],
+    "answer": 300,
+    "page": 36
+  },
+  {
+    "n": 65,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The maximum demand at a water purification plant has been estimated as 12 million litres per day. For the raw supplies, a rectangular sedimentation tank is to be designed with mechanical sludge removal arrangement. Consider depth of the tank as 4 m, detention period as 6 hours, and velocity of flow as 0.003 m/s.\n\nThe width (in m) of the detention tank is _________ *(rounded off to two decimal places)*."
+    ],
+    "topics": [
+      "ce-drinking-water-treatment"
+    ],
+    "answer": {
+      "min": 11,
+      "max": 12
+    },
+    "page": 36
+  }
+]

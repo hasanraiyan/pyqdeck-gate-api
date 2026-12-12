@@ -18,5 +18,9 @@
   {
     "code": "ME",
     "name": "Mechanical Engineering"
+  },
+  {
+    "code": "CE",
+    "name": "Civil Engineering"
   }
 ]
