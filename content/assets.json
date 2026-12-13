@@ -1007,7 +1007,7 @@
   },
   {
     "id": "ce23s1_q54",
-    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3vDrcYkmBozHjNdfUqyJIihOQwCGpTbZ84mt9",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3reMrR4uq2U4byPEegR3GhcWZFadCf1Y6ztsD",
     "altText": "Idealised bridge truss U0-U6 and L1-L5 of span 18 m and depth 3 m with 20 kN loads"
   },
   {
@@ -1024,6 +1024,141 @@
     "id": "ce23s1_q59",
     "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3fHK1IicdjS6xWRhksTa8EICqYGXJmZcO0grp",
     "altText": "Trapezoidal rainfall hyetograph over 12 hours peaking at 20 mm/hour"
+  },
+  {
+    "id": "ce23s2_q03",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3v6HkEimBozHjNdfUqyJIihOQwCGpTbZ84mt9",
+    "altText": "3 x 3 grid with one valid shading: shaded cells on the main diagonal"
+  },
+  {
+    "id": "ce23s2_q05",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3gx4pAPH25empFOstWNkGB7P1rSjJKThXfuoC",
+    "altText": "Circle centred at the origin with x and y axes"
+  },
+  {
+    "id": "ce23s2_q05_a",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3ZQoUJiYM2QrAeyEoWTpHV6In3xRvj7GuLPZk",
+    "altText": "Option A: ellipse tilted about 30 degrees to the x-axis, centred at the origin"
+  },
+  {
+    "id": "ce23s2_q05_b",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3eJ6joOkSjsYidfF6y5BJWuxMT3ZvDR0oCIkO",
+    "altText": "Option B: ellipse tilted about 30 degrees to the x-axis, shifted up and right of the origin"
+  },
+  {
+    "id": "ce23s2_q05_c",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3aj1sCAP91tJlwbBznkXSZGYc50PHpNOqysQF",
+    "altText": "Option C: oval shape wider at the bottom than the top, centred at the origin"
+  },
+  {
+    "id": "ce23s2_q05_d",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3IIbSBbrukVd0LqzhcvWUbryTZp5Xf4ixlsJj",
+    "altText": "Option D: egg-shaped curve narrower at the top, centred at the origin"
+  },
+  {
+    "id": "ce23s2_q12",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3C5VyLL1P3iCuHJQGXSdsDtknMvK9gpxL2fT0",
+    "altText": "Four PDF panels: Function 1 symmetric bell, Function 2 right-skewed, Function 3 left-skewed, Function 4 bimodal"
+  },
+  {
+    "id": "ce23s2_q20",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3L6HgvC0W2igj6KDT5Rl0vefr8ut1ySC3Bqz7",
+    "altText": "Canal flowing under a drainage channel carried in a trough on piers"
+  },
+  {
+    "id": "ce23s2_q26",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3z8Ca5KT8WMr6vSaxi1AOgCKbspfNuETDdUVG",
+    "altText": "Square rigid frame ABCD with horizontal forces P at midpoints E and G of AB and CD"
+  },
+  {
+    "id": "ce23s2_q33",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3JYhuFVpuaXPHNR20GxoDOIQmgfvy7CblcBrs",
+    "altText": "Open manometer with oil as Fluid A and mercury as Fluid B, 25 cm and 75 cm columns"
+  },
+  {
+    "id": "ce23s2_q39",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3iuJDmr87JnhGEjtUOR6fwurLPMBdieWZ4gF3",
+    "altText": "Triangular element PQR under biaxial stress with 120 MPa normal and 70 MPa shear stress on the inclined face"
+  },
+  {
+    "id": "ce23s2_q40",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3h6e3fmFOD9RHUV2I4MmpCSli5daYbN3coBvs",
+    "altText": "Two plates joined by two fillet welds, plate widths 100 mm and 150 mm, tension P"
+  },
+  {
+    "id": "ce23s2_q41",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3zwGaUt6T8WMr6vSaxi1AOgCKbspfNuETDdUV",
+    "altText": "Stress path from O to P at 45 degrees in the q-p plane, and soil element with vertical and horizontal stresses"
+  },
+  {
+    "id": "ce23s2_q42",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3g7cLiUH25empFOstWNkGB7P1rSjJKThXfuoC",
+    "altText": "Vertical retaining wall with inclined backfill and a failure plane"
+  },
+  {
+    "id": "ce23s2_q42_a",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3zgtn3JT8WMr6vSaxi1AOgCKbspfNuETDdUVG",
+    "altText": "Option A: force polygon P, W, R, C with W vertical and a right-angled corner"
+  },
+  {
+    "id": "ce23s2_q42_b",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3uo9viJZonlZs3cwBd4NALvItGmPYiJb9kFSg",
+    "altText": "Option B: force polygon P, W, R, C forming a parallelogram with W vertical"
+  },
+  {
+    "id": "ce23s2_q42_c",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3gsOdtBH25empFOstWNkGB7P1rSjJKThXfuoC",
+    "altText": "Option C: force polygon P, W, R, C in which P is long and nearly horizontal"
+  },
+  {
+    "id": "ce23s2_q42_d",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3w9fMOti7gLt38NirKEjZaFUOc1plueknfvPC",
+    "altText": "Option D: force polygon P, W, R, C in which P is inclined and W is vertical"
+  },
+  {
+    "id": "ce23s2_q43",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3oB3uv7XbclhfmMjGS4vrkTOBNJd6s95zQKAE",
+    "altText": "Compound channel section with main channel width Bm, flood plain widths Bf and depths y and ym"
+  },
+  {
+    "id": "ce23s2_q50",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3kjIaMc5VXvWOZloy40jF3id6x2DeMaCwgJYR",
+    "altText": "Time-space diagram of traffic stopping and restarting, with regions P, Q and R"
+  },
+  {
+    "id": "ce23s2_q53",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3fGWSmQcdjS6xWRhksTa8EICqYGXJmZcO0grp",
+    "altText": "Beam PQ with a 500 N inclined load, a 200 N upward load and a 100 N horizontal load on a 0.5 m arm"
+  },
+  {
+    "id": "ce23s2_q54",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3yh1oFV6rRzD9Ug5bTtXCOkN7EaK6mWilpYSh",
+    "altText": "Frame with fixed supports A and D and beams GB and CH carrying uniformly distributed load w"
+  },
+  {
+    "id": "ce23s2_q55",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3cB5Z4w29ZmXfMQ1VN3ev8ro6RUqaCBOLnwKI",
+    "altText": "Cantilever section 300 mm by 600 mm with three 28 mm bars, stress block and force diagram"
+  },
+  {
+    "id": "ce23s2_q57",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3Xl1QmBxaXqdp0ZSubI3kMLxhwEHgO71An8Yo",
+    "altText": "Frame with vertical member RS and horizontal member PQ, 10 N load at Q"
+  },
+  {
+    "id": "ce23s2_q60",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3nBocWa2LLV2Ai4Shk3X8NOZz7omuwPE5pFfB",
+    "altText": "Two soil samples between water levels with 10 kPa surcharge and heads at 4, 3, 2, 1 and 0 m"
+  },
+  {
+    "id": "ce23s2_q62",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3h831H5FOD9RHUV2I4MmpCSli5daYbN3coBvs",
+    "altText": "Catchment circle with rain gauge G1 at the centre and gauges G2 to G5 on the boundary"
+  },
+  {
+    "id": "ce23s2_q65",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3TVtD8abCJZpfiyxzHRrbgL9AavOKjN75QqIl",
+    "altText": "Seven river segments R1 to R7 with inflows and outflows at two junctions"
   },
   {
     "id": "ce24s1_q08",
