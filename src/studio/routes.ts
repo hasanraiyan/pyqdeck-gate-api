@@ -290,7 +290,7 @@ export function createStudioRouter(): Router {
       const python = await execFileAsync('python', ['--version'])
         .then((r) => ({ ok: true, version: `${r.stdout}${r.stderr}`.trim() }))
         .catch((err: Error) => ({ ok: false, version: err.message }));
-      const modelPath = process.env.DIAGRAM_MODEL_PATH ?? 'D:/model/best.pt';
+      const modelPath = process.env.DIAGRAM_MODEL_PATH ?? 'models/best.pt';
       const model = { path: modelPath, exists: existsSync(modelPath) };
       const script = {
         path: path.join(REPO_ROOT, 'scripts', 'detect_diagrams.py'),

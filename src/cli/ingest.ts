@@ -86,7 +86,7 @@ export async function ingestPdf(
   const runDetect = opts.detect ?? true;
   const runCrop = opts.crop ?? true;
   const cropPadding = Math.max(0, Math.round(opts.padding ?? 15));
-  const modelPath = opts.model ?? process.env.DIAGRAM_MODEL_PATH ?? 'D:/model/best.pt';
+  const modelPath = opts.model ?? process.env.DIAGRAM_MODEL_PATH ?? 'models/best.pt';
 
   // Extract all native text in one pass
   const nativeTexts = await pdfText(localFile, opts.pages);
