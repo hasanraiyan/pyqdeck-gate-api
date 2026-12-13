@@ -1071,6 +1071,111 @@
     "altText": "Horizontal flow apparatus with Soil 1 (k1, L1) and Soil 2 (k2, L2) under head difference delta h"
   },
   {
+    "id": "ce25s2_q04",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3CnbokN1P3iCuHJQGXSdsDtknMvK9gpxL2fT0",
+    "altText": "4x4 grid with letters N, U, F, (i) and H, L, (ii), O and numbers 21, 14, 9, 6 and 12, (iv), 15, (iii)"
+  },
+  {
+    "id": "ce25s2_q05_a",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3eJR4WaSjsYidfF6y5BJWuxMT3ZvDR0oCIkOE",
+    "altText": "Pie chart showing V 10%, R 20%, Y 30%, G 40%"
+  },
+  {
+    "id": "ce25s2_q05_b",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3yrFK5jr6rRzD9Ug5bTtXCOkN7EaK6mWilpYS",
+    "altText": "Pie chart showing V 40%, R 10%, Y 20%, G 30%"
+  },
+  {
+    "id": "ce25s2_q05_c",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3AHOgPIef76jL5GzA9VPQlruMqhct2d3an0BH",
+    "altText": "Pie chart showing V 30%, R 40%, Y 10%, G 20%"
+  },
+  {
+    "id": "ce25s2_q05_d",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3aqww2bcP91tJlwbBznkXSZGYc50PHpNOqysQ",
+    "altText": "Pie chart showing V 20%, R 30%, Y 40%, G 10%"
+  },
+  {
+    "id": "ce25s2_q07",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3XiJzSgaXqdp0ZSubI3kMLxhwEHgO71An8Yor",
+    "altText": "Circular clock face with letters O, P, Q, R, S, T, U, V, W, X, Y, Z arranged clockwise"
+  },
+  {
+    "id": "ce25s2_q10",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt38EAmGUOnipx4HMjIKskdZ6eyB9obUJOvtXm5",
+    "altText": "Triangle PQR representing three villages with PQ = 13 km, QR = 14 km, RP = 15 km"
+  },
+  {
+    "id": "ce25s2_q14",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3IYz1ZirukVd0LqzhcvWUbryTZp5Xf4ixlsJj",
+    "altText": "Pin-jointed truss A through P of span 36 m and height 6 m supported at A and P"
+  },
+  {
+    "id": "ce25s2_q14_a",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3yrHRLZ36rRzD9Ug5bTtXCOkN7EaK6mWilpYS",
+    "altText": "Influence line diagram peaking at +1.33 at D between A and P"
+  },
+  {
+    "id": "ce25s2_q14_b",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3MF50n6ynfhaGxtr2Rud6pODBHwyEmjIoJASz",
+    "altText": "Influence line diagram peaking at +1.33 at G between A and P"
+  },
+  {
+    "id": "ce25s2_q14_c",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3PQE4YZlcE2i03zZyfkJ5LpFUso1HT4qj8YQA",
+    "altText": "Influence line diagram peaking at +1.33 at I between A and P"
+  },
+  {
+    "id": "ce25s2_q14_d",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3civGs529ZmXfMQ1VN3ev8ro6RUqaCBOLnwKI",
+    "altText": "Influence line diagram with +1.33 at G and -1.33 at I between A and P"
+  },
+  {
+    "id": "ce25s2_q33",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3Oe31PdQd0f5jcep8R6K2BEsHu3UzSWqmLxgh",
+    "altText": "Series pipe system with Pipe-A (D=2m, L=100m, f=0.01) and Pipe-B (D=1m, L=200m, f=0.01) from water tank"
+  },
+  {
+    "id": "ce25s2_q38",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3MIYHTGgynfhaGxtr2Rud6pODBHwyEmjIoJAS",
+    "altText": "Propped cantilever beam AB of length L fixed at A and roller supported at B with clockwise moment M at B"
+  },
+  {
+    "id": "ce25s2_q39",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3jBe0rgNpRi9UunTWlOVygKXkz4YfmxjwqZIP",
+    "altText": "Two plane stress elements: uniaxial tension 3 sigma_0 along x, and rotated 45 degrees with tension 3 sigma_0"
+  },
+  {
+    "id": "ce25s2_q46",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3mONFmrk0YglGoQFVsNJqpm5nPBhLukK4CtHf",
+    "altText": "Pin-jointed truss A through M supported at L and M with 60 kN downward load at B"
+  },
+  {
+    "id": "ce25s2_q52",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3tOIadXnVGOQLYxsNe7WC5R293hfgHn4zrUZk",
+    "altText": "Steel beam BDF of 4 m span supported by three 1 m vertical rods AB (12mm), CD (30mm), EF (12mm) under 6.25 kN/m UDL"
+  },
+  {
+    "id": "ce25s2_q53",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3lWtJxwqKRb9oBPLa2CiMpf7vq3tlUeH1kEjF",
+    "altText": "PERT/CPM network diagram with nodes 1 to 5 and activities A(3d), B(5d), C(5d), D(2d), E(4d), F(8d)"
+  },
+  {
+    "id": "ce25s2_q55",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3roACCeuq2U4byPEegR3GhcWZFadCf1Y6ztsD",
+    "altText": "Canal bank slope profile ABCDEA with slip circle radius R=14m, centroid P, and 2.5m deep tension crack DE"
+  },
+  {
+    "id": "ce25s2_q57",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3OG4PLvBQd0f5jcep8R6K2BEsHu3UzSWqmLxg",
+    "altText": "4x4 square group pile of 20 m length in clay with centre-to-centre spacing s"
+  },
+  {
+    "id": "ce25s2_q60",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3yUqOrd6rRzD9Ug5bTtXCOkN7EaK6mWilpYSh",
+    "altText": "Bent gate hinged at P holding water to depth h with 4 m vertical and 3 m horizontal offset"
+  },
+  {
     "id": "ce26s1_q02",
     "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3Xllj0WzaXqdp0ZSubI3kMLxhwEHgO71An8Yo",
     "altText": "Incomplete oval and two triangles with missing center region (?) and four candidate pieces P, Q, R, S"
