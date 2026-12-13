@@ -1,0 +1,74 @@
+{
+  "name": "pyqdeck-diagram-detector",
+  "version": "1.0.0",
+  "project": "PYQDeck GATE",
+  "task": "object-detection",
+  "architecture": {
+    "family": "YOLOv8",
+    "variant": "yolov8n",
+    "base_checkpoint": "yolov8n.pt",
+    "layers": 130,
+    "parameters": 3138003,
+    "gflops": 8.7,
+    "input_size": 640,
+    "channels": 3
+  },
+  "classes": {
+    "0": "diagram-detect-in-gate-paper"
+  },
+  "num_classes": 1,
+  "framework": {
+    "library": "ultralytics",
+    "ultralytics_version_trained": "8.4.188",
+    "ultralytics_version_tested": "8.4.188",
+    "torch_version_tested": "2.8.0+cpu"
+  },
+  "checkpoint": {
+    "filename": "best.pt",
+    "size_bytes": 6506538,
+    "sha256": "418A962E74A361DE4BBD371B5E16CFA44A3210EC6D99C00D790271AE0ED8905B",
+    "trained_at_utc": "2026-10-25T12:38:25.717745+00:00",
+    "checkpoint_license_metadata": "AGPL-3.0 (https://ultralytics.com/license)"
+  },
+  "training": {
+    "epochs_configured": 50,
+    "best_epoch_by_fitness": 41,
+    "batch_size": 16,
+    "imgsz": 640,
+    "optimizer": "AdamW",
+    "lr0": 0.002,
+    "lrf": 0.01,
+    "seed": 42,
+    "amp": true
+  },
+  "validation_metrics_best_checkpoint": {
+    "epoch": 41,
+    "precision": 0.92816,
+    "recall": 0.92306,
+    "mAP50": 0.96389,
+    "mAP50_95": 0.72493,
+    "val_box_loss": 0.97361,
+    "val_cls_loss": 0.70141,
+    "val_dfl_loss": 1.16446
+  },
+  "validation_metrics_final_epoch": {
+    "epoch": 50,
+    "precision": 0.90763,
+    "recall": 0.96429,
+    "mAP50": 0.95863,
+    "mAP50_95": 0.72152
+  },
+  "cpu_benchmark_synthetic_pages": {
+    "hardware": "CPU (torch 2.8.0+cpu, CUDA unavailable)",
+    "image_resolution": "1190x1684",
+    "conf_threshold": 0.25,
+    "mean_latency_ms": 129.01,
+    "per_image_mean_ms": {
+      "engineering_diagram.png": 140.28,
+      "circuit_diagram.png": 134.45,
+      "graph_plot.png": 113.72,
+      "flowchart.png": 135.95,
+      "text_only_negative.png": 120.67
+    }
+  }
+}

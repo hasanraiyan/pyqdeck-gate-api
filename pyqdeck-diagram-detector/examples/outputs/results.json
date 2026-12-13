@@ -1,0 +1,161 @@
+[
+  {
+    "file": "engineering_diagram.png",
+    "width": 1190,
+    "height": 1684,
+    "detections_count": 1,
+    "detections": [
+      {
+        "index": 1,
+        "class_id": 0,
+        "class": "diagram-detect-in-gate-paper",
+        "conf": 0.8956,
+        "box": [
+          146.2,
+          273.5,
+          1061.9,
+          642.8
+        ]
+      }
+    ],
+    "cpu_latency_ms": {
+      "mean": 140.28,
+      "min": 118.12,
+      "max": 169.12,
+      "runs": [
+        118.12,
+        142.61,
+        169.12,
+        125.38,
+        146.18
+      ]
+    }
+  },
+  {
+    "file": "circuit_diagram.png",
+    "width": 1190,
+    "height": 1684,
+    "detections_count": 1,
+    "detections": [
+      {
+        "index": 1,
+        "class_id": 0,
+        "class": "diagram-detect-in-gate-paper",
+        "conf": 0.7961,
+        "box": [
+          179.6,
+          261.3,
+          970.6,
+          647.2
+        ]
+      }
+    ],
+    "cpu_latency_ms": {
+      "mean": 134.45,
+      "min": 103.28,
+      "max": 225.81,
+      "runs": [
+        123.74,
+        225.81,
+        110.42,
+        109.01,
+        103.28
+      ]
+    }
+  },
+  {
+    "file": "graph_plot.png",
+    "width": 1190,
+    "height": 1684,
+    "detections_count": 1,
+    "detections": [
+      {
+        "index": 1,
+        "class_id": 0,
+        "class": "diagram-detect-in-gate-paper",
+        "conf": 0.5914,
+        "box": [
+          126.5,
+          282.6,
+          1039.3,
+          872.3
+        ]
+      }
+    ],
+    "cpu_latency_ms": {
+      "mean": 113.72,
+      "min": 109.77,
+      "max": 120.26,
+      "runs": [
+        109.77,
+        120.26,
+        111.57,
+        115.88,
+        111.13
+      ]
+    }
+  },
+  {
+    "file": "flowchart.png",
+    "width": 1190,
+    "height": 1684,
+    "detections_count": 2,
+    "detections": [
+      {
+        "index": 1,
+        "class_id": 0,
+        "class": "diagram-detect-in-gate-paper",
+        "conf": 0.5087,
+        "box": [
+          295.7,
+          232.0,
+          1190.0,
+          839.1
+        ]
+      },
+      {
+        "index": 2,
+        "class_id": 0,
+        "class": "diagram-detect-in-gate-paper",
+        "conf": 0.4357,
+        "box": [
+          307.8,
+          188.9,
+          1061.7,
+          820.4
+        ]
+      }
+    ],
+    "cpu_latency_ms": {
+      "mean": 135.95,
+      "min": 113.0,
+      "max": 162.18,
+      "runs": [
+        113.0,
+        134.54,
+        120.31,
+        149.69,
+        162.18
+      ]
+    }
+  },
+  {
+    "file": "text_only_negative.png",
+    "width": 1190,
+    "height": 1684,
+    "detections_count": 0,
+    "detections": [],
+    "cpu_latency_ms": {
+      "mean": 120.67,
+      "min": 108.9,
+      "max": 141.74,
+      "runs": [
+        113.81,
+        113.22,
+        108.9,
+        125.69,
+        141.74
+      ]
+    }
+  }
+]
