@@ -931,6 +931,146 @@
     "altText": "Digital circuit: the input goes directly to one NAND gate and through a NOT gate to a second NAND gate; the two NAND gates are cross-coupled, and the output is taken at the first NAND gate"
   },
   {
+    "id": "ce24s1_q08",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3LgRUB10W2igj6KDT5Rl0vefr8ut1ySC3Bqz7",
+    "altText": "Bar and scatter chart comparing Installed Capacity (MW) and Electricity Generation (MWh) of T1, T2, T3, T4"
+  },
+  {
+    "id": "ce24s1_q09",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt35mTaWWRCOqpPjlcFVGszdWQib06RvDnUYfuN",
+    "altText": "4x4 grid with numbers and crosses in the first three columns"
+  },
+  {
+    "id": "ce24s1_q17",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3QC3nwYWmgkLKfpuyOQJHU5Cs6wntWhGFjRo9",
+    "altText": "Cantilever RC beam formwork with shores S1 to S5"
+  },
+  {
+    "id": "ce24s1_q33",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3BDBDokhj7OavTILinQchsm6Gtd2f89rkx13F",
+    "altText": "Plane frame A-I with fixed support at A, hinge at F, and roller at I"
+  },
+  {
+    "id": "ce24s1_q38",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3oSNwdLXbclhfmMjGS4vrkTOBNJd6s95zQKAE",
+    "altText": "Four plane stress elements (P)-(S) and four Mohr's circles (I)-(IV)"
+  },
+  {
+    "id": "ce24s1_q39",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3nn5SC1LLV2Ai4Shk3X8NOZz7omuwPE5pFfB0",
+    "altText": "Beam ABC with UDL q between A and B and internal hinge"
+  },
+  {
+    "id": "ce24s1_q40",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3aJqWW1P91tJlwbBznkXSZGYc50PHpNOqysQF",
+    "altText": "Stepped circular shaft PQR fixed at P and R with torque T at Q"
+  },
+  {
+    "id": "ce24s1_q49",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3y7rBXC6rRzD9Ug5bTtXCOkN7EaK6mWilpYSh",
+    "altText": "13-joint 22-member plane truss A-M with loads at B and H"
+  },
+  {
+    "id": "ce24s1_q50",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3fW0Z7NcdjS6xWRhksTa8EICqYGXJmZcO0grp",
+    "altText": "Inverted T-shaped concrete beam cross-section showing kern point"
+  },
+  {
+    "id": "ce24s1_q57",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3OqRxeqQd0f5jcep8R6K2BEsHu3UzSWqmLxgh",
+    "altText": "Round bottom triangular canal section with 1.5H:1V side slopes"
+  },
+  {
+    "id": "ce24s1_q59",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3B7vylcZhj7OavTILinQchsm6Gtd2f89rkx13",
+    "altText": "Closed tank with water and oil connected to overhead water reservoir"
+  },
+  {
+    "id": "ce24s1_q63",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3fGO2BJcdjS6xWRhksTa8EICqYGXJmZcO0grp",
+    "altText": "Time-space trajectories of six vehicles (1) to (6)"
+  },
+  {
+    "id": "ce24s2_q07",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3tYvGWlnVGOQLYxsNe7WC5R293hfgHn4zrUZk",
+    "altText": "Seven identical cylindrical chalk-sticks arranged tightly inside a cylindrical container"
+  },
+  {
+    "id": "ce24s2_q08",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3kocfsqT5VXvWOZloy40jF3id6x2DeMaCwgJY",
+    "altText": "Plot of mortality risk of cardiovascular disease versus steps per day"
+  },
+  {
+    "id": "ce24s2_q09",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3jyHUFpkNpRi9UunTWlOVygKXkz4YfmxjwqZI",
+    "altText": "Isometric cube assembly Figure A with viewing directions X and Y, and planar view Figure B"
+  },
+  {
+    "id": "ce24s2_q09_a",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3PRAESolcE2i03zZyfkJ5LpFUso1HT4qj8YQA",
+    "altText": "Planar view option A"
+  },
+  {
+    "id": "ce24s2_q09_b",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3qX5xTZfNVOC0zrewJvuSERP9L62GlY4KAayn",
+    "altText": "Planar view option B"
+  },
+  {
+    "id": "ce24s2_q09_c",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3J6OicypuaXPHNR20GxoDOIQmgfvy7CblcBrs",
+    "altText": "Planar view option C"
+  },
+  {
+    "id": "ce24s2_q09_d",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt38WNzmoPOnipx4HMjIKskdZ6eyB9obUJOvtXm",
+    "altText": "Planar view option D"
+  },
+  {
+    "id": "ce24s2_q16",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3lQitJIqKRb9oBPLa2CiMpf7vq3tlUeH1kEjF",
+    "altText": "Rigid beam PQ resting on vertical linear springs KP and KQ"
+  },
+  {
+    "id": "ce24s2_q18",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3lka6QgqKRb9oBPLa2CiMpf7vq3tlUeH1kEjF",
+    "altText": "Thin-walled section with points P, Q, R on X-X axis and S at top flange"
+  },
+  {
+    "id": "ce24s2_q22",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3JNHKquypuaXPHNR20GxoDOIQmgfvy7CblcBr",
+    "altText": "Contact pressure distribution under a footing"
+  },
+  {
+    "id": "ce24s2_q24",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt36SBMT4INOaxWdHLIFk5yA8nQczeDw79qpUMK",
+    "altText": "Plot of shear stress versus velocity gradient for fluids P, Q, R, S, and T"
+  },
+  {
+    "id": "ce24s2_q33",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3kI4ut45VXvWOZloy40jF3id6x2DeMaCwgJYR",
+    "altText": "Steel angle section 15 cm by 12 cm by 3 cm with centroidal axis X-X"
+  },
+  {
+    "id": "ce24s2_q37",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3lDsSKIqKRb9oBPLa2CiMpf7vq3tlUeH1kEjF",
+    "altText": "Simply supported beam with spring k and mass m at midspan"
+  },
+  {
+    "id": "ce24s2_q49",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3CTiWcw31P3iCuHJQGXSdsDtknMvK9gpxL2fT",
+    "altText": "6 m cantilever beam PQR with UDL 5 kN/m on segment QR"
+  },
+  {
+    "id": "ce24s2_q50",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3uKDYePVZonlZs3cwBd4NALvItGmPYiJb9kFS",
+    "altText": "Horizontal beam PQRS with fixed support P, internal hinge Q, and pin support R"
+  },
+  {
+    "id": "ce24s2_q51",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3NCxjhNMlz9UvQ3EHkm1oN0rAT74DRXJ8bKSj",
+    "altText": "Concrete column section 300 mm by 500 mm and linear strain distribution"
+  },
+  {
     "id": "ce25s1_q05",
     "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt38WV5ADsOnipx4HMjIKskdZ6eyB9obUJOvtXm",
     "altText": "Three circles I, II, III with shaded sectors rotating and expanding in sequence leading to IV (?)"
