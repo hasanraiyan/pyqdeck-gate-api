@@ -931,6 +931,101 @@
     "altText": "Digital circuit: the input goes directly to one NAND gate and through a NOT gate to a second NAND gate; the two NAND gates are cross-coupled, and the output is taken at the first NAND gate"
   },
   {
+    "id": "ce23s1_q03",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3e8ghVgSjsYidfF6y5BJWuxMT3ZvDR0oCIkOE",
+    "altText": "Regular hexagon PQRSTV with circle centered at V passing through P and shaded intersection"
+  },
+  {
+    "id": "ce23s1_q05",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt36KP10SINOaxWdHLIFk5yA8nQczeDw79qpUMK",
+    "altText": "Grid of 20 unit squares with black squares and labeled white squares a through k"
+  },
+  {
+    "id": "ce23s1_q07",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3q2OKAVfNVOC0zrewJvuSERP9L62GlY4KAayn",
+    "altText": "Symmetric bimodal probability mass function P(x) versus x"
+  },
+  {
+    "id": "ce23s1_q10",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3MCh7phynfhaGxtr2Rud6pODBHwyEmjIoJASz",
+    "altText": "4 cm square with top semicircle and two bottom circular arcs of radius 2 cm"
+  },
+  {
+    "id": "ce23s1_q12",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3CT3TMjR1P3iCuHJQGXSdsDtknMvK9gpxL2fT",
+    "altText": "Stepped square-section hanger loaded by 100 kN, 100 kN, and 50 kN point loads"
+  },
+  {
+    "id": "ce23s1_q18",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3f9CkOvOcdjS6xWRhksTa8EICqYGXJmZcO0gr",
+    "altText": "Slope face and potential failure plane with soil sample locations I, II, and III"
+  },
+  {
+    "id": "ce23s1_q26",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3vNvpYzmBozHjNdfUqyJIihOQwCGpTbZ84mt9",
+    "altText": "Three structures: beam with internal hinges (I) and two pin-jointed trusses (II and III)"
+  },
+  {
+    "id": "ce23s1_q31",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3PpA3uglcE2i03zZyfkJ5LpFUso1HT4qj8YQA",
+    "altText": "Fillet-welded lap joint with 75 mm and 50 mm weld dimensions under axial load P"
+  },
+  {
+    "id": "ce23s1_q36",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3N6ZJ0RPMlz9UvQ3EHkm1oN0rAT74DRXJ8bKS",
+    "altText": "Convex function f(x) and its piecewise linear trapezoidal approximation between xl and xu"
+  },
+  {
+    "id": "ce23s1_q38",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3SpUUgBp4Z8wU0KfPy6DiaXh3BNCSdrzH1o5q",
+    "altText": "Cruciform steel beam cross-section with arm width b and arm length b"
+  },
+  {
+    "id": "ce23s1_q39",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3YfpwcTKjIsiEeB2SMz1OkJVmoAQa9b5cUhNW",
+    "altText": "Pin-jointed truss Q-R-S-T-D-C-B carrying vertical load P at joint T"
+  },
+  {
+    "id": "ce23s1_q43",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3hTpnzlFOD9RHUV2I4MmpCSli5daYbN3coBvs",
+    "altText": "Wide rectangular channel bed slope changing from 0.0001 to 0.0009 at point P"
+  },
+  {
+    "id": "ce23s1_q46",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3ICojderukVd0LqzhcvWUbryTZp5Xf4ixlsJj",
+    "altText": "Linear speed-density plots for Road A and Road B"
+  },
+  {
+    "id": "ce23s1_q49",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3M9xBm7ynfhaGxtr2Rud6pODBHwyEmjIoJASz",
+    "altText": "Simply supported beam AB of length 3L with two external moments M at one-third spans"
+  },
+  {
+    "id": "ce23s1_q53",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3HB1TRlUS2NFBfUX79QrZLVzAlk15dJiwjycb",
+    "altText": "Infinitesimal stress element with 6 N/mm2, 3 N/mm2, 5 N/mm2, and 4 N/mm2 stresses at 45 degrees"
+  },
+  {
+    "id": "ce23s1_q54",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3vDrcYkmBozHjNdfUqyJIihOQwCGpTbZ84mt9",
+    "altText": "Idealised bridge truss U0-U6 and L1-L5 of span 18 m and depth 3 m with 20 kN loads"
+  },
+  {
+    "id": "ce23s1_q55",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt31ywmkizk4nUWCIMwVN3zxdfOKyeqBvA7lP6m",
+    "altText": "T-shaped girder cross-section symmetric about Y-Y with 40 cm flange and 50 cm web"
+  },
+  {
+    "id": "ce23s1_q57",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3wOSUOH0i7gLt38NirKEjZaFUOc1plueknfvP",
+    "altText": "Smooth vertical retaining wall supporting two soil layers under 20 kPa surcharge"
+  },
+  {
+    "id": "ce23s1_q59",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3fHK1IicdjS6xWRhksTa8EICqYGXJmZcO0grp",
+    "altText": "Trapezoidal rainfall hyetograph over 12 hours peaking at 20 mm/hour"
+  },
+  {
     "id": "ce24s1_q08",
     "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3LgRUB10W2igj6KDT5Rl0vefr8ut1ySC3Bqz7",
     "altText": "Bar and scatter chart comparing Installed Capacity (MW) and Electricity Generation (MWh) of T1, T2, T3, T4"
