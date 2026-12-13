@@ -931,6 +931,132 @@
     "altText": "Digital circuit: the input goes directly to one NAND gate and through a NOT gate to a second NAND gate; the two NAND gates are cross-coupled, and the output is taken at the first NAND gate"
   },
   {
+    "id": "ce2022s1_q05",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3pysp7FjPi2qgy6DBsNfrb90jTe3FwuK8V5CY",
+    "width": 485,
+    "height": 470,
+    "altText": "Circle with centre R. Tangents PQ and ZV. Squares PXWR on tangent PR, RUVZ on tangent RZ, SPQT on segment PT."
+  },
+  {
+    "id": "ce2022s1_q08",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3zt2vcAT8WMr6vSaxi1AOgCKbspfNuETDdUVG",
+    "width": 455,
+    "height": 435,
+    "altText": "Bar chart: marks 3 to 9 on x-axis with frequencies 3, 9, 11, 7, 14, 2, 4."
+  },
+  {
+    "id": "ce2022s1_q09",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3cLFFoe29ZmXfMQ1VN3ev8ro6RUqaCBOLnwKI",
+    "width": 780,
+    "height": 390,
+    "altText": "Left: 5x5 grid with shaded squares, person at P2. Right: example of the allowed step positions marked X around position Y."
+  },
+  {
+    "id": "ce2022s1_q10",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3A1U1dRef76jL5GzA9VPQlruMqhct2d3an0BH",
+    "width": 175,
+    "height": 148,
+    "altText": "Cube with black top face, grey right face, and white front face with a vertical line."
+  },
+  {
+    "id": "ce2022s1_q10_a",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3f910TshcdjS6xWRhksTa8EICqYGXJmZcO0gr",
+    "width": 246,
+    "height": 182,
+    "altText": "Option A net: two blank squares on top, then a line square with a black square and a blank square to its right, and a grey square below the line square."
+  },
+  {
+    "id": "ce2022s1_q10_b",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3ko9HgSF5VXvWOZloy40jF3id6x2DeMaCwgJY",
+    "width": 228,
+    "height": 165,
+    "altText": "Option B net: two blank squares on top, a line square with a black square to its right, and a grey square with a blank square to its right below."
+  },
+  {
+    "id": "ce2022s1_q10_c",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3OGswvthQd0f5jcep8R6K2BEsHu3UzSWqmLxg",
+    "width": 229,
+    "height": 115,
+    "altText": "Option C net: a grey square and a blank square above a row of four squares; the second square has a line and the third is black."
+  },
+  {
+    "id": "ce2022s1_q10_d",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3YybRPrKjIsiEeB2SMz1OkJVmoAQa9b5cUhNW",
+    "width": 228,
+    "height": 165,
+    "altText": "Option D net: a black square, a minus square and a plus square in one row with blank squares above and right, and a grey square below the minus square."
+  },
+  {
+    "id": "ce2022s1_q16",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3eJZgDYNSjsYidfF6y5BJWuxMT3ZvDR0oCIkO",
+    "width": 700,
+    "height": 442,
+    "altText": "Thin-walled cross-section: horizontal flange with H at (-2a, 3a) and K at (a, 3a), and a vertical web of height 3a down to J(0, 0), with the y and x axes shown."
+  },
+  {
+    "id": "ce2022s1_q37",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt308CoJ5BqKAc46gzZJibeVE31tWXymkloQN07",
+    "width": 675,
+    "height": 300,
+    "altText": "Semicircular bar of radius R fixed at G, horizontal load P applied at H, point Q at angle theta above the horizontal diameter HO."
+  },
+  {
+    "id": "ce2022s1_q38",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3QJfqveWmgkLKfpuyOQJHU5Cs6wntWhGFjRo9",
+    "width": 675,
+    "height": 340,
+    "altText": "Angle section ISA 100x100x10 welded to a 15 mm thick gusset plate with fillet welds L1 on the upper edge and L2 on the lower edge, 5 mm weld, plus a side view showing the centroid offset C_yy."
+  },
+  {
+    "id": "ce2022s1_q44",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3eFcXW8SjsYidfF6y5BJWuxMT3ZvDR0oCIkOE",
+    "width": 510,
+    "height": 395,
+    "altText": "Greenshields fundamental speed-flow diagram: speed on the vertical axis, flow on the horizontal axis, with points S at zero flow on the speed axis, R, Q at maximum flow, and P at zero speed on the flow axis."
+  },
+  {
+    "id": "ce2022s1_q46",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3wyFOxei7gLt38NirKEjZaFUOc1plueknfvPC",
+    "width": 445,
+    "height": 412,
+    "altText": "Rectangular body 1 m wide and 2 m high with a horizontal force P applied at the top right corner."
+  },
+  {
+    "id": "ce2022s1_q50",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3Xzb5tXaXqdp0ZSubI3kMLxhwEHgO71An8Yor",
+    "width": 620,
+    "height": 418,
+    "altText": "Plane truss with joints A (roller) and J (hinged) at the bottom, vertical members AB, BC, DE, FH, GJ; top chord C-D-E-G-I; inclined members BD, BE, FG, FJ, GH; force P acts downward at E; a = 2 m, b = 3 m."
+  },
+  {
+    "id": "ce2022s1_q51",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3IdI69jrukVd0LqzhcvWUbryTZp5Xf4ixlsJj",
+    "width": 384,
+    "height": 440,
+    "altText": "Plane frame: vertical member HF of 5 m fixed at H, and two inclined members FK and FG of 4 m height with 3 m horizontal span each, fixed at K and G, all meeting at joint F with a counter-clockwise moment M applied there."
+  },
+  {
+    "id": "ce2022s1_q52",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3JZuPIypuaXPHNR20GxoDOIQmgfvy7CblcBrs",
+    "width": 550,
+    "height": 230,
+    "altText": "Simply supported beam PQ with a hinge at P and a roller at Q; point R is 1 m from P and 4 m from Q."
+  },
+  {
+    "id": "ce2022s1_q57",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt36MYKy4INOaxWdHLIFk5yA8nQczeDw79qpUMK",
+    "width": 630,
+    "height": 275,
+    "altText": "Two reservoirs joined by two parallel pipes of 20 cm and 10 cm diameter; the water level difference between the reservoirs is 5 m."
+  },
+  {
+    "id": "ce2022s1_q65",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3fGlzFwcdjS6xWRhksTa8EICqYGXJmZcO0grp",
+    "width": 350,
+    "height": 294,
+    "altText": "Dual-wheel assembly: two contacts of width 2a each, load P on each wheel, spacing s between wheel centres and clear distance d between them, depth z below the ground."
+  },
+  {
     "id": "ce23s1_q03",
     "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3e8ghVgSjsYidfF6y5BJWuxMT3ZvDR0oCIkOE",
     "altText": "Regular hexagon PQRSTV with circle centered at V passing through P and shaded intersection"

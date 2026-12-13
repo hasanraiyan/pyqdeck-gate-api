@@ -1,0 +1,23 @@
+{
+  "paper": "CE",
+  "year": 2022,
+  "session": "Set 1",
+  "organisingInstitute": "IIT Kharagpur",
+  "durationMinutes": 180,
+  "totalQuestions": 65,
+  "totalMarks": 100,
+  "documents": [
+    {
+      "kind": "question_paper",
+      "title": "CE 2022 question papers (Set 1 and Set 2)",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/2022/ce_2022.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    },
+    {
+      "kind": "answer_key",
+      "title": "CE 2022 Set 1 answer key",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/ce_2022.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    }
+  ]
+}
