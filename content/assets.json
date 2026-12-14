@@ -931,6 +931,267 @@
     "altText": "Digital circuit: the input goes directly to one NAND gate and through a NOT gate to a second NAND gate; the two NAND gates are cross-coupled, and the output is taken at the first NAND gate"
   },
   {
+    "id": "ce2021s1_q02",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3jXvRFaNpRi9UunTWlOVygKXkz4YfmxjwqZIP",
+    "altText": "X-Y axes with the word TRIANGLE written between them"
+  },
+  {
+    "id": "ce2021s1_q02_a",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3fgjlFScdjS6xWRhksTa8EICqYGXJmZcO0grp",
+    "width": 400,
+    "height": 110,
+    "altText": "Option A: mirrored text"
+  },
+  {
+    "id": "ce2021s1_q02_b",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3l5fEUfqKRb9oBPLa2CiMpf7vq3tlUeH1kEjF",
+    "altText": "Option B: mirrored text"
+  },
+  {
+    "id": "ce2021s1_q02_c",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt36nzqbPINOaxWdHLIFk5yA8nQczeDw79qpUMK",
+    "altText": "Option C: mirrored text"
+  },
+  {
+    "id": "ce2021s1_q02_d",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3N6L7fUtMlz9UvQ3EHkm1oN0rAT74DRXJ8bKS",
+    "width": 370,
+    "height": 90,
+    "altText": "Option D: mirrored text"
+  },
+  {
+    "id": "ce2021s1_q04",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3azbg6pP91tJlwbBznkXSZGYc50PHpNOqysQF",
+    "width": 560,
+    "height": 378,
+    "altText": "Propped cantilever beam EF fixed at E and roller supported at F, with a unit moving load and the sign convention for positive shear force"
+  },
+  {
+    "id": "ce2021s1_q04_a",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3BeEuTShj7OavTILinQchsm6Gtd2f89rkx13F",
+    "width": 438,
+    "height": 140,
+    "altText": "Option A: influence line diagram for shear force at G"
+  },
+  {
+    "id": "ce2021s1_q04_b",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3cgr78629ZmXfMQ1VN3ev8ro6RUqaCBOLnwKI",
+    "width": 438,
+    "height": 140,
+    "altText": "Option B: influence line diagram for shear force at G"
+  },
+  {
+    "id": "ce2021s1_q04_c",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3SpgcPp84Z8wU0KfPy6DiaXh3BNCSdrzH1o5q",
+    "width": 438,
+    "height": 143,
+    "altText": "Option C: influence line diagram for shear force at G"
+  },
+  {
+    "id": "ce2021s1_q04_d",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3vt36I8mBozHjNdfUqyJIihOQwCGpTbZ84mt9",
+    "width": 438,
+    "height": 144,
+    "altText": "Option D: influence line diagram for shear force at G"
+  },
+  {
+    "id": "ce2021s1_q08",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3pkwLVIjPi2qgy6DBsNfrb90jTe3FwuK8V5CY",
+    "altText": "Five pointed star PQRST formed by five equal line segments PR, PS, QS, QT and RT, with angle theta at the tip P"
+  },
+  {
+    "id": "ce2021s1_q20",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3lZVdxCqKRb9oBPLa2CiMpf7vq3tlUeH1kEjF",
+    "width": 690,
+    "height": 428,
+    "altText": "Stress element in x-y axes with sigma_xx = 40 MPa, sigma_yy = 35.6 MPa and rotated axes X-Y at angle theta, with 30 degree plane and stresses sigma_XX = 120 MPa and sigma_XY = 50 MPa"
+  },
+  {
+    "id": "ce2021s1_q21",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3B7loMoWhj7OavTILinQchsm6Gtd2f89rkx13",
+    "width": 710,
+    "height": 260,
+    "altText": "Simply supported beam of span L with x-y axes at the left support, showing the deflected shape y = x^2 - xL as a dashed curve"
+  },
+  {
+    "id": "ce2021s1_q22",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt35nbjpzRCOqpPjlcFVGszdWQib06RvDnUYfuN",
+    "width": 605,
+    "height": 346,
+    "altText": "Square truss EFGH of side L, pinned at E and roller supported at H, with diagonal FH, horizontal forces P at F pointing left and P at G pointing right"
+  },
+  {
+    "id": "ce2021s1_q24",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3aBRHdWP91tJlwbBznkXSZGYc50PHpNOqysQF",
+    "width": 773,
+    "height": 472,
+    "altText": "Two reservoirs connected through a 5 m thick inclined aquifer of length 2 km, under an aquiclude, with Reservoir 1 water level 30 m and Reservoir 2 water level 10 m above the datum"
+  },
+  {
+    "id": "ce2021s1_q29",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt30pSE3SBqKAc46gzZJibeVE31tWXymkloQN07",
+    "width": 700,
+    "height": 392,
+    "altText": "Wedge M with 30 degree angle pushed by horizontal force P, carrying block N loaded by vertical force Q, with Surface 2 having coefficient of friction 0.2 and frictionless Surfaces 1 and 3"
+  },
+  {
+    "id": "ce2021s1_q31",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3hyoYGEFOD9RHUV2I4MmpCSli5daYbN3coBvs",
+    "width": 552,
+    "height": 420,
+    "altText": "Graph of volumetric strain against shear strain: Curve P starts in compression and then expands towards positive volumetric strain, Curve Q stays in compression and levels off"
+  },
+  {
+    "id": "ce2021s1_q38",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt39xE4y9CAP3l2oS1tRcjrhIZJinYK8azF4qNV",
+    "altText": "Truss PQRS with pin at P and roller at S, members PQ, QT, TR, RS, PT and TS of area E,A and member QR of area E,2A, downward load F at T, span 2L with L on each side"
+  },
+  {
+    "id": "ce2021s1_q39",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt38XUg5QOnipx4HMjIKskdZ6eyB9obUJOvtXm5",
+    "altText": "Prismatic cantilever beam PQ of length L with concentrated load P applied at the free end, and the rectangular section x-x' of width b and depth d with a prestressing tendon at depth dc from the top"
+  },
+  {
+    "id": "ce2021s1_q40",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3j3tpo9NpRi9UunTWlOVygKXkz4YfmxjwqZIP",
+    "altText": "Column bracket with six bolts at 40 mm each side of the column centre line and at 30 mm spacing; load P = 60 kN applied 100 mm from the centre line; bolt R is marked on the right side at mid height"
+  },
+  {
+    "id": "ce2021s1_q41",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3OUdehuQd0f5jcep8R6K2BEsHu3UzSWqmLxgh",
+    "altText": "Simply supported beam AC with load P at mid-span B; segment AB of length L/2 has flexural rigidity E,2I and segment BC of length L/2 has E,I"
+  },
+  {
+    "id": "ce2021s1_q42",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3TGLwopbCJZpfiyxzHRrbgL9AavOKjN75QqIl",
+    "altText": "Square plate O-P-Q-R deformed to O-P'-Q'-R': P moves 20 mm right and 10 mm up, R moves 10 mm up, Q' moves 10 mm left from Q, in x-y axes"
+  },
+  {
+    "id": "ce2021s1_q44",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3khwW615VXvWOZloy40jF3id6x2DeMaCwgJYR",
+    "altText": "Soil profile: ground level at top, sand of bulk unit weight 17.5 kN/m3 down to the present groundwater table at 5 m, then saturated sand of 18.5 kN/m3 for 15 m total sand thickness, then clay of 17 kN/m3 for 8 m"
+  },
+  {
+    "id": "ce2021s1_q45",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3JR25x6puaXPHNR20GxoDOIQmgfvy7CblcBrs",
+    "altText": "Retaining wall of height 10 m with clay backfill of unit weight 17.2 kN/m3, phi = 0 and c = 30 kN/m2, standing on base soil with 2.0 m depth of clay in front; wall weight 5000 kN acting 3.3 m from the toe"
+  },
+  {
+    "id": "ce2021s1_q46",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3JF1JmLpuaXPHNR20GxoDOIQmgfvy7CblcBrs",
+    "altText": "Combined trapezoidal footing of length L, widths 5 m and 1.5 m, supporting two square columns P1 and P2 spaced 5 m apart"
+  },
+  {
+    "id": "ce2021s1_q47",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3fzj8J6cdjS6xWRhksTa8EICqYGXJmZcO0grp",
+    "altText": "Unsupported slope of height 15 m at 50 degrees to horizontal with trial slip circle KLM of radius 25 m subtending 60 degrees at center O, and active soil mass weight W acting 10 m from toe K"
+  },
+  {
+    "id": "ce2021s1_q49",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3cXWlQL29ZmXfMQ1VN3ev8ro6RUqaCBOLnwKI",
+    "altText": "Cylinder PQR of diameter 2 m resting on horizontal surface with water up to 1 m above top R on the left and oil of sp gr 0.8 up to 1 m depth on the right"
+  },
+  {
+    "id": "ce2021s2_q02",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3BRwALNhj7OavTILinQchsm6Gtd2f89rkx13F",
+    "altText": "X-Y axes with the word PHYLAXIS written between them"
+  },
+  {
+    "id": "ce2021s2_q02_a",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3HeGOOBUS2NFBfUX79QrZLVzAlk15dJiwjycb",
+    "altText": "Option A: mirrored text"
+  },
+  {
+    "id": "ce2021s2_q02_b",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3470Gy8JjIMPTZ9RCABxkHD5aSXs3NKLzlWyo",
+    "altText": "Option B: mirrored text"
+  },
+  {
+    "id": "ce2021s2_q02_c",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3q2QEI1yfNVOC0zrewJvuSERP9L62GlY4KAay",
+    "altText": "Option C: mirrored text"
+  },
+  {
+    "id": "ce2021s2_q02_d",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3zgBiOXT8WMr6vSaxi1AOgCKbspfNuETDdUVG",
+    "altText": "Option D: mirrored text"
+  },
+  {
+    "id": "ce2021s2_q07",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3ArRxRZef76jL5GzA9VPQlruMqhct2d3an0BH",
+    "altText": "Single story building model with rigid bar supported by three fixed-base columns, and lateral deflection profile delta of a column under lateral force P and moment M"
+  },
+  {
+    "id": "ce2021s2_q09",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3waapFEi7gLt38NirKEjZaFUOc1plueknfvPC",
+    "altText": "Square PQRS of side r with shaded lens formed by intersecting circular arcs of radius r centered at S and Q"
+  },
+  {
+    "id": "ce2021s2_q19",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3U4oyQytovA5izfyI8ZMUdJqnR4EtmTpjgXaD",
+    "altText": "Stepped solid circular torsional member OPQ fixed at O, segment OP of length 1 m and diameter 0.1 m with 2 kN.m torque at P, segment PQ of length 0.5 m and diameter 0.08 m with 1 kN.m torque at Q"
+  },
+  {
+    "id": "ce2021s2_q20",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3uiubr0ZonlZs3cwBd4NALvItGmPYiJb9kFSg",
+    "altText": "Propped cantilever beam XY fixed at X, roller at Y, internal hinge at mid-span (2 m from each end), carrying UDL of 10 kN/m"
+  },
+  {
+    "id": "ce2021s2_q28",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3fQQQe1cdjS6xWRhksTa8EICqYGXJmZcO0grp",
+    "altText": "Simply supported prismatic steel beam AC of flexural rigidity E,I with point load P at B located L/3 from A and 2L/3 from C"
+  },
+  {
+    "id": "ce2021s2_q29",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3WNmgiCGjA8RfOlG4XJmMFvdu7HLcgwBb2nae",
+    "altText": "Frame EFG fixed at E with vertical member EF of length 2L, rigid joint F, horizontal member FG of length L carrying UDL w and roller support at G"
+  },
+  {
+    "id": "ce2021s2_q37",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3gR6bqJH25empFOstWNkGB7P1rSjJKThXfuoC",
+    "altText": "Elevated cylindrical water storage tank with water depth h supported on a fixed-base solid circular steel column of height L and stiffness E,I"
+  },
+  {
+    "id": "ce2021s2_q38",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3hbmbHNFOD9RHUV2I4MmpCSli5daYbN3coBvs",
+    "altText": "Prismatic fixed-fixed beam AC of flexural rigidity E,I with lumped mass m at mid-span B (L/2 from each end) vibrating as an SDOF system"
+  },
+  {
+    "id": "ce2021s2_q39",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3fOIt4DcdjS6xWRhksTa8EICqYGXJmZcO0grp",
+    "altText": "Flexible cable EFGH pinned at E and H (1 m below E), with vertical loads 10 kN at F (3 m below E) and 12 kN at G, horizontal spacing 2 m between segments"
+  },
+  {
+    "id": "ce2021s2_q41",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3eU7eleSjsYidfF6y5BJWuxMT3ZvDR0oCIkOE",
+    "altText": "Rectangular reinforced concrete beam cross-section 200 mm wide and 350 mm deep, showing three reinforcing bars 35 mm above bottom and centroidal axis at distance x above the reinforcement"
+  },
+  {
+    "id": "ce2021s2_q44",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt30DPJRTBqKAc46gzZJibeVE31tWXymkloQN07",
+    "altText": "Rectangular footing of width 2.8 m embedded 1.5 m in clay (gamma = 18.2 kN/m3, phi = 0, c = 40 kN/m2) with vertical load at eccentricity 0.8 m from centerline"
+  },
+  {
+    "id": "ce2021s2_q45",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3ahi4jSP91tJlwbBznkXSZGYc50PHpNOqysQF",
+    "altText": "Soil profile with embankment load, 2 m sand layer (gamma = 18.5 kN/m3), GWT at top of 6 m clay layer (Gs = 2.65, w = 45%, Cc = 0.25), and impermeable layer below"
+  },
+  {
+    "id": "ce2021s2_q48",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3vJawKumBozHjNdfUqyJIihOQwCGpTbZ84mt9",
+    "altText": "Rainfall hyetograph plotting intensity (mm/hour) vs time (hour) in 0.5 hour intervals with values 12, 4.5, 15, 14, 4, 7.5, 3"
+  },
+  {
+    "id": "ce2021s2_q49",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3Hh2ydjUS2NFBfUX79QrZLVzAlk15dJiwjycb",
+    "altText": "Vertical venturimeter (pipe diameter 20 cm, throat diameter 10 cm) connected to a mercury manometer (sp gr 13.6) with 30 cm tap spacing and 15 cm mercury deflection"
+  },
+  {
+    "id": "ce2021s2_q51",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt36c9mHQINOaxWdHLIFk5yA8nQczeDw79qpUMK",
+    "altText": "Activated sludge process (ASP) flow diagram showing influent after primary clarifier entering ASP reactor, secondary clarifier, treated effluent, underflow split into return flow and sludge wastage"
+  },
+  {
     "id": "ce2022s1_q05",
     "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3pysp7FjPi2qgy6DBsNfrb90jTe3FwuK8V5CY",
     "width": 485,

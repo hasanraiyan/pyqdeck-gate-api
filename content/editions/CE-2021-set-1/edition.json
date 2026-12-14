@@ -1,0 +1,23 @@
+{
+  "paper": "CE",
+  "year": 2021,
+  "session": "Set 1",
+  "organisingInstitute": "IIT Bombay",
+  "durationMinutes": 180,
+  "totalQuestions": 65,
+  "totalMarks": 100,
+  "documents": [
+    {
+      "kind": "question_paper",
+      "title": "CE 2021 question papers (Set 1 and Set 2)",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/2021/ce_2021.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    },
+    {
+      "kind": "answer_key",
+      "title": "CE 2021 answer key (merged, Set 1 and Set 2)",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2021/ce_merged_2021.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    }
+  ]
+}

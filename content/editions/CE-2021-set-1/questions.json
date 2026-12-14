@@ -1,0 +1,1677 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Getting to the top is _______________ than staying on top."
+    ],
+    "options": {
+      "A": "more easy",
+      "B": "much easy",
+      "C": "easiest",
+      "D": "easier"
+    },
+    "topics": [
+      "ga-basic-english-grammar-tenses-articles-adjectives-preposition"
+    ],
+    "answer": "D",
+    "page": 2
+  },
+  {
+    "n": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "image",
+        "assetId": "ce2021s1_q02"
+      },
+      "The mirror image of the above text about the X-axis is"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "ce2021s1_q02_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "ce2021s1_q02_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "ce2021s1_q02_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "ce2021s1_q02_d"
+        }
+      ]
+    },
+    "topics": [
+      "ga-transformation-of-shapes-translation-rotation-scaling-mirror"
+    ],
+    "answer": "B",
+    "page": 3
+  },
+  {
+    "n": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "In a company, 35% of the employees drink coffee, 40% of the employees drink tea and 10% of the employees drink both tea and coffee. What % of employees drink neither tea nor coffee?"
+    ],
+    "options": {
+      "A": "15",
+      "B": "25",
+      "C": "35",
+      "D": "40"
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "C",
+    "page": 3
+  },
+  {
+    "n": 4,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "math",
+        "value": "\\oplus",
+        "display": false
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "\\odot",
+        "display": false
+      },
+      " are two operators on numbers ",
+      {
+        "type": "math",
+        "value": "p",
+        "display": false
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "q",
+        "display": false
+      },
+      " such that",
+      {
+        "type": "math",
+        "value": "p \\oplus q = \\frac{p^2 + q^2}{pq} \\quad \\text{and} \\quad p \\odot q = \\frac{p^2}{q};",
+        "display": true
+      },
+      "If ",
+      {
+        "type": "math",
+        "value": "x \\oplus y = 2 \\odot 2",
+        "display": false
+      },
+      ", then ",
+      {
+        "type": "math",
+        "value": "x =",
+        "display": false
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{y}{2}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "y"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{3y}{2}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "2y"
+        }
+      ]
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "B",
+    "page": 4
+  },
+  {
+    "n": 5,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Four persons P, Q, R and S are to be seated in a row, all facing the same direction, but not necessarily in the same order. P and R cannot sit adjacent to each other. S should be seated to the right of Q. The number of distinct seating arrangements possible is:"
+    ],
+    "options": {
+      "A": "2",
+      "B": "4",
+      "C": "6",
+      "D": "8"
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "C",
+    "page": 4
+  },
+  {
+    "n": 6,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Statement: Either P marries Q or X marries Y",
+      "Among the options below, the logical NEGATION of the above statement is:"
+    ],
+    "options": {
+      "A": "P does not marry Q and X marries Y.",
+      "B": "Neither P marries Q nor X marries Y.",
+      "C": "X does not marry Y and P marries Q",
+      "D": "P marries Q and X marries Y."
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "B",
+    "page": 5
+  },
+  {
+    "n": 7,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Consider two rectangular sheets, Sheet M and Sheet N of dimensions 6 cm x 4 cm each.",
+      "Folding operation 1: The sheet is folded into half by joining the short edges of the current shape.",
+      "Folding operation 2: The sheet is folded into half by joining the long edges of the current shape.",
+      "Folding operation 1 is carried out on Sheet M three times.",
+      "Folding operation 2 is carried out on Sheet N three times.",
+      "The ratio of perimeters of the final folded shape of Sheet N to the final folded shape of Sheet M is ________."
+    ],
+    "options": {
+      "A": "13 : 7",
+      "B": "3 : 2",
+      "C": "7 : 5",
+      "D": "5 : 13"
+    },
+    "topics": [
+      "ga-paper-folding-cutting-and-patterns-in-2-and-3-dimensions"
+    ],
+    "answer": "A",
+    "page": 5
+  },
+  {
+    "n": 8,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "image",
+        "assetId": "ce2021s1_q08"
+      },
+      "Five line segments of equal lengths, PR, PS, QS, QT and RT are used to form a star as shown in the figure above.",
+      "The value of ",
+      {
+        "type": "math",
+        "value": "\\theta",
+        "display": false
+      },
+      ", in degrees, is ________"
+    ],
+    "options": {
+      "A": "36",
+      "B": "45",
+      "C": "72",
+      "D": "108"
+    },
+    "topics": [
+      "ga-mensuration-and-geometry"
+    ],
+    "answer": "A",
+    "page": 6
+  },
+  {
+    "n": 9,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A function, ",
+      {
+        "type": "math",
+        "value": "\\lambda",
+        "display": false
+      },
+      ", is defined by",
+      {
+        "type": "math",
+        "value": "\\lambda(p, q) = \\begin{cases} (p - q)^2, & \\text{if } p \\ge q, \\\\ p + q, & \\text{if } p < q. \\end{cases}",
+        "display": true
+      },
+      "The value of the expression ",
+      {
+        "type": "math",
+        "value": "\\frac{\\lambda((-3 + 2), (-2 + 3))}{(-(-2 + 1))}",
+        "display": false
+      },
+      " is:"
+    ],
+    "options": {
+      "A": "−1",
+      "B": "0",
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{16}{3}"
+        }
+      ],
+      "D": "16"
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "B",
+    "page": 6
+  },
+  {
+    "n": 10,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Humans have the ability to construct worlds entirely in their minds, which don’t exist in the physical world. So far as we know, no other species possesses this ability. This skill is so important that we have different words to refer to its different flavors, such as imagination, invention and innovation.",
+      "Based on the above passage, which one of the following is TRUE?"
+    ],
+    "options": {
+      "A": "No species possess the ability to construct worlds in their minds.",
+      "B": "The terms imagination, invention and innovation refer to unrelated skills.",
+      "C": "We do not know of any species other than humans who possess the ability to construct mental worlds.",
+      "D": "Imagination, invention and innovation are unrelated to the ability to construct mental worlds."
+    },
+    "topics": [
+      "ga-reading-and-comprehension"
+    ],
+    "answer": "C",
+    "page": 7
+  },
+  {
+    "n": 11,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The rank of matrix ",
+      {
+        "type": "math",
+        "value": "\\begin{bmatrix} 1 & 2 & 2 & 3 \\\\ 3 & 4 & 2 & 5 \\\\ 5 & 6 & 2 & 7 \\\\ 7 & 8 & 2 & 9 \\end{bmatrix}",
+        "display": false
+      },
+      " is"
+    ],
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "topics": [
+      "ce-linear-algebra"
+    ],
+    "answer": "B",
+    "page": 8
+  },
+  {
+    "n": 12,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "If ",
+      {
+        "type": "math",
+        "value": "P = \\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\end{bmatrix}",
+        "display": false
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "Q = \\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\end{bmatrix}",
+        "display": false
+      },
+      " then ",
+      {
+        "type": "math",
+        "value": "Q^TP^T",
+        "display": false
+      },
+      " is"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\end{bmatrix}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\begin{bmatrix} 1 & 3 \\\\ 2 & 4 \\end{bmatrix}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\begin{bmatrix} 2 & 1 \\\\ 4 & 3 \\end{bmatrix}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\begin{bmatrix} 2 & 4 \\\\ 1 & 3 \\end{bmatrix}"
+        }
+      ]
+    },
+    "topics": [
+      "ce-matrix-algebra"
+    ],
+    "answer": "D",
+    "page": 8
+  },
+  {
+    "n": 13,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The shape of the cumulative distribution function of Gaussian distribution is"
+    ],
+    "options": {
+      "A": "Horizontal line",
+      "B": "Straight line at 45 degree angle",
+      "C": "Bell-shaped",
+      "D": "S-shaped"
+    },
+    "topics": [
+      "ce-cumulative-distribution-function"
+    ],
+    "answer": "D",
+    "page": 8
+  },
+  {
+    "n": 14,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A propped cantilever beam EF is subjected to a unit moving load as shown in the figure (not to scale). The sign convention for positive shear force at the left and right sides of any section is also shown.",
+      {
+        "type": "image",
+        "assetId": "ce2021s1_q04"
+      },
+      "The CORRECT qualitative nature of the influence line diagram for shear force at G is"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "ce2021s1_q04_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "ce2021s1_q04_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "ce2021s1_q04_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "ce2021s1_q04_d"
+        }
+      ]
+    },
+    "topics": [
+      "ce-influence-lines-and-moving-loads"
+    ],
+    "answer": "B",
+    "page": 9
+  },
+  {
+    "n": 15,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Gypsum is typically added in cement to"
+    ],
+    "options": {
+      "A": "prevent quick setting",
+      "B": "enhance hardening",
+      "C": "increase workability",
+      "D": "decrease heat of hydration"
+    },
+    "topics": [
+      "ce-cement-composition-and-hydration"
+    ],
+    "answer": "A",
+    "page": 10
+  },
+  {
+    "n": 16,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The direct and indirect costs estimated by a contractor for bidding a project is ₹160000 and ₹20000 respectively. If the mark up applied is 10% of the bid price, the quoted price (in ₹) of the contractor is"
+    ],
+    "options": {
+      "A": "200000",
+      "B": "198000",
+      "C": "196000",
+      "D": "182000"
+    },
+    "topics": [
+      "ce-construction-management"
+    ],
+    "answer": "A",
+    "page": 10
+  },
+  {
+    "n": 17,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "In an Oedometer apparatus, a specimen of fully saturated clay has been consolidated under a vertical pressure of 50 kN/m² and is presently at equilibrium. The effective stress and pore water pressure immediately on increasing the vertical stress to 150 kN/m², respectively are"
+    ],
+    "options": {
+      "A": "150 kN/m² and 0",
+      "B": "100 kN/m² and 50 kN/m²",
+      "C": "50 kN/m² and 100 kN/m²",
+      "D": "0 and 150 kN/m²"
+    },
+    "topics": [
+      "ce-one-dimensional-consolidation"
+    ],
+    "answer": "C",
+    "page": 10
+  },
+  {
+    "n": 18,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A partially-saturated soil sample has natural moisture content of 25% and bulk unit weight of 18.5 kN/m³. The specific gravity of soil solids is 2.65 and unit weight of water is 9.81 kN/m³. The unit weight of the soil sample on full saturation is"
+    ],
+    "options": {
+      "A": "21.12 kN/m³",
+      "B": "19.03 kN/m³",
+      "C": "20.12 kN/m³",
+      "D": "18.50 kN/m³"
+    },
+    "topics": [
+      "ce-three-phase-system-and-phase-relationships"
+    ],
+    "answer": "B",
+    "page": 11
+  },
+  {
+    "n": 19,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "If water is flowing at the same depth in most hydraulically efficient triangular and rectangular channel sections then the ratio of hydraulic radius of triangular section to that of rectangular section is"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{\\sqrt{2}}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\sqrt{2}"
+        }
+      ],
+      "C": "1",
+      "D": "2"
+    },
+    "topics": [
+      "ce-uniform-flow"
+    ],
+    "answer": "A",
+    "page": 11
+  },
+  {
+    "n": 20,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "‘Kinematic viscosity’ is dimensionally represented as"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{M}{LT}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{M}{L^2T}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{T^2}{L}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{L^2}{T}"
+        }
+      ]
+    },
+    "topics": [
+      "ce-properties-of-fluids"
+    ],
+    "answer": "D",
+    "page": 11
+  },
+  {
+    "n": 21,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which one of the following statements is correct?"
+    ],
+    "options": {
+      "A": "Pyrolysis is an endothermic process, which takes place in the absence of oxygen.",
+      "B": "Pyrolysis is an exothermic process, which takes place in the absence of oxygen.",
+      "C": "Combustion is an endothermic process, which takes place in the abundance of oxygen.",
+      "D": "Combustion is an exothermic process, which takes place in the absence of oxygen."
+    },
+    "topics": [
+      "ce-solid-waste-treatment-and-disposal"
+    ],
+    "answer": "A",
+    "page": 12
+  },
+  {
+    "n": 22,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which one of the following is correct?"
+    ],
+    "options": {
+      "A": "The partially treated effluent from a food processing industry, containing high concentration of biodegradable organics, is being discharged into a flowing river at a point P. If the rate of degradation of the organics is higher than the rate of aeration, then dissolved oxygen of the river water will be lowest at point P.",
+      "B": "The most important type of species involved in the degradation of organic matter in the case of activated sludge process based wastewater treatment is chemoheterotrophs.",
+      "C": "For an effluent sample of a sewage treatment plant, the ratio BOD5-day,20°C upon ultimate BOD is more than 1.",
+      "D": "A young lake characterized by low nutrient content and low plant productivity is called eutrophic lake."
+    },
+    "topics": [
+      "ce-secondary-treatment",
+      "ce-physical-chemical-and-biological-parameters"
+    ],
+    "answer": "B",
+    "page": 12
+  },
+  {
+    "n": 23,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The liquid forms of particulate air pollutants are"
+    ],
+    "options": {
+      "A": "dust and mist",
+      "B": "mist and spray",
+      "C": "smoke and spray",
+      "D": "fly ash and fumes"
+    },
+    "topics": [
+      "ce-types-of-pollutants-and-sources"
+    ],
+    "answer": "B",
+    "page": 12
+  },
+  {
+    "n": 24,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "The shape of the most commonly designed highway vertical curve is"
+    ],
+    "options": {
+      "A": "circular (single radius)",
+      "B": "circular (multiple radii)",
+      "C": "parabolic",
+      "D": "spiral"
+    },
+    "topics": [
+      "ce-horizontal-and-vertical-alignments"
+    ],
+    "answer": "C",
+    "page": 13
+  },
+  {
+    "n": 25,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "A highway designed for 80 km/h speed has a horizontal curve section with radius 250 m. If the design lateral friction is assumed to develop fully, the required super elevation is"
+    ],
+    "options": {
+      "A": "0.02",
+      "B": "0.05",
+      "C": "0.07",
+      "D": "0.09"
+    },
+    "topics": [
+      "ce-horizontal-and-vertical-alignments"
+    ],
+    "answer": "B",
+    "page": 13
+  },
+  {
+    "n": 26,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      "Which of the following is NOT a correct statement?"
+    ],
+    "options": {
+      "A": "The first reading from a level station is a ‘Fore Sight’.",
+      "B": "Basic principle of surveying is to work from whole to parts.",
+      "C": "Contours of different elevations may intersect each other in case of an overhanging cliff.",
+      "D": "Planimeter is used for measuring ‘area’."
+    },
+    "topics": [
+      "ce-levelling-and-trigonometric-levelling",
+      "ce-principles-of-surveying"
+    ],
+    "answer": "A",
+    "page": 13
+  },
+  {
+    "n": 27,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      "Which of the following is/are correct statement(s)?"
+    ],
+    "options": {
+      "A": "Back Bearing of a line is equal to Fore Bearing ± 180°.",
+      "B": "If the whole circle bearing of a line is 270°, its reduced bearing is 90° NW.",
+      "C": "The boundary of water of a calm water pond will represent contour line.",
+      "D": "In the case of fixed hair stadia tachometry, the staff intercept will be larger, when the staff is held nearer to the observation point."
+    },
+    "topics": [
+      "ce-surveying"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "page": 14
+  },
+  {
+    "n": 28,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Consider the limit:",
+      {
+        "type": "math",
+        "value": "\\lim_{x \\to 1} \\left( \\frac{1}{\\ln x} - \\frac{1}{x - 1} \\right)",
+        "display": true
+      },
+      "The limit (correct up to one decimal place) is ________"
+    ],
+    "topics": [
+      "ce-limit-continuity-and-differentiability"
+    ],
+    "answer": 0.5,
+    "page": 15
+  },
+  {
+    "n": 29,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The volume determined from ",
+      {
+        "type": "math",
+        "value": "\\iiint_V 8xyz\\ dV",
+        "display": false
+      },
+      " for ",
+      {
+        "type": "math",
+        "value": "V = [2, 3] \\times [1, 2] \\times [0, 1]",
+        "display": false
+      },
+      " will be (in integer) ________"
+    ],
+    "topics": [
+      "ce-line-surface-and-volume-integrals"
+    ],
+    "answer": 15,
+    "page": 15
+  },
+  {
+    "n": 30,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The state of stress in a deformable body is shown in the figure. Consider transformation of the stress from the x-y coordinate system to the X-Y coordinate system. The angle ",
+      {
+        "type": "math",
+        "value": "\\theta",
+        "display": false
+      },
+      ", locating the X-axis, is assumed to be positive when measured from the x-axis in counter-clockwise direction.",
+      {
+        "type": "image",
+        "assetId": "ce2021s1_q20"
+      },
+      "The absolute magnitude of the shear stress component ",
+      {
+        "type": "math",
+        "value": "\\sigma_{xy}",
+        "display": false
+      },
+      " (in MPa, round off to one decimal place) in x-y coordinate system is ________"
+    ],
+    "topics": [
+      "ce-transformation-of-stress-mohrs-circle"
+    ],
+    "answer": {
+      "min": 95,
+      "max": 97
+    },
+    "page": 15
+  },
+  {
+    "n": 31,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The equation of deformation is derived to be ",
+      {
+        "type": "math",
+        "value": "y = x^2 - xL",
+        "display": false
+      },
+      " for a beam shown in the figure.",
+      {
+        "type": "image",
+        "assetId": "ce2021s1_q21"
+      },
+      "The curvature of the beam at the mid-span (in units, in integer) will be ________"
+    ],
+    "topics": [
+      "ce-simple-bending-theory"
+    ],
+    "answer": 2,
+    "page": 16
+  },
+  {
+    "n": 32,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "A truss EFGH is shown in the figure, in which all the members have the same axial rigidity R. In the figure, P is the magnitude of external horizontal forces acting at joints F and G.",
+      {
+        "type": "image",
+        "assetId": "ce2021s1_q22"
+      },
+      "If ",
+      {
+        "type": "math",
+        "value": "R = 500 \\times 10^3",
+        "display": false
+      },
+      " kN, ",
+      {
+        "type": "math",
+        "value": "P = 150",
+        "display": false
+      },
+      " kN and ",
+      {
+        "type": "math",
+        "value": "L = 3",
+        "display": false
+      },
+      " m, the magnitude of the horizontal displacement of joint G (in mm, round off to one decimal place) is ________"
+    ],
+    "topics": [
+      "ce-deflections-of-determinate-structures"
+    ],
+    "answer": 0.9,
+    "page": 16
+  },
+  {
+    "n": 33,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "The cohesion (c), angle of internal friction (",
+      {
+        "type": "math",
+        "value": "\\phi",
+        "display": false
+      },
+      ") and unit weight (",
+      {
+        "type": "math",
+        "value": "\\gamma",
+        "display": false
+      },
+      ") of a soil are 15 kPa, 20° and 17.5 kN/m³, respectively. The maximum depth of unsupported excavation in the soil (in m, round off to two decimal places) is ________"
+    ],
+    "topics": [
+      "ce-coulomb-earth-pressure-theory",
+      "ce-rankine-earth-pressure-theory"
+    ],
+    "answer": {
+      "min": 4.8,
+      "max": 5
+    },
+    "page": 16
+  },
+  {
+    "n": 34,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "Two reservoirs are connected through a homogeneous and isotropic aquifer having hydraulic conductivity (K) of 25 m/day and effective porosity (",
+      {
+        "type": "math",
+        "value": "\\eta",
+        "display": false
+      },
+      ") of 0.3 as shown in the figure (not to scale). Ground water is flowing in the aquifer at the steady state.",
+      {
+        "type": "image",
+        "assetId": "ce2021s1_q24"
+      },
+      "If water in Reservoir 1 is contaminated then the time (in days, round off to one decimal place) taken by the contaminated water to reach to Reservoir 2 will be ________"
+    ],
+    "topics": [
+      "ce-application-of-darcys-law",
+      "ce-ground-water-hydrology-and-well-hydraulics"
+    ],
+    "answer": 2400,
+    "page": 17
+  },
+  {
+    "n": 35,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      "A signalized intersection operates in two phases. The lost time is 3 seconds per phase. The maximum ratios of approach flow to saturation flow for the two phases are 0.37 and 0.40. The optimum cycle length using the Webster’s method (in seconds, round off to one decimal place) is ________"
+    ],
+    "topics": [
+      "ce-signal-design-websters-method"
+    ],
+    "answer": {
+      "min": 60.7,
+      "max": 61.1
+    },
+    "page": 17
+  },
+  {
+    "n": 36,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The solution of the second-order differential equation ",
+      {
+        "type": "math",
+        "value": "\\frac{d^2y}{dx^2} + 2\\frac{dy}{dx} + y = 0",
+        "display": false
+      },
+      " with boundary conditions ",
+      {
+        "type": "math",
+        "value": "y(0) = 1",
+        "display": false
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "y(1) = 3",
+        "display": false
+      },
+      " is"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "e^{-x} + (3e - 1)xe^{-x}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "e^{-x} - (3e - 1)xe^{-x}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "e^{-x} + \\left[3\\sin\\left(\\frac{\\pi x}{2}\\right) - 1\\right]xe^{-x}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "e^{-x} - \\left[3\\sin\\left(\\frac{\\pi x}{2}\\right) - 1\\right]xe^{-x}"
+        }
+      ]
+    },
+    "topics": [
+      "ce-higher-order-linear-equations-constant-coefficients",
+      "ce-initial-and-boundary-value-problems"
+    ],
+    "answer": "A",
+    "page": 18
+  },
+  {
+    "n": 37,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "The value of ",
+      {
+        "type": "math",
+        "value": "\\int_0^1 e^x dx",
+        "display": false
+      },
+      " using the trapezoidal rule with four equal subintervals is"
+    ],
+    "options": {
+      "A": "1.718",
+      "B": "1.727",
+      "C": "2.192",
+      "D": "2.718"
+    },
+    "topics": [
+      "ce-trapezoidal-and-simpsons-rule"
+    ],
+    "answer": "B",
+    "page": 18
+  },
+  {
+    "n": 38,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A 50 mL sample of industrial wastewater is taken into a silica crucible. The empty weight of the crucible is 54.352 g. The crucible with the sample is dried in a hot air oven at 104 °C till a constant weight of 55.129 g. Thereafter, the crucible with the dried sample is fired at 600 °C for 1 h in a muffle furnace, and the weight of the crucible along with residue is determined as 54.783 g. The concentration of total volatile solids is __________."
+    ],
+    "options": {
+      "A": "15540 mg/L",
+      "B": "8620 mg/L",
+      "C": "6920 mg/L",
+      "D": "1700 mg/L"
+    },
+    "topics": [
+      "ce-physical-chemical-and-biological-parameters"
+    ],
+    "answer": "C",
+    "page": 19
+  },
+  {
+    "n": 39,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A wedge M and a block N are subjected to forces P and Q as shown in the figure. If force P is sufficiently large, then the block N can be raised. The weights of the wedge and the block are negligible compared to the forces P and Q. The coefficient of friction (",
+      {
+        "type": "math",
+        "value": "\\mu",
+        "display": false
+      },
+      ") along the inclined surface between the wedge and the block is 0.2. All other surfaces are frictionless. The wedge angle is 30°.",
+      {
+        "type": "image",
+        "assetId": "ce2021s1_q29"
+      },
+      "The limiting force P, in terms of Q, required for impending motion of block N to just move it in the upward direction is given as ",
+      {
+        "type": "math",
+        "value": "P = \\alpha Q",
+        "display": false
+      },
+      ". The value of the coefficient ‘",
+      {
+        "type": "math",
+        "value": "\\alpha",
+        "display": false
+      },
+      "’ (round off to one decimal place) is"
+    ],
+    "options": {
+      "A": "0.6",
+      "B": "0.5",
+      "C": "2.0",
+      "D": "0.9"
+    },
+    "topics": [
+      "ce-friction-and-its-applications",
+      "ce-equilibrium-equations"
+    ],
+    "answer": "D",
+    "page": 20
+  },
+  {
+    "n": 40,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Contractor X is developing his bidding strategy against Contractor Y. The ratio of Y’s bid price to X’s cost for the 30 previous bids in which Contractor X has competed against Contractor Y is given in the Table",
+      {
+        "type": "table",
+        "header": [
+          "Ratio of Y’s bid price to X’s cost",
+          "Number of bids"
+        ],
+        "rows": [
+          [
+            "1.02",
+            "6"
+          ],
+          [
+            "1.04",
+            "12"
+          ],
+          [
+            "1.06",
+            "3"
+          ],
+          [
+            "1.10",
+            "6"
+          ],
+          [
+            "1.12",
+            "3"
+          ]
+        ]
+      },
+      "Based on the bidding behaviour of the Contractor Y, the probability of winning against Contractor Y at a mark up of 8% for the next project is"
+    ],
+    "options": {
+      "A": "0%",
+      "B": "more than 0% but less than 50%",
+      "C": "more than 50% but less than 100%",
+      "D": "100%"
+    },
+    "topics": [
+      "ce-construction-management"
+    ],
+    "answer": "B",
+    "page": 21
+  },
+  {
+    "n": 41,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Based on drained triaxial shear tests on sands and clays, the representative variations of volumetric strain (",
+      {
+        "type": "math",
+        "value": "\\Delta V/V",
+        "display": false
+      },
+      ") with the shear strain (",
+      {
+        "type": "math",
+        "value": "\\gamma",
+        "display": false
+      },
+      ") is shown in the figure.",
+      {
+        "type": "image",
+        "assetId": "ce2021s1_q31"
+      },
+      "Choose the CORRECT option regarding the representative behaviour exhibited by Curve P and Curve Q."
+    ],
+    "options": {
+      "A": "Curve P represents dense sand and overconsolidated clay, while Curve Q represents loose sand and normally consolidated clay",
+      "B": "Curve P represents dense sand and normally consolidated clay, while Curve Q represents loose sand and overconsolidated clay",
+      "C": "Curve P represents loose sand and overconsolidated clay, while Curve Q represents dense sand and normally consolidated clay",
+      "D": "Curve P represents loose sand and normally consolidated clay, while Curve Q represents dense sand and overconsolidated clay"
+    },
+    "topics": [
+      "ce-stress-strain-characteristics-of-clays-and-sand"
+    ],
+    "answer": "A",
+    "page": 22
+  },
+  {
+    "n": 42,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A fluid flowing steadily in a circular pipe of radius R has a velocity that is everywhere parallel to the axis (centerline) of the pipe. The velocity distribution along the radial direction is ",
+      {
+        "type": "math",
+        "value": "V_r = U\\left(1 - \\frac{r^2}{R^2}\\right)",
+        "display": false
+      },
+      ", where r is the radial distance as measured from the pipe axis and U is the maximum velocity at ",
+      {
+        "type": "math",
+        "value": "r = 0",
+        "display": false
+      },
+      ". The average velocity of the fluid in the pipe is"
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{U}{2}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{U}{3}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{U}{4}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\left(\\frac{5}{6}\\right)U"
+        }
+      ]
+    },
+    "topics": [
+      "ce-laminar-and-turbulent-flow"
+    ],
+    "answer": "A",
+    "page": 23
+  },
+  {
+    "n": 43,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "A water sample is analyzed for coliform organisms by the multiple-tube fermentation method. The results of confirmed test are as follows:",
+      {
+        "type": "table",
+        "header": [
+          "Sample size (mL)",
+          "Number of positive results out of 5 tubes",
+          "Number of negative results out of 5 tubes"
+        ],
+        "rows": [
+          [
+            "0.01",
+            "5",
+            "0"
+          ],
+          [
+            "0.001",
+            "3",
+            "2"
+          ],
+          [
+            "0.0001",
+            "1",
+            "4"
+          ]
+        ]
+      },
+      "The most probable number (MPN) of coliform organisms for the above results is to be obtained using the following MPN Index.",
+      "MPN Index for Various Combinations of Positive Results when Five Tubes used per Dilution of 10.0 mL, 1.0 mL and 0.1 mL",
+      {
+        "type": "table",
+        "header": [
+          "Combination of positive tubes",
+          "MPN Index per 100 mL"
+        ],
+        "rows": [
+          [
+            "0 – 2 – 4",
+            "11"
+          ],
+          [
+            "1 – 3 – 5",
+            "19"
+          ],
+          [
+            "4 – 2 – 0",
+            "22"
+          ],
+          [
+            "5 – 3 – 1",
+            "110"
+          ]
+        ]
+      },
+      "The MPN of coliform organisms per 100 mL is"
+    ],
+    "options": {
+      "A": "1100000",
+      "B": "110000",
+      "C": "1100",
+      "D": "110"
+    },
+    "topics": [
+      "ce-physical-chemical-and-biological-parameters"
+    ],
+    "answer": "B",
+    "page": 24
+  },
+  {
+    "n": 44,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "Ammonia nitrogen is present in a given wastewater sample as the ammonium ion (NH₄⁺) and ammonia (NH₃). If pH is the only deciding factor for the proportion of these two constituents, which of the following is a correct statement?"
+    ],
+    "options": {
+      "A": "At pH above 9.25, only NH₄⁺ will be present.",
+      "B": "At pH below 9.25, NH₃ will be predominant.",
+      "C": "At pH 7.0, NH₄⁺ and NH₃ will be found in equal measures.",
+      "D": "At pH 7.0, NH₄⁺ will be predominant."
+    },
+    "topics": [
+      "ce-physical-chemical-and-biological-parameters"
+    ],
+    "answer": "D",
+    "page": 25
+  },
+  {
+    "n": 45,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      "On a road, the speed – density relationship of a traffic stream is given by ",
+      {
+        "type": "math",
+        "value": "u = 70 - 0.7k",
+        "display": false
+      },
+      " (where speed, u, is in km/h and density, k, is in veh/km). At the capacity condition, the average time headway will be"
+    ],
+    "options": {
+      "A": "0.5 s",
+      "B": "1.0 s",
+      "C": "1.6 s",
+      "D": "2.1 s"
+    },
+    "topics": [
+      "ce-fundamental-relationships-of-traffic-flow"
+    ],
+    "answer": "D",
+    "page": 25
+  },
+  {
+    "n": 46,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The values of abscissa (x) and ordinate (y) of a curve are as follows:",
+      {
+        "type": "table",
+        "header": [
+          "X",
+          "y"
+        ],
+        "rows": [
+          [
+            "2.0",
+            "5.00"
+          ],
+          [
+            "2.5",
+            "7.25"
+          ],
+          [
+            "3.0",
+            "10.00"
+          ],
+          [
+            "3.5",
+            "13.25"
+          ],
+          [
+            "4.0",
+            "17.00"
+          ]
+        ]
+      },
+      "By Simpson’s 1/3rd rule, the area under the curve (round off to two decimal places) is ________"
+    ],
+    "topics": [
+      "ce-trapezoidal-and-simpsons-rule"
+    ],
+    "answer": {
+      "min": 20,
+      "max": 21
+    },
+    "page": 26
+  },
+  {
+    "n": 47,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Vehicular arrival at an isolated intersection follows the Poisson distribution. The mean vehicular arrival rate is 2 vehicle per minute. The probability (round off to two decimal places) that at least 2 vehicles will arrive in any given 1-minute interval is ________"
+    ],
+    "topics": [
+      "ce-poisson-distribution"
+    ],
+    "answer": {
+      "min": 0.58,
+      "max": 0.6
+    },
+    "page": 26
+  },
+  {
+    "n": 48,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Refer the truss as shown in the figure (not to scale).",
+      {
+        "type": "image",
+        "assetId": "ce2021s1_q38"
+      },
+      "If load, ",
+      {
+        "type": "math",
+        "value": "F = 10\\sqrt{3}",
+        "display": false
+      },
+      " kN, moment of inertia, ",
+      {
+        "type": "math",
+        "value": "I = 8.33 \\times 10^6\\ \\text{mm}^4",
+        "display": false
+      },
+      ", area of cross-section, ",
+      {
+        "type": "math",
+        "value": "A = 10^4\\ \\text{mm}^2",
+        "display": false
+      },
+      ", and length, ",
+      {
+        "type": "math",
+        "value": "L = 2",
+        "display": false
+      },
+      " m for all the members of the truss, the compressive stress (in kN/m², in integer) carried by the member Q-R is ________"
+    ],
+    "topics": [
+      "ce-deflections-of-determinate-structures"
+    ],
+    "answer": {
+      "min": 490,
+      "max": 510
+    },
+    "page": 27
+  },
+  {
+    "n": 49,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A prismatic cantilever prestressed concrete beam of span length, ",
+      {
+        "type": "math",
+        "value": "L = 1.5",
+        "display": false
+      },
+      " m has one straight tendon placed in the cross-section as shown in the following figure (not to scale). The total prestressing force of 50 kN in the tendon is applied at ",
+      {
+        "type": "math",
+        "value": "d_c = 50",
+        "display": false
+      },
+      " mm from the top in the cross-section of width, ",
+      {
+        "type": "math",
+        "value": "b = 200",
+        "display": false
+      },
+      " mm and depth, ",
+      {
+        "type": "math",
+        "value": "d = 300",
+        "display": false
+      },
+      " mm.",
+      {
+        "type": "image",
+        "assetId": "ce2021s1_q39"
+      },
+      "If the concentrated load, ",
+      {
+        "type": "math",
+        "value": "P = 5",
+        "display": false
+      },
+      " kN, the resultant stress (in MPa, in integer) experienced at point ‘Q’ will be ________"
+    ],
+    "topics": [
+      "ce-concrete-structures"
+    ],
+    "answer": 0,
+    "page": 28
+  },
+  {
+    "n": 50,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A column is subjected to a total load (P) of 60 kN supported through a bracket connection, as shown in the figure (not to scale).",
+      {
+        "type": "image",
+        "assetId": "ce2021s1_q40"
+      },
+      "The resultant force in bolt R (in kN, round off to one decimal place) is ________"
+    ],
+    "topics": [
+      "ce-simple-and-eccentric-connections"
+    ],
+    "answer": {
+      "min": 27,
+      "max": 29
+    },
+    "page": 29
+  },
+  {
+    "n": 51,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Employ stiffness matrix approach for the simply supported beam as shown in the figure to calculate unknown displacements/rotations. Take length, ",
+      {
+        "type": "math",
+        "value": "L = 8",
+        "display": false
+      },
+      " m; modulus of elasticity, ",
+      {
+        "type": "math",
+        "value": "E = 3 \\times 10^4\\ \\text{N/mm}^2",
+        "display": false
+      },
+      "; moment of inertia, ",
+      {
+        "type": "math",
+        "value": "I = 225 \\times 10^6\\ \\text{mm}^4",
+        "display": false
+      },
+      ".",
+      {
+        "type": "image",
+        "assetId": "ce2021s1_q41"
+      },
+      "The mid-span deflection of the beam (in mm, round off to integer) under ",
+      {
+        "type": "math",
+        "value": "P = 100",
+        "display": false
+      },
+      " kN in downward direction will be ________"
+    ],
+    "topics": [
+      "ce-stiffness-matrix-method"
+    ],
+    "answer": {
+      "min": 100,
+      "max": 130
+    },
+    "page": 30
+  },
+  {
+    "n": 52,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A square plate O-P-Q-R of a linear elastic material with sides 1.0 m is loaded in a state of plane stress. Under a given stress condition, the plate deforms to a new configuration O-P′-Q′-R′ as shown in the figure (not to scale). Under the given deformation, the edges of the plate remain straight.",
+      {
+        "type": "image",
+        "assetId": "ce2021s1_q42"
+      },
+      "The horizontal displacement of the point (0.5 m, 0.5 m) in the plate O-P-Q-R (in mm, round off to one decimal place) is ________"
+    ],
+    "topics": [
+      "ce-simple-stress-and-strain-relationships",
+      "ce-combined-stresses"
+    ],
+    "answer": {
+      "min": 2.4,
+      "max": 2.6
+    },
+    "page": 30
+  },
+  {
+    "n": 53,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A small project has 12 activities – N, P, Q, R, S, T, U, V, W, X, Y, and Z. The relationship among these activities and the duration of these activities are given in the Table.",
+      {
+        "type": "table",
+        "header": [
+          "Activity",
+          "Duration (in weeks)",
+          "Depends upon"
+        ],
+        "rows": [
+          [
+            "N",
+            "2",
+            "-"
+          ],
+          [
+            "P",
+            "5",
+            "N"
+          ],
+          [
+            "Q",
+            "3",
+            "N"
+          ],
+          [
+            "R",
+            "4",
+            "P"
+          ],
+          [
+            "S",
+            "5",
+            "Q"
+          ],
+          [
+            "T",
+            "8",
+            "R"
+          ],
+          [
+            "U",
+            "7",
+            "R, S"
+          ],
+          [
+            "V",
+            "2",
+            "U"
+          ],
+          [
+            "W",
+            "3",
+            "U"
+          ],
+          [
+            "X",
+            "5",
+            "T, V"
+          ],
+          [
+            "Y",
+            "1",
+            "W"
+          ],
+          [
+            "Z",
+            "3",
+            "X, Y"
+          ]
+        ]
+      },
+      "The total float of the activity “V” (in weeks, in integer) is ________"
+    ],
+    "topics": [
+      "ce-aoa-and-aon-network-analysis",
+      "ce-pert-and-cpm"
+    ],
+    "answer": 0,
+    "page": 31
+  }
+]
