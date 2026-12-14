@@ -1,16 +1,16 @@
 # Privacy Policy — PYQDeck Gate
 
-_Last updated: 6 December 2026_
+_Last updated: 13 December 2026_
 
 PYQDeck Gate is an independent study app for GATE previous-year questions. It is not affiliated with GATE or any organising institute.
 
-**Cloud sync is optional.** You can use PYQDeck as a guest. If you sign in with Google, we use the email address, profile name and picture Google provides. We store your cloud account, device session information, selected papers, synced bookmarks, practice and exam activity, review flags, and topic progress so you can restore them on other devices.
+**Cloud sync is optional.** You can use PYQDeck as a guest. If you sign in with Google or register with Email & Password, we store your email address, display name, authentication credentials (hashed password for email accounts), device session information, selected papers, synced bookmarks, practice and exam activity, review flags, and topic progress so you can restore them on other devices.
 
 Guests keep study data on their device. Recent searches and appearance settings stay on the device. Clearing app storage removes those local copies.
 
 ## Delete your cloud account
 
-In the app, open **Settings → Account actions → Delete account**. We delete the cloud account, associated sessions and synced study data. To remove copies saved on your device, clear the app’s storage.
+In the app, open **Settings → Account actions (⋮) → Delete account**, or visit <https://gate.pyqdeck.in/delete-account>. We delete the cloud account, associated sessions and synced study data immediately. To remove copies saved on your device, clear the app’s storage.
 
 ## What leaves your device
 

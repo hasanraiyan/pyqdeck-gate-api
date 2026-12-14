@@ -1057,6 +1057,160 @@
     "altText": "Dual-wheel assembly: two contacts of width 2a each, load P on each wheel, spacing s between wheel centres and clear distance d between them, depth z below the ground."
   },
   {
+    "id": "ce2022s2_q05",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3OIq84LQd0f5jcep8R6K2BEsHu3UzSWqmLxgh",
+    "width": 264,
+    "height": 224,
+    "altText": "Two overlapping regular octagons with grey triangular sectors, next to a vertical dotted mirror line"
+  },
+  {
+    "id": "ce2022s2_q05_a",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3aTX1xIP91tJlwbBznkXSZGYc50PHpNOqysQF",
+    "width": 222,
+    "height": 228,
+    "altText": "Option A: reflected octagon pair"
+  },
+  {
+    "id": "ce2022s2_q05_b",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3TlwvL3bCJZpfiyxzHRrbgL9AavOKjN75QqIl",
+    "width": 216,
+    "height": 220,
+    "altText": "Option B: reflected octagon pair"
+  },
+  {
+    "id": "ce2022s2_q05_c",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt36iEj7RINOaxWdHLIFk5yA8nQczeDw79qpUMK",
+    "width": 234,
+    "height": 222,
+    "altText": "Option C: reflected octagon pair"
+  },
+  {
+    "id": "ce2022s2_q05_d",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3L4ZMOH0W2igj6KDT5Rl0vefr8ut1ySC3Bqz7",
+    "width": 228,
+    "height": 246,
+    "altText": "Option D: reflected octagon pair"
+  },
+  {
+    "id": "ce2022s2_q10",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3IBvq79rukVd0LqzhcvWUbryTZp5Xf4ixlsJj",
+    "width": 241,
+    "height": 172,
+    "altText": "Direction compass: North points up, East points right"
+  },
+  {
+    "id": "ce2022s2_q10_a",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3nBBj4gwLLV2Ai4Shk3X8NOZz7omuwPE5pFfB",
+    "width": 413,
+    "height": 198,
+    "altText": "Option A: regular pentagon with vertices P, Q, R, S, T, PQ = QR = RS = ST = TP = 10 cm"
+  },
+  {
+    "id": "ce2022s2_q10_b",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt31sss51zk4nUWCIMwVN3zxdfOKyeqBvA7lP6m",
+    "width": 465,
+    "height": 212,
+    "altText": "Option B: regular hexagon with vertices P, Q, R, S, T, U, PQ = QR = RS = ST = TU = UP = 10 cm"
+  },
+  {
+    "id": "ce2022s2_q10_c",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3ByNGV5hj7OavTILinQchsm6Gtd2f89rkx13F",
+    "width": 445,
+    "height": 201,
+    "altText": "Option C: five pointed star with vertices P, Q, R, S, T, SQ = QT = TR = RP = PS = 10 cm"
+  },
+  {
+    "id": "ce2022s2_q10_d",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3v5klqC7mBozHjNdfUqyJIihOQwCGpTbZ84mt",
+    "width": 572,
+    "height": 187,
+    "altText": "Option D: eight pointed star with vertices P, Q, R, S, T, U, W, SW = WR = RP = PT = TQ = QU = US = 10 cm"
+  },
+  {
+    "id": "ce2022s2_q16",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3JAxueLpuaXPHNR20GxoDOIQmgfvy7CblcBrs",
+    "width": 492,
+    "height": 198,
+    "altText": "Beam PQ with a fixed support at P, a hinge at Q, and a force F at 45 degrees to the beam axis at the midpoint R"
+  },
+  {
+    "id": "ce2022s2_q18",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3bCJCOvwUsjcQH3Iy26T1Lk5nYzPJiKVadEux",
+    "width": 463,
+    "height": 397,
+    "altText": "Soil element with sigma_v = 100 kPa, sigma_h = 40 kPa, tau = 20 kPa, and a plane AB at 60 degrees"
+  },
+  {
+    "id": "ce2022s2_q37",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3aqTxfHEP91tJlwbBznkXSZGYc50PHpNOqysQ",
+    "width": 309,
+    "height": 340,
+    "altText": "Undamped spring-mass system: a spring of stiffness k hanging from a fixed support with mass m at its end"
+  },
+  {
+    "id": "ce2022s2_q38",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3ZbE8fBYM2QrAeyEoWTpHV6In3xRvj7GuLPZk",
+    "width": 460,
+    "height": 361,
+    "altText": "Square steel section H-I-J-K of side a, rotated 45 degrees about the z-z axis"
+  },
+  {
+    "id": "ce2022s2_q41",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3YaEqD2KjIsiEeB2SMz1OkJVmoAQa9b5cUhNW",
+    "width": 579,
+    "height": 373,
+    "altText": "Soil sample under a water column of height h1, with points A, B and C at depths h2 and h3 and three standpipes"
+  },
+  {
+    "id": "ce2022s2_q48",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt30Lt612BqKAc46gzZJibeVE31tWXymkloQN07",
+    "width": 528,
+    "height": 242,
+    "altText": "Step function initial condition: s(x, 0) = s0 for 0 <= x <= 0.4L and 0 for 0.4L < x <= L"
+  },
+  {
+    "id": "ce2022s2_q50",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3eJJJ1cZSjsYidfF6y5BJWuxMT3ZvDR0oCIkO",
+    "width": 497,
+    "height": 158,
+    "altText": "Two vertical rods HI and IJ joined at I, with rod IJ carrying axial force P"
+  },
+  {
+    "id": "ce2022s2_q51",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3Sp6O9W4Z8wU0KfPy6DiaXh3BNCSdrzH1o5q7",
+    "width": 699,
+    "height": 308,
+    "altText": "Frame: beam UV of length 2a fixed at U with an end force P at V, a spring of stiffness k joining V to W, and beam WX of length 2a fixed at X with force Q at its centre"
+  },
+  {
+    "id": "ce2022s2_q52",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3B6UDxMhj7OavTILinQchsm6Gtd2f89rkx13F",
+    "width": 430,
+    "height": 400,
+    "altText": "Uniform rod KJ resting with end K against a smooth vertical wall and end J on a rough horizontal floor; height a and base b marked"
+  },
+  {
+    "id": "ce2022s2_q55",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt31JBao7zk4nUWCIMwVN3zxdfOKyeqBvA7lP6m",
+    "width": 480,
+    "height": 435,
+    "altText": "Soil profile: a footing on a sand layer, over a clay layer whose thickness h is divided into h/2 and h/2 at point P, over a bottom sand layer"
+  },
+  {
+    "id": "ce2022s2_q63",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3qPRiL5fNVOC0zrewJvuSERP9L62GlY4KAayn",
+    "width": 737,
+    "height": 240,
+    "altText": "Two traffic streams P and Q at a shockwave boundary, with flow and speed values and the direction of traffic"
+  },
+  {
+    "id": "ce2022s2_q65",
+    "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3PekL4NlcE2i03zZyfkJ5LpFUso1HT4qj8YQA",
+    "width": 490,
+    "height": 335,
+    "altText": "Four-arm intersection: eastbound lanes 504 and 504, westbound lanes 440 and 460, southbound approach 396, northbound approach 360, with a north arrow"
+  },
+  {
     "id": "ce23s1_q03",
     "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3e8ghVgSjsYidfF6y5BJWuxMT3ZvDR0oCIkOE",
     "altText": "Regular hexagon PQRSTV with circle centered at V passing through P and shaded intersection"
