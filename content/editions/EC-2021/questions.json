@@ -1,0 +1,4746 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "The current population of a city is 11,02,500. If it has been increasing at the rate of 5% per annum, what was its population 2 years ago?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "9,92,500"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "9,95,006"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "10,00,000"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "12,51,506"
+        }
+      ]
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "C",
+    "page": 1
+  },
+  {
+    "n": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "math",
+        "value": "p",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "q",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " are positive integers and "
+      },
+      {
+        "type": "math",
+        "value": "\\frac{p}{q} + \\frac{q}{p} = 3,",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "\nthen, "
+      },
+      {
+        "type": "math",
+        "value": "\\frac{p^2}{q^2} + \\frac{q^2}{p^2} =",
+        "display": false
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "3"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "7"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "9"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "11"
+        }
+      ]
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "B",
+    "page": 1
+  },
+  {
+    "n": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "image",
+        "assetId": "ec2021_q03"
+      },
+      {
+        "type": "text",
+        "text": "The least number of squares that must be added so that the line P-Q becomes the line of symmetry is ______"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "4"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "3"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "6"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "7"
+        }
+      ]
+    },
+    "topics": [
+      "ga-transformation-of-shapes-translation-rotation-scaling-mirror"
+    ],
+    "answer": "C",
+    "page": 2
+  },
+  {
+    "n": 4,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Nostalgia is to anticipation as ______ is to ______\nWhich one of the following options maintains a similar logical relation in the above sentence?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "Present, past"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "Future, past"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "Past, future"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "Future, present"
+        }
+      ]
+    },
+    "topics": [
+      "ga-analogy"
+    ],
+    "answer": "C",
+    "page": 2
+  },
+  {
+    "n": 5,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the following sentences:\n(i) I woke up from sleep.\n(ii) I woked up from sleep.\n(iii) I was woken up from sleep.\n(iv) I was wokened up from sleep.\nWhich of the above sentences are grammatically CORRECT?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "(i) and (ii)"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "(i) and (iii)"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "(ii) and (iii)"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "(i) and (iv)"
+        }
+      ]
+    },
+    "topics": [
+      "ga-basic-english-grammar"
+    ],
+    "answer": "B",
+    "page": 3
+  },
+  {
+    "n": 6,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Given below are two statements and two conclusions.\nStatement 1: All purple are green.\nStatement 2: All black are green.\nConclusion I: Some black are purple.\nConclusion II: No black is purple.\nBased on the above statements and conclusions, which one of the following options is logically CORRECT?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "Only conclusion I is correct."
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "Only conclusion II is correct."
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "Either conclusion I or II is correct."
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "Both conclusion I and II are correct."
+        }
+      ]
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "C",
+    "page": 4
+  },
+  {
+    "n": 7,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Computers are ubiquitous. They are used to improve efficiency in almost all fields from agriculture to space exploration. Artificial intelligence (AI) is currently a hot topic. AI enables computers to learn, given enough training data. For humans, sitting in front of a computer for long hours can lead to health issues.\nWhich of the following can be deduced from the above passage?\n(i) Nowadays, computers are present in almost all places.\n(ii) Computers cannot be used for solving problems in engineering.\n(iii) For humans, there are both positive and negative effects of using computers.\n(iv) Artificial intelligence can be done without data."
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "(ii) and (iii)"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "(ii) and (iv)"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "(i), (iii) and (iv)"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "(i) and (iii)"
+        }
+      ]
+    },
+    "topics": [
+      "ga-reading-and-comprehension"
+    ],
+    "answer": "D",
+    "page": 5
+  },
+  {
+    "n": 8,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider a square sheet of side 1 unit. In the first step, it is cut along the main diagonal to get two triangles. In the next step, one of the cut triangles is revolved about its short edge to form a solid cone. The volume of the resulting cone, in cubic units, is ______"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{\\pi}{3}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{2\\pi}{3}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{3\\pi}{2}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "3\\pi",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ga-mensuration-and-geometry"
+    ],
+    "answer": "A",
+    "page": 5
+  },
+  {
+    "n": 9,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "table",
+        "header": [
+          "Day",
+          "Y (minutes)",
+          "X (minutes)"
+        ],
+        "rows": [
+          [
+            "Sunday",
+            "65",
+            "55"
+          ],
+          [
+            "Saturday",
+            "50",
+            "60"
+          ],
+          [
+            "Friday",
+            "35",
+            "20"
+          ],
+          [
+            "Thursday",
+            "55",
+            "60"
+          ],
+          [
+            "Wednesday",
+            "50",
+            "60"
+          ],
+          [
+            "Tuesday",
+            "65",
+            "55"
+          ],
+          [
+            "Monday",
+            "70",
+            "45"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "The number of minutes spent by two students, X and Y, exercising every day in a given week are shown in the bar chart above.\nThe number of days in the given week in which one of the students spent a minimum of 10% more than the other student, on a given day, is"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "4"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "5"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "6"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "7"
+        }
+      ]
+    },
+    "topics": [
+      "ga-data-interpretation-graphs-plots-maps-and-tables"
+    ],
+    "answer": "C",
+    "page": 6
+  },
+  {
+    "n": 10,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "image",
+        "assetId": "ec2021_q10"
+      },
+      {
+        "type": "text",
+        "text": "Corners are cut from an equilateral triangle to produce a regular convex hexagon as shown in the figure above.\nThe ratio of the area of the regular convex hexagon to the area of the original equilateral triangle is"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "2 : 3"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "3 : 4"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "4 : 5"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "5 : 6"
+        }
+      ]
+    },
+    "topics": [
+      "ga-mensuration-and-geometry"
+    ],
+    "answer": "A",
+    "page": 7
+  },
+  {
+    "n": 11,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "The vector function "
+      },
+      {
+        "type": "math",
+        "value": "\\mathbf{F}(\\mathbf{r}) = -x\\,\\hat{\\imath} + y\\,\\hat{\\jmath}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is defined over a circular arc "
+      },
+      {
+        "type": "math",
+        "value": "C",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " shown in the figure."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2021_q11"
+      },
+      {
+        "type": "text",
+        "text": "The line integral of "
+      },
+      {
+        "type": "math",
+        "value": "\\int_C \\mathbf{F}(\\mathbf{r}) \\cdot d\\mathbf{r}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{2}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{4}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{6}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{3}",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-multiple-line-surface-volume-integrals"
+    ],
+    "answer": "A",
+    "page": 8
+  },
+  {
+    "n": 12,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the differential equation given below."
+      },
+      {
+        "type": "math",
+        "value": "\\frac{dy}{dx} + \\frac{x}{1 - x^2} y = x\\sqrt{y}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "The integrating factor of the differential equation is"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "(1 - x^2)^{-3/4}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "(1 - x^2)^{-1/4}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "(1 - x^2)^{-3/2}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "(1 - x^2)^{-1/2}",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-linear-and-euler-cauchy-ode"
+    ],
+    "answer": "B",
+    "page": 9
+  },
+  {
+    "n": 13,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Two continuous random variables "
+      },
+      {
+        "type": "math",
+        "value": "X",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "Y",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " are related as"
+      },
+      {
+        "type": "math",
+        "value": "Y = 2X + 3",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Let "
+      },
+      {
+        "type": "math",
+        "value": "\\sigma_X^2",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "\\sigma_Y^2",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " denote the variances of "
+      },
+      {
+        "type": "math",
+        "value": "X",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "Y",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", respectively. The variances are related as"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\sigma_Y^2 = 2\\sigma_X^2",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\sigma_Y^2 = 4\\sigma_X^2",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\sigma_Y^2 = 5\\sigma_X^2",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\sigma_Y^2 = 25\\sigma_X^2",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-mean-median-mode-std-dev"
+    ],
+    "answer": "B",
+    "page": 9
+  },
+  {
+    "n": 14,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider a real-valued base-band signal "
+      },
+      {
+        "type": "math",
+        "value": "x(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", band limited to 10 kHz. The Nyquist rate for the signal "
+      },
+      {
+        "type": "math",
+        "value": "y(t) = x(t)\\, x\\!\\left(1 + \\frac{t}{2}\\right)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "15 kHz"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "30 kHz"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "60 kHz"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "20 kHz"
+        }
+      ]
+    },
+    "topics": [
+      "ec-sampling-and-reconstruction"
+    ],
+    "answer": "B",
+    "page": 9
+  },
+  {
+    "n": 15,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider two 16-point sequences "
+      },
+      {
+        "type": "math",
+        "value": "x[n]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "h[n]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". Let the linear convolution of "
+      },
+      {
+        "type": "math",
+        "value": "x[n]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "h[n]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " be denoted by "
+      },
+      {
+        "type": "math",
+        "value": "y[n]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", while "
+      },
+      {
+        "type": "math",
+        "value": "z[n]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " denotes the 16-point inverse discrete Fourier transform (IDFT) of the product of the 16-point DFTs of "
+      },
+      {
+        "type": "math",
+        "value": "x[n]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "h[n]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The value(s) of "
+      },
+      {
+        "type": "math",
+        "value": "k",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " for which "
+      },
+      {
+        "type": "math",
+        "value": "z[k] = y[k]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is/are"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "k = 0, 1, 2, \\dots, 15",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "k - 0",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "k = 15",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "k = 0",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " and "
+        },
+        {
+          "type": "math",
+          "value": "k = 15",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-dtft-dft-and-z-transform"
+    ],
+    "answer": "C",
+    "page": 10
+  },
+  {
+    "n": 16,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "A bar of silicon is doped with boron concentration of "
+      },
+      {
+        "type": "math",
+        "value": "10^{16}\\text{ cm}^{-3}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and assumed to be fully ionized. It is exposed to light such that electron-hole pairs are generated throughout the volume of the bar at the rate of "
+      },
+      {
+        "type": "math",
+        "value": "10^{20}\\text{ cm}^{-3}\\text{s}^{-1}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". If the recombination lifetime is "
+      },
+      {
+        "type": "math",
+        "value": "100\\text{ }\\mu\\text{s}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", intrinsic carrier concentration of silicon is "
+      },
+      {
+        "type": "math",
+        "value": "10^{10}\\text{ cm}^{-3}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and assuming 100% ionization of boron, then the approximate product of steady-state electron and hole concentrations due to this light exposure is"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "10^{20}\\text{ cm}^{-6}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "2 \\times 10^{20}\\text{ cm}^{-6}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "10^{32}\\text{ cm}^{-6}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "2 \\times 10^{32}\\text{ cm}^{-6}",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-generation-recombination-poisson-continuity"
+    ],
+    "answer": "D",
+    "page": 10
+  },
+  {
+    "n": 17,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "The energy band diagram of a p-type semiconductor bar of length "
+      },
+      {
+        "type": "math",
+        "value": "L",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " under equilibrium condition (i.e., the Fermi energy level "
+      },
+      {
+        "type": "math",
+        "value": "E_F",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is constant) is shown in the figure. The valance band "
+      },
+      {
+        "type": "math",
+        "value": "E_V",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is sloped since doping is non-uniform along the bar. The difference between the energy levels of the valence band at the two edges of the bar is "
+      },
+      {
+        "type": "math",
+        "value": "\\Delta",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2021_q17"
+      },
+      {
+        "type": "text",
+        "text": "If the charge of an electron is "
+      },
+      {
+        "type": "math",
+        "value": "q",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", then the magnitude of the electric field developed inside this semiconductor bar is"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{\\Delta}{qL}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{2\\Delta}{qL}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{\\Delta}{2qL}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{3\\Delta}{2qL}",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-energy-bands-and-band-gap",
+      "ec-drift-diffusion-mobility-resistivity"
+    ],
+    "answer": "A",
+    "page": 11
+  },
+  {
+    "n": 18,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "In the circuit shown in the figure, the transistors "
+      },
+      {
+        "type": "math",
+        "value": "M_1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "M_2",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " are operating in saturation. The channel length modulation coefficients of both the transistors are non-zero. The transconductance of the MOSFETs "
+      },
+      {
+        "type": "math",
+        "value": "M_1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "M_2",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " are "
+      },
+      {
+        "type": "math",
+        "value": "g_{m1}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "g_{m2}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", respectively, and the internal resistance of the MOSFETs "
+      },
+      {
+        "type": "math",
+        "value": "M_1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "M_2",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " are "
+      },
+      {
+        "type": "math",
+        "value": "r_{01}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "r_{02}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", respectively."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2021_q18"
+      },
+      {
+        "type": "text",
+        "text": "Ignoring the body effect, the ac small signal voltage gain ("
+      },
+      {
+        "type": "math",
+        "value": "\\partial V_{\\text{out}} / \\partial V_{\\text{in}}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ") of the circuit is"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "-g_{m2}\\left(r_{01} \\parallel r_{02}\\right)",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "-g_{m2}\\left(\\frac{1}{g_{m1}} \\parallel r_{02}\\right)",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "-g_{m1}\\left(\\frac{1}{g_{m2}} \\parallel r_{01} \\parallel r_{02}\\right)",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "-g_{m2}\\left(\\frac{1}{g_{m1}} \\parallel r_{01} \\parallel r_{02}\\right)",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-biasing-ac-coupling-small-signal"
+    ],
+    "answer": "D",
+    "page": 12
+  },
+  {
+    "n": 19,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "For the circuit with an ideal OPAMP shown in the figure, "
+      },
+      {
+        "type": "math",
+        "value": "V_{\\text{REF}}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is fixed."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2021_q19"
+      },
+      {
+        "type": "text",
+        "text": "If "
+      },
+      {
+        "type": "math",
+        "value": "V_{\\text{OUT}} = 1\\text{ volt}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " for "
+      },
+      {
+        "type": "math",
+        "value": "V_{\\text{IN}} = 0.1\\text{ volt}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "V_{\\text{OUT}} = 6\\text{ volt}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " for "
+      },
+      {
+        "type": "math",
+        "value": "V_{\\text{IN}} = 1\\text{ volt}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", where "
+      },
+      {
+        "type": "math",
+        "value": "V_{\\text{OUT}}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is measured across "
+      },
+      {
+        "type": "math",
+        "value": "R_L",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " connected at the output of this OPAMP, the value of "
+      },
+      {
+        "type": "math",
+        "value": "R_F / R_{\\text{IN}}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "3.285"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "2.860"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "3.825"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "5.555"
+        }
+      ]
+    },
+    "topics": [
+      "ec-op-amp-amplifiers-summers-integrators"
+    ],
+    "answer": "A",
+    "page": 13
+  },
+  {
+    "n": 20,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the circuit with an ideal OPAMP shown in the figure."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2021_q20"
+      },
+      {
+        "type": "text",
+        "text": "Assuming "
+      },
+      {
+        "type": "math",
+        "value": "|V_{\\text{IN}}| \\ll |V_{\\text{CC}}|",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "|V_{\\text{REF}}| \\ll |V_{\\text{CC}}|",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", the condition at which "
+      },
+      {
+        "type": "math",
+        "value": "V_{\\text{OUT}}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " equals to zero is"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "V_{\\text{IN}} = V_{\\text{REF}}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "V_{\\text{IN}} = 0.5\\,V_{\\text{REF}}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "V_{\\text{IN}} = 2\\,V_{\\text{REF}}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "V_{\\text{IN}} = 2 + V_{\\text{REF}}",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-op-amp-amplifiers-summers-integrators"
+    ],
+    "answer": "A",
+    "page": 14
+  },
+  {
+    "n": 21,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "If "
+      },
+      {
+        "type": "math",
+        "value": "(1235)_x = (3033)_y",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", where "
+      },
+      {
+        "type": "math",
+        "value": "x",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "y",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " indicate the bases of the corresponding numbers, then"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "x = 7 \\text{ and } y = 5",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "x = 8 \\text{ and } y = 6",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "x = 6 \\text{ and } y = 4",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "x = 9 \\text{ and } y = 7",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-binary-integer-and-floating-point"
+    ],
+    "answer": "B",
+    "page": 14
+  },
+  {
+    "n": 22,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Addressing of a "
+      },
+      {
+        "type": "math",
+        "value": "32\\text{K} \\times 16",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " memory is realized using a single decoder. The minimum number of AND gates required for the decoder is"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "2^8",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "2^{32}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "2^{15}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "2^{19}",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-arithmetic-code-converters-mux-decoders",
+      "ec-rom-sram-dram"
+    ],
+    "answer": "C",
+    "page": 15
+  },
+  {
+    "n": 23,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "The block diagram of a feedback control system is shown in the figure."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2021_q23"
+      },
+      {
+        "type": "text",
+        "text": "The transfer function "
+      },
+      {
+        "type": "math",
+        "value": "\\frac{Y(s)}{X(s)}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " of the system is"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{G_1 + G_2 + G_1 G_2 H}{1 + G_1 H}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{G_1 + G_2}{1 + G_1 H + G_2 H}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{G_1 + G_2}{1 + G_1 H}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{G_1 + G_2 + G_1 G_2 H}{1 + G_1 H + G_2 H}",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-block-diagram-and-signal-flow-graph"
+    ],
+    "answer": "C",
+    "page": 15
+  },
+  {
+    "n": 24,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "The complete Nyquist plot of the open-loop transfer function "
+      },
+      {
+        "type": "math",
+        "value": "G(s)H(s)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " of a feedback control system is shown in the figure."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2021_q24"
+      },
+      {
+        "type": "text",
+        "text": "If "
+      },
+      {
+        "type": "math",
+        "value": "G(s)H(s)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " has one zero in the right-half of the "
+      },
+      {
+        "type": "math",
+        "value": "s",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "-plane, the number of poles that the closed-loop system will have in the right-half of the "
+      },
+      {
+        "type": "math",
+        "value": "s",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "-plane is"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "0"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "1"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "4"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "3"
+        }
+      ]
+    },
+    "topics": [
+      "ec-routh-hurwitz-and-nyquist-criteria"
+    ],
+    "answer": "D",
+    "page": 16
+  },
+  {
+    "n": 25,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider a rectangular coordinate system "
+      },
+      {
+        "type": "math",
+        "value": "(x, y, z)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " with unit vectors "
+      },
+      {
+        "type": "math",
+        "value": "\\mathbf{a}_x",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", "
+      },
+      {
+        "type": "math",
+        "value": "\\mathbf{a}_y",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", and "
+      },
+      {
+        "type": "math",
+        "value": "\\mathbf{a}_z",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". A plane wave traveling in the region "
+      },
+      {
+        "type": "math",
+        "value": "z \\ge 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " with electric field vector "
+      },
+      {
+        "type": "math",
+        "value": "\\mathbf{E} = 10\\cos(2 \\times 10^8 t + \\beta z)\\mathbf{a}_y",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is incident normally on the plane at "
+      },
+      {
+        "type": "math",
+        "value": "z = 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", where "
+      },
+      {
+        "type": "math",
+        "value": "\\beta",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is the phase constant. The region "
+      },
+      {
+        "type": "math",
+        "value": "z \\ge 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is in free space and the region "
+      },
+      {
+        "type": "math",
+        "value": "z < 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is filled with a lossless medium (permittivity "
+      },
+      {
+        "type": "math",
+        "value": "\\varepsilon = \\varepsilon_0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", permeability "
+      },
+      {
+        "type": "math",
+        "value": "\\mu = 4\\mu_0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", where "
+      },
+      {
+        "type": "math",
+        "value": "\\varepsilon_0 = 8.85 \\times 10^{-12}\\text{ F/m}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "\\mu_0 = 4\\pi \\times 10^{-7}\\text{ H/m}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "). The value of the reflection coefficient is"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{3}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{3}{5}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{2}{5}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{2}{3}",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-reflection-refraction-polarization-velocity"
+    ],
+    "answer": "A",
+    "page": 17
+  },
+  {
+    "n": 26,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "If the vectors "
+      },
+      {
+        "type": "math",
+        "value": "(1.0, -1.0, 2.0)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", "
+      },
+      {
+        "type": "math",
+        "value": "(7.0, 3.0, x)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "(2.0, 3.0, 1.0)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " in "
+      },
+      {
+        "type": "math",
+        "value": "\\mathbb{R}^3",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " are linearly dependent, the value of "
+      },
+      {
+        "type": "math",
+        "value": "x",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is ______"
+      }
+    ],
+    "topics": [
+      "ec-vector-space-and-basis"
+    ],
+    "answer": 8,
+    "page": 18
+  },
+  {
+    "n": 27,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the vector field "
+      },
+      {
+        "type": "math",
+        "value": "\\mathbf{F} = \\mathbf{a}_x(4y - c_1 z) + \\mathbf{a}_y(4x + 2z) + \\mathbf{a}_z(2y + z)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " in a rectangular coordinate system "
+      },
+      {
+        "type": "math",
+        "value": "(x, y, z)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " with unit vectors "
+      },
+      {
+        "type": "math",
+        "value": "\\mathbf{a}_x",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", "
+      },
+      {
+        "type": "math",
+        "value": "\\mathbf{a}_y",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", and "
+      },
+      {
+        "type": "math",
+        "value": "\\mathbf{a}_z",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". If the field "
+      },
+      {
+        "type": "math",
+        "value": "\\mathbf{F}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is irrotational (conservative), then the constant "
+      },
+      {
+        "type": "math",
+        "value": "c_1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " (in integer) is ______"
+      }
+    ],
+    "topics": [
+      "ec-vectors-gradient-divergence-curl"
+    ],
+    "answer": 0,
+    "page": 18
+  },
+  {
+    "n": 28,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the circuit shown in the figure."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2021_q28"
+      },
+      {
+        "type": "text",
+        "text": "The current "
+      },
+      {
+        "type": "math",
+        "value": "I",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " flowing through the "
+      },
+      {
+        "type": "math",
+        "value": "7\\ \\Omega",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " resistor between P and Q (rounded off to one decimal place) is ______ A."
+      }
+    ],
+    "topics": [
+      "ec-node-mesh-and-network-theorems"
+    ],
+    "answer": 0.5,
+    "page": 18
+  },
+  {
+    "n": 29,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the circuit shown in the figure."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2021_q29"
+      },
+      {
+        "type": "text",
+        "text": "The value of "
+      },
+      {
+        "type": "math",
+        "value": "v_0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " (rounded off to one decimal place) is ______ V."
+      }
+    ],
+    "topics": [
+      "ec-node-mesh-and-network-theorems"
+    ],
+    "answer": 1,
+    "page": 19
+  },
+  {
+    "n": 30,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "An 8-bit unipolar (all analog output values are positive) digital-to-analog converter (DAC) has a full-scale voltage range from "
+      },
+      {
+        "type": "math",
+        "value": "0\\text{ V}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " to "
+      },
+      {
+        "type": "math",
+        "value": "7.68\\text{ V}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". If the digital input code is 10010110 (the leftmost bit is MSB), then the analog output voltage of the DAC (rounded off to one decimal place) is ______ V."
+      }
+    ],
+    "topics": [
+      "ec-sample-hold-adcs-and-dacs"
+    ],
+    "answer": 4.5,
+    "page": 19
+  },
+  {
+    "n": 31,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "The autocorrelation function "
+      },
+      {
+        "type": "math",
+        "value": "R_X(\\tau)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " of a wide-sense stationary random process "
+      },
+      {
+        "type": "math",
+        "value": "X(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is shown in the figure."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2021_q31"
+      },
+      {
+        "type": "text",
+        "text": "The average power of "
+      },
+      {
+        "type": "math",
+        "value": "X(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is ______"
+      }
+    ],
+    "topics": [
+      "ec-autocorrelation-psd-and-white-noise"
+    ],
+    "answer": 2,
+    "page": 20
+  },
+  {
+    "n": 32,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider a carrier signal which is amplitude modulated by a single-tone sinusoidal message signal with a modulation index of 50%. If the carrier and one of the sidebands are suppressed in the modulated signal, the percentage of power saved (rounded off to one decimal place) is ______"
+      }
+    ],
+    "topics": [
+      "ec-am-fm-modulation-demodulation-spectra"
+    ],
+    "answer": {
+      "min": 94.2,
+      "max": 94.6
+    },
+    "page": 20
+  },
+  {
+    "n": 33,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "A speech signal, band limited to "
+      },
+      {
+        "type": "math",
+        "value": "4\\text{ kHz}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", is sampled at "
+      },
+      {
+        "type": "math",
+        "value": "1.25",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " times the Nyquist rate. The speech samples, assumed to be statistically independent and uniformly distributed in the range "
+      },
+      {
+        "type": "math",
+        "value": "-5\\text{ V}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " to "
+      },
+      {
+        "type": "math",
+        "value": "+5\\text{ V}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", are subsequently quantized in an 8-bit uniform quantizer and then transmitted over a voice-grade AWGN telephone channel. If the ratio of transmitted signal power to channel noise power is "
+      },
+      {
+        "type": "math",
+        "value": "26\\text{ dB}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", the minimum channel bandwidth required to ensure reliable transmission of the signal with arbitrarily small probability of transmission error (rounded off to two decimal places) is ______ kHz."
+      }
+    ],
+    "topics": [
+      "ec-pcm-dpcm-and-digital-modulation",
+      "ec-entropy-source-coding-mutual-info-capacity"
+    ],
+    "answer": {
+      "min": 9.24,
+      "max": 9.28
+    },
+    "page": 20
+  },
+  {
+    "n": 34,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "A "
+      },
+      {
+        "type": "math",
+        "value": "4\\text{ kHz}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " sinusoidal message signal having amplitude "
+      },
+      {
+        "type": "math",
+        "value": "4\\text{ V}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is fed to a delta modulator (DM) operating at a sampling rate of "
+      },
+      {
+        "type": "math",
+        "value": "32\\text{ kHz}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The minimum step size required to avoid slope overload noise in the DM (rounded off to two decimal places) is ______ V."
+      }
+    ],
+    "topics": [
+      "ec-pcm-dpcm-and-digital-modulation"
+    ],
+    "answer": {
+      "min": 2.8,
+      "max": 3.2
+    },
+    "page": 20
+  },
+  {
+    "n": 35,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "The refractive indices of the core and cladding of an optical fiber are "
+      },
+      {
+        "type": "math",
+        "value": "1.50",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "1.48",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", respectively. The critical propagation angle, which is defined as the maximum angle that the light beam makes with the axis of the optical fiber to achieve the total internal reflection, (rounded off to two decimal places) is ______ degree."
+      }
+    ],
+    "topics": [
+      "ec-waveguides-and-optical-fibers"
+    ],
+    "answer": {
+      "min": 9.3,
+      "max": 9.44
+    },
+    "page": 20
+  },
+  {
+    "n": 36,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the integral"
+      },
+      {
+        "type": "math",
+        "value": "\\oint_C \\frac{\\sin(x)}{x^2(x^2 + 4)} dx",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "where "
+      },
+      {
+        "type": "math",
+        "value": "C",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is a counter-clockwise oriented circle defined as "
+      },
+      {
+        "type": "math",
+        "value": "|x - i| = 2",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The value of the integral is"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "-\\frac{\\pi}{8}\\sin(2i)",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{\\pi}{8}\\sin(2i)",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "-\\frac{\\pi}{4}\\sin(2i)",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{\\pi}{4}\\sin(2i)",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-taylor-laurent-series-and-residue-theorem"
+    ],
+    "answer": "A",
+    "page": 21
+  },
+  {
+    "n": 37,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A box contains the following three coins.\nI. A fair coin with head on one face and tail on the other face.\nII. A coin with heads on both the faces.\nIII. A coin with tails on both the faces.\nA coin is picked randomly from the box and tossed. Out of the two remaining coins in the box, one coin is then picked randomly and tossed. If the first toss results in a head, the probability of getting a head in the second toss is"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{2}{5}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{3}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{2}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{2}{3}",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-combinatorial-and-conditional-probability"
+    ],
+    "answer": "B",
+    "page": 21
+  },
+  {
+    "n": 38,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "The switch in the circuit in the figure is in position P for a long time and then moved to position Q at time "
+      },
+      {
+        "type": "math",
+        "value": "t = 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2021_q38"
+      },
+      {
+        "type": "text",
+        "text": "The value of "
+      },
+      {
+        "type": "math",
+        "value": "\\frac{dv(t)}{dt}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " at "
+      },
+      {
+        "type": "math",
+        "value": "t = 0^+",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "0 V/s"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "3 V/s"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "-3 V/s"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "-5 V/s"
+        }
+      ]
+    },
+    "topics": [
+      "ec-rl-rc-rlc-and-laplace"
+    ],
+    "answer": "C",
+    "page": 22
+  },
+  {
+    "n": 39,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the two-port network shown in the figure."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2021_q39"
+      },
+      {
+        "type": "text",
+        "text": "The admittance parameters, in siemens, are"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "y_{11} = 2,\\ y_{12} = -4,\\ y_{21} = -4,\\ y_{22} = 2",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "y_{11} = 1,\\ y_{12} = -2,\\ y_{21} = -1,\\ y_{22} = 3",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "y_{11} = 2,\\ y_{12} = -4,\\ y_{21} = -1,\\ y_{22} = 2",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "y_{11} = 2,\\ y_{12} = -4,\\ y_{21} = -4,\\ y_{22} = 3",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-two-port-networks-and-wye-delta"
+    ],
+    "answer": "C",
+    "page": 23
+  },
+  {
+    "n": 40,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "For an n-channel silicon MOSFET with "
+      },
+      {
+        "type": "math",
+        "value": "10\\text{ nm}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " gate oxide thickness, the substrate sensitivity ("
+      },
+      {
+        "type": "math",
+        "value": "\\partial V_T / \\partial |V_{BS}|",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ") is found to be "
+      },
+      {
+        "type": "math",
+        "value": "50\\text{ mV/V}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " at a substrate voltage "
+      },
+      {
+        "type": "math",
+        "value": "|V_{BS}| = 2\\text{ V}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", where "
+      },
+      {
+        "type": "math",
+        "value": "V_T",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is the threshold voltage of the MOSFET. Assume that, "
+      },
+      {
+        "type": "math",
+        "value": "|V_{BS}| \\gg 2\\Phi_B",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", where "
+      },
+      {
+        "type": "math",
+        "value": "q\\Phi_B",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is the separation between the Fermi energy level "
+      },
+      {
+        "type": "math",
+        "value": "E_F",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and the intrinsic level "
+      },
+      {
+        "type": "math",
+        "value": "E_i",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " in the bulk. Parameters given are\nElectron charge ("
+      },
+      {
+        "type": "math",
+        "value": "q",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ") "
+      },
+      {
+        "type": "math",
+        "value": "= 1.6 \\times 10^{-19}\\text{ C}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "\nVacuum permittivity ("
+      },
+      {
+        "type": "math",
+        "value": "\\varepsilon_0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ") "
+      },
+      {
+        "type": "math",
+        "value": "= 8.85 \\times 10^{-12}\\text{ F/m}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "\nRelative permittivity of silicon ("
+      },
+      {
+        "type": "math",
+        "value": "\\varepsilon_{\\text{Si}}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ") "
+      },
+      {
+        "type": "math",
+        "value": "= 12",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "\nRelative permittivity of oxide ("
+      },
+      {
+        "type": "math",
+        "value": "\\varepsilon_{\\text{ox}}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ") "
+      },
+      {
+        "type": "math",
+        "value": "= 4",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "\nThe doping concentration of the substrate is"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "7.37 \\times 10^{15}\\text{ cm}^{-3}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "4.37 \\times 10^{15}\\text{ cm}^{-3}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "2.37 \\times 10^{15}\\text{ cm}^{-3}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "9.37 \\times 10^{15}\\text{ cm}^{-3}",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-mos-capacitor-mosfet-and-scaling"
+    ],
+    "answer": "A",
+    "page": 23
+  },
+  {
+    "n": 41,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "The propagation delays of the XOR gate, AND gate and multiplexer (MUX) in the circuit shown in the figure are "
+      },
+      {
+        "type": "math",
+        "value": "4\\text{ ns}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", "
+      },
+      {
+        "type": "math",
+        "value": "2\\text{ ns}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "1\\text{ ns}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", respectively."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2021_q41"
+      },
+      {
+        "type": "text",
+        "text": "If all the inputs P, Q, R, S and T are applied simultaneously and held constant, the maximum propagation delay of the circuit is"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "3 ns"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "5 ns"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "6 ns"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "7 ns"
+        }
+      ]
+    },
+    "topics": [
+      "ec-timing-propagation-setup-hold-critical-path"
+    ],
+    "answer": "C",
+    "page": 24
+  },
+  {
+    "n": 42,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "The content of the registers are "
+      },
+      {
+        "type": "math",
+        "value": "\\text{R}_1 = \\text{25H}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", "
+      },
+      {
+        "type": "math",
+        "value": "\\text{R}_2 = \\text{30H}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "\\text{R}_3 = \\text{40H}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The following machine instructions are executed.\nPUSH{R1}\nPUSH{R2}\nPUSH{R3}\nPOP{R1}\nPOP{R2}\nPOP{R3}\nAfter execution, the content of registers "
+      },
+      {
+        "type": "math",
+        "value": "\\text{R}_1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", "
+      },
+      {
+        "type": "math",
+        "value": "\\text{R}_2",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", "
+      },
+      {
+        "type": "math",
+        "value": "\\text{R}_3",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " are"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\text{R}_1 = \\text{40H},\\ \\text{R}_2 = \\text{30H},\\ \\text{R}_3 = \\text{25H}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\text{R}_1 = \\text{25H},\\ \\text{R}_2 = \\text{30H},\\ \\text{R}_3 = \\text{40H}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\text{R}_1 = \\text{30H},\\ \\text{R}_2 = \\text{40H},\\ \\text{R}_3 = \\text{25H}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\text{R}_1 = \\text{40H},\\ \\text{R}_2 = \\text{25H},\\ \\text{R}_3 = \\text{30H}",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-machine-instructions-alu-datapath-control"
+    ],
+    "answer": "A",
+    "page": 25
+  },
+  {
+    "n": 43,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "The electrical system shown in the figure converts input source current "
+      },
+      {
+        "type": "math",
+        "value": "i_s(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " to output voltage "
+      },
+      {
+        "type": "math",
+        "value": "v_o(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2021_q43"
+      },
+      {
+        "type": "text",
+        "text": "Current "
+      },
+      {
+        "type": "math",
+        "value": "i_L(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " in the inductor and voltage "
+      },
+      {
+        "type": "math",
+        "value": "v_C(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " across the capacitor are taken as the state variables, both assumed to be initially equal to zero, i.e., "
+      },
+      {
+        "type": "math",
+        "value": "i_L(0) = 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "v_C(0) = 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The system is"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "completely state controllable as well as completely observable"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "completely state controllable but not observable"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "completely observable but not state controllable"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "neither state controllable nor observable"
+        }
+      ]
+    },
+    "topics": [
+      "ec-state-variable-model-and-solution"
+    ],
+    "answer": "D",
+    "page": 26
+  },
+  {
+    "n": 44,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A digital transmission system uses a "
+      },
+      {
+        "type": "math",
+        "value": "(7,4)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " systematic linear Hamming code for transmitting data over a noisy channel. If three of the message-codeword pairs in this code "
+      },
+      {
+        "type": "math",
+        "value": "(\\mathbf{m}_i\\,;\\,\\mathbf{c}_i)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", where "
+      },
+      {
+        "type": "math",
+        "value": "\\mathbf{c}_i",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is the codeword corresponding to the "
+      },
+      {
+        "type": "math",
+        "value": "i^{\\text{th}}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " message "
+      },
+      {
+        "type": "math",
+        "value": "\\mathbf{m}_i",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", are known to be "
+      },
+      {
+        "type": "math",
+        "value": "(1100\\,;\\,0101100)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", "
+      },
+      {
+        "type": "math",
+        "value": "(1110\\,;\\,0011110)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "(0110\\,;\\,1000110)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", then which of the following is a valid codeword in this code?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "1101001"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "1011010"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "0001011"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "0110100"
+        }
+      ]
+    },
+    "topics": [
+      "ec-error-correction-hamming-crc"
+    ],
+    "answer": "C",
+    "page": 27
+  },
+  {
+    "n": 45,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "The impedance matching network shown in the figure is to match a lossless line having characteristic impedance "
+      },
+      {
+        "type": "math",
+        "value": "Z_0 = 50\\ \\Omega",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " with a load impedance "
+      },
+      {
+        "type": "math",
+        "value": "Z_L",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". A quarter-wave line having a characteristic impedance "
+      },
+      {
+        "type": "math",
+        "value": "Z_1 = 75\\ \\Omega",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is connected to "
+      },
+      {
+        "type": "math",
+        "value": "Z_L",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". Two stubs having characteristic impedance of "
+      },
+      {
+        "type": "math",
+        "value": "75\\ \\Omega",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " each are connected to this quarter-wave line. One is a short-circuited (S.C.) stub of length "
+      },
+      {
+        "type": "math",
+        "value": "0.25\\lambda",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " connected across PQ and the other one is an open-circuited (O.C.) stub of length "
+      },
+      {
+        "type": "math",
+        "value": "0.5\\lambda",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " connected across RS."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2021_q45"
+      },
+      {
+        "type": "text",
+        "text": "The impedance matching is achieved when the real part of "
+      },
+      {
+        "type": "math",
+        "value": "Z_L",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "112.5\\ \\Omega",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "75.0\\ \\Omega",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "50.0\\ \\Omega",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "33.3\\ \\Omega",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-transmission-lines-s-params-smith-chart"
+    ],
+    "answer": "A",
+    "page": 28
+  },
+  {
+    "n": 46,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A real "
+      },
+      {
+        "type": "math",
+        "value": "2 \\times 2",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " non-singular matrix "
+      },
+      {
+        "type": "math",
+        "value": "\\mathbf{A}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " with repeated eigenvalue is given as"
+      },
+      {
+        "type": "math",
+        "value": "\\mathbf{A} = \\begin{bmatrix} x & -3.0 \\\\ 3.0 & 4.0 \\end{bmatrix}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "where "
+      },
+      {
+        "type": "math",
+        "value": "x",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is a real positive number. The value of "
+      },
+      {
+        "type": "math",
+        "value": "x",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " (rounded off to one decimal place) is ______"
+      }
+    ],
+    "topics": [
+      "ec-eigenvalues-and-eigenvectors"
+    ],
+    "answer": 10,
+    "page": 29
+  },
+  {
+    "n": 47,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "For a vector field "
+      },
+      {
+        "type": "math",
+        "value": "\\mathbf{D} = \\rho\\cos^2\\varphi\\,\\mathbf{a}_\\rho + z^2\\sin^2\\varphi\\,\\mathbf{a}_\\varphi",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " in a cylindrical coordinate system "
+      },
+      {
+        "type": "math",
+        "value": "(\\rho, \\varphi, z)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " with unit vectors "
+      },
+      {
+        "type": "math",
+        "value": "\\mathbf{a}_\\rho",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", "
+      },
+      {
+        "type": "math",
+        "value": "\\mathbf{a}_\\varphi",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "\\mathbf{a}_z",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", the net flux of "
+      },
+      {
+        "type": "math",
+        "value": "\\mathbf{D}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " leaving the closed surface of the cylinder ("
+      },
+      {
+        "type": "math",
+        "value": "\\rho = 3",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", "
+      },
+      {
+        "type": "math",
+        "value": "0 \\le z \\le 2",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ") (rounded off to two decimal places) is ______"
+      }
+    ],
+    "topics": [
+      "ec-gauss-green-stokes-theorems"
+    ],
+    "answer": {
+      "min": 56.5,
+      "max": 56.6
+    },
+    "page": 29
+  },
+  {
+    "n": 48,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "In the circuit shown in the figure, the switch is closed at time "
+      },
+      {
+        "type": "math",
+        "value": "t = 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", while the capacitor is initially charged to "
+      },
+      {
+        "type": "math",
+        "value": "-5\\text{ V}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " (i.e., "
+      },
+      {
+        "type": "math",
+        "value": "v_c(0) = -5\\text{ V}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ")."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2021_q48"
+      },
+      {
+        "type": "text",
+        "text": "The time after which the voltage across the capacitor becomes zero (rounded off to three decimal places) is ______ ms."
+      }
+    ],
+    "topics": [
+      "ec-rl-rc-rlc-and-laplace"
+    ],
+    "answer": {
+      "min": 0.132,
+      "max": 0.146
+    },
+    "page": 29
+  },
+  {
+    "n": 49,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "The exponential Fourier series representation of a continuous-time periodic signal "
+      },
+      {
+        "type": "math",
+        "value": "x(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is defined as"
+      },
+      {
+        "type": "math",
+        "value": "x(t) = \\sum_{k=-\\infty}^{\\infty} a_k e^{jk\\omega_0 t}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "where "
+      },
+      {
+        "type": "math",
+        "value": "\\omega_0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is the fundamental angular frequency of "
+      },
+      {
+        "type": "math",
+        "value": "x(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and the coefficients of the series are "
+      },
+      {
+        "type": "math",
+        "value": "a_k",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The following information is given about "
+      },
+      {
+        "type": "math",
+        "value": "x(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "a_k",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ".\nI. "
+      },
+      {
+        "type": "math",
+        "value": "x(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is real and even, having a fundamental period of 6\nII. The average value of "
+      },
+      {
+        "type": "math",
+        "value": "x(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is 2\nIII. "
+      },
+      {
+        "type": "math",
+        "value": "a_k = \\begin{cases} k, & 1 \\le k \\le 3 \\\\ 0, & k > 3 \\end{cases}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "\nThe average power of the signal "
+      },
+      {
+        "type": "math",
+        "value": "x(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " (rounded off to one decimal place) is ______"
+      }
+    ],
+    "topics": [
+      "ec-fourier-series-and-fourier-transform"
+    ],
+    "answer": {
+      "min": 31.9,
+      "max": 32.1
+    },
+    "page": 30
+  },
+  {
+    "n": 50,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "For a unit step input "
+      },
+      {
+        "type": "math",
+        "value": "u[n]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", a discrete-time LTI system produces an output signal "
+      },
+      {
+        "type": "math",
+        "value": "(2\\delta[n+1] + \\delta[n] + \\delta[n-1])",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". Let "
+      },
+      {
+        "type": "math",
+        "value": "y[n]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " be the output of the system for an input "
+      },
+      {
+        "type": "math",
+        "value": "\\left(\\left(\\frac{1}{2}\\right)^n u[n]\\right)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The value of "
+      },
+      {
+        "type": "math",
+        "value": "y[0]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is ______"
+      }
+    ],
+    "topics": [
+      "ec-lti-properties-impulse-convolution"
+    ],
+    "answer": 0,
+    "page": 30
+  },
+  {
+    "n": 51,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the signals "
+      },
+      {
+        "type": "math",
+        "value": "x[n] = 2^{n-1} u[-n+2]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "y[n] = 2^{-n+2} u[n+1]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", where "
+      },
+      {
+        "type": "math",
+        "value": "u[n]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is the unit step sequence. Let "
+      },
+      {
+        "type": "math",
+        "value": "X(e^{j\\omega})",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "Y(e^{j\\omega})",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " be the discrete-time Fourier transform of "
+      },
+      {
+        "type": "math",
+        "value": "x[n]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "y[n]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", respectively. The value of the integral"
+      },
+      {
+        "type": "math",
+        "value": "\\frac{1}{2\\pi} \\int_0^{2\\pi} X(e^{j\\omega})\\, Y(e^{-j\\omega})\\, d\\omega",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "(rounded off to one decimal place) is ______"
+      }
+    ],
+    "topics": [
+      "ec-dtft-dft-and-z-transform"
+    ],
+    "answer": {
+      "min": 7.9,
+      "max": 8.1
+    },
+    "page": 30
+  },
+  {
+    "n": 52,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A silicon P-N junction is shown in the figure. The doping in the P region is "
+      },
+      {
+        "type": "math",
+        "value": "5 \\times 10^{16}\\text{ cm}^{-3}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and doping in the N region is "
+      },
+      {
+        "type": "math",
+        "value": "10 \\times 10^{16}\\text{ cm}^{-3}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The parameters given are\nBuilt-in voltage ("
+      },
+      {
+        "type": "math",
+        "value": "\\Phi_{\\text{bi}}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ") "
+      },
+      {
+        "type": "math",
+        "value": "= 0.8\\text{ V}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "\nElectron charge ("
+      },
+      {
+        "type": "math",
+        "value": "q",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ") "
+      },
+      {
+        "type": "math",
+        "value": "= 1.6 \\times 10^{-19}\\text{ C}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "\nVacuum permittivity ("
+      },
+      {
+        "type": "math",
+        "value": "\\varepsilon_0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ") "
+      },
+      {
+        "type": "math",
+        "value": "= 8.85 \\times 10^{-12}\\text{ F/m}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "\nRelative permittivity of silicon ("
+      },
+      {
+        "type": "math",
+        "value": "\\varepsilon_{\\text{Si}}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ") "
+      },
+      {
+        "type": "math",
+        "value": "= 12",
+        "display": false
+      },
+      {
+        "type": "image",
+        "assetId": "ec2021_q52"
+      },
+      {
+        "type": "text",
+        "text": "The magnitude of reverse bias voltage that would completely deplete one of the two regions (P or N) prior to the other (rounded off to one decimal place) is ______ V."
+      }
+    ],
+    "topics": [
+      "ec-pn-junction-and-zener-diode"
+    ],
+    "answer": {
+      "min": 8.1,
+      "max": 8.4
+    },
+    "page": 31
+  },
+  {
+    "n": 53,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "An asymmetrical periodic pulse train "
+      },
+      {
+        "type": "math",
+        "value": "v_{\\text{in}}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " of "
+      },
+      {
+        "type": "math",
+        "value": "10\\text{ V}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " amplitude with on-time "
+      },
+      {
+        "type": "math",
+        "value": "\\text{T}_{\\text{ON}} = 1\\text{ ms}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and off-time "
+      },
+      {
+        "type": "math",
+        "value": "\\text{T}_{\\text{OFF}} = 1\\ \\mu\\text{s}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is applied to the circuit shown in the figure. The diode "
+      },
+      {
+        "type": "math",
+        "value": "\\text{D}_1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is ideal."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2021_q53"
+      },
+      {
+        "type": "text",
+        "text": "The difference between the maximum voltage and minimum voltage of the output waveform "
+      },
+      {
+        "type": "math",
+        "value": "v_o",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " (in integer) is ______ V."
+      }
+    ],
+    "topics": [
+      "ec-clipping-clamping-and-rectifiers"
+    ],
+    "answer": 10,
+    "page": 31
+  },
+  {
+    "n": 54,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "For the transistor "
+      },
+      {
+        "type": "math",
+        "value": "\\text{M}_1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " in the circuit shown in the figure, "
+      },
+      {
+        "type": "math",
+        "value": "\\mu_n C_{\\text{ox}} = 100\\ \\mu\\text{A/V}^2",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "(W/L) = 10",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", where "
+      },
+      {
+        "type": "math",
+        "value": "\\mu_n",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is the mobility of electron, "
+      },
+      {
+        "type": "math",
+        "value": "C_{\\text{ox}}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is the oxide capacitance per unit area, "
+      },
+      {
+        "type": "math",
+        "value": "W",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is the width and "
+      },
+      {
+        "type": "math",
+        "value": "L",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is the length."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2021_q54"
+      },
+      {
+        "type": "text",
+        "text": "The channel length modulation coefficient is ignored. If the gate-to-source voltage "
+      },
+      {
+        "type": "math",
+        "value": "V_{\\text{GS}}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is "
+      },
+      {
+        "type": "math",
+        "value": "1\\text{ V}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " to keep the transistor at the edge of saturation, then the threshold voltage of the transistor (rounded off to one decimal place) is ______ V."
+      }
+    ],
+    "topics": [
+      "ec-biasing-ac-coupling-small-signal"
+    ],
+    "answer": 0.5,
+    "page": 32
+  },
+  {
+    "n": 55,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A circuit with an ideal OPAMP is shown in the figure. A pulse "
+      },
+      {
+        "type": "math",
+        "value": "\\text{V}_{\\text{IN}}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " of "
+      },
+      {
+        "type": "math",
+        "value": "20\\text{ ms}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " duration is applied to the input. The capacitors are initially uncharged."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2021_q55"
+      },
+      {
+        "type": "text",
+        "text": "The output voltage "
+      },
+      {
+        "type": "math",
+        "value": "\\text{V}_{\\text{OUT}}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " of this circuit at "
+      },
+      {
+        "type": "math",
+        "value": "t = 0^+",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " (in integer) is ______ V."
+      }
+    ],
+    "topics": [
+      "ec-op-amp-amplifiers-summers-integrators"
+    ],
+    "answer": -12,
+    "page": 33
+  },
+  {
+    "n": 56,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "The propagation delay of the exclusive-OR (XOR) gate in the circuit in the figure is "
+      },
+      {
+        "type": "math",
+        "value": "3\\text{ ns}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The propagation delay of all the flip-flops is assumed to be zero. The clock (Clk) frequency provided to the circuit is "
+      },
+      {
+        "type": "math",
+        "value": "500\\text{ MHz}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2021_q56"
+      },
+      {
+        "type": "text",
+        "text": "Starting from the initial value of the flip-flop outputs "
+      },
+      {
+        "type": "math",
+        "value": "\\text{Q}_2\\text{Q}_1\\text{Q}_0 = 1\\ 1\\ 1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " with "
+      },
+      {
+        "type": "math",
+        "value": "\\text{D}_2 = 1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", the minimum number of triggering clock edges after which the flip-flop outputs "
+      },
+      {
+        "type": "math",
+        "value": "\\text{Q}_2\\text{Q}_1\\text{Q}_0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " becomes "
+      },
+      {
+        "type": "math",
+        "value": "1\\ 0\\ 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " (in integer) is ______"
+      }
+    ],
+    "topics": [
+      "ec-latches-flip-flops-counters-shift-registers",
+      "ec-timing-propagation-setup-hold-critical-path"
+    ],
+    "answer": 5,
+    "page": 33
+  },
+  {
+    "n": 57,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "The circuit in the figure contains a current source driving a load having an inductor and a resistor in series, with a shunt capacitor across the load. The ammeter is assumed to have zero resistance. The switch is closed at time "
+      },
+      {
+        "type": "math",
+        "value": "t = 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2021_q57"
+      },
+      {
+        "type": "text",
+        "text": "Initially, when the switch is open, the capacitor is discharged and the ammeter reads zero ampere. After the switch is closed, the ammeter reading keeps fluctuating for some time till it settles to a final steady value. The maximum ammeter reading that one will observe after the switch is closed (rounded off to two decimal places) is ______ A."
+      }
+    ],
+    "topics": [
+      "ec-rl-rc-rlc-and-laplace"
+    ],
+    "answer": {
+      "min": 1.4,
+      "max": 1.5
+    },
+    "page": 34
+  },
+  {
+    "n": 58,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A unity feedback system that uses proportional-integral (PI) control is shown in the figure."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2021_q58"
+      },
+      {
+        "type": "text",
+        "text": "The stability of the overall system is controlled by tuning the PI control parameters "
+      },
+      {
+        "type": "math",
+        "value": "K_P",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "K_I",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The maximum value of "
+      },
+      {
+        "type": "math",
+        "value": "K_I",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " that can be chosen so as to keep the overall system stable or, in the worst case, marginally stable (rounded off to three decimal places) is ______"
+      }
+    ],
+    "topics": [
+      "ec-routh-hurwitz-and-nyquist-criteria",
+      "ec-compensators-and-pid-controller"
+    ],
+    "answer": 3.125,
+    "page": 35
+  },
+  {
+    "n": 59,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A sinusoidal message signal having root mean square value of "
+      },
+      {
+        "type": "math",
+        "value": "4\\text{ V}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and frequency of "
+      },
+      {
+        "type": "math",
+        "value": "1\\text{ kHz}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is fed to a phase modulator with phase deviation constant "
+      },
+      {
+        "type": "math",
+        "value": "2\\text{ rad/volt}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". If the carrier signal is "
+      },
+      {
+        "type": "math",
+        "value": "c(t) = 2\\cos(2\\pi 10^6 t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", the maximum instantaneous frequency of the phase modulated signal (rounded off to one decimal place) is ______ Hz."
+      }
+    ],
+    "topics": [
+      "ec-am-fm-modulation-demodulation-spectra"
+    ],
+    "answer": {
+      "min": 1011310,
+      "max": 1011320
+    },
+    "page": 35
+  },
+  {
+    "n": 60,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider a superheterodyne receiver tuned to "
+      },
+      {
+        "type": "math",
+        "value": "600\\text{ kHz}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". If the local oscillator feeds a "
+      },
+      {
+        "type": "math",
+        "value": "1000\\text{ kHz}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " signal to the mixer, the image frequency (in integer) is ______ kHz."
+      }
+    ],
+    "topics": [
+      "ec-super-heterodyne-receivers"
+    ],
+    "answer": 1400,
+    "page": 35
+  },
+  {
+    "n": 61,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "In a high school having equal number of boy students and girl students, 75% of the students study Science and the remaining 25% students study Commerce. Commerce students are two times more likely to be a boy than are Science students. The amount of information gained in knowing that a randomly selected girl student studies Commerce (rounded off to three decimal places) is ______ bits."
+      }
+    ],
+    "topics": [
+      "ec-entropy-source-coding-mutual-info-capacity",
+      "ec-combinatorial-and-conditional-probability"
+    ],
+    "answer": {
+      "min": 3.32,
+      "max": 3.325
+    },
+    "page": 35
+  },
+  {
+    "n": 62,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A message signal having peak-to-peak value of "
+      },
+      {
+        "type": "math",
+        "value": "2\\text{ V}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", root mean square value of "
+      },
+      {
+        "type": "math",
+        "value": "0.1\\text{ V}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and bandwidth of "
+      },
+      {
+        "type": "math",
+        "value": "5\\text{ kHz}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is sampled and fed to a pulse code modulation (PCM) system that uses a uniform quantizer. The PCM output is transmitted over a channel that can support a maximum transmission rate of "
+      },
+      {
+        "type": "math",
+        "value": "50\\text{ kbps}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". Assuming that the quantization error is uniformly distributed, the maximum signal to quantization noise ratio that can be obtained by the PCM system (rounded off to two decimal places) is ______"
+      }
+    ],
+    "topics": [
+      "ec-pcm-dpcm-and-digital-modulation"
+    ],
+    "answer": {
+      "min": 30,
+      "max": 34
+    },
+    "page": 36
+  },
+  {
+    "n": 63,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider a polar non-return to zero (NRZ) waveform, using "
+      },
+      {
+        "type": "math",
+        "value": "+2\\text{ V}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "-2\\text{ V}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " for representing binary '1' and '0' respectively, is transmitted in the presence of additive zero-mean white Gaussian noise with variance "
+      },
+      {
+        "type": "math",
+        "value": "0.4\\text{ V}^2",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". If the "
+      },
+      {
+        "type": "math",
+        "value": "\\textit{a priori}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " probability of transmission of a binary '1' is "
+      },
+      {
+        "type": "math",
+        "value": "0.4",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", the optimum threshold voltage for a maximum "
+      },
+      {
+        "type": "math",
+        "value": "\\textit{a posteriori}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " (MAP) receiver (rounded off to two decimal places) is ______ V."
+      }
+    ],
+    "topics": [
+      "ec-detection-matched-filter-snr-ber"
+    ],
+    "answer": {
+      "min": 0.03,
+      "max": 0.05
+    },
+    "page": 36
+  },
+  {
+    "n": 64,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A standard air-filled rectangular waveguide with dimensions "
+      },
+      {
+        "type": "math",
+        "value": "a = 8\\text{ cm}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", "
+      },
+      {
+        "type": "math",
+        "value": "b = 4\\text{ cm}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", operates at "
+      },
+      {
+        "type": "math",
+        "value": "3.4\\text{ GHz}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". For the dominant mode of wave propagation, the phase velocity of the signal is "
+      },
+      {
+        "type": "math",
+        "value": "v_p",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The value (rounded off to two decimal places) of "
+      },
+      {
+        "type": "math",
+        "value": "v_p / c",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", where "
+      },
+      {
+        "type": "math",
+        "value": "c",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " denotes the velocity of light, is ______"
+      }
+    ],
+    "topics": [
+      "ec-waveguides-and-optical-fibers"
+    ],
+    "answer": {
+      "min": 1.15,
+      "max": 1.25
+    },
+    "page": 36
+  },
+  {
+    "n": 65,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "An antenna with a directive gain of "
+      },
+      {
+        "type": "math",
+        "value": "6\\text{ dB}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is radiating a total power of "
+      },
+      {
+        "type": "math",
+        "value": "16\\text{ kW}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The amplitude of the electric field in free space at a distance of "
+      },
+      {
+        "type": "math",
+        "value": "8\\text{ km}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " from the antenna in the direction of "
+      },
+      {
+        "type": "math",
+        "value": "6\\text{ dB}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " gain (rounded off to three decimal places) is ______ V/m."
+      }
+    ],
+    "topics": [
+      "ec-antennas-and-arrays"
+    ],
+    "answer": {
+      "min": 0.224,
+      "max": 0.264
+    },
+    "page": 36
+  }
+]

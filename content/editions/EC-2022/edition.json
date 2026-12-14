@@ -1,0 +1,22 @@
+{
+  "paper": "EC",
+  "year": 2022,
+  "organisingInstitute": "IIT Kharagpur",
+  "durationMinutes": 180,
+  "totalQuestions": 65,
+  "totalMarks": 100,
+  "documents": [
+    {
+      "kind": "question_paper",
+      "title": "EC 2022 question paper",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/2022/ec_2022.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    },
+    {
+      "kind": "answer_key",
+      "title": "EC 2022 answer key",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/Answer_keys2022/ec_2022.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    }
+  ]
+}

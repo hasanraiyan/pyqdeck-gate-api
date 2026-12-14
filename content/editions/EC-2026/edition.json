@@ -1,0 +1,22 @@
+{
+  "paper": "EC",
+  "year": 2026,
+  "organisingInstitute": "IIT Guwahati",
+  "durationMinutes": 180,
+  "totalQuestions": 65,
+  "totalMarks": 100,
+  "documents": [
+    {
+      "kind": "question_paper",
+      "title": "EC 2026 question paper",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/2026/QPs/EC.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    },
+    {
+      "kind": "answer_key",
+      "title": "EC 2026 answer key",
+      "officialUrl": "https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/EC_Keys.pdf",
+      "sourcePageUrl": "https://gate2027.iitm.ac.in/download"
+    }
+  ]
+}

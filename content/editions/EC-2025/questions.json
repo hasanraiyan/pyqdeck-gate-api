@@ -1,0 +1,5354 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Here are two analogous groups, Group-I and Group-II, that list words in their decreasing order of intensity. Identify the missing word in Group-II.\n\nGroup-I: Abuse → Insult → Ridicule\nGroup-II: _______ → Praise → Appreciate"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "Extol"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "Prize"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "Appropriate"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "Espouse"
+        }
+      ]
+    },
+    "topics": [
+      "ga-analogy",
+      "ga-basic-vocabulary-words-idioms-and-phrases-in-context"
+    ],
+    "answer": "A",
+    "page": 1
+  },
+  {
+    "n": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Had I learnt acting as a child, I _______ a famous film star.\n\nSelect the most appropriate option to complete the above sentence."
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "will be"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "can be"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "am going to be"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "could have been"
+        }
+      ]
+    },
+    "topics": [
+      "ga-basic-english-grammar"
+    ],
+    "answer": "D",
+    "page": 1
+  },
+  {
+    "n": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "The 12 musical notes are given as "
+      },
+      {
+        "type": "math",
+        "value": "C, C^{\\#}, D, D^{\\#}, E, F, F^{\\#}, G, G^{\\#}, A, A^{\\#},",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "B",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". Frequency of each note is "
+      },
+      {
+        "type": "math",
+        "value": "\\sqrt[12]{2}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " times the frequency of the previous note. If the frequency of the note C is 130.8 Hz, then the ratio of frequencies of notes "
+      },
+      {
+        "type": "math",
+        "value": "F^{\\#}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "C",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is:"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\sqrt[6]{2}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\sqrt{2}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\sqrt[4]{2}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "2"
+        }
+      ]
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "B",
+    "page": 2
+  },
+  {
+    "n": 4,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "The following figures show three curves generated using an iterative algorithm. The total length of the curve generated after 'Iteration n' is:\n\nNote: The figures shown are representative."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2025_q04"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\left(\\frac{5}{3}\\right)^{\\frac{n}{2}}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\left(\\frac{5}{3}\\right)^{n}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\left(\\frac{5}{3}\\right)^{2n}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\left(\\frac{5}{3}\\right)^{n(2n-1)}",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning",
+      "ga-mensuration-and-geometry"
+    ],
+    "answer": "B",
+    "page": 3
+  },
+  {
+    "n": 5,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Which one of the following plots represents "
+      },
+      {
+        "type": "math",
+        "value": "f(x) = -\\frac{|x|}{x}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", where "
+      },
+      {
+        "type": "math",
+        "value": "x",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is a non-zero real number?\n\nNote: The figures shown are representative."
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "ec2025_q05_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "ec2025_q05_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "ec2025_q05_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "ec2025_q05_d"
+        }
+      ]
+    },
+    "topics": [
+      "ga-data-interpretation-graphs-plots-maps-and-tables"
+    ],
+    "answer": "A",
+    "page": 4
+  },
+  {
+    "n": 6,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Identify the option that has the most appropriate sequence such that a coherent paragraph is formed:\n\nP. Over time, such adaptations lead to significant evolutionary changes with the potential to shape the development of new species.\n\nQ. In natural world, organisms constantly adapt to their environments in response to challenges and opportunities.\n\nR. This process of adaptation is driven by the principle of natural selection, where favorable traits increase an organism’s chances of survival and reproduction.\n\nS. As environments change, organisms that can adapt their behavior, structure and physiology to such changes are more likely to survive."
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "P → Q → R → S"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "Q → S → R → P"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "R → S → Q → P"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "S → P → R → Q"
+        }
+      ]
+    },
+    "topics": [
+      "ga-narrative-sequencing"
+    ],
+    "answer": "B",
+    "page": 5
+  },
+  {
+    "n": 7,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A stick of length one meter is broken at two locations at distances of "
+      },
+      {
+        "type": "math",
+        "value": "b_1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "b_2",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " from the origin (0), as shown in the figure. Note that "
+      },
+      {
+        "type": "math",
+        "value": "0 < b_1 < b_2 < 1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". Which one of the following is NOT a necessary condition for forming a triangle using the three pieces?\n\nNote: All lengths are in meter. The figure shown is representative."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2025_q07"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "b_1 < 0.5",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "b_2 > 0.5",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "b_2 < b_1 + 0.5",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "b_1 + b_2 < 1",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ga-mensuration-and-geometry",
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "D",
+    "page": 6
+  },
+  {
+    "n": 8,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Eight students (P, Q, R, S, T, U, V, and W) are playing musical chairs. The figure indicates their order of position at the start of the game. They play the game by moving forward in a circle in the clockwise direction.\n\nAfter the 1st round, 4th student behind P leaves the game. After 2nd round, 5th student behind Q leaves the game. After 3rd round, 3rd student behind V leaves the game. After 4th round, 4th student behind U leaves the game. Who all are left in the game after the 4th round?\n\nNote: The figure shown is representative."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2025_q08"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "P; T; Q; S"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "V; P; T; Q"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "W; R; Q; V"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "Q; T; V; W"
+        }
+      ]
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "A",
+    "page": 7
+  },
+  {
+    "n": 9,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "The table lists the top 5 nations according to the number of gold medals won in a tournament; also included are the number of silver and the bronze medals won by them. Based only on the data provided in the table, which one of the following statements is INCORRECT?"
+      },
+      {
+        "type": "table",
+        "header": [
+          "Nation",
+          "Gold",
+          "Silver",
+          "Bronze"
+        ],
+        "rows": [
+          [
+            "USA",
+            "40",
+            "44",
+            "41"
+          ],
+          [
+            "Canada",
+            "39",
+            "27",
+            "24"
+          ],
+          [
+            "Japan",
+            "20",
+            "12",
+            "13"
+          ],
+          [
+            "Australia",
+            "17",
+            "19",
+            "16"
+          ],
+          [
+            "France",
+            "16",
+            "26",
+            "22"
+          ]
+        ]
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "France will occupy the third place if the list were made on the basis of the total number of medals won."
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "The order of the top two nations will not change even if the list is made on the basis of the total number of medals won."
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "USA and Canada together have less than 50% of the medals awarded to the nations in the above table."
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "Canada has won twice as many total medals as Japan."
+        }
+      ]
+    },
+    "topics": [
+      "ga-data-interpretation-graphs-plots-maps-and-tables"
+    ],
+    "answer": "C",
+    "page": 8
+  },
+  {
+    "n": 10,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "An organization allows its employees to work independently on consultancy projects but charges an overhead on the consulting fee. The overhead is 20% of the consulting fee, if the fee is up to ₹ 5,00,000. For higher fees, the overhead is ₹ 1,00,000 plus 10% of the amount by which the fee exceeds ₹ 5,00,000. The government charges a Goods and Services Tax of 18% on the total amount (the consulting fee plus the overhead). An employee of the organization charges this entire amount, i.e., the consulting fee, overhead, and tax, to the client. If the client cannot pay more than ₹ 10,00,000, what is the maximum consulting fee that the employee can charge?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "₹ 7,01,438"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "₹ 7,24,961"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "₹ 7,51,232"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "₹ 7,75,784"
+        }
+      ]
+    },
+    "topics": [
+      "ga-numerical-computation-and-estimation"
+    ],
+    "answer": "B",
+    "page": 9
+  },
+  {
+    "n": 11,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the matrix "
+      },
+      {
+        "type": "math",
+        "value": "A",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " below:"
+      },
+      {
+        "type": "math",
+        "value": "A = \\begin{bmatrix} 2 & 3 & 4 & 5 \\\\ 0 & 6 & 7 & 8 \\\\ 0 & 0 & \\alpha & \\beta \\\\ 0 & 0 & 0 & \\gamma \\end{bmatrix}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "For which of the following combinations of "
+      },
+      {
+        "type": "math",
+        "value": "\\alpha, \\beta,",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "\\gamma",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", is the rank of "
+      },
+      {
+        "type": "math",
+        "value": "A",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " at least three?\n\n(i) "
+      },
+      {
+        "type": "math",
+        "value": "\\alpha = 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "\\beta = \\gamma \\neq 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ".\n(ii) "
+      },
+      {
+        "type": "math",
+        "value": "\\alpha = \\beta = \\gamma = 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ".\n(iii) "
+      },
+      {
+        "type": "math",
+        "value": "\\beta = \\gamma = 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "\\alpha \\neq 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ".\n(iv) "
+      },
+      {
+        "type": "math",
+        "value": "\\alpha = \\beta = \\gamma \\neq 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "."
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "Only (i), (iii), and (iv)"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "Only (iv)"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "Only (ii)"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "Only (i) and (iii)"
+        }
+      ]
+    },
+    "topics": [
+      "ec-matrix-algebra-and-rank"
+    ],
+    "answer": "A",
+    "page": 10
+  },
+  {
+    "n": 12,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the following series:\n\n(i) "
+      },
+      {
+        "type": "math",
+        "value": "\\sum_{n=1}^{\\infty} \\frac{1}{\\sqrt{n}}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "\n\n(ii) "
+      },
+      {
+        "type": "math",
+        "value": "\\sum_{n=1}^{\\infty} \\frac{1}{n(n+1)}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "\n\n(iii) "
+      },
+      {
+        "type": "math",
+        "value": "\\sum_{n=1}^{\\infty} \\frac{1}{n!}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "\n\nChoose the correct option."
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "Only (ii) converges"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "Only (ii) and (iii) converge"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "Only (iii) converges"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "All three converge"
+        }
+      ]
+    },
+    "topics": [
+      "ec-sequences-series-and-convergence"
+    ],
+    "answer": "B",
+    "page": 11
+  },
+  {
+    "n": 13,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "A pot contains two red balls and two blue balls. Two balls are drawn from this pot randomly without replacement.\n\nWhat is the probability that the two balls drawn have different colours?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{2}{3}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{3}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{2}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "1"
+        }
+      ]
+    },
+    "topics": [
+      "ec-combinatorial-and-conditional-probability"
+    ],
+    "answer": "A",
+    "page": 12
+  },
+  {
+    "n": 14,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider a frequency-modulated (FM) signal"
+      },
+      {
+        "type": "math",
+        "value": "f(t) = A_c \\cos(2\\pi f_c t + 3\\sin(2\\pi f_1 t) + 4\\sin(6\\pi f_1 t)),",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "where "
+      },
+      {
+        "type": "math",
+        "value": "A_c",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "f_c",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " are, respectively, the amplitude and frequency (in Hz) of the carrier waveform. The frequency "
+      },
+      {
+        "type": "math",
+        "value": "f_1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is in Hz, and assume that "
+      },
+      {
+        "type": "math",
+        "value": "f_c > 100 f_1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ".\n\nThe peak frequency deviation of the FM signal in Hz is _______."
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "15 f_1",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "12 f_1",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "4 f_1",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "2 f_1",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-am-fm-modulation-demodulation-spectra"
+    ],
+    "answer": "A",
+    "page": 13
+  },
+  {
+    "n": 15,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider an additive white Gaussian noise (AWGN) channel with bandwidth "
+      },
+      {
+        "type": "math",
+        "value": "W",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and noise power spectral density "
+      },
+      {
+        "type": "math",
+        "value": "\\frac{N_0}{2}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". Let "
+      },
+      {
+        "type": "math",
+        "value": "P_{av}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " denote the average transmit power constraint.\n\nWhich one of the following plots illustrates the dependence of the channel capacity "
+      },
+      {
+        "type": "math",
+        "value": "C",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " on the bandwidth "
+      },
+      {
+        "type": "math",
+        "value": "W",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " (keeping "
+      },
+      {
+        "type": "math",
+        "value": "P_{av}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "N_0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " fixed)?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "ec2025_q15_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "ec2025_q15_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "ec2025_q15_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "ec2025_q15_d"
+        }
+      ]
+    },
+    "topics": [
+      "ec-entropy-source-coding-mutual-info-capacity"
+    ],
+    "answer": "A",
+    "page": 14
+  },
+  {
+    "n": 16,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "The Nyquist plot of a system is given in the figure below. Let "
+      },
+      {
+        "type": "math",
+        "value": "\\omega_P, \\omega_Q, \\omega_R,",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "\\omega_S",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " be the positive frequencies at the points "
+      },
+      {
+        "type": "math",
+        "value": "P, Q, R,",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "S",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", respectively.\n\nWhich one of the following statements is TRUE?"
+      },
+      {
+        "type": "image",
+        "assetId": "ec2025_q16"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\omega_S",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " is the gain crossover frequency and "
+        },
+        {
+          "type": "math",
+          "value": "\\omega_P",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " is the phase crossover frequency"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\omega_Q",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " is the gain crossover frequency and "
+        },
+        {
+          "type": "math",
+          "value": "\\omega_R",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " is the phase crossover frequency"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\omega_Q",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " is the gain crossover frequency and "
+        },
+        {
+          "type": "math",
+          "value": "\\omega_S",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " is the phase crossover frequency"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\omega_S",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " is the gain crossover frequency and "
+        },
+        {
+          "type": "math",
+          "value": "\\omega_Q",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " is the phase crossover frequency"
+        }
+      ]
+    },
+    "topics": [
+      "ec-routh-hurwitz-and-nyquist-criteria"
+    ],
+    "answer": "D",
+    "page": 15
+  },
+  {
+    "n": 17,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the discrete-time system below with input "
+      },
+      {
+        "type": "math",
+        "value": "x[n]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and output "
+      },
+      {
+        "type": "math",
+        "value": "y[n]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". In the figure, "
+      },
+      {
+        "type": "math",
+        "value": "h_1[n]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "h_2[n]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " denote the impulse responses of LTI Subsystems 1 and 2, respectively. Also, "
+      },
+      {
+        "type": "math",
+        "value": "\\delta[n]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is the unit impulse, and "
+      },
+      {
+        "type": "math",
+        "value": "b > 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ".\n\nAssuming "
+      },
+      {
+        "type": "math",
+        "value": "h_2[n] \\neq \\delta[n]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", the overall system (denoted by the dashed box) is _______."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2025_q17"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "linear and time invariant"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "linear and time variant"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "nonlinear and time invariant"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "nonlinear and time variant"
+        }
+      ]
+    },
+    "topics": [
+      "ec-lti-properties-impulse-convolution"
+    ],
+    "answer": "D",
+    "page": 16
+  },
+  {
+    "n": 18,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider a continuous-time, real-valued signal "
+      },
+      {
+        "type": "math",
+        "value": "f(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " whose Fourier transform "
+      },
+      {
+        "type": "math",
+        "value": "F(\\omega) = \\int_{-\\infty}^{\\infty} f(t)\\exp(-j\\omega t)\\,dt",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " exists.\n\nWhich one of the following statements is always TRUE?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "|F(\\omega)| \\leq \\int_{-\\infty}^{\\infty} |f(t)|\\,dt",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "|F(\\omega)| > \\int_{-\\infty}^{\\infty} |f(t)|\\,dt",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "|F(\\omega)| \\leq \\int_{-\\infty}^{\\infty} f(t)\\,dt",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "|F(\\omega)| \\geq \\int_{-\\infty}^{\\infty} f(t)\\,dt",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-fourier-series-and-fourier-transform"
+    ],
+    "answer": "A",
+    "page": 17
+  },
+  {
+    "n": 19,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider a part of an electrical network as shown below. Some node voltages, and the current flowing through the "
+      },
+      {
+        "type": "math",
+        "value": "3\\,\\Omega",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " resistor are as indicated.\n\nThe voltage (in Volts) at node "
+      },
+      {
+        "type": "math",
+        "value": "X",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is _______."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2025_q19"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{20}{3}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{32}{3}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{22}{3}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{2}{3}",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-node-mesh-and-network-theorems"
+    ],
+    "answer": "A",
+    "page": 18
+  },
+  {
+    "n": 20,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Let "
+      },
+      {
+        "type": "math",
+        "value": "i_C, i_L,",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "i_R",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " be the currents flowing through the capacitor, inductor, and resistor, respectively, in the circuit given below. The AC admittances are given in Siemens (S).\n\nWhich one of the following is TRUE?"
+      },
+      {
+        "type": "image",
+        "assetId": "ec2025_q20"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "i_C = 0.25\\angle 180^{\\circ}\\text{ A},\\quad i_L = 0.1\\angle 0^{\\circ}\\text{ A},\\quad i_R = 0.2\\angle 90^{\\circ}\\text{ A}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "i_C = 4\\angle 180^{\\circ}\\text{ A},\\quad i_L = 10\\angle 0^{\\circ}\\text{ A},\\quad i_R = 5\\angle 90^{\\circ}\\text{ A}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "i_C = 0.25\\angle 270^{\\circ}\\text{ A},\\quad i_L = 0.1\\angle 90^{\\circ}\\text{ A},\\quad i_R = 0.2\\angle 90^{\\circ}\\text{ A}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "i_C = 4\\angle 90^{\\circ}\\text{ A},\\quad i_L = 10\\angle 270^{\\circ}\\text{ A},\\quad i_R = 5\\angle 0^{\\circ}\\text{ A}",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-sinusoidal-steady-state-and-power"
+    ],
+    "answer": "A",
+    "page": 19
+  },
+  {
+    "n": 21,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "A simplified small-signal equivalent circuit of a BJT-based amplifier is given below.\n\nThe small-signal voltage gain "
+      },
+      {
+        "type": "math",
+        "value": "v_o / v_s",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " (in V/V) is _______."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2025_q21"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{-\\beta R_L}{R_S + r_\\pi}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{+\\beta R_L}{R_S}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{-\\beta R_L}{R_S}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{+\\beta R_L}{R_S + r_\\pi}",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-biasing-ac-coupling-small-signal"
+    ],
+    "answer": "A",
+    "page": 20
+  },
+  {
+    "n": 22,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "The ideal BJT in the circuit given below is biased in the active region with a "
+      },
+      {
+        "type": "math",
+        "value": "\\beta",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " of 100.\n\nIf "
+      },
+      {
+        "type": "math",
+        "value": "I_B",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is "
+      },
+      {
+        "type": "math",
+        "value": "10\\,\\mu\\text{A}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", then "
+      },
+      {
+        "type": "math",
+        "value": "V_{CE}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " (in Volts, rounded off to two decimal places) is _______."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2025_q22"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "4.95"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "3.03"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "1.92"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "3.73"
+        }
+      ]
+    },
+    "topics": [
+      "ec-biasing-ac-coupling-small-signal"
+    ],
+    "answer": "C",
+    "page": 21
+  },
+  {
+    "n": 23,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "A 3-input majority logic gate has inputs "
+      },
+      {
+        "type": "math",
+        "value": "X, Y,",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "Z",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The output "
+      },
+      {
+        "type": "math",
+        "value": "F",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " of the gate is logic '1' if two or more of the inputs are logic '1'. The output "
+      },
+      {
+        "type": "math",
+        "value": "F",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is logic '0' if two or more of the inputs are logic '0'.\n\nWhich one of the following options is a Boolean expression of the output "
+      },
+      {
+        "type": "math",
+        "value": "F",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "XY + YZ + ZX",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "X \\oplus Y \\oplus Z",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "X + Y + Z",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "XYZ",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-boolean-algebra-and-k-map"
+    ],
+    "answer": "A",
+    "page": 22
+  },
+  {
+    "n": 24,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "A full adder and an XOR gate are used to design a digital circuit with inputs "
+      },
+      {
+        "type": "math",
+        "value": "X, Y,",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "Z",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", and output "
+      },
+      {
+        "type": "math",
+        "value": "F",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", as shown below. The input "
+      },
+      {
+        "type": "math",
+        "value": "Z",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is connected to the carry-in input of the full adder.\n\nIf the input "
+      },
+      {
+        "type": "math",
+        "value": "Z",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is set to logic '1', then the circuit functions as _______ with "
+      },
+      {
+        "type": "math",
+        "value": "X",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "Y",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " as inputs."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2025_q24"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "an adder"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "a subtractor"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "a multiplier"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "a binary to Gray code converter"
+        }
+      ]
+    },
+    "topics": [
+      "ec-arithmetic-code-converters-mux-decoders"
+    ],
+    "answer": "B",
+    "page": 23
+  },
+  {
+    "n": 25,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the function "
+      },
+      {
+        "type": "math",
+        "value": "f : \\mathbb{R} \\to \\mathbb{R}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", defined as"
+      },
+      {
+        "type": "math",
+        "value": "f(x) = 2x^3 - 3x^2 - 12x + 1.",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Which of the following statements is/are correct?\n\n(Here, "
+      },
+      {
+        "type": "math",
+        "value": "\\mathbb{R}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is the set of real numbers.)"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "f",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " has no global maximizer"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "f",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " has no global minimizer"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "x = -1",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " is a local minimizer of "
+        },
+        {
+          "type": "math",
+          "value": "f",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "x = 2",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " is a local maximizer of "
+        },
+        {
+          "type": "math",
+          "value": "f",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-partial-derivatives-maxima-minima"
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "page": 24
+  },
+  {
+    "n": 26,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the unity-negative-feedback system shown in Figure (i) below, where gain "
+      },
+      {
+        "type": "math",
+        "value": "K \\geq 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The root locus of this system is shown in Figure (ii) below.\n\nFor what value(s) of "
+      },
+      {
+        "type": "math",
+        "value": "K",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " will the system in Figure (i) have a pole at "
+      },
+      {
+        "type": "math",
+        "value": "-1 + j1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "?"
+      },
+      {
+        "type": "image",
+        "assetId": "ec2025_q26_1"
+      },
+      {
+        "type": "image",
+        "assetId": "ec2025_q26_2"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "K = 5",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "K = \\frac{1}{5}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "For no positive value of "
+        },
+        {
+          "type": "math",
+          "value": "K",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "For all positive values of "
+        },
+        {
+          "type": "math",
+          "value": "K",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-bode-and-root-locus-plots"
+    ],
+    "answer": [
+      "C"
+    ],
+    "page": 25
+  },
+  {
+    "n": 27,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Let "
+      },
+      {
+        "type": "math",
+        "value": "x[n]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " be a discrete-time signal whose "
+      },
+      {
+        "type": "math",
+        "value": "z",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "-transform is "
+      },
+      {
+        "type": "math",
+        "value": "X(z)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ".\n\nWhich of the following statements is/are TRUE?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "The discrete-time Fourier transform (DTFT) of "
+        },
+        {
+          "type": "math",
+          "value": "x[n]",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " always exists"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "The region of convergence (RoC) of "
+        },
+        {
+          "type": "math",
+          "value": "X(z)",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " contains neither poles nor zeros"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "The discrete-time Fourier transform (DTFT) exists if the region of convergence (RoC) contains the unit circle"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "If "
+        },
+        {
+          "type": "math",
+          "value": "x[n] = \\alpha \\delta[n]",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": ", where "
+        },
+        {
+          "type": "math",
+          "value": "\\delta[n]",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " is the unit impulse and "
+        },
+        {
+          "type": "math",
+          "value": "\\alpha",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " is a scalar, then the region of convergence (RoC) is the entire "
+        },
+        {
+          "type": "math",
+          "value": "z",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": "-plane"
+        }
+      ]
+    },
+    "topics": [
+      "ec-dtft-dft-and-z-transform"
+    ],
+    "answer": [
+      "C",
+      "D"
+    ],
+    "page": 26
+  },
+  {
+    "n": 28,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider a message signal "
+      },
+      {
+        "type": "math",
+        "value": "m(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " which is bandlimited to "
+      },
+      {
+        "type": "math",
+        "value": "[-W, W]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", where "
+      },
+      {
+        "type": "math",
+        "value": "W",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is in Hz. Consider the following two modulation schemes for the message signal:\n\n• Double sideband-suppressed carrier (DSB-SC):"
+      },
+      {
+        "type": "math",
+        "value": "f_{DSB}(t) = A_c\\, m(t) \\cos(2\\pi f_c t)",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "• Amplitude modulation (AM):"
+      },
+      {
+        "type": "math",
+        "value": "f_{AM}(t) = A_c \\left(1 + \\mu\\, m(t)\\right) \\cos(2\\pi f_c t)",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Here, "
+      },
+      {
+        "type": "math",
+        "value": "A_c",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "f_c",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " are the amplitude and frequency (in Hz) of the carrier, respectively. In the case of AM, "
+      },
+      {
+        "type": "math",
+        "value": "\\mu",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " denotes the modulation index.\n\nConsider the following statements:\n\n(i) An envelope detector can be used for demodulation in the DSB-SC scheme if "
+      },
+      {
+        "type": "math",
+        "value": "m(t) > 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " for all "
+      },
+      {
+        "type": "math",
+        "value": "t",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ".\n(ii) An envelope detector can be used for demodulation in the AM scheme only if "
+      },
+      {
+        "type": "math",
+        "value": "m(t) > 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " for all "
+      },
+      {
+        "type": "math",
+        "value": "t",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ".\n\nWhich of the following options is/are correct?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "(i) is TRUE"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "(i) is FALSE"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "(ii) is TRUE"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "(ii) is FALSE"
+        }
+      ]
+    },
+    "topics": [
+      "ec-am-fm-modulation-demodulation-spectra"
+    ],
+    "answer": [
+      "A",
+      "D"
+    ],
+    "page": 27
+  },
+  {
+    "n": 29,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Which of the following statements is/are TRUE with respect to an ideal opamp?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "It has an infinite input resistance"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "It has an infinite output resistance"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "It has an infinite open-loop differential gain"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "It has an infinite open-loop common-mode gain"
+        }
+      ]
+    },
+    "topics": [
+      "ec-op-amp-amplifiers-summers-integrators"
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "page": 28
+  },
+  {
+    "n": 30,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Which of the following statements is/are TRUE with respect to ideal MOSFET-based DC-coupled single-stage amplifiers having finite load resistors?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "The common-gate amplifier has an infinite input resistance"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "The common-source amplifier has an infinite input resistance"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "The input and output voltages of the common-source amplifier are in phase"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "The input and output voltages of the common-drain amplifier are in phase"
+        }
+      ]
+    },
+    "topics": [
+      "ec-biasing-ac-coupling-small-signal"
+    ],
+    "answer": [
+      "B",
+      "D"
+    ],
+    "page": 28
+  },
+  {
+    "n": 31,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Which of the following can be used as an n-type dopant for silicon?\n\nSelect the correct option(s)."
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "Arsenic"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "Boron"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "Gallium"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "Phosphorous"
+        }
+      ]
+    },
+    "topics": [
+      "ec-energy-bands-and-band-gap"
+    ],
+    "answer": [
+      "A",
+      "D"
+    ],
+    "page": 29
+  },
+  {
+    "n": 32,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "The function "
+      },
+      {
+        "type": "math",
+        "value": "y(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " satisfies"
+      },
+      {
+        "type": "math",
+        "value": "t^2 y''(t) - 2t y'(t) + 2 y(t) = 0,",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "where "
+      },
+      {
+        "type": "math",
+        "value": "y'(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "y''(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " denote the first and second derivatives of "
+      },
+      {
+        "type": "math",
+        "value": "y(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", respectively.\n\nGiven "
+      },
+      {
+        "type": "math",
+        "value": "y'(0) = 1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "y'(1) = -1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", the maximum value of "
+      },
+      {
+        "type": "math",
+        "value": "y(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " over "
+      },
+      {
+        "type": "math",
+        "value": "[0, 1]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is _______ (rounded off to two decimal places)."
+      }
+    ],
+    "topics": [
+      "ec-linear-and-euler-cauchy-ode",
+      "ec-partial-derivatives-maxima-minima"
+    ],
+    "answer": 0.25,
+    "page": 29
+  },
+  {
+    "n": 33,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "The generator matrix of a (6,3) binary linear block code is given by"
+      },
+      {
+        "type": "math",
+        "value": "G = \\begin{bmatrix} 1 & 0 & 0 & 1 & 0 & 1 \\\\ 0 & 1 & 0 & 0 & 1 & 1 \\\\ 0 & 0 & 1 & 1 & 1 & 0 \\end{bmatrix}.",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "The minimum Hamming distance "
+      },
+      {
+        "type": "math",
+        "value": "d_{min}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " between codewords equals _______ (answer in integer)."
+      }
+    ],
+    "topics": [
+      "ec-error-correction-hamming-crc"
+    ],
+    "answer": 3,
+    "page": 29
+  },
+  {
+    "n": 34,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "All the components in the bandpass filter given below are ideal. The lower "
+      },
+      {
+        "type": "math",
+        "value": "-3\\text{ dB}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " frequency of the filter is 1 MHz.\n\nThe upper "
+      },
+      {
+        "type": "math",
+        "value": "-3\\text{ dB}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " frequency (in MHz, rounded off to the nearest integer) is _______."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2025_q34"
+      }
+    ],
+    "topics": [
+      "ec-active-filters-schmitt-trigger-oscillators"
+    ],
+    "answer": 50,
+    "page": 30
+  },
+  {
+    "n": 35,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "A 4-bit weighted-resistor DAC with inputs "
+      },
+      {
+        "type": "math",
+        "value": "b_3, b_2, b_1,",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "b_0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " (MSB to LSB) is designed using an ideal opamp, as shown below. The switches are closed when the corresponding input bits are logic '1' and open otherwise.\n\nWhen the input "
+      },
+      {
+        "type": "math",
+        "value": "b_3 b_2 b_1 b_0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " changes from 1110 to 1101, the magnitude of the change in the output voltage "
+      },
+      {
+        "type": "math",
+        "value": "V_O",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " (in mV, rounded off to the nearest integer) is _______."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2025_q35"
+      }
+    ],
+    "topics": [
+      "ec-sample-hold-adcs-and-dacs"
+    ],
+    "answer": 250,
+    "page": 30
+  },
+  {
+    "n": 36,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Let "
+      },
+      {
+        "type": "math",
+        "value": "G(s) = \\frac{1}{10s^2}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " be the transfer function of a second-order system. A controller "
+      },
+      {
+        "type": "math",
+        "value": "M(s)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is connected to the system "
+      },
+      {
+        "type": "math",
+        "value": "G(s)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " in the configuration shown below.\n\nConsider the following statements.\n\n(i) There exists no controller of the form "
+      },
+      {
+        "type": "math",
+        "value": "M(s) = \\frac{K_I}{s}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", where "
+      },
+      {
+        "type": "math",
+        "value": "K_I",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is a positive real number, such that the closed loop system is stable.\n\n(ii) There exists at least one controller of the form "
+      },
+      {
+        "type": "math",
+        "value": "M(s) = K_P + s K_D",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", where "
+      },
+      {
+        "type": "math",
+        "value": "K_P",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "K_D",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " are positive real numbers, such that the closed loop system is stable.\n\nWhich one of the following options is correct?"
+      },
+      {
+        "type": "image",
+        "assetId": "ec2025_q36"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "(i) is TRUE and (ii) is FALSE"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "(i) is FALSE and (ii) is TRUE"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "Both (i) and (ii) are FALSE"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "Both (i) and (ii) are TRUE"
+        }
+      ]
+    },
+    "topics": [
+      "ec-compensators-and-pid-controller",
+      "ec-routh-hurwitz-and-nyquist-criteria"
+    ],
+    "answer": "D",
+    "page": 31
+  },
+  {
+    "n": 37,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the polynomial "
+      },
+      {
+        "type": "math",
+        "value": "p(s) = s^5 + 7s^4 + 3s^3 - 33s^2 + 2s - 40",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". Let "
+      },
+      {
+        "type": "math",
+        "value": "(L, I, R)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " be defined as follows.\n\n"
+      },
+      {
+        "type": "math",
+        "value": "L",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is the number of roots of "
+      },
+      {
+        "type": "math",
+        "value": "p(s)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " with negative real parts.\n\n"
+      },
+      {
+        "type": "math",
+        "value": "I",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is the number of roots of "
+      },
+      {
+        "type": "math",
+        "value": "p(s)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " that are purely imaginary.\n\n"
+      },
+      {
+        "type": "math",
+        "value": "R",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is the number of roots of "
+      },
+      {
+        "type": "math",
+        "value": "p(s)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " with positive real parts.\n\nWhich one of the following options is correct?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "L = 2,\\; I = 2,\\text{ and } R = 1",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "L = 3,\\; I = 2,\\text{ and } R = 0",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "L = 1,\\; I = 2,\\text{ and } R = 2",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "L = 0,\\; I = 4,\\text{ and } R = 1",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-routh-hurwitz-and-nyquist-criteria"
+    ],
+    "answer": "A",
+    "page": 32
+  },
+  {
+    "n": 38,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider a continuous-time finite-energy signal "
+      },
+      {
+        "type": "math",
+        "value": "f(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " whose Fourier transform vanishes outside the frequency interval "
+      },
+      {
+        "type": "math",
+        "value": "[-\\omega_c, \\omega_c]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", where "
+      },
+      {
+        "type": "math",
+        "value": "\\omega_c",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is in rad/sec.\n\nThe signal "
+      },
+      {
+        "type": "math",
+        "value": "f(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is uniformly sampled to obtain "
+      },
+      {
+        "type": "math",
+        "value": "y(t) = f(t)\\, p(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". Here,"
+      },
+      {
+        "type": "math",
+        "value": "p(t) = \\sum_{n=-\\infty}^{\\infty} \\delta(t - \\tau - n T_s),",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "with "
+      },
+      {
+        "type": "math",
+        "value": "\\delta(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " being the Dirac impulse, "
+      },
+      {
+        "type": "math",
+        "value": "T_s > 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", and "
+      },
+      {
+        "type": "math",
+        "value": "\\tau > 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The sampled signal "
+      },
+      {
+        "type": "math",
+        "value": "y(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is passed through an ideal lowpass filter "
+      },
+      {
+        "type": "math",
+        "value": "h(t) = \\omega_c T_s \\frac{\\sin(\\omega_c t)}{\\pi \\omega_c t}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " with cutoff frequency "
+      },
+      {
+        "type": "math",
+        "value": "\\omega_c",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and passband gain "
+      },
+      {
+        "type": "math",
+        "value": "T_s",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ".\n\nThe output of the filter is given by _______."
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "f(t)\\text{ if } T_s < \\pi / \\omega_c",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "f(t - \\tau)\\text{ if } T_s < \\pi / \\omega_c",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "f(t - \\tau)\\text{ if } T_s < 2\\pi / \\omega_c",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "T_s f(t)\\text{ if } T_s < 2\\pi / \\omega_c",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-sampling-and-reconstruction"
+    ],
+    "answer": "A",
+    "page": 33
+  },
+  {
+    "n": 39,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "In the circuit below, "
+      },
+      {
+        "type": "math",
+        "value": "M_1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is an ideal AC voltmeter and "
+      },
+      {
+        "type": "math",
+        "value": "M_2",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is an ideal AC ammeter. The source voltage (in Volts) is "
+      },
+      {
+        "type": "math",
+        "value": "v_s(t) = 100\\cos(200t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ".\n\nWhat should be the value of the variable capacitor "
+      },
+      {
+        "type": "math",
+        "value": "C",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " such that the RMS readings on "
+      },
+      {
+        "type": "math",
+        "value": "M_1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "M_2",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " are 25 V and 5 A, respectively?"
+      },
+      {
+        "type": "image",
+        "assetId": "ec2025_q39"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "25\\,\\mu\\text{F}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "4\\,\\mu\\text{F}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "0.25\\,\\mu\\text{F}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "Insufficient information to find "
+        },
+        {
+          "type": "math",
+          "value": "C",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-sinusoidal-steady-state-and-power"
+    ],
+    "answer": "A",
+    "page": 34
+  },
+  {
+    "n": 40,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "The "
+      },
+      {
+        "type": "math",
+        "value": "Z",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "-parameter matrix of a two port network relates the port voltages and port currents as follows:"
+      },
+      {
+        "type": "math",
+        "value": "\\begin{bmatrix} V_1 \\\\ V_2 \\end{bmatrix} = Z \\begin{bmatrix} I_1 \\\\ I_2 \\end{bmatrix}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "The "
+      },
+      {
+        "type": "math",
+        "value": "Z",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "-parameter matrix (with each entry in Ohms) of the network shown below is _______."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2025_q40"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\begin{bmatrix} 10/3 & 2/3 \\\\ 2/3 & 10/3 \\end{bmatrix}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\begin{bmatrix} 2/3 & 10/3 \\\\ 10/3 & 2/3 \\end{bmatrix}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\begin{bmatrix} 10 & 2 \\\\ 2 & 10 \\end{bmatrix}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\begin{bmatrix} 10/3 & 1/3 \\\\ 1/3 & 10/3 \\end{bmatrix}",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-two-port-networks-and-wye-delta"
+    ],
+    "answer": "A",
+    "page": 35
+  },
+  {
+    "n": 41,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A source transmits symbol "
+      },
+      {
+        "type": "math",
+        "value": "S",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " that takes values uniformly at random from the set "
+      },
+      {
+        "type": "math",
+        "value": "\\{-2, 0, 2\\}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The receiver obtains "
+      },
+      {
+        "type": "math",
+        "value": "Y = S + N",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", where "
+      },
+      {
+        "type": "math",
+        "value": "N",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is a zero-mean Gaussian random variable independent of "
+      },
+      {
+        "type": "math",
+        "value": "S",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The receiver uses the maximum likelihood decoder to estimate the transmitted symbol "
+      },
+      {
+        "type": "math",
+        "value": "S",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ".\n\nSuppose the probability of symbol estimation error "
+      },
+      {
+        "type": "math",
+        "value": "P_e",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is expressed as follows:"
+      },
+      {
+        "type": "math",
+        "value": "P_e = \\alpha\\, P(N > 1),",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "where "
+      },
+      {
+        "type": "math",
+        "value": "P(N > 1)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " denotes the probability that "
+      },
+      {
+        "type": "math",
+        "value": "N",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " exceeds 1.\n\nWhat is the value of "
+      },
+      {
+        "type": "math",
+        "value": "\\alpha",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " ?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{3}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "1"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{2}{3}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{4}{3}",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-detection-matched-filter-snr-ber"
+    ],
+    "answer": "D",
+    "page": 36
+  },
+  {
+    "n": 42,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider a real-valued random process"
+      },
+      {
+        "type": "math",
+        "value": "f(t) = \\sum_{n=1}^{N} a_n\\, p(t - nT),",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "where "
+      },
+      {
+        "type": "math",
+        "value": "T > 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "N",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is a positive integer. Here, "
+      },
+      {
+        "type": "math",
+        "value": "p(t) = 1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " for "
+      },
+      {
+        "type": "math",
+        "value": "t \\in [0, 0.5T]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and 0 otherwise. The coefficients "
+      },
+      {
+        "type": "math",
+        "value": "a_n",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " are pairwise independent, zero-mean unit-variance random variables.\n\nRead the following statements about the random process and choose the correct option.\n\n(i) The mean of the process "
+      },
+      {
+        "type": "math",
+        "value": "f(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is independent of time "
+      },
+      {
+        "type": "math",
+        "value": "t",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ".\n\n(ii) The autocorrelation function "
+      },
+      {
+        "type": "math",
+        "value": "E[f(t) f(t + \\tau)]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is independent of time "
+      },
+      {
+        "type": "math",
+        "value": "t",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " for all "
+      },
+      {
+        "type": "math",
+        "value": "\\tau",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ".\n\n(Here, "
+      },
+      {
+        "type": "math",
+        "value": "E[\\cdot]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is the expectation operation.)"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "(i) is TRUE and (ii) is FALSE"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "Both (i) and (ii) are TRUE"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "Both (i) and (ii) are FALSE"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "(i) is FALSE and (ii) is TRUE"
+        }
+      ]
+    },
+    "topics": [
+      "ec-autocorrelation-psd-and-white-noise"
+    ],
+    "answer": "A",
+    "page": 37
+  },
+  {
+    "n": 43,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "The identical MOSFETs "
+      },
+      {
+        "type": "math",
+        "value": "\\text{M}_1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "\\text{M}_2",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " in the circuit given below are ideal and biased in the saturation region. "
+      },
+      {
+        "type": "math",
+        "value": "\\text{M}_1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "\\text{M}_2",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " have a transconductance "
+      },
+      {
+        "type": "math",
+        "value": "g_m",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " of 5 mS.\n\nThe input signals (in Volts) are:"
+      },
+      {
+        "type": "math",
+        "value": "V_1 = 2.5 + 0.01\\sin\\omega t",
+        "display": true
+      },
+      {
+        "type": "math",
+        "value": "V_2 = 2.5 - 0.01\\sin\\omega t",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "The output signal "
+      },
+      {
+        "type": "math",
+        "value": "V_3",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " (in Volts) is _______."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2025_q43"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "3 + 0.05\\sin\\omega t",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "3 - 0.1\\sin\\omega t",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "4 + 0.1\\sin\\omega t",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "4 - 0.05\\sin\\omega t",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-current-mirrors-and-differential-amplifiers"
+    ],
+    "answer": "D",
+    "page": 38
+  },
+  {
+    "n": 44,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A 10-bit analog-to-digital converter (ADC) has a sampling frequency of 1 MHz and a full scale voltage of 3.3 V.\n\nFor an input sinusoidal signal with frequency 500 kHz, the maximum SNR (in dB, rounded off to two decimal places) and the data rate (in Mbps) at the output of the ADC are _______, respectively."
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "61.96 and 10"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "61.96 and 5"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "33.36 and 10"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "33.36 and 5"
+        }
+      ]
+    },
+    "topics": [
+      "ec-pcm-dpcm-and-digital-modulation",
+      "ec-sample-hold-adcs-and-dacs"
+    ],
+    "answer": "A",
+    "page": 39
+  },
+  {
+    "n": 45,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A positive-edge-triggered sequential circuit is shown below. There are no timing violations in the circuit. Input "
+      },
+      {
+        "type": "math",
+        "value": "P0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is set to logic '0' and "
+      },
+      {
+        "type": "math",
+        "value": "P1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is set to logic '1' at all times. The timing diagram of the inputs "
+      },
+      {
+        "type": "math",
+        "value": "SEL",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "S",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " are also shown below.\n\nThe sequence of output "
+      },
+      {
+        "type": "math",
+        "value": "Y",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " from time "
+      },
+      {
+        "type": "math",
+        "value": "T_0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " to "
+      },
+      {
+        "type": "math",
+        "value": "T_3",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is _______."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2025_q45"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "1011"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "0100"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "0010"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "1101"
+        }
+      ]
+    },
+    "topics": [
+      "ec-latches-flip-flops-counters-shift-registers"
+    ],
+    "answer": "A",
+    "page": 40
+  },
+  {
+    "n": 46,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "The intrinsic carrier concentration of a semiconductor is "
+      },
+      {
+        "type": "math",
+        "value": "2.5 \\times 10^{16}\\text{ /m}^3",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " at 300 K.\n\nIf the electron and hole mobilities are "
+      },
+      {
+        "type": "math",
+        "value": "0.15\\text{ m}^2/\\text{Vs}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "0.05\\text{ m}^2/\\text{Vs}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", respectively, then the intrinsic resistivity of the semiconductor (in "
+      },
+      {
+        "type": "math",
+        "value": "\\text{k}\\Omega\\text{.m}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ") at 300 K is _______.\n\n(Charge of an electron "
+      },
+      {
+        "type": "math",
+        "value": "e = 1.6 \\times 10^{-19}\\text{ C}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ".)"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "1.65"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "1.25"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "0.85"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "1.95"
+        }
+      ]
+    },
+    "topics": [
+      "ec-drift-diffusion-mobility-resistivity"
+    ],
+    "answer": "B",
+    "page": 41
+  },
+  {
+    "n": 47,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "In the circuit shown, the identical transistors Q1 and Q2 are biased in the active region with "
+      },
+      {
+        "type": "math",
+        "value": "\\beta = 120",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The Zener diode is in the breakdown region with "
+      },
+      {
+        "type": "math",
+        "value": "\\text{V}_\\text{Z} = 5\\text{ V}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "\\text{I}_\\text{Z} = 25\\text{ mA}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ".\n\nIf "
+      },
+      {
+        "type": "math",
+        "value": "\\text{I}_\\text{L} = 12\\text{ mA}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "\\text{V}_{\\text{EB1}} = \\text{V}_{\\text{EB2}} = 0.7\\text{ V}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", then the values of "
+      },
+      {
+        "type": "math",
+        "value": "\\text{R}_1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "\\text{R}_2",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " (in "
+      },
+      {
+        "type": "math",
+        "value": "\\text{k}\\Omega",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", rounded off to one decimal place) are _______, respectively."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2025_q47"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "0.6 and 0.4"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "1.4 and 2.5"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "14.0 and 25.0"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "6.0 and 4.0"
+        }
+      ]
+    },
+    "topics": [
+      "ec-pn-junction-and-zener-diode",
+      "ec-biasing-ac-coupling-small-signal"
+    ],
+    "answer": "A",
+    "page": 42
+  },
+  {
+    "n": 48,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "The electron mobility "
+      },
+      {
+        "type": "math",
+        "value": "\\mu_n",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " in a non-degenerate germanium semiconductor at 300 K is "
+      },
+      {
+        "type": "math",
+        "value": "0.38\\text{ m}^2/\\text{Vs}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ".\n\nThe electron diffusivity "
+      },
+      {
+        "type": "math",
+        "value": "D_n",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " at 300 K (in "
+      },
+      {
+        "type": "math",
+        "value": "\\text{cm}^2/\\text{s}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", rounded off to the nearest integer) is _______.\n\n(Consider the Boltzmann constant "
+      },
+      {
+        "type": "math",
+        "value": "k_\\text{B} = 1.38 \\times 10^{-23}\\text{ J/K}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and the charge of an electron "
+      },
+      {
+        "type": "math",
+        "value": "e = 1.6 \\times 10^{-19}\\text{ C}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ".)"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "26"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "98"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "38"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "10"
+        }
+      ]
+    },
+    "topics": [
+      "ec-drift-diffusion-mobility-resistivity"
+    ],
+    "answer": "B",
+    "page": 43
+  },
+  {
+    "n": 49,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A square metal sheet of "
+      },
+      {
+        "type": "math",
+        "value": "4\\text{ m} \\times 4\\text{ m}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is placed on the "
+      },
+      {
+        "type": "math",
+        "value": "x\\text{-}y",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " plane as shown in the figure below.\n\nIf the surface charge density (in "
+      },
+      {
+        "type": "math",
+        "value": "\\mu\\text{C/m}^2",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ") on the sheet is "
+      },
+      {
+        "type": "math",
+        "value": "\\rho_s(x, y) = 4|y|",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", then the total charge (in "
+      },
+      {
+        "type": "math",
+        "value": "\\mu\\text{C}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", rounded off to the nearest integer) on the sheet is _______."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2025_q49"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "16"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "85"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "64"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "256"
+        }
+      ]
+    },
+    "topics": [
+      "ec-maxwell-equations-boundary-wave-poynting",
+      "ec-multiple-line-surface-volume-integrals"
+    ],
+    "answer": "C",
+    "page": 44
+  },
+  {
+    "n": 50,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "An electric field of 0.01 V/m is applied along the length of a copper wire of circular cross-section with diameter 1 mm. Copper has a conductivity of "
+      },
+      {
+        "type": "math",
+        "value": "5.8 \\times 10^7\\text{ S/m}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ".\n\nThe current (in Amperes, rounded off to two decimal places) flowing through the wire is _______."
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "0.46"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "1.82"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "0.58"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "1.12"
+        }
+      ]
+    },
+    "topics": [
+      "ec-drift-diffusion-mobility-resistivity"
+    ],
+    "answer": "A",
+    "page": 45
+  },
+  {
+    "n": 51,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider a non-negative function "
+      },
+      {
+        "type": "math",
+        "value": "f(x)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " which is continuous and bounded over the interval "
+      },
+      {
+        "type": "math",
+        "value": "[2, 8]",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". Let "
+      },
+      {
+        "type": "math",
+        "value": "M",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "m",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " denote, respectively, the maximum and the minimum values of "
+      },
+      {
+        "type": "math",
+        "value": "f(x)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " over the interval.\n\nAmong the combinations of "
+      },
+      {
+        "type": "math",
+        "value": "\\alpha",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "\\beta",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " given below, choose the one(s) for which the inequality"
+      },
+      {
+        "type": "math",
+        "value": "\\beta \\leq \\int_2^8 f(x)\\,dx \\leq \\alpha",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "is guaranteed to hold."
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\beta = 5m,\\; \\alpha = 7M",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\beta = 6m,\\; \\alpha = 5M",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\beta = 7m,\\; \\alpha = 6M",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\beta = 7m,\\; \\alpha = 5M",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-definite-and-improper-integrals",
+      "ec-mean-value-and-integral-theorems"
+    ],
+    "answer": [
+      "A"
+    ],
+    "page": 45
+  },
+  {
+    "n": 52,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Which of the following statements involving contour integrals (evaluated counter-clockwise) on the unit circle "
+      },
+      {
+        "type": "math",
+        "value": "C",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " in the complex plane is/are TRUE?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\oint_C e^z\\,dz = 0",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\oint_C z^n\\,dz = 0",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": ", where "
+        },
+        {
+          "type": "math",
+          "value": "n",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " is an even integer"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\oint_C \\cos z\\,dz \\neq 0",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\oint_C \\sec z\\,dz \\neq 0",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-analytic-functions-and-cauchy-theorems",
+      "ec-taylor-laurent-series-and-residue-theorem"
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "page": 46
+  },
+  {
+    "n": 53,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider a system where "
+      },
+      {
+        "type": "math",
+        "value": "x_1(t),\\; x_2(t),",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "x_3(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " are three internal state signals and "
+      },
+      {
+        "type": "math",
+        "value": "u(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is the input signal. The differential equations governing the system are given by"
+      },
+      {
+        "type": "math",
+        "value": "\\frac{d}{dt}\\begin{bmatrix} x_1(t) \\\\ x_2(t) \\\\ x_3(t) \\end{bmatrix} = \\begin{bmatrix} 2 & 0 & 0 \\\\ 0 & -2 & 0 \\\\ 0 & 0 & 0 \\end{bmatrix}\\begin{bmatrix} x_1(t) \\\\ x_2(t) \\\\ x_3(t) \\end{bmatrix} + \\begin{bmatrix} 1 \\\\ 1 \\\\ 1 \\end{bmatrix} u(t).",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Which of the following statements is/are TRUE?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "The signals "
+        },
+        {
+          "type": "math",
+          "value": "x_1(t),\\; x_2(t),",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " and "
+        },
+        {
+          "type": "math",
+          "value": "x_3(t)",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " are bounded for all bounded inputs"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "There exists a bounded input such that at least one of the signals "
+        },
+        {
+          "type": "math",
+          "value": "x_1(t),\\; x_2(t),",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " and "
+        },
+        {
+          "type": "math",
+          "value": "x_3(t)",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " is unbounded"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "There exists a bounded input such that the signals "
+        },
+        {
+          "type": "math",
+          "value": "x_1(t),\\; x_2(t),",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " and "
+        },
+        {
+          "type": "math",
+          "value": "x_3(t)",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " are unbounded"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "The signals "
+        },
+        {
+          "type": "math",
+          "value": "x_1(t),\\; x_2(t),",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " and "
+        },
+        {
+          "type": "math",
+          "value": "x_3(t)",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " are unbounded for all bounded inputs"
+        }
+      ]
+    },
+    "topics": [
+      "ec-state-variable-model-and-solution"
+    ],
+    "answer": [
+      "B"
+    ],
+    "page": 46
+  },
+  {
+    "n": 54,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "The random variable "
+      },
+      {
+        "type": "math",
+        "value": "X",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " takes values in "
+      },
+      {
+        "type": "math",
+        "value": "\\{-1, 0, 1\\}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " with probabilities"
+      },
+      {
+        "type": "math",
+        "value": "P(X = -1) = P(X = 1) = \\alpha\\text{ and } P(X = 0) = 1 - 2\\alpha,\\text{ where } 0 < \\alpha < \\frac{1}{2}.",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Let "
+      },
+      {
+        "type": "math",
+        "value": "g(\\alpha)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " denote the entropy of "
+      },
+      {
+        "type": "math",
+        "value": "X",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " (in bits), parameterized by "
+      },
+      {
+        "type": "math",
+        "value": "\\alpha",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ".\n\nWhich of the following statements is/are TRUE?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "g(0.4) > g(0.3)",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "g(0.3) > g(0.4)",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "g(0.3) > g(0.25)",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "g(0.25) > g(0.3)",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-entropy-source-coding-mutual-info-capacity"
+    ],
+    "answer": [
+      "B",
+      "C"
+    ],
+    "page": 47
+  },
+  {
+    "n": 55,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Let "
+      },
+      {
+        "type": "math",
+        "value": "f(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " be a periodic signal with fundamental period "
+      },
+      {
+        "type": "math",
+        "value": "T_0 > 0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". Consider the signal "
+      },
+      {
+        "type": "math",
+        "value": "y(t) = f(\\alpha t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", where "
+      },
+      {
+        "type": "math",
+        "value": "\\alpha > 1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ".\n\nThe Fourier series expansions of "
+      },
+      {
+        "type": "math",
+        "value": "f(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "y(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " are given by"
+      },
+      {
+        "type": "math",
+        "value": "f(t) = \\sum_{k=-\\infty}^{\\infty} c_k\\, e^{j\\frac{2\\pi}{T_0}kt}\\quad\\text{and}\\quad y(t) = \\sum_{k=-\\infty}^{\\infty} d_k\\, e^{j\\frac{2\\pi}{T_0}\\alpha k t}.",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Which of the following statements is/are TRUE?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "c_k = d_k",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " for all "
+        },
+        {
+          "type": "math",
+          "value": "k",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "y(t)",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " is periodic with a fundamental period "
+        },
+        {
+          "type": "math",
+          "value": "\\alpha T_0",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "c_k = d_k / \\alpha",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " for all "
+        },
+        {
+          "type": "math",
+          "value": "k",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "y(t)",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": " is periodic with a fundamental period "
+        },
+        {
+          "type": "math",
+          "value": "T_0 / \\alpha",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ec-fourier-series-and-fourier-transform"
+    ],
+    "answer": [
+      "A",
+      "D"
+    ],
+    "page": 47
+  },
+  {
+    "n": 56,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider a system represented by the block diagram shown below. Which of the following signal flow graphs represent(s) this system? Choose the correct option(s)."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2025_q56"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "ec2025_q56_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "ec2025_q56_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "ec2025_q56_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "ec2025_q56_d"
+        }
+      ]
+    },
+    "topics": [
+      "ec-block-diagram-and-signal-flow-graph"
+    ],
+    "answer": [
+      "B"
+    ],
+    "page": 48
+  },
+  {
+    "n": 57,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "All the diodes in the circuit given below are ideal.\n\nWhich of the following plots is/are correct when "
+      },
+      {
+        "type": "math",
+        "value": "V_I",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " (in Volts) is swept from "
+      },
+      {
+        "type": "math",
+        "value": "-\\text{M}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " to "
+      },
+      {
+        "type": "math",
+        "value": "\\text{M}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " ?"
+      },
+      {
+        "type": "image",
+        "assetId": "ec2025_q57"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "image",
+          "assetId": "ec2025_q57_a"
+        }
+      ],
+      "B": [
+        {
+          "type": "image",
+          "assetId": "ec2025_q57_b"
+        }
+      ],
+      "C": [
+        {
+          "type": "image",
+          "assetId": "ec2025_q57_c"
+        }
+      ],
+      "D": [
+        {
+          "type": "image",
+          "assetId": "ec2025_q57_d"
+        }
+      ]
+    },
+    "topics": [
+      "ec-clipping-clamping-and-rectifiers"
+    ],
+    "answer": [
+      "A",
+      "D"
+    ],
+    "page": 49
+  },
+  {
+    "n": 58,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Two fair dice (with faces labeled 1, 2, 3, 4, 5, and 6) are rolled. Let the random variable "
+      },
+      {
+        "type": "math",
+        "value": "X",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " denote the sum of the outcomes obtained.\n\nThe expectation of "
+      },
+      {
+        "type": "math",
+        "value": "X",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is _______ (rounded off to two decimal places)."
+      }
+    ],
+    "topics": [
+      "ec-probability-distributions",
+      "ec-mean-median-mode-std-dev"
+    ],
+    "answer": {
+      "min": 6.95,
+      "max": 7.05
+    },
+    "page": 50
+  },
+  {
+    "n": 59,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the vectors"
+      },
+      {
+        "type": "math",
+        "value": "\\boldsymbol{a} = \\begin{bmatrix} 1 \\\\ 1 \\end{bmatrix},\\quad \\boldsymbol{b} = \\begin{bmatrix} 0 \\\\ 3\\sqrt{2} \\end{bmatrix}.",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "For real-valued scalar variable "
+      },
+      {
+        "type": "math",
+        "value": "x",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", the value of"
+      },
+      {
+        "type": "math",
+        "value": "\\min_x \\|\\boldsymbol{a}x - \\boldsymbol{b}\\|_2",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "is _______ (rounded off to two decimal places).\n\n"
+      },
+      {
+        "type": "math",
+        "value": "\\|\\cdot\\|_2",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " denotes the Euclidean norm, i.e., for "
+      },
+      {
+        "type": "math",
+        "value": "\\boldsymbol{y} = \\begin{bmatrix} y_1 \\\\ y_2 \\end{bmatrix}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", "
+      },
+      {
+        "type": "math",
+        "value": "\\|\\boldsymbol{y}\\|_2 = \\sqrt{y_1^2 + y_2^2}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "."
+      }
+    ],
+    "topics": [
+      "ec-vector-space-and-basis"
+    ],
+    "answer": {
+      "min": 2.95,
+      "max": 3.05
+    },
+    "page": 50
+  },
+  {
+    "n": 60,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "math",
+        "value": "X",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "Y",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " are Bernoulli random variables taking values in "
+      },
+      {
+        "type": "math",
+        "value": "\\{0, 1\\}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The joint probability mass function of the random variables is given by:"
+      },
+      {
+        "type": "math",
+        "value": "\\begin{aligned} P(X = 0, Y = 0) &= 0.06 \\\\ P(X = 0, Y = 1) &= 0.14 \\\\ P(X = 1, Y = 0) &= 0.24 \\\\ P(X = 1, Y = 1) &= 0.56 \\end{aligned}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "The mutual information "
+      },
+      {
+        "type": "math",
+        "value": "I(X; Y)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is _______ (rounded off to two decimal places)."
+      }
+    ],
+    "topics": [
+      "ec-entropy-source-coding-mutual-info-capacity"
+    ],
+    "answer": 0,
+    "page": 50
+  },
+  {
+    "n": 61,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "The diode in the circuit shown below is ideal. The input voltage (in Volts) is given by "
+      },
+      {
+        "type": "math",
+        "value": "V_I = 10\\sin 100\\pi t",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", where time "
+      },
+      {
+        "type": "math",
+        "value": "t",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is in seconds.\n\nThe time duration (in ms, rounded off to two decimal places) for which the diode is forward biased during one period of the input is _______."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2025_q61"
+      }
+    ],
+    "topics": [
+      "ec-clipping-clamping-and-rectifiers"
+    ],
+    "answer": {
+      "min": 13.32,
+      "max": 13.34
+    },
+    "page": 51
+  },
+  {
+    "n": 62,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "In the circuit shown below, the AND gate has a propagation delay of 1 ns. The edge-triggered flip-flops have a set-up time of 2 ns, a hold-time of 0 ns, and a clock-to-Q delay of 2 ns.\n\nThe maximum clock frequency (in MHz, rounded off to the nearest integer) such that there are no setup violations is _______."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2025_q62"
+      }
+    ],
+    "topics": [
+      "ec-timing-propagation-setup-hold-critical-path"
+    ],
+    "answer": 200,
+    "page": 51
+  },
+  {
+    "n": 63,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "An ideal p-n junction germanium diode has a reverse saturation current of "
+      },
+      {
+        "type": "math",
+        "value": "10\\,\\mu\\text{A}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " at 300 K.\n\nThe voltage (in Volts, rounded off to two decimal places) to be applied across the junction to get a forward bias current of 100 mA at 300 K is _______.\n\n(Consider the Boltzmann constant "
+      },
+      {
+        "type": "math",
+        "value": "k_\\text{B} = 1.38 \\times 10^{-23}\\text{ J/K}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and the charge of an electron "
+      },
+      {
+        "type": "math",
+        "value": "e = 1.6 \\times 10^{-19}\\text{ C}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ".)"
+      }
+    ],
+    "topics": [
+      "ec-pn-junction-and-zener-diode"
+    ],
+    "answer": {
+      "min": 0.23,
+      "max": 0.24
+    },
+    "page": 52
+  },
+  {
+    "n": 64,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A "
+      },
+      {
+        "type": "math",
+        "value": "50\\,\\Omega",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " lossless transmission line is terminated with a load "
+      },
+      {
+        "type": "math",
+        "value": "\\text{Z}_\\text{L}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " of "
+      },
+      {
+        "type": "math",
+        "value": "(50 - j75)\\,\\Omega",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ".\n\nIf the average incident power on the line is 10 mW, then the average power delivered to the load (in mW, rounded off to one decimal place) is _______."
+      }
+    ],
+    "topics": [
+      "ec-transmission-lines-s-params-smith-chart"
+    ],
+    "answer": {
+      "min": 6.3,
+      "max": 6.5
+    },
+    "page": 52
+  },
+  {
+    "n": 65,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Two resistors are connected in a circuit loop of area "
+      },
+      {
+        "type": "math",
+        "value": "5\\text{ m}^2",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", as shown in the figure below. The circuit loop is placed on the "
+      },
+      {
+        "type": "math",
+        "value": "x\\text{-}y",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " plane.\n\nWhen a time-varying magnetic flux, with flux-density "
+      },
+      {
+        "type": "math",
+        "value": "B(t) = 0.5t",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " (in Tesla), is applied along the positive "
+      },
+      {
+        "type": "math",
+        "value": "z",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "-axis, the magnitude of current "
+      },
+      {
+        "type": "math",
+        "value": "I",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " (in Amperes, rounded off to two decimal places) in the loop is _______."
+      },
+      {
+        "type": "image",
+        "assetId": "ec2025_q65"
+      }
+    ],
+    "topics": [
+      "ec-maxwell-equations-boundary-wave-poynting"
+    ],
+    "answer": {
+      "min": 0.62,
+      "max": 0.63
+    },
+    "page": 52
+  }
+]
