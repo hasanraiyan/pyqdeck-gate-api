@@ -1673,5 +1673,304 @@
     ],
     "answer": 0,
     "page": 31
+  },
+  {
+    "n": 54,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The soil profile at a construction site is shown in the figure (not to scale). Ground water table (GWT) is at 5 m below the ground level at present. An old well data shows that the ground water table was as low as 10 m below the ground level in the past. Take unit weight of water, ",
+      {
+        "type": "math",
+        "value": "\\gamma_w = 9.81\\text{ kN/m}^3",
+        "display": false
+      },
+      ".",
+      {
+        "type": "image",
+        "assetId": "ce2021s1_q44"
+      },
+      "The overconsolidation ratio (OCR) (round off to two decimal places) at the mid-point of the clay layer is ________"
+    ],
+    "topics": [
+      "ce-effective-stress-and-quicksand",
+      "ce-one-dimensional-consolidation"
+    ],
+    "answer": {
+      "min": 1.18,
+      "max": 1.26
+    },
+    "page": 32
+  },
+  {
+    "n": 55,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A retaining wall of height 10 m with clay backfill is shown in the figure (not to scale). Weight of the retaining wall is 5000 kN per m acting at 3.3 m from the toe of the retaining wall. The interface friction angle between base of the retaining wall and the base soil is 20°. The depth of clay in front of the retaining wall is 2.0 m. The properties of the clay backfill and the clay placed in front of the retaining wall are the same. Assume that the tension crack is filled with water. Use Rankine’s earth pressure theory. Take unit weight of water, ",
+      {
+        "type": "math",
+        "value": "\\gamma_w = 9.81\\text{ kN/m}^3",
+        "display": false
+      },
+      ".",
+      {
+        "type": "image",
+        "assetId": "ce2021s1_q45"
+      },
+      "The factor of safety (round off to two decimal places) against sliding failure of the retaining wall after ignoring the passive earth pressure will be ________"
+    ],
+    "topics": [
+      "ce-rankine-earth-pressure-theory"
+    ],
+    "answer": {
+      "min": 4.2,
+      "max": 4.35
+    },
+    "page": 33
+  },
+  {
+    "n": 56,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A combined trapezoidal footing of length ",
+      {
+        "type": "math",
+        "value": "L",
+        "display": false
+      },
+      " supports two identical square columns (",
+      {
+        "type": "math",
+        "value": "P_1",
+        "display": false
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "P_2",
+        "display": false
+      },
+      ") of size 0.5 m × 0.5 m, as shown in the figure. The columns ",
+      {
+        "type": "math",
+        "value": "P_1",
+        "display": false
+      },
+      " and ",
+      {
+        "type": "math",
+        "value": "P_2",
+        "display": false
+      },
+      " carry loads of 2000 kN and 1500 kN, respectively.",
+      {
+        "type": "image",
+        "assetId": "ce2021s1_q46"
+      },
+      "If the stress beneath the footing is uniform, the length of the combined footing ",
+      {
+        "type": "math",
+        "value": "L",
+        "display": false
+      },
+      " (in m, round off to two decimal places) is ________"
+    ],
+    "topics": [
+      "ce-combined-footing-and-raft-foundation"
+    ],
+    "answer": {
+      "min": 5.7,
+      "max": 5.9
+    },
+    "page": 34
+  },
+  {
+    "n": 57,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "An unsupported slope of height 15 m is shown in the figure (not to scale), in which the slope face makes an angle 50° with the horizontal. The slope material comprises purely cohesive soil having undrained cohesion 75 kPa. A trial slip circle KLM, with a radius 25 m, passes through the crest and toe of the slope and it subtends an angle 60° at its center O. The weight of the active soil mass (",
+      {
+        "type": "math",
+        "value": "W",
+        "display": false
+      },
+      ", bounded by KLMN) is 2500 kN/m, which is acting at a horizontal distance of 10 m from the toe of the slope. Consider the water table to be present at a very large depth from the ground surface.",
+      {
+        "type": "image",
+        "assetId": "ce2021s1_q47"
+      },
+      "Considering the trial slip circle KLM, the factor of safety against the failure of slope under undrained condition (round off to two decimal places) is ________"
+    ],
+    "topics": [
+      "ce-stability-of-finite-and-infinite-slopes"
+    ],
+    "answer": {
+      "min": 1.94,
+      "max": 1.98
+    },
+    "page": 35
+  },
+  {
+    "n": 58,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "An unlined canal under regime conditions along with a silt factor of 1 has a width of flow 71.25 m. Assuming the unlined canal as a wide channel, the corresponding average depth of flow (in m, round off to two decimal places) in the canal will be ________"
+    ],
+    "topics": [
+      "ce-lined-and-unlined-canals"
+    ],
+    "answer": {
+      "min": 2.8,
+      "max": 2.95
+    },
+    "page": 35
+  },
+  {
+    "n": 59,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A cylinder (2.0 m diameter, 3.0 m long and 25 kN weight) is acted upon by water on one side and oil (specific gravity = 0.8) on other side as shown in the figure.",
+      {
+        "type": "image",
+        "assetId": "ce2021s1_q49"
+      },
+      "The absolute ratio of the net magnitude of vertical forces to the net magnitude of horizontal forces (round off to two decimal places) is ________"
+    ],
+    "topics": [
+      "ce-fluid-statics"
+    ],
+    "answer": {
+      "min": 0.35,
+      "max": 0.4
+    },
+    "page": 36
+  },
+  {
+    "n": 60,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A tube-well of 20 cm diameter fully penetrates a horizontal, homogeneous and isotropic confined aquifer of infinite horizontal extent. The aquifer is of 30 m uniform thickness. A steady pumping at the rate of 40 litres/s from the well for a long time results in a steady drawdown of 4 m at the well face. The subsurface flow to the well due to pumping is steady, horizontal and Darcian and the radius of influence of the well is 245 m. The hydraulic conductivity of the aquifer (in m/day, round off to integer) is ________"
+    ],
+    "topics": [
+      "ce-ground-water-hydrology-and-well-hydraulics"
+    ],
+    "answer": {
+      "min": 34,
+      "max": 38
+    },
+    "page": 36
+  },
+  {
+    "n": 61,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A baghouse filter has to treat 12 m³/s of waste gas continuously. The baghouse is to be divided into 5 sections of equal cloth area such that one section can be shut down for cleaning and/or repairing, while the other 4 sections continue to operate. An air-to-cloth ratio of 6.0 m³/min-m² cloth will provide sufficient treatment to the gas. The individual bags are of 32 cm in diameter and 5 m in length. The total number of bags (in integer) required in the baghouse is ________"
+    ],
+    "topics": [
+      "ce-air-pollution-control"
+    ],
+    "answer": 30,
+    "page": 36
+  },
+  {
+    "n": 62,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "A secondary clarifier handles a total flow of 9600 m³/d from the aeration tank of a conventional activated-sludge treatment system. The concentration of solids in the flow from the aeration tank is 3000 mg/L. The clarifier is required to thicken the solids to 12000 mg/L, and hence it is to be designed for a solid flux of ",
+      {
+        "type": "math",
+        "value": "3.2\\ \\frac{\\text{kg}}{\\text{m}^2\\cdot\\text{h}}",
+        "display": false
+      },
+      ". The surface area of the designed clarifier for thickening (in m², in integer) is ________"
+    ],
+    "topics": [
+      "ce-wastewater-treatment"
+    ],
+    "answer": 375,
+    "page": 37
+  },
+  {
+    "n": 63,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Spot speeds of vehicles observed at a point on a highway are 40, 55, 60, 65 and 80 km/h. The space-mean speed (in km/h, round off to two decimal places) of the observed vehicles is ________"
+    ],
+    "topics": [
+      "ce-traffic-studies-on-flow-and-speed"
+    ],
+    "answer": {
+      "min": 55.5,
+      "max": 58.5
+    },
+    "page": 37
+  },
+  {
+    "n": 64,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "The longitudinal section of a runway provides the following data:",
+      {
+        "type": "table",
+        "header": [
+          "End-to-end runway (m)",
+          "Gradient (%)"
+        ],
+        "rows": [
+          [
+            "0 to 300",
+            "+ 1.2"
+          ],
+          [
+            "300 to 600",
+            "− 0.7"
+          ],
+          [
+            "600 to 1100",
+            "+ 0.6"
+          ],
+          [
+            "1100 to 1400",
+            "− 0.8"
+          ],
+          [
+            "1400 to 1700",
+            "− 1.0"
+          ]
+        ]
+      },
+      "The effective gradient of the runway (in %, round off to two decimal places) is ________"
+    ],
+    "topics": [
+      "ce-airport-runway-length-and-taxiway-design"
+    ],
+    "answer": {
+      "min": 0.3,
+      "max": 0.34
+    },
+    "page": 37
+  },
+  {
+    "n": 65,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      "Traversing is carried out for a closed traverse PQRS. The internal angles at vertices P, Q, R and S are measured as 92°, 68°, 123°, and 77°, respectively. If fore bearing of line PQ is 27°, fore bearing of line RS (in degrees, in integer) is ________"
+    ],
+    "topics": [
+      "ce-traversing-and-triangulation-survey"
+    ],
+    "answer": 196,
+    "page": 37
   }
 ]
