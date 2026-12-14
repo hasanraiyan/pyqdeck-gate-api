@@ -17,6 +17,7 @@ COPY --from=build /app/dist ./dist
 COPY package.json ./
 COPY migrations ./migrations
 COPY public ./public
+COPY content/exam-info ./content/exam-info
 USER node
 EXPOSE 4000
 # Applies any new migrations, then starts the server.
