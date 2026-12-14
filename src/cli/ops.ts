@@ -280,7 +280,7 @@ export async function addAsset(
 
   let url = `/static/images/${name}`;
   const shouldUpload =
-    info.upload !== false &&
+    info.upload === true &&
     process.env.NODE_ENV !== 'test' &&
     Boolean(process.env.UPLOADTHING_TOKEN?.replace(/^['"]|['"]$/g, '').trim());
 

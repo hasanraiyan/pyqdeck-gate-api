@@ -609,11 +609,11 @@ program
 
 program
   .command('asset <id> <file>')
-  .description('copy an image into public/images, upload to UploadThing, and list it in assets.json')
+  .description('copy an image into public/images and register locally in assets.json (run assets:upload later to push to UploadThing)')
   .option('--alt <text>', 'description for screen readers')
   .option('--width <px>', 'width in pixels')
   .option('--height <px>', 'height in pixels')
-  .option('--no-upload', 'skip uploading to UploadThing and keep local static URL')
+  .option('--upload', 'upload immediately to UploadThing instead of keeping a local static URL')
   .action(
     run(
       async (
@@ -625,7 +625,7 @@ program
           altText: o.alt,
           width: o.width ? Number(o.width) : undefined,
           height: o.height ? Number(o.height) : undefined,
-          upload: o.upload,
+          upload: Boolean(o.upload),
         });
         print(
           entry,

@@ -46,6 +46,19 @@ When adding a syllabus (or when adding a new paper for the first time):
    pnpm gate import            # load into database
    ```
 
+## Two-Phase Workflow (Mandatory)
+
+Always execute paper additions in **two phases** so work is fast and zero orphan files are left in the cloud:
+
+1. **Phase 1 — Download, Crop, Verify & Upload Assets First**:
+   - Download the question paper and answer key PDFs (`pnpm gate pdf fetch ...`) and render with `--ocr --detect --crop --folder-per-page`.
+   - Find every figure and option image across the requested paper/sets (using YOLO detections + inspecting the rendered pages).
+   - Crop each image cleanly (3x resolution, 15–20px padding, no table border lines or question text), visually verify every crop with the Read tool, and register locally with `pnpm gate asset <id> <file> --alt "..."` (stays local in `public/images/` and `content/assets.json`).
+   - Once **all** crops are verified, run `pnpm gate assets:upload` to batch-upload them to UploadThing before starting Phase 2.
+2. **Phase 2 — Add Questions, Validate & Publish**:
+   - Only after Phase 1 is complete, read the pages and write question batches (`work/bNN.json` + `sh scripts/add_batch.sh ...`) referencing the already-uploaded `assetId`s.
+   - Run `pnpm gate edition status`, `pnpm gate validate`, and `pnpm gate import --publish --edition <folder>`.
+
 ## 1. Set up
 
 > [!IMPORTANT]
@@ -83,7 +96,7 @@ Read the page folders (`work/<name>/page-NN/page.png`, `text.txt`, `ocr.txt`, an
   - **Sequences and tuples**: Plain integer sequences (`2, 12, 60, ..., _____`) or disk request tuples are natural text, do NOT wrap them in `$$...$$` with `\text{_____}`.
   - **No raw HTML**: Never use `<u>`, `<br>`, or `<table>`. Use markdown bold `**...**` or code blocks instead.
 - `options`: `{ "A": "...", "B": [{ "type": "math", "value": "..." }] }`. For math options, prefer explicit `math` blocks: `"A": [{ "type": "math", "value": "\\frac{3}{(1-x)^2}" }]`. Options that are pictures are `image` blocks.
-- Figures: crop from the PDF with high resolution (`--scale 3` or 3x PyMuPDF rendering). Page is 595x842 points. Ensure +15-20px white padding around components so terminals, ground symbols, wire loops, and labels are never clipped. When cropping from GATE tables, clip strictly inside table borders or sanitize lines to avoid dark border slivers in the app. Then Read `public/images/<id>.png` to check the crop (and that the `--alt` text says what the picture really shows), and reference it as `{ "type": "image", "assetId": "<id>" }`. Name assets `<paper><year>_qNN` (or set-specific `<paper><year>s<set>_qNN`), `_a`..`_d` for option images.
+- Figures: crop from the PDF with high resolution (`--scale 3` or 3x PyMuPDF rendering). Page is 595x842 points. Ensure +15-20px white padding around components so terminals, ground symbols, wire loops, and labels are never clipped. When cropping from GATE tables, clip strictly inside table borders or sanitize lines to avoid dark border slivers in the app. Then Read the cropped image to check it (and that the `--alt` text says what the picture really shows), register it locally with `pnpm gate asset <id> <file> --alt "..."` (stays local in `public/images/` and `assets.json` so re-crops never leave orphan files in the cloud), and reference it as `{ "type": "image", "assetId": "<id>" }`. Name assets `<paper><year>_qNN` (or set-specific `<paper><year>s<set>_qNN`), `_a`..`_d` for option images.
 - Detailed gotchas, download patterns, and key parsing tips are documented in `Memory.md` in this skill folder.
 - Topics: pick the most specific leaf from `pnpm gate topics`. One or two per question.
 - `page`: the page of the question paper PDF.
@@ -110,6 +123,7 @@ This fills type, marks and answer from `work/key.json`, validates the whole edit
 pnpm gate edition status        # 65/65, marks 100/100, and the type counts must equal the key's
 pnpm gate validate              # 0 errors, 0 warnings (checks schema, assets, topics, and strict block types: code, math, no raw HTML/fences)
 pnpm gate q show <edition> 3 17 # read a few back against the paper
+pnpm gate assets:upload         # batch-upload all verified local assets to UploadThing and update assets.json
 pnpm gate import --publish --dry-run   # what would be written: only the new edition (and assets) should be listed
 pnpm gate import --publish --edition <folder>   # writes only that edition to Neon and makes it visible
 curl -s "https://api.gate.pyqdeck.in/api/v1/questions?paper=CS&year=2026&limit=1"
