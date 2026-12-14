@@ -1,0 +1,412 @@
+{
+  "paper": "EE",
+  "id": "sv_ee_2027",
+  "label": "GATE 2027 syllabus",
+  "fromYear": 2021,
+  "toYear": 2027,
+  "documentUrl": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/EE_GATE2027_Syllabus.pdf",
+  "sections": [
+    {
+      "name": "Subjects",
+      "subjects": [
+        {
+          "id": "engineering-mathematics",
+          "name": "Engineering Mathematics",
+          "topics": [
+            {
+              "id": "ee-linear-algebra",
+              "name": "Linear Algebra",
+              "subtopics": [
+                { "id": "ee-matrix-algebra", "name": "Matrix Algebra" },
+                { "id": "ee-systems-of-linear-equations", "name": "Systems of linear equations" },
+                { "id": "ee-eigenvalues-and-eigenvectors", "name": "Eigenvalues and eigenvectors" }
+              ]
+            },
+            {
+              "id": "ee-calculus",
+              "name": "Calculus",
+              "subtopics": [
+                { "id": "ee-mean-value-theorems", "name": "Mean value theorems" },
+                { "id": "ee-theorems-of-integral-calculus", "name": "Theorems of integral calculus" },
+                { "id": "ee-definite-and-improper-integrals", "name": "Evaluation of definite and improper integrals" },
+                { "id": "ee-partial-derivatives", "name": "Partial derivatives" },
+                { "id": "ee-maxima-and-minima", "name": "Maxima and minima" },
+                { "id": "ee-multiple-integrals", "name": "Multiple integrals" },
+                { "id": "ee-fourier-series", "name": "Fourier series" },
+                { "id": "ee-vector-identities-and-directional-derivatives", "name": "Vector identities and directional derivatives" },
+                { "id": "ee-line-surface-and-volume-integrals", "name": "Line, surface and volume integrals" },
+                { "id": "ee-stokes-gauss-divergence-green-theorems", "name": "Stokes', Gauss', Divergence and Green's theorems" }
+              ]
+            },
+            {
+              "id": "ee-differential-equations",
+              "name": "Differential Equations",
+              "subtopics": [
+                { "id": "ee-first-order-differential-equations", "name": "First order equations (linear and nonlinear)" },
+                { "id": "ee-higher-order-linear-differential-equations", "name": "Higher order linear differential equations with constant coefficients" },
+                { "id": "ee-method-of-variation-of-parameters", "name": "Method of variation of parameters" },
+                { "id": "ee-cauchy-and-euler-equations", "name": "Cauchy's and Euler's equations" },
+                { "id": "ee-initial-and-boundary-value-problems", "name": "Initial and boundary value problems" },
+                { "id": "ee-partial-differential-equations-separable", "name": "Partial Differential Equations and method of separation of variables" }
+              ]
+            },
+            {
+              "id": "ee-complex-variables",
+              "name": "Complex Variables",
+              "subtopics": [
+                { "id": "ee-analytic-functions", "name": "Analytic functions" },
+                { "id": "ee-cauchy-integral-theorem-and-formula", "name": "Cauchy's integral theorem and Cauchy's integral formula" },
+                { "id": "ee-taylor-and-laurent-series", "name": "Taylor series and Laurent series" },
+                { "id": "ee-residue-theorem-and-solution-integrals", "name": "Residue theorem and solution integrals" }
+              ]
+            },
+            {
+              "id": "ee-probability-and-statistics",
+              "name": "Probability and Statistics",
+              "subtopics": [
+                { "id": "ee-sampling-theorems", "name": "Sampling theorems" },
+                { "id": "ee-conditional-probability", "name": "Conditional probability" },
+                { "id": "ee-mean-median-mode-standard-deviation", "name": "Mean, Median, Mode, Standard Deviation" },
+                { "id": "ee-random-variables-and-distributions", "name": "Random variables, discrete and continuous distributions (Poisson, Normal, Binomial)" },
+                { "id": "ee-correlation-and-regression-analysis", "name": "Correlation analysis and regression analysis" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "electric-circuits",
+          "name": "Electric Circuits",
+          "topics": [
+            {
+              "id": "ee-network-elements-and-solution-methods",
+              "name": "Network Elements and Solution Methods",
+              "subtopics": [
+                { "id": "ee-ideal-and-dependent-sources-rlcm", "name": "Ideal voltage and current sources, dependent sources, R, L, C, M elements" },
+                { "id": "ee-kcl-kvl-node-and-mesh-analysis", "name": "KCL, KVL, Node and Mesh analysis" },
+                { "id": "ee-network-theorems", "name": "Network Theorems: Thevenin's, Norton's, Superposition and Maximum Power Transfer" }
+              ]
+            },
+            {
+              "id": "ee-ac-dc-network-analysis",
+              "name": "AC, DC and Three-Phase Circuits",
+              "subtopics": [
+                { "id": "ee-transient-response-of-dc-and-ac-networks", "name": "Transient response of DC and AC networks" },
+                { "id": "ee-sinusoidal-steady-state-and-resonance", "name": "Sinusoidal steady-state analysis and resonance" },
+                { "id": "ee-two-port-networks", "name": "Two-port networks" },
+                { "id": "ee-balanced-three-phase-and-star-delta", "name": "Balanced three-phase circuits and star-delta transformation" },
+                { "id": "ee-complex-power-and-power-factor", "name": "Complex power and power factor in AC circuits" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "electromagnetic-fields",
+          "name": "Electromagnetic Fields",
+          "topics": [
+            {
+              "id": "ee-electrostatics",
+              "name": "Electrostatics",
+              "subtopics": [
+                { "id": "ee-coulombs-law-electric-field-and-flux", "name": "Coulomb's law, electric field intensity and electric flux density" },
+                { "id": "ee-gauss-law-and-divergence", "name": "Gauss's law and divergence" },
+                { "id": "ee-electric-field-potential-charge-distributions", "name": "Electric field and potential due to point, line, plane and spherical charge distributions" },
+                { "id": "ee-dielectric-medium-and-capacitance", "name": "Effect of dielectric medium and capacitance of simple configurations" }
+              ]
+            },
+            {
+              "id": "ee-magnetostatics-and-magnetic-circuits",
+              "name": "Magnetostatics and Magnetic Circuits",
+              "subtopics": [
+                { "id": "ee-biot-savart-amperes-law-and-curl", "name": "Biot-Savart's law, Ampere's law and curl" },
+                { "id": "ee-faradays-law-and-lorentz-force", "name": "Faraday's law and Lorentz force" },
+                { "id": "ee-mmf-reluctance-and-magnetic-circuits", "name": "Magnetomotive force, reluctance and magnetic circuits" },
+                { "id": "ee-self-and-mutual-inductance", "name": "Inductance, self and mutual inductance of simple configurations" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "signals-and-systems",
+          "name": "Signals and Systems",
+          "topics": [
+            {
+              "id": "ee-signals-and-lti-systems",
+              "name": "Signals and LTI Systems",
+              "subtopics": [
+                { "id": "ee-continuous-and-discrete-time-signals", "name": "Representation of continuous and discrete time signals, shifting and scaling" },
+                { "id": "ee-lti-and-causal-systems", "name": "Linear time invariant and causal systems" },
+                { "id": "ee-rms-and-average-value-of-waveforms", "name": "R.M.S. value and average value calculation for any general periodic waveform" }
+              ]
+            },
+            {
+              "id": "ee-transforms-and-sampling",
+              "name": "Transforms and Sampling",
+              "subtopics": [
+                { "id": "ee-fourier-series-and-fourier-transform", "name": "Fourier series and Fourier Transform for continuous and discrete time signals" },
+                { "id": "ee-sampling-theorem", "name": "Sampling theorem" },
+                { "id": "ee-laplace-and-z-transform", "name": "Laplace Transform and Z transform" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "electrical-machines",
+          "name": "Electrical Machines",
+          "topics": [
+            {
+              "id": "ee-transformers",
+              "name": "Transformers",
+              "subtopics": [
+                { "id": "ee-single-phase-transformer-tests-and-efficiency", "name": "Single phase transformer: equivalent circuit, phasor diagram, OC/SC tests, regulation and efficiency" },
+                { "id": "ee-three-phase-transformers-and-auto-transformer", "name": "Three-phase transformers: connections, vector groups, parallel operation; auto-transformer" }
+              ]
+            },
+            {
+              "id": "ee-dc-machines",
+              "name": "DC Machines",
+              "subtopics": [
+                { "id": "ee-electromechanical-energy-conversion", "name": "Electromechanical energy conversion principles" },
+                { "id": "ee-dc-machines-characteristics-and-speed-control", "name": "DC machines: separately excited, series and shunt; motoring/generating characteristics and speed control" }
+              ]
+            },
+            {
+              "id": "ee-induction-and-synchronous-machines",
+              "name": "Induction and Synchronous Machines",
+              "subtopics": [
+                { "id": "ee-three-phase-induction-machines", "name": "Three-phase induction machines: operation, torque-speed characteristics, tests, equivalent circuit, starting and speed control" },
+                { "id": "ee-single-phase-induction-motors", "name": "Operating principle of single-phase induction motors" },
+                { "id": "ee-synchronous-machines", "name": "Synchronous machines: cylindrical and salient pole, characteristics, regulation, parallel operation and starting" },
+                { "id": "ee-losses-and-efficiency-of-machines", "name": "Types of losses and efficiency calculations of electric machines" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "power-systems",
+          "name": "Power Systems",
+          "topics": [
+            {
+              "id": "ee-power-generation-and-transmission",
+              "name": "Generation, Transmission and Distribution",
+              "subtopics": [
+                { "id": "ee-power-generation-and-ac-dc-transmission", "name": "Basic concepts of power generation, AC and DC transmission concepts" },
+                { "id": "ee-transmission-lines-cables-and-insulators", "name": "Models and performance of transmission lines and cables, electric field distribution and insulators" },
+                { "id": "ee-series-shunt-compensation-and-distribution", "name": "Series and shunt compensation, distribution systems, power factor correction" }
+              ]
+            },
+            {
+              "id": "ee-load-flow-and-economic-dispatch",
+              "name": "Load Flow, Economic Dispatch and Control",
+              "subtopics": [
+                { "id": "ee-per-unit-and-bus-admittance-matrix", "name": "Per-unit quantities and bus admittance matrix" },
+                { "id": "ee-gauss-seidel-and-newton-raphson-load-flow", "name": "Gauss-Seidel and Newton-Raphson load flow methods" },
+                { "id": "ee-economic-load-dispatch", "name": "Economic Load Dispatch (with and without transmission losses)" },
+                { "id": "ee-voltage-and-frequency-control", "name": "Voltage and frequency control" }
+              ]
+            },
+            {
+              "id": "ee-faults-protection-and-stability",
+              "name": "Fault Analysis, Protection and Stability",
+              "subtopics": [
+                { "id": "ee-symmetrical-components-and-fault-analysis", "name": "Symmetrical components, symmetrical and unsymmetrical fault analysis" },
+                { "id": "ee-power-system-protection-and-circuit-breakers", "name": "Principles of over-current, differential, directional and distance protection; circuit breakers" },
+                { "id": "ee-system-stability-and-equal-area-criterion", "name": "System stability concepts and equal area criterion" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "control-systems",
+          "name": "Control Systems",
+          "topics": [
+            {
+              "id": "ee-modelling-and-time-response",
+              "name": "Modelling and Time Response",
+              "subtopics": [
+                { "id": "ee-feedback-transfer-function-block-diagrams-sfg", "name": "Mathematical modelling, feedback principle, transfer function, block diagrams and signal flow graphs" },
+                { "id": "ee-transient-and-steady-state-analysis", "name": "Transient and steady-state analysis of linear time invariant systems" }
+              ]
+            },
+            {
+              "id": "ee-stability-and-frequency-response",
+              "name": "Stability and Frequency Response",
+              "subtopics": [
+                { "id": "ee-routh-hurwitz-and-nyquist-criteria", "name": "Stability analysis using Routh-Hurwitz and Nyquist criteria" },
+                { "id": "ee-bode-plots-and-root-loci", "name": "Bode plots and root loci" }
+              ]
+            },
+            {
+              "id": "ee-compensators-controllers-and-state-space",
+              "name": "Compensators, Controllers and State Space",
+              "subtopics": [
+                { "id": "ee-lag-lead-compensators-and-pid-controllers", "name": "Lag, Lead and Lead-Lag compensators; P, PI and PID controllers" },
+                { "id": "ee-state-space-model-and-lti-solutions", "name": "State space model and solution of state equations of LTI systems" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "electrical-and-electronic-measurements",
+          "name": "Electrical and Electronic Measurements",
+          "topics": [
+            {
+              "id": "ee-bridges-and-analog-measurements",
+              "name": "Bridges, Potentiometers and Analog Measurements",
+              "subtopics": [
+                { "id": "ee-bridges-and-potentiometers", "name": "Bridges and potentiometers" },
+                { "id": "ee-measurement-of-v-i-power-energy-pf", "name": "Measurement of voltage, current, power, energy and power factor" },
+                { "id": "ee-instrument-transformers", "name": "Instrument transformers" }
+              ]
+            },
+            {
+              "id": "ee-digital-measurements-oscilloscopes-and-errors",
+              "name": "Digital Measurements, Oscilloscopes and Errors",
+              "subtopics": [
+                { "id": "ee-digital-voltmeters-and-multimeters", "name": "Digital voltmeters and multi-meters" },
+                { "id": "ee-phase-time-frequency-measurement-and-oscilloscopes", "name": "Phase, time and frequency measurement; oscilloscopes" },
+                { "id": "ee-error-analysis", "name": "Error analysis" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "analog-and-digital-electronics",
+          "name": "Analog and Digital Electronics",
+          "topics": [
+            {
+              "id": "ee-analog-electronics",
+              "name": "Analog Electronics",
+              "subtopics": [
+                { "id": "ee-diode-circuits-clipping-clamping-rectifiers", "name": "Simple diode circuits: clipping, clamping, rectifiers" },
+                { "id": "ee-amplifiers-biasing-and-frequency-response", "name": "Amplifiers: biasing, equivalent circuit and frequency response" },
+                { "id": "ee-oscillators-and-feedback-amplifiers", "name": "Oscillators and feedback amplifiers" },
+                { "id": "ee-operational-amplifiers-and-active-filters", "name": "Operational amplifiers, single stage active filters (Sallen Key, Butterworth)" },
+                { "id": "ee-vcos-timers-and-schmitt-triggers", "name": "VCOs, timers and Schmitt triggers" }
+              ]
+            },
+            {
+              "id": "ee-digital-electronics",
+              "name": "Digital Electronics",
+              "subtopics": [
+                { "id": "ee-combinatorial-and-sequential-logic-circuits", "name": "Combinatorial and sequential logic circuits" },
+                { "id": "ee-multiplexers-and-demultiplexers", "name": "Multiplexers and demultiplexers" },
+                { "id": "ee-sample-and-hold-adc-and-dac", "name": "Sample and hold circuits, A/D and D/A converters" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "power-electronics",
+          "name": "Power Electronics",
+          "topics": [
+            {
+              "id": "ee-power-semiconductor-devices",
+              "name": "Power Semiconductor Devices",
+              "subtopics": [
+                { "id": "ee-thyristor-mosfet-igbt-characteristics-and-gating", "name": "Static V-I characteristics and firing/gating circuits for Thyristor, MOSFET, IGBT" }
+              ]
+            },
+            {
+              "id": "ee-dc-dc-converters-and-rectifiers",
+              "name": "DC-DC Converters and Rectifiers",
+              "subtopics": [
+                { "id": "ee-buck-boost-and-buck-boost-converters", "name": "DC to DC conversion: Buck, Boost and Buck-Boost Converters" },
+                { "id": "ee-uncontrolled-and-thyristor-rectifiers", "name": "Single and three-phase uncontrolled rectifiers; voltage and current commutated thyristor converters" },
+                { "id": "ee-bidirectional-vsc-harmonics-and-pf", "name": "Bidirectional AC-DC VSC, line current harmonics, power factor and distortion factor" }
+              ]
+            },
+            {
+              "id": "ee-inverters-and-pwm",
+              "name": "Inverters and PWM",
+              "subtopics": [
+                { "id": "ee-single-and-three-phase-vsi-csi-and-spwm", "name": "Single-phase and three-phase voltage and current source inverters, sinusoidal PWM" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "general-aptitude",
+          "name": "General Aptitude",
+          "topics": [
+            {
+              "id": "ga-verbal-aptitude",
+              "name": "Verbal Aptitude",
+              "subtopics": [
+                {
+                  "id": "ga-basic-english-grammar-tenses-articles-adjectives-preposition",
+                  "name": "Basic English grammar (tenses, articles, adjectives, prepositions, conjunctions, verb-noun agreement)"
+                },
+                {
+                  "id": "ga-basic-vocabulary-words-idioms-and-phrases-in-context",
+                  "name": "Basic vocabulary: words, idioms and phrases in context"
+                },
+                {
+                  "id": "ga-reading-and-comprehension",
+                  "name": "Reading and comprehension"
+                },
+                {
+                  "id": "ga-narrative-sequencing",
+                  "name": "Narrative sequencing"
+                }
+              ]
+            },
+            {
+              "id": "ga-quantitative-aptitude",
+              "name": "Quantitative Aptitude",
+              "subtopics": [
+                {
+                  "id": "ga-data-interpretation-graphs-plots-maps-and-tables",
+                  "name": "Data interpretation (graphs, plots, maps and tables)"
+                },
+                {
+                  "id": "ga-numerical-computation-and-estimation",
+                  "name": "Numerical computation and estimation"
+                },
+                {
+                  "id": "ga-mensuration-and-geometry",
+                  "name": "Mensuration and geometry"
+                },
+                {
+                  "id": "ga-elementary-statistics-and-probability",
+                  "name": "Elementary statistics and probability"
+                }
+              ]
+            },
+            {
+              "id": "ga-analytical-aptitude",
+              "name": "Analytical Aptitude",
+              "subtopics": [
+                {
+                  "id": "ga-logic-deduction-and-induction",
+                  "name": "Logic: deduction and induction"
+                },
+                {
+                  "id": "ga-analogy",
+                  "name": "Analogy"
+                },
+                {
+                  "id": "ga-numerical-relations-and-reasoning",
+                  "name": "Numerical relations and reasoning"
+                }
+              ]
+            },
+            {
+              "id": "ga-spatial-aptitude",
+              "name": "Spatial Aptitude",
+              "subtopics": [
+                {
+                  "id": "ga-transformation-of-shapes-translation-rotation-scaling-mirror",
+                  "name": "Transformation of shapes (translation, rotation, scaling, mirroring, assembling, grouping)"
+                },
+                {
+                  "id": "ga-paper-folding-cutting-and-patterns-in-2-and-3-dimensions",
+                  "name": "Paper folding, cutting, and patterns in 2 and 3 dimensions"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

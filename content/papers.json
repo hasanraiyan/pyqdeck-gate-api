@@ -22,5 +22,9 @@
   {
     "code": "CE",
     "name": "Civil Engineering"
+  },
+  {
+    "code": "EE",
+    "name": "Electrical Engineering"
   }
 ]

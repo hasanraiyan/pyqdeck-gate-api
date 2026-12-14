@@ -111,12 +111,15 @@ The content loader (`src/content/load.ts`) actively validates that:
    - In PyMuPDF, some embedded images (`fitz.Pixmap(doc, xref)`) are 1-bit stencil masks, inverted bitmaps, or transparent overlays. Dumping them directly can yield solid black images!
    - ALWAYS verify cropped images immediately with `read_file`. If an extracted xref is black or inverted, use a high-resolution page clip (`page.get_pixmap(matrix=fitz.Matrix(3.0, 3.0), clip=rect)`), which captures the visual rendered output perfectly.
    - For clean RGB author-embedded photos/diagrams (where xref is not a mask and has no watermark), extracting the xref directly produces pristine watermark-free images.
-3. **Padding Around Components**:
+3. **Padding & Guaranteed White Margin (Critical)**:
    - Never clip circuit terminals, grounds, loops, or labels.
-   - Add **+15 to 20px white padding** around the diagram content bounding box.
-4. **Table Borders**:
-   - Questions in GATE PDFs are enclosed in tables with dark borders.
-   - When cropping figures, ensure you clip **inside** the table cell or remove border lines (rows/cols where dark pixels span across) so no black border slivers show up in the mobile app.
+   - **Never** rely on padding inside the clip rectangle (if a wire or label sits near a trimmed edge, `min(pix.height, ...)` clamps to 0px and leaves zero margin!).
+   - Instead, trim tightly to the dark-pixel bounding box (`arr < 180` to ignore faint IIT watermarks), check for `edge-touch` (`x0 == 0 or y0 == 0 or x1 == w or y1 == h` — expand the clip box if triggered), and **always** apply `ImageOps.expand(img, border=24, fill=(255, 255, 255))` **after** cropping so every side has a guaranteed 24px white margin.
+   - Use the reusable helper `scripts/crop_diagrams.py` (which implements 3x PyMuPDF, watermark-aware trim, `WARN edge-touch`, 24px `ImageOps.expand`, and 4x4 contact sheets) and `npx tsx scripts/register_assets_local.ts <manifest.json>` for fast local registration before `pnpm gate assets:upload`.
+4. **Table Borders & Visually Impaired (VI) Pages**:
+   - Questions in GATE PDFs are enclosed in tables with dark borders. When cropping figures, clip **inside** the table cell so no black border slivers show up in the app.
+   - In 2025+ PDFs, check the last few pages for **Visually Impaired (VI)** duplicate questions and do not duplicate their assets.
+   - For 2021 scanned PDFs where the narrow left `Q.NN` column is missed by OCR, stitch a strip contact sheet of the left column (`x=170..275`) to verify exact question numbers.
 5. **Naming Convention**:
    - Format: `<paper><year>_q<nn>.png` (e.g. `in22_q21.png`, `me25_q15.png`).
    - For option images: `<paper><year>_q<nn>_a.png` to `_d.png`.

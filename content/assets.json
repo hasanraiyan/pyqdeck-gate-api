@@ -4054,6 +4054,991 @@
     "altText": "Three concept hierarchies drawn as vertical chains: Year, Month, Day for time; Country, State, City for location; Item Category, Item Type, Item for product"
   },
   {
+    "id": "ee2021_q02",
+    "url": "/static/images/ee2021_q02.png",
+    "altText": "Transparent square sheet with letter K and vertical dotted fold line"
+  },
+  {
+    "id": "ee2021_q02_a",
+    "url": "/static/images/ee2021_q02_a.png",
+    "altText": "Option A: folded square sheet"
+  },
+  {
+    "id": "ee2021_q02_b",
+    "url": "/static/images/ee2021_q02_b.png",
+    "altText": "Option B: folded square sheet"
+  },
+  {
+    "id": "ee2021_q02_c",
+    "url": "/static/images/ee2021_q02_c.png",
+    "altText": "Option C: folded square sheet"
+  },
+  {
+    "id": "ee2021_q02_d",
+    "url": "/static/images/ee2021_q02_d.png",
+    "altText": "Option D: folded square sheet"
+  },
+  {
+    "id": "ee2021_q06",
+    "url": "/static/images/ee2021_q06.png",
+    "altText": "Square of side 10 cm with nested rotated squares and shaded center square"
+  },
+  {
+    "id": "ee2021_q09",
+    "url": "/static/images/ee2021_q09.png",
+    "altText": "Bar chart of Pass and Fail counts for Year 1, Year 2, and Year 3"
+  },
+  {
+    "id": "ee2021_q13",
+    "url": "/static/images/ee2021_q13.png",
+    "altText": "Circuit with 5 A source, 10 Ohm resistor, dependent voltage source 5*i1, and 2 Ohm resistor"
+  },
+  {
+    "id": "ee2021_q18",
+    "url": "/static/images/ee2021_q18.png",
+    "altText": "Table matching Constructional feature, Machine type, and Mitigation"
+  },
+  {
+    "id": "ee2021_q20",
+    "url": "/static/images/ee2021_q20.png",
+    "altText": "Closed-loop control system with forward block G and feedback block H"
+  },
+  {
+    "id": "ee2021_q23",
+    "url": "/static/images/ee2021_q23.png",
+    "altText": "AC circuit at omega = 5k rad/s with 10 V source, 10 Ohm, j5 Ohm, -j5 Ohm, and capacitor C"
+  },
+  {
+    "id": "ee2021_q24",
+    "url": "/static/images/ee2021_q24.png",
+    "altText": "DC circuit with 6 V source, 2 A source, dependent voltage source beta*Vx, and resistors 1, 4, 2, 3 Ohm"
+  },
+  {
+    "id": "ee2021_q29",
+    "url": "/static/images/ee2021_q29.png",
+    "altText": "RLC circuit (R, 1 mH, 250 uF) and its Bode magnitude plot peaking at 26 dB"
+  },
+  {
+    "id": "ee2021_q33",
+    "url": "/static/images/ee2021_q33.png",
+    "altText": "PNP BJT voltage-divider bias circuit with 12 V supply, R1=4.7 kOhm, RE=1.2 kOhm, RC=3.3 kOhm, and R2"
+  },
+  {
+    "id": "ee2021_q34",
+    "url": "/static/images/ee2021_q34.png",
+    "altText": "Full-wave bridge rectifier with AC source Vi, capacitor C, and load resistor R"
+  },
+  {
+    "id": "ee2021_q35",
+    "url": "/static/images/ee2021_q35.png",
+    "altText": "Zener voltage regulator with DC source Vi, series resistor Rs, Zener Vz, and load R0"
+  },
+  {
+    "id": "ee2021_q39",
+    "url": "/static/images/ee2021_q39.png",
+    "altText": "RL transient circuit with 10 V and 30 V sources, switch S, 4 Ohm, 1 Ohm, and 0.5 H inductor"
+  },
+  {
+    "id": "ee2021_q40",
+    "url": "/static/images/ee2021_q40.png",
+    "altText": "Coupled-inductor circuit (6 H, 4 H, 1 H bridging) with 4 Ohm and 5 Ohm resistors"
+  },
+  {
+    "id": "ee2021_q44",
+    "url": "/static/images/ee2021_q44.png",
+    "altText": "Two-bus parallel transmission lines with mutual coupling Zm = 0.5j"
+  },
+  {
+    "id": "ee2021_q46",
+    "url": "/static/images/ee2021_q46.png",
+    "altText": "Three-bus reactance network with generators at Bus-1, Bus-2, Bus-3 and impedances Z1..Z4"
+  },
+  {
+    "id": "ee2021_q49",
+    "url": "/static/images/ee2021_q49.png",
+    "altText": "Unbalanced three-phase delta-like load with -j10 Ohm and j10 Ohm branches"
+  },
+  {
+    "id": "ee2021_q50",
+    "url": "/static/images/ee2021_q50.png",
+    "altText": "AC circuit at omega = 1k rad/s with 4 mH inductor, 0.5 mF capacitor, 2 Ohm resistor, and load RL"
+  },
+  {
+    "id": "ee2021_q55",
+    "url": "/static/images/ee2021_q55.png",
+    "altText": "Closed-loop control system with controller Gc(s) and plant Gp(s)"
+  },
+  {
+    "id": "ee2021_q57",
+    "url": "/static/images/ee2021_q57.png",
+    "altText": "Closed-loop control system with disturbance D(s), controller Gc(s), and plant Gp(s)"
+  },
+  {
+    "id": "ee2021_q58",
+    "url": "/static/images/ee2021_q58.png",
+    "altText": "AC voltage waveform oscillating around 0.707*Vm between pi/4 and 3*pi/4"
+  },
+  {
+    "id": "ee2021_q59",
+    "url": "/static/images/ee2021_q59.png",
+    "altText": "RF transformer at 100 kHz with 7.3 Vp-p primary, 5.0 Vp-p secondary, and 22 Ohm resistor"
+  },
+  {
+    "id": "ee2021_q62",
+    "url": "/static/images/ee2021_q62.png",
+    "altText": "Schmitt-trigger RC oscillator with 10 kOhm feedback resistor and 47 nF capacitor"
+  },
+  {
+    "id": "ee2021_q63",
+    "url": "/static/images/ee2021_q63.png",
+    "altText": "Buck-boost converter with 15 V input, switch Q, 1 mH inductor, diode, 100 uF capacitor, and 10 Ohm load"
+  },
+  {
+    "id": "ee2021_q64",
+    "url": "/static/images/ee2021_q64.png",
+    "altText": "Buck-boost converter with 20 V input, switch Q, 1 mH inductor, diode, 100 uF capacitor, and 10 Ohm load"
+  },
+  {
+    "id": "ee2021_q65",
+    "url": "/static/images/ee2021_q65.png",
+    "altText": "Single-phase inverter with 325 V DC source and quasi-square output waveform vab"
+  },
+  {
+    "id": "ee2022_q05",
+    "url": "/static/images/ee2022_q05.png",
+    "altText": "Front View and Rear View of a circular disc divided into 6 sectors labeled 1, 2, 3"
+  },
+  {
+    "id": "ee2022_q10",
+    "url": "/static/images/ee2022_q10.png",
+    "altText": "4x4 grid with point P at the bottom-left corner"
+  },
+  {
+    "id": "ee2022_q10_a",
+    "url": "/static/images/ee2022_q10_a.png",
+    "altText": "Option A: ant trajectory from P"
+  },
+  {
+    "id": "ee2022_q10_b",
+    "url": "/static/images/ee2022_q10_b.png",
+    "altText": "Option B: ant trajectory from P"
+  },
+  {
+    "id": "ee2022_q10_c",
+    "url": "/static/images/ee2022_q10_c.png",
+    "altText": "Option C: ant trajectory from P"
+  },
+  {
+    "id": "ee2022_q10_d",
+    "url": "/static/images/ee2022_q10_d.png",
+    "altText": "Option D: ant trajectory from P"
+  },
+  {
+    "id": "ee2022_q13",
+    "url": "/static/images/ee2022_q13.png",
+    "altText": "Four mutually tangent circles each of radius r arranged in a 2x2 square"
+  },
+  {
+    "id": "ee2022_q15",
+    "url": "/static/images/ee2022_q15.png",
+    "altText": "Inverting op-amp differentiator/integrator circuit with R1, C1, R2 and 0.1 V input"
+  },
+  {
+    "id": "ee2022_q17",
+    "url": "/static/images/ee2022_q17.png",
+    "altText": "Bode magnitude and phase plots vs log(f) showing 0 degree to -180 degree phase transition"
+  },
+  {
+    "id": "ee2022_q21",
+    "url": "/static/images/ee2022_q21.png",
+    "altText": "Three-phase star source EA, EB, EC connected to star load ZA, ZB, ZC without neutral wire"
+  },
+  {
+    "id": "ee2022_q25",
+    "url": "/static/images/ee2022_q25.png",
+    "altText": "AC diode circuit with Vin, diodes D1, D2, and load resistor R1"
+  },
+  {
+    "id": "ee2022_q28",
+    "url": "/static/images/ee2022_q28.png",
+    "altText": "One-port network with capacitor C in parallel with series R-L branch"
+  },
+  {
+    "id": "ee2022_q29",
+    "url": "/static/images/ee2022_q29.png",
+    "altText": "RC transient circuit with 10 V battery, switch S, 1 uF capacitor, and 6, 3, 10, 2 Ohm resistors"
+  },
+  {
+    "id": "ee2022_q32",
+    "url": "/static/images/ee2022_q32.png",
+    "altText": "Three-phase R-Y-B system with ammeter A in line R and unbalanced delta-star load Z1, Z2"
+  },
+  {
+    "id": "ee2022_q36",
+    "url": "/static/images/ee2022_q36.png",
+    "altText": "Non-ideal op-amp voltage follower with input Vin and output Vout"
+  },
+  {
+    "id": "ee2022_q36_a",
+    "url": "/static/images/ee2022_q36_a.png",
+    "altText": "Option A: log(|Zout|) vs log(f) constant horizontal line"
+  },
+  {
+    "id": "ee2022_q36_b",
+    "url": "/static/images/ee2022_q36_b.png",
+    "altText": "Option B: log(|Zout|) vs log(f) linearly increasing line"
+  },
+  {
+    "id": "ee2022_q36_c",
+    "url": "/static/images/ee2022_q36_c.png",
+    "altText": "Option C: log(|Zout|) vs log(f) flat then rising then flat"
+  },
+  {
+    "id": "ee2022_q36_d",
+    "url": "/static/images/ee2022_q36_d.png",
+    "altText": "Option D: log(|Zout|) vs log(f) flat then falling then flat"
+  },
+  {
+    "id": "ee2022_q37",
+    "url": "/static/images/ee2022_q37.png",
+    "altText": "LTI system block G(s) with input r(t) = 1 + 0.1 sin(10t) and output y(t)"
+  },
+  {
+    "id": "ee2022_q38",
+    "url": "/static/images/ee2022_q38.png",
+    "altText": "Nyquist plot in the Re(s)-Im(s) plane showing encirclement around origin and -1 point"
+  },
+  {
+    "id": "ee2022_q39",
+    "url": "/static/images/ee2022_q39.png",
+    "altText": "Control system block diagram with two 10/s blocks, inner feedback loop, and outer unity feedback"
+  },
+  {
+    "id": "ee2022_q44",
+    "url": "/static/images/ee2022_q44.png",
+    "altText": "Op-amp current-to-voltage converter with input Iin, feedback capacitor Cf, and coupling capacitor Cc"
+  },
+  {
+    "id": "ee2022_q48",
+    "url": "/static/images/ee2022_q48.png",
+    "altText": "System block with input x(t) and output y(t)"
+  },
+  {
+    "id": "ee2022_q50",
+    "url": "/static/images/ee2022_q50.png",
+    "altText": "Closed contour C in the x-y plane enclosing region R"
+  },
+  {
+    "id": "ee2022_q53",
+    "url": "/static/images/ee2022_q53.png",
+    "altText": "Concentric spheres/cylinders of radii r = c (potential V1) and r = d (potential V2)"
+  },
+  {
+    "id": "ee2022_q54",
+    "url": "/static/images/ee2022_q54.png",
+    "altText": "DC circuit with 75 V source, 2 kOhm, dependent voltage source 0.5V1, dependent current source I, and 8 kOhm resistor"
+  },
+  {
+    "id": "ee2022_q58",
+    "url": "/static/images/ee2022_q58.png",
+    "altText": "Single-phase full-bridge controlled rectifier feeding R-L load with constant current Idc"
+  },
+  {
+    "id": "ee2022_q59",
+    "url": "/static/images/ee2022_q59.png",
+    "altText": "Symmetric square wave v(t) with period T"
+  },
+  {
+    "id": "ee2022_q61",
+    "url": "/static/images/ee2022_q61.png",
+    "altText": "Triangular inductor current waveform varying between 12 A and 16 A over 20 us and 30 us intervals"
+  },
+  {
+    "id": "ee2022_q63",
+    "url": "/static/images/ee2022_q63.png",
+    "altText": "Motor speed (RPM) vs time (sec) ramping linearly from 1000 RPM at t=4 s to 1500 RPM at t=8 s"
+  },
+  {
+    "id": "ee2023_q05",
+    "url": "/static/images/ee2023_q05.png",
+    "altText": "Parallelogram grid divided into smaller parallelograms and triangles"
+  },
+  {
+    "id": "ee2023_q07",
+    "url": "/static/images/ee2023_q07.png",
+    "altText": "Graph of odd function f(x) vs x"
+  },
+  {
+    "id": "ee2023_q10",
+    "url": "/static/images/ee2023_q10.png",
+    "altText": "Square of side 6 cm with two shaded regions bounded by circular arcs of radius 3 cm"
+  },
+  {
+    "id": "ee2023_q12",
+    "url": "/static/images/ee2023_q12.png",
+    "altText": "Control system block diagram with forward paths 2, 1/s, 3 and feedback 1 from R(s) to Y(s)"
+  },
+  {
+    "id": "ee2023_q13",
+    "url": "/static/images/ee2023_q13.png",
+    "altText": "Feedback block diagram with forward block G(s) and feedback block H(s)"
+  },
+  {
+    "id": "ee2023_q20",
+    "url": "/static/images/ee2023_q20.png",
+    "altText": "Three-bus power system with circuit breakers B1 through B9 and R-L loads"
+  },
+  {
+    "id": "ee2023_q22",
+    "url": "/static/images/ee2023_q22.png",
+    "altText": "Machine cross-section showing stator/rotor coils a-a' and b-b' and rotor rotation omega"
+  },
+  {
+    "id": "ee2023_q23",
+    "url": "/static/images/ee2023_q23.png",
+    "altText": "Two-switch chopper circuit figure (i) with 20 V source and 5 A load, and gate signals figure (ii)"
+  },
+  {
+    "id": "ee2023_q24",
+    "url": "/static/images/ee2023_q24.png",
+    "altText": "Vectors u = (4, 3) and v = (5, 0) originating from (0, 0)"
+  },
+  {
+    "id": "ee2023_q26",
+    "url": "/static/images/ee2023_q26.png",
+    "altText": "Three-bus reactance network with Z1, Z2, Z3, Z4 = j Ohm"
+  },
+  {
+    "id": "ee2023_q29",
+    "url": "/static/images/ee2023_q29.png",
+    "altText": "RLC transient circuit with switch K, 10 A DC source, R1, R2, R3, L = 10 mH, C = 100 uF"
+  },
+  {
+    "id": "ee2023_q31",
+    "url": "/static/images/ee2023_q31.png",
+    "altText": "DC circuit with I1 = 8 A, V1 = 8 V, and resistors 0.5, 3, 2, 2 Ohm"
+  },
+  {
+    "id": "ee2023_q32",
+    "url": "/static/images/ee2023_q32.png",
+    "altText": "Continuous-time signals y(t) and x(t) plotted against t"
+  },
+  {
+    "id": "ee2023_q36",
+    "url": "/static/images/ee2023_q36.png",
+    "altText": "Asymptotic Bode magnitude and phase plots with 8 dB gain and -60 degree phase at omega = 1"
+  },
+  {
+    "id": "ee2023_q37",
+    "url": "/static/images/ee2023_q37.png",
+    "altText": "Op-amp precision clipper/rectifier with Zener diode Dz, diodes D1, D2, and 1 kOhm resistors"
+  },
+  {
+    "id": "ee2023_q39",
+    "url": "/static/images/ee2023_q39.png",
+    "altText": "Three-phase 400 V balanced source connected to star-connected load through a wattmeter"
+  },
+  {
+    "id": "ee2023_q40",
+    "url": "/static/images/ee2023_q40.png",
+    "altText": "3-bit ADC staircase transfer characteristic plotting Digital Output in Hex vs Analog Input in mV"
+  },
+  {
+    "id": "ee2023_q41",
+    "url": "/static/images/ee2023_q41.png",
+    "altText": "Three-bus system with Alternator (Bus 2), Controlled Current Source (Bus 1), and Infinite Bus (Bus 3)"
+  },
+  {
+    "id": "ee2023_q42",
+    "url": "/static/images/ee2023_q42.png",
+    "altText": "3D axes x, y, z showing charge q at origin with electric field E along z and magnetic field B along x"
+  },
+  {
+    "id": "ee2023_q44",
+    "url": "/static/images/ee2023_q44.png",
+    "altText": "Diode circuit with 4 A and 2 A DC sources, 10 V, 20 V, 40 V batteries, switch S, and diodes D1, D2, D3"
+  },
+  {
+    "id": "ee2023_q51",
+    "url": "/static/images/ee2023_q51.png",
+    "altText": "AC circuit with dependent voltage source 4*ix, 10 Ohm, -j10 Ohm, j10 Ohm, and current source i = sin(1000t)"
+  },
+  {
+    "id": "ee2023_q52",
+    "url": "/static/images/ee2023_q52.png",
+    "altText": "Resistive two-port network with 20 V source, 3 Ohm bridging resistor, and load RL = 6 Ohm"
+  },
+  {
+    "id": "ee2023_q53",
+    "url": "/static/images/ee2023_q53.png",
+    "altText": "Two-winding transformer with 200 V 50 Hz source on primary and 50 Hz AC current source on secondary"
+  },
+  {
+    "id": "ee2023_q54",
+    "url": "/static/images/ee2023_q54.png",
+    "altText": "Switched RC circuit with i(t) = sin(1000t), complementary switches K and K-bar, 100 uF capacitor, and 5 V source"
+  },
+  {
+    "id": "ee2023_q55",
+    "url": "/static/images/ee2023_q55.png",
+    "altText": "Sequential logic circuit with NOR gate, X-OR gate, and two D flip-flops"
+  },
+  {
+    "id": "ee2023_q56",
+    "url": "/static/images/ee2023_q56.png",
+    "altText": "Thyristor circuit with 100 V source, C = 1 uF, L = 4 uH, and 4 Ohm resistor"
+  },
+  {
+    "id": "ee2023_q57",
+    "url": "/static/images/ee2023_q57.png",
+    "altText": "BJT-Zener voltage regulator with beta = 99, 25 V input, 7 kOhm, 10 Ohm, 20 Ohm resistors, and 5 V Zener"
+  },
+  {
+    "id": "ee2023_q58",
+    "url": "/static/images/ee2023_q58.png",
+    "altText": "Single-phase semi-converter with thyristors T1, T2, T3, diode D1, and 10 A constant current load"
+  },
+  {
+    "id": "ee2023_q60",
+    "url": "/static/images/ee2023_q60.png",
+    "altText": "Single-line diagram figure (i) and positive, negative, and zero-sequence networks figures (ii)-(iv)"
+  },
+  {
+    "id": "ee2023_q61",
+    "url": "/static/images/ee2023_q61.png",
+    "altText": "Surface current density K = 5 ax on the z = 0 plane in 3D Cartesian coordinates"
+  },
+  {
+    "id": "ee2023_q62",
+    "url": "/static/images/ee2023_q62.png",
+    "altText": "Closed curve in the x-y plane symmetric about the x-axis"
+  },
+  {
+    "id": "ee2023_q63",
+    "url": "/static/images/ee2023_q63.png",
+    "altText": "Three-phase 415 V 50 Hz supply feeding star-connected R-L-C load with R = 15 Ohm, L = 31.83 mH, C = 212.21 uF"
+  },
+  {
+    "id": "ee2024_q02_a",
+    "url": "/static/images/ee2024_q02_a.png",
+    "altText": "Option A: room layout with Almirah on left, Bed P bottom-left, Table and Fan center, Bed Q top-right"
+  },
+  {
+    "id": "ee2024_q02_b",
+    "url": "/static/images/ee2024_q02_b.png",
+    "altText": "Option B: room layout with Table top-left, Bed P bottom-left, Almirah top-center, Bed Q right"
+  },
+  {
+    "id": "ee2024_q02_c",
+    "url": "/static/images/ee2024_q02_c.png",
+    "altText": "Option C: room layout with Bed Q mid-left, Bed P bottom-left, Table top-center, Almirah top-right"
+  },
+  {
+    "id": "ee2024_q02_d",
+    "url": "/static/images/ee2024_q02_d.png",
+    "altText": "Option D: room layout with Bed P top-left, Almirah bottom-left, Bed Q top-center, Table right"
+  },
+  {
+    "id": "ee2024_q07",
+    "url": "/static/images/ee2024_q07.png",
+    "altText": "Geometric figure with kite ABCD and extended segment DE through F"
+  },
+  {
+    "id": "ee2024_q08",
+    "url": "/static/images/ee2024_q08.png",
+    "altText": "Bar and line chart showing Gen X, Millennials, and Fuel Consumption for 2010, 2015, and 2020"
+  },
+  {
+    "id": "ee2024_q09",
+    "url": "/static/images/ee2024_q09.png",
+    "altText": "Gear train with gears P, Q, R between rack Object A moving right and stationary rack Object B"
+  },
+  {
+    "id": "ee2024_q12",
+    "url": "/static/images/ee2024_q12.png",
+    "altText": "Planar RLC network with resistors, capacitors, inductors, and a DC voltage source"
+  },
+  {
+    "id": "ee2024_q13",
+    "url": "/static/images/ee2024_q13.png",
+    "altText": "DC circuit with 10 V source, alpha Ohm, 1 Ohm, 2 Ohm resistors, and 10 A current source"
+  },
+  {
+    "id": "ee2024_q14",
+    "url": "/static/images/ee2024_q14.png",
+    "altText": "RL transient circuit with 1 A source, switch S, 1 Ohm resistors, and 1 H inductors"
+  },
+  {
+    "id": "ee2024_q18_a",
+    "url": "/static/images/ee2024_q18_a.png",
+    "altText": "Option A: transformer polarity and dot markings"
+  },
+  {
+    "id": "ee2024_q18_b",
+    "url": "/static/images/ee2024_q18_b.png",
+    "altText": "Option B: transformer polarity and dot markings"
+  },
+  {
+    "id": "ee2024_q18_c",
+    "url": "/static/images/ee2024_q18_c.png",
+    "altText": "Option C: transformer polarity and dot markings"
+  },
+  {
+    "id": "ee2024_q18_d",
+    "url": "/static/images/ee2024_q18_d.png",
+    "altText": "Option D: transformer polarity and dot markings"
+  },
+  {
+    "id": "ee2024_q19",
+    "url": "/static/images/ee2024_q19.png",
+    "altText": "AC bridge with branches b1, b2, b3, b4 and current I"
+  },
+  {
+    "id": "ee2024_q20",
+    "url": "/static/images/ee2024_q20.png",
+    "altText": "Multi-loop feedback control system with forward block G(s)"
+  },
+  {
+    "id": "ee2024_q21",
+    "url": "/static/images/ee2024_q21.png",
+    "altText": "Complex s-plane showing conjugate poles p and p* at natural frequency omega_n and angle theta"
+  },
+  {
+    "id": "ee2024_q22",
+    "url": "/static/images/ee2024_q22.png",
+    "altText": "Cascade of two transfer function blocks 1/(s+1) and (s+40)/(s+20)"
+  },
+  {
+    "id": "ee2024_q25",
+    "url": "/static/images/ee2024_q25.png",
+    "altText": "Sequential circuit with XOR combinatorial block S = X ^ Y ^ Z driving a D flip-flop"
+  },
+  {
+    "id": "ee2024_q26",
+    "url": "/static/images/ee2024_q26.png",
+    "altText": "4:1 Multiplexer with inputs P, Q, R, S, select lines X, Y, and output F(X,Y)"
+  },
+  {
+    "id": "ee2024_q34",
+    "url": "/static/images/ee2024_q34.png",
+    "altText": "Incremental cost (Rs/MWh) vs Generation (MW) curves for Gen A and Gen B"
+  },
+  {
+    "id": "ee2024_q35",
+    "url": "/static/images/ee2024_q35.png",
+    "altText": "Thyristor chopper circuit with main thyristor ThM, auxiliary thyristor ThA, 10 uF capacitor, and 50 V supply"
+  },
+  {
+    "id": "ee2024_q41",
+    "url": "/static/images/ee2024_q41.png",
+    "altText": "Three-bus delta power network with reactances j*alpha*x, j*beta*x, and j*gamma*x"
+  },
+  {
+    "id": "ee2024_q42",
+    "url": "/static/images/ee2024_q42.png",
+    "altText": "BJT voltage-divider bias circuit with VCC = +12 V, R1 = 100 kOhm, R2 = 50 kOhm, RC = 2 kOhm, RE = 1 kOhm"
+  },
+  {
+    "id": "ee2024_q48",
+    "url": "/static/images/ee2024_q48.png",
+    "altText": "Coupled-inductor AC circuit with source, resistors, 125 mH, 5 mH, 1 mH inductors, and 50 uF capacitor"
+  },
+  {
+    "id": "ee2024_q49",
+    "url": "/static/images/ee2024_q49.png",
+    "altText": "Cascade interconnection of two-port networks P and Q forming two-port network R"
+  },
+  {
+    "id": "ee2024_q50",
+    "url": "/static/images/ee2024_q50.png",
+    "altText": "Three-phase two-wattmeter connection W1 and W2 measuring unbalanced delta-like load Z1, Z2"
+  },
+  {
+    "id": "ee2024_q54",
+    "url": "/static/images/ee2024_q54.png",
+    "altText": "Single-line diagram of generator bus, transformer, double-circuit Line 1 and Line 2, and infinite bus"
+  },
+  {
+    "id": "ee2024_q57",
+    "url": "/static/images/ee2024_q57.png",
+    "altText": "Unity negative feedback control system with forward transfer function G(s)"
+  },
+  {
+    "id": "ee2024_q59",
+    "url": "/static/images/ee2024_q59.png",
+    "altText": "Frequency response table of G(j*omega) and unity feedback system with integral controller KI/s and plant G(s)"
+  },
+  {
+    "id": "ee2024_q60_a",
+    "url": "/static/images/ee2024_q60_a.png",
+    "altText": "Option A: diode-resistor circuit with D1 downward and D2 rightward"
+  },
+  {
+    "id": "ee2024_q60_b",
+    "url": "/static/images/ee2024_q60_b.png",
+    "altText": "Option B: diode-resistor circuit with D1 downward and D2 leftward"
+  },
+  {
+    "id": "ee2024_q60_c",
+    "url": "/static/images/ee2024_q60_c.png",
+    "altText": "Option C: diode-resistor circuit with D1 upward and D2 rightward"
+  },
+  {
+    "id": "ee2024_q60_d",
+    "url": "/static/images/ee2024_q60_d.png",
+    "altText": "Option D: diode-resistor circuit with D1 upward and D2 leftward"
+  },
+  {
+    "id": "ee2024_q61",
+    "url": "/static/images/ee2024_q61.png",
+    "altText": "Op-amp difference amplifier with inputs vin1, vin2 and resistors 10.5 kOhm, 101 kOhm, 9.5 kOhm, 101.5 kOhm"
+  },
+  {
+    "id": "ee2024_q64",
+    "url": "/static/images/ee2024_q64.png",
+    "altText": "Boost converter with Vi = 20 V, L = 2 mH, switch S, diode, Vo = 40 V, and 10 Ohm load"
+  },
+  {
+    "id": "ee2025_q03",
+    "url": "/static/images/ee2025_q03.png",
+    "altText": "Line graph on x-y axes passing through (-2, 0), (0, 4), and (3, 10)"
+  },
+  {
+    "id": "ee2025_q04",
+    "url": "/static/images/ee2025_q04.png",
+    "altText": "Matching table with four word groups in Column-I and four Venn-like circle diagrams (P)-(S) in Column-II"
+  },
+  {
+    "id": "ee2025_q07",
+    "url": "/static/images/ee2025_q07.png",
+    "altText": "Circular pie-like wheel divided into 8 sectors labeled EF, HJ, (i), (ii), 30, 80, 35, FG"
+  },
+  {
+    "id": "ee2025_q10",
+    "url": "/static/images/ee2025_q10.png",
+    "altText": "Geometric figure with shaded crescent on semicircle PQ and triangles PQR, PSR, PTR"
+  },
+  {
+    "id": "ee2025_q17",
+    "url": "/static/images/ee2025_q17.png",
+    "altText": "Two-op-amp circuit with input Vin and output Vout"
+  },
+  {
+    "id": "ee2025_q18",
+    "url": "/static/images/ee2025_q18.png",
+    "altText": "Parallel combination of a 1 A current source and a 1 kOhm resistor between terminals X and Y"
+  },
+  {
+    "id": "ee2025_q18_a",
+    "url": "/static/images/ee2025_q18_a.png",
+    "altText": "Option A: IXY vs VXY horizontal line at 1 A"
+  },
+  {
+    "id": "ee2025_q18_b",
+    "url": "/static/images/ee2025_q18_b.png",
+    "altText": "Option B: IXY vs VXY line with positive slope starting at 1 A"
+  },
+  {
+    "id": "ee2025_q18_c",
+    "url": "/static/images/ee2025_q18_c.png",
+    "altText": "Option C: IXY vs VXY line with positive slope starting at 0"
+  },
+  {
+    "id": "ee2025_q18_d",
+    "url": "/static/images/ee2025_q18_d.png",
+    "altText": "Option D: IXY vs VXY line with negative slope starting at 1 A"
+  },
+  {
+    "id": "ee2025_q23",
+    "url": "/static/images/ee2025_q23.png",
+    "altText": "Unity negative feedback control system with forward transfer function G(s)"
+  },
+  {
+    "id": "ee2025_q25",
+    "url": "/static/images/ee2025_q25.png",
+    "altText": "Four radial electric field distribution plots ER vs R labeled Fig. (i) through Fig. (iv)"
+  },
+  {
+    "id": "ee2025_q26",
+    "url": "/static/images/ee2025_q26.png",
+    "altText": "Torque-speed curve TL on Tem vs omega axes with shaded rectangle OPSE and OQRE"
+  },
+  {
+    "id": "ee2025_q29",
+    "url": "/static/images/ee2025_q29.png",
+    "altText": "Unity negative feedback control system with forward transfer function G(s)"
+  },
+  {
+    "id": "ee2025_q34",
+    "url": "/static/images/ee2025_q34.png",
+    "altText": "DC-DC converter circuit with current source I, MOSFET with antiparallel diode, diode, and voltage source V"
+  },
+  {
+    "id": "ee2025_q37_a",
+    "url": "/static/images/ee2025_q37_a.png",
+    "altText": "Option A: NOR gate with inverted inputs u and w"
+  },
+  {
+    "id": "ee2025_q37_b",
+    "url": "/static/images/ee2025_q37_b.png",
+    "altText": "Option B: NOR gate with inputs u and w"
+  },
+  {
+    "id": "ee2025_q37_c",
+    "url": "/static/images/ee2025_q37_c.png",
+    "altText": "Option C: NOR gate with inverted inputs v and x"
+  },
+  {
+    "id": "ee2025_q37_d",
+    "url": "/static/images/ee2025_q37_d.png",
+    "altText": "Option D: NOR gate with inputs v and x"
+  },
+  {
+    "id": "ee2025_q38",
+    "url": "/static/images/ee2025_q38.png",
+    "altText": "Cascode MOSFET amplifier with M1, M2, bias IDC, VDC, and input Vin"
+  },
+  {
+    "id": "ee2025_q39",
+    "url": "/static/images/ee2025_q39.png",
+    "altText": "RC low-pass circuit fed by a +/-1 V square wave Vin"
+  },
+  {
+    "id": "ee2025_q39_a",
+    "url": "/static/images/ee2025_q39_a.png",
+    "altText": "Option A: triangular output waveform between -1 V and 1 V"
+  },
+  {
+    "id": "ee2025_q39_b",
+    "url": "/static/images/ee2025_q39_b.png",
+    "altText": "Option B: square output waveform between -1 V and 1 V"
+  },
+  {
+    "id": "ee2025_q39_c",
+    "url": "/static/images/ee2025_q39_c.png",
+    "altText": "Option C: small-amplitude triangular ripple around 0 V"
+  },
+  {
+    "id": "ee2025_q39_d",
+    "url": "/static/images/ee2025_q39_d.png",
+    "altText": "Option D: exponential spikes between -1 V and 1 V"
+  },
+  {
+    "id": "ee2025_q40",
+    "url": "/static/images/ee2025_q40.png",
+    "altText": "Unity negative feedback control system with forward path K(s-1)G(s)"
+  },
+  {
+    "id": "ee2025_q43",
+    "url": "/static/images/ee2025_q43.png",
+    "altText": "Three-phase transformer with star primary and delta secondary showing line and phase currents"
+  },
+  {
+    "id": "ee2025_q47",
+    "url": "/static/images/ee2025_q47.png",
+    "altText": "Single-phase half-wave controlled rectifier with thyristor, AC source v(t), and inductive load L"
+  },
+  {
+    "id": "ee2025_q48",
+    "url": "/static/images/ee2025_q48.png",
+    "altText": "Three-phase controlled rectifier feeding RLE load (1 Ohm, 100 mH, 500 V)"
+  },
+  {
+    "id": "ee2025_q49",
+    "url": "/static/images/ee2025_q49.png",
+    "altText": "Generator-grid system with fault F and four equal-area criterion plots Fig. (i) through Fig. (iv)"
+  },
+  {
+    "id": "ee2025_q50",
+    "url": "/static/images/ee2025_q50.png",
+    "altText": "Coaxial cylindrical capacitor cross-sections Fig. (i) and Fig. (ii) with radii a, b and dielectrics"
+  },
+  {
+    "id": "ee2025_q56",
+    "url": "/static/images/ee2025_q56.png",
+    "altText": "Two-op-amp instrumentation-like circuit with 10 kOhm resistors and floating input Vin"
+  },
+  {
+    "id": "ee2025_q57",
+    "url": "/static/images/ee2025_q57.png",
+    "altText": "RC transient circuit with 100 V source, 5 F capacitor, switch S, 2 Ohm, 25 Ohm resistors, and 3 A source"
+  },
+  {
+    "id": "ee2025_q58",
+    "url": "/static/images/ee2025_q58.png",
+    "altText": "Three-voltmeter AC power measurement circuit with 2 Ohm series resistor and RL load"
+  },
+  {
+    "id": "ee2025_q59",
+    "url": "/static/images/ee2025_q59.png",
+    "altText": "Wheatstone bridge with 10 V battery and resistors P=10 Ohm, Q=1 kOhm, R=50 Ohm, S=5 kOhm"
+  },
+  {
+    "id": "ee2025_q60",
+    "url": "/static/images/ee2025_q60.png",
+    "altText": "Piecewise linear capacitor current waveform (A) vs time (us) between -0.1 A and 0.1 A"
+  },
+  {
+    "id": "ee2025_q65",
+    "url": "/static/images/ee2025_q65.png",
+    "altText": "Unity negative feedback control system with controller D(s) and plant G(s)"
+  },
+  {
+    "id": "ee2026_q02",
+    "url": "/static/images/ee2026_q02.png",
+    "altText": "Incomplete figure with one oval and two triangles and missing portion marked '?', with candidate pieces P, Q, R, S"
+  },
+  {
+    "id": "ee2026_q05",
+    "url": "/static/images/ee2026_q05.png",
+    "altText": "Grid pattern (I) and four 45-degree rotated candidate patterns P, Q, R, S"
+  },
+  {
+    "id": "ee2026_q07",
+    "url": "/static/images/ee2026_q07.png",
+    "altText": "Circle with center O, diameter PQ, chord RS, and lines PR and QS extended to meet at T, with angle ROS = 80 degrees"
+  },
+  {
+    "id": "ee2026_q08",
+    "url": "/static/images/ee2026_q08.png",
+    "altText": "Sequence of four polygons: triangle with 6, square with 24, pentagon with 120, hexagon with X"
+  },
+  {
+    "id": "ee2026_q09",
+    "url": "/static/images/ee2026_q09.png",
+    "altText": "Row of six bulbs in Initial, Step 1, and Step 2 states showing ON (white) and OFF (black) bulbs"
+  },
+  {
+    "id": "ee2026_q19",
+    "url": "/static/images/ee2026_q19.png",
+    "altText": "Phasor diagrams Case-1 and Case-2 showing three-phase voltages VA, VB, VC with phase shifts"
+  },
+  {
+    "id": "ee2026_q22",
+    "url": "/static/images/ee2026_q22.png",
+    "altText": "Synchronous generator connected to an Infinite Bus delivering P = 50 MW with current Is"
+  },
+  {
+    "id": "ee2026_q23",
+    "url": "/static/images/ee2026_q23.png",
+    "altText": "Series circuit with DC source VDC, diode D, resistor R, inductor L, and capacitor C"
+  },
+  {
+    "id": "ee2026_q24",
+    "url": "/static/images/ee2026_q24.png",
+    "altText": "Bridge-like DC circuit with nodes X, Y, Z, W, 100 V source, two 20 V sources, 10 kOhm, 2 kOhm, and 1 kOhm resistors"
+  },
+  {
+    "id": "ee2026_q25",
+    "url": "/static/images/ee2026_q25.png",
+    "altText": "Four two-port circuits with independent and dependent voltage/current sources parameterized by k1, k2, k3, k4"
+  },
+  {
+    "id": "ee2026_q27",
+    "url": "/static/images/ee2026_q27.png",
+    "altText": "Piecewise linear I-V characteristic of a diode showing 0 A up to 1.0 V and passing through (1.8 V, 50 A)"
+  },
+  {
+    "id": "ee2026_q28",
+    "url": "/static/images/ee2026_q28.png",
+    "altText": "(a) MOSFET switching circuit with inductive load and freewheeling diode; (b) vds turn-off waveforms for gate resistances R1, R2, R3"
+  },
+  {
+    "id": "ee2026_q29",
+    "url": "/static/images/ee2026_q29.png",
+    "altText": "Bode magnitude plot with -20 dB/decade slope up to corner frequency omega_0 and 0 dB above omega_0"
+  },
+  {
+    "id": "ee2026_q32",
+    "url": "/static/images/ee2026_q32.png",
+    "altText": "Zener-regulated BJT voltage regulator with 10 V input, 5 kOhm resistor, 5.4 V Zener diode, and load current IL = 100 mA"
+  },
+  {
+    "id": "ee2026_q34",
+    "url": "/static/images/ee2026_q34.png",
+    "altText": "Half-wave rectifier circuit with AC source vs = 325 sin(2*pi*50t), diode D, L = 500 uH, and R = 10 Ohm"
+  },
+  {
+    "id": "ee2026_q37",
+    "url": "/static/images/ee2026_q37.png",
+    "altText": "Inverting op-amp circuit with 100 mV input, 5 kOhm input resistor, 100 kOhm feedback resistor, and finite open-loop gain A0 = 10^5"
+  },
+  {
+    "id": "ee2026_q38",
+    "url": "/static/images/ee2026_q38.png",
+    "altText": "Three-phase transformer winding connections on HV side (A, B, C) and LV side (a, b, c) with polarity dots"
+  },
+  {
+    "id": "ee2026_q39",
+    "url": "/static/images/ee2026_q39.png",
+    "altText": "Three-phase differential protection scheme with 300:5 Main CT, 2:1 Auxiliary Transformer, and burden resistors R"
+  },
+  {
+    "id": "ee2026_q41",
+    "url": "/static/images/ee2026_q41.png",
+    "altText": "Two-port transformer representation with primary VP, IP and secondary VS, IS"
+  },
+  {
+    "id": "ee2026_q43",
+    "url": "/static/images/ee2026_q43.png",
+    "altText": "RC circuit with 10 V source, 25 kOhm, 10 uF capacitor, 1 mA step current source at t = 0 s, and 100 kOhm load"
+  },
+  {
+    "id": "ee2026_q44",
+    "url": "/static/images/ee2026_q44.png",
+    "altText": "Table of terminal voltage vt and current it, with (a) Electrical Network and (b) Norton equivalent (IN, RN)"
+  },
+  {
+    "id": "ee2026_q45",
+    "url": "/static/images/ee2026_q45.png",
+    "altText": "Combinational logic circuit with inputs x, y, z, NOR, NOT, AND, OR gates, and output OUT"
+  },
+  {
+    "id": "ee2026_q46",
+    "url": "/static/images/ee2026_q46.png",
+    "altText": "MOSFET logic circuit with 5 V supply, 5 kOhm and 10 kOhm pull-up resistors, inputs A, B, C, and output OUT"
+  },
+  {
+    "id": "ee2026_q47",
+    "url": "/static/images/ee2026_q47.png",
+    "altText": "Full-bridge inverter with switches S1-S4 and triangular inductive load current waveform iL(t) between -5 A and 5 A"
+  },
+  {
+    "id": "ee2026_q48",
+    "url": "/static/images/ee2026_q48.png",
+    "altText": "Boost converter with Vdc, L, switch S, diode D, C = 500 uF, R = 10 Ohm, and triangular inductor current waveform iL(t) peaking at 6 A"
+  },
+  {
+    "id": "ee2026_q51",
+    "url": "/static/images/ee2026_q51.png",
+    "altText": "3D coordinate system with loop A in the X-Y plane enclosing two sub-regions a1 and a2"
+  },
+  {
+    "id": "ee2026_q54",
+    "url": "/static/images/ee2026_q54.png",
+    "altText": "Two-bus power system with generators G1, G2 at V1<theta1, V2<theta2 connected by line impedance Z = ZL<thetaL"
+  },
+  {
+    "id": "ee2026_q57",
+    "url": "/static/images/ee2026_q57.png",
+    "altText": "Wheatstone bridge with resistors P, Q, R, S, galvanometer G, and battery E"
+  },
+  {
+    "id": "ee2026_q58",
+    "url": "/static/images/ee2026_q58.png",
+    "altText": "Two-generator power system G1 and G2 supplying local loads of 1000 MW and 184 MW"
+  },
+  {
+    "id": "ee2026_q60",
+    "url": "/static/images/ee2026_q60.png",
+    "altText": "Two-port T-network (5 Ohm, 10 Ohm, 4 Ohm) fed by 10 V source and terminated in load RL"
+  },
+  {
+    "id": "ee2026_q61",
+    "url": "/static/images/ee2026_q61.png",
+    "altText": "Half-wave rectifier with AC source vs = 100 sin(2*pi*50t), diode D, R = 10 Ohm, and DC battery Vdc = 50 V"
+  },
+  {
     "id": "ee26_p02",
     "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3hkLDcxFOD9RHUV2I4MmpCSli5daYbN3coBvs",
     "width": 912,
