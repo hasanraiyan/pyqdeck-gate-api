@@ -26,5 +26,9 @@
   {
     "code": "EE",
     "name": "Electrical Engineering"
+  },
+  {
+    "code": "EC",
+    "name": "Electronics and Communication Engineering"
   }
 ]
