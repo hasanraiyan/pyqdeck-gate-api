@@ -1,0 +1,3862 @@
+[
+  {
+    "n": 1,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "‘The shopkeeper sells lemons.’\n\nIn this sentence, the word ‘lemons’ is the ________."
+      }
+    ],
+    "options": {
+      "A": "object",
+      "B": "subject",
+      "C": "predicate",
+      "D": "verb"
+    },
+    "topics": [
+      "ga-basic-english-grammar-tenses-articles-adjectives-preposition"
+    ],
+    "answer": "A",
+    "page": 1
+  },
+  {
+    "n": 2,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "The figure below is supposed to show three non-overlapping shapes – one oval and two triangles. Which one of the following figures P, Q, R, or S fits the missing portion indicated by ‘?’ and completes the oval and the two triangles?"
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q02"
+      }
+    ],
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    },
+    "topics": [
+      "ga-transformation-of-shapes-translation-rotation-scaling-mirror"
+    ],
+    "answer": "A",
+    "page": 2
+  },
+  {
+    "n": 3,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "At how many points will the curves"
+      },
+      {
+        "type": "math",
+        "value": "y=x^2",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "and"
+      },
+      {
+        "type": "math",
+        "value": "y=-x^2-2x-1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "intersect in the real"
+      },
+      {
+        "type": "math",
+        "value": "(x,y)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "plane?"
+      }
+    ],
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "2",
+      "D": "3"
+    },
+    "topics": [
+      "ga-mensuration-and-geometry"
+    ],
+    "answer": "A",
+    "page": 3
+  },
+  {
+    "n": 4,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "‘If Anish had scored hundred runs in today’s match, he would have been made the captain of his team. He would have then become the youngest captain in his team’s history. Unfortunately, he got out without scoring any runs. Hence, there won’t be any change in the captaincy for now.’\n\nBased on the paragraph above, which one of the following statements is true?"
+      }
+    ],
+    "options": {
+      "A": "Anish made hundred runs but was denied captaincy.",
+      "B": "Anish was the captain of his team before the game today.",
+      "C": "The current captain is older than Anish.",
+      "D": "Anish is the youngest player in his team."
+    },
+    "topics": [
+      "ga-reading-and-comprehension"
+    ],
+    "answer": "C",
+    "page": 4
+  },
+  {
+    "n": 5,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Which one of the following figures P, Q, R, or S, correctly shows the 45° clockwise-rotated version of figure (I)?"
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q05"
+      }
+    ],
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    },
+    "topics": [
+      "ga-transformation-of-shapes-translation-rotation-scaling-mirror"
+    ],
+    "answer": "B",
+    "page": 5
+  },
+  {
+    "n": 6,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Match the words in Column I with their synonyms in Column II."
+      },
+      {
+        "type": "table",
+        "header": [
+          "Column I",
+          "Column II"
+        ],
+        "rows": [
+          [
+            "(i) Lonely",
+            "(p) Verbatim"
+          ],
+          [
+            "(ii) Literal",
+            "(q) Solitary"
+          ],
+          [
+            "(iii) Lousy",
+            "(r) Deadly"
+          ],
+          [
+            "(iv) Lethal",
+            "(s) Terrible"
+          ]
+        ]
+      }
+    ],
+    "options": {
+      "A": "(i)-(q); (ii)-(p); (iii)-(s); (iv)-(r)",
+      "B": "(i)-(q); (ii)-(s); (iii)-(r); (iv)-(p)",
+      "C": "(i)-(s); (ii)-(p); (iii)-(q); (iv)-(r)",
+      "D": "(i)-(r); (ii)-(s); (iii)-(p); (iv)-(q)"
+    },
+    "topics": [
+      "ga-basic-vocabulary-words-idioms-and-phrases-in-context"
+    ],
+    "answer": "A",
+    "page": 6
+  },
+  {
+    "n": 7,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "In the given figure,"
+      },
+      {
+        "type": "math",
+        "value": "\\overline{PQ}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "is the diameter of a circle with center O. Two points R and S are chosen on the circle such that"
+      },
+      {
+        "type": "math",
+        "value": "\\angle ROS=80^\\circ",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "When"
+      },
+      {
+        "type": "math",
+        "value": "\\overline{PR}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "and"
+      },
+      {
+        "type": "math",
+        "value": "\\overline{QS}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "are extended, they meet at T. The value of ∠RTS is _________________"
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q07"
+      }
+    ],
+    "options": {
+      "A": "40°",
+      "B": "50°",
+      "C": "60°",
+      "D": "80°"
+    },
+    "topics": [
+      "ga-mensuration-and-geometry"
+    ],
+    "answer": "B",
+    "page": 7
+  },
+  {
+    "n": 8,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Based on the relationship between each polygon and the number inside it, the value of ‘X’ is ______"
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q08"
+      }
+    ],
+    "options": {
+      "A": "720",
+      "B": "596",
+      "C": "24",
+      "D": "240"
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "A",
+    "page": 8
+  },
+  {
+    "n": 9,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider a linear arrangement of seven bulbs, each of which can be in the ON or OFF states. The initial configuration of the bulbs is shown in the figure. In every Step, the states of the bulbs are changed based on the following rules:\n\n• Any OFF bulb with exactly one ON neighbor at the end of the previous Step is turned ON.\n• Any ON bulb with both neighbors ON at the end of the previous Step is turned OFF.\n• The state of any bulb not meeting the conditions above is left unchanged.\n\nThe state of bulbs at the end of Step 1 and Step 2 are also shown in the figure.\n\nThe number of bulbs which are ON at the end of Step 8 is ______"
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q09"
+      }
+    ],
+    "options": {
+      "A": "5",
+      "B": "4",
+      "C": "3",
+      "D": "0"
+    },
+    "topics": [
+      "ga-logic-deduction-and-induction"
+    ],
+    "answer": "B",
+    "page": 9
+  },
+  {
+    "n": 10,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "P and Q are two positive integers such that"
+      },
+      {
+        "type": "math",
+        "value": "P^2=Q^2+13",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "The product of the numbers P and Q is _________"
+      }
+    ],
+    "options": {
+      "A": "13",
+      "B": "26",
+      "C": "39",
+      "D": "42"
+    },
+    "topics": [
+      "ga-numerical-relations-and-reasoning"
+    ],
+    "answer": "D",
+    "page": 10
+  },
+  {
+    "n": 11,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the infinite-length, discrete-time sequence"
+      },
+      {
+        "type": "math",
+        "value": "x[n]=0.9^{|n|}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", where n is an integer. The region of convergence of its Z-transform X(z) is given by:\n\n(Note: z is a complex variable)"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "|z|>0.9",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "|z|<0.9",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "0.9<|z|<1/0.9",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\{z\\text{ such that }|z|<0.9\\}\\cup\\{z\\text{ such that }|z|>1/0.9\\}",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ee-laplace-and-z-transform"
+    ],
+    "answer": "C",
+    "page": 11
+  },
+  {
+    "n": 12,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Let"
+      },
+      {
+        "type": "math",
+        "value": "x_c(t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "be any continuous-time periodic signal with period T. It is sampled uniformly with a sampling period"
+      },
+      {
+        "type": "math",
+        "value": "T_s",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "where"
+      },
+      {
+        "type": "math",
+        "value": "T_s\\ne T",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", resulting in the discrete sequence"
+      },
+      {
+        "type": "math",
+        "value": "x[n]=x_c(nT_s)",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": ", where n is an integer.\n\nWhich one of the following statements is correct about x[n]?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "x[n]",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": "will always be periodic with period T/Tₛ for all values of T/Tₛ"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "x[n]",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": "will always be periodic with period 1 for all values of T/Tₛ"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "x[n]",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": "will never be periodic"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "x[n]",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": "will be periodic if and only if T/Tₛ is a rational number"
+        }
+      ]
+    },
+    "topics": [
+      "ee-continuous-and-discrete-time-signals",
+      "ee-sampling-theorem"
+    ],
+    "answer": "D",
+    "page": 12
+  },
+  {
+    "n": 13,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "The Laplace transform of the step response of a system is given by"
+      },
+      {
+        "type": "math",
+        "value": "Y(s) = \\frac{100}{s(s + 100)}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "The rise time is defined as the time taken for the response to go from 0.1 to 0.9 of its final value. The settling time is defined as the time taken for the response to reach 0.98 of its final value."
+      },
+      {
+        "type": "text",
+        "text": "For this system, the rise time ("
+      },
+      {
+        "type": "math",
+        "value": "T_r",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "), settling time ("
+      },
+      {
+        "type": "math",
+        "value": "T_s",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "), and time constant ("
+      },
+      {
+        "type": "math",
+        "value": "T_c",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "), all expressed in seconds, are"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "T_r = 0.022,\\ T_s = 0.04,\\ T_c = 0.01"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "T_r = 0.22,\\ T_s = 0.404,\\ T_c = 0.01"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "T_r = 2.2,\\ T_s = 4.04,\\ T_c = 1.01"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "T_r = 22,\\ T_s = 40.4,\\ T_c = 10.1"
+        }
+      ]
+    },
+    "topics": [
+      "ee-transient-and-steady-state-analysis"
+    ],
+    "answer": "A",
+    "page": 13
+  },
+  {
+    "n": 14,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the following differential equation:"
+      },
+      {
+        "type": "math",
+        "value": "t^2\\frac{d^2y}{dt^2} + 7t\\frac{dy}{dt} + 8ty = 10\\sin(t)",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Which one of the following options is correct?"
+      }
+    ],
+    "options": {
+      "A": "It is a linear differential equation",
+      "B": "It is a nonlinear differential equation",
+      "C": "It is a time-invariant differential equation",
+      "D": "It is a second-order partial differential equation"
+    },
+    "topics": [
+      "ee-higher-order-linear-differential-equations"
+    ],
+    "answer": "A",
+    "page": 14
+  },
+  {
+    "n": 15,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "A uniform ring charge of radius "
+      },
+      {
+        "type": "math",
+        "value": "R"
+      },
+      {
+        "type": "text",
+        "text": " carries a total charge "
+      },
+      {
+        "type": "math",
+        "value": "Q"
+      },
+      {
+        "type": "text",
+        "text": ". Which one of the following options correctly quantifies the magnitude of the force on a point charge of strength "
+      },
+      {
+        "type": "math",
+        "value": "q"
+      },
+      {
+        "type": "text",
+        "text": " kept at the center of the ring?"
+      },
+      {
+        "type": "text",
+        "text": "("
+      },
+      {
+        "type": "math",
+        "value": "\\epsilon"
+      },
+      {
+        "type": "text",
+        "text": " is the permittivity of the medium)"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\frac{Qq}{4\\pi\\epsilon R}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{Qq}{4\\pi\\epsilon R^2}"
+        }
+      ],
+      "C": "0",
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{q}{4\\pi\\epsilon R} \\times \\frac{Q}{2\\pi R}"
+        }
+      ]
+    },
+    "topics": [
+      "ee-coulombs-law-electric-field-and-flux",
+      "ee-electric-field-potential-charge-distributions"
+    ],
+    "answer": "C",
+    "page": 15
+  },
+  {
+    "n": 16,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "A positive point charge with velocity "
+      },
+      {
+        "type": "math",
+        "value": "\\vec{v} = 5\\,\\hat{x}"
+      },
+      {
+        "type": "text",
+        "text": " enters a region having electric field "
+      },
+      {
+        "type": "math",
+        "value": "\\vec{E} = 4\\,\\hat{y}"
+      },
+      {
+        "type": "text",
+        "text": " and magnetic field "
+      },
+      {
+        "type": "math",
+        "value": "\\vec{B} = -6\\,\\hat{z}"
+      },
+      {
+        "type": "text",
+        "text": ". Which one of the following statements is correct for the force on the charge as it enters the region?"
+      }
+    ],
+    "options": {
+      "A": "The force will be along the magnetic field but perpendicular to the electric field",
+      "B": "The force will be along the electric field but perpendicular to the magnetic field",
+      "C": "The force will be perpendicular to both electric and magnetic field",
+      "D": "The magnetic field does not exert any force on the charge"
+    },
+    "topics": [
+      "ee-faradays-law-and-lorentz-force"
+    ],
+    "answer": "B",
+    "page": 16
+  },
+  {
+    "n": 17,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "A 15 kVA, 1100 V/220 V, single-phase two-winding transformer is configured as a 1.32 kV/1.1 kV autotransformer."
+      },
+      {
+        "type": "text",
+        "text": "What will be the rating of the autotransformer?"
+      }
+    ],
+    "options": {
+      "A": "60 kVA",
+      "B": "75 kVA",
+      "C": "90 kVA",
+      "D": "100 kVA"
+    },
+    "topics": [
+      "ee-three-phase-transformers-and-auto-transformer"
+    ],
+    "answer": "C",
+    "page": 16
+  },
+  {
+    "n": 18,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider a power system with "
+      },
+      {
+        "type": "math",
+        "value": "N"
+      },
+      {
+        "type": "text",
+        "text": " buses, of which "
+      },
+      {
+        "type": "math",
+        "value": "P"
+      },
+      {
+        "type": "text",
+        "text": " are generator buses and the remaining "
+      },
+      {
+        "type": "math",
+        "value": "Q"
+      },
+      {
+        "type": "text",
+        "text": " are load buses (where there is no generation)."
+      },
+      {
+        "type": "text",
+        "text": "Assume that there are no reactive power-limit violations at the generator buses."
+      },
+      {
+        "type": "text",
+        "text": "What is the size of the Jacobian matrix in the Newton-Raphson load flow method?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "2N \\times 2N"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "(2N - 1 - P) \\times (2N - 1 - P)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "(2N - Q) \\times (2N - Q)"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "(P + Q) \\times (P + Q)"
+        }
+      ]
+    },
+    "topics": [
+      "ee-gauss-seidel-and-newton-raphson-load-flow"
+    ],
+    "answer": "B",
+    "page": 17
+  },
+  {
+    "n": 19,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "The initial three-phase voltage phasors ("
+      },
+      {
+        "type": "math",
+        "value": "\\bar{V}_A,\\ \\bar{V}_B,\\ \\text{and}\\ \\bar{V}_C"
+      },
+      {
+        "type": "text",
+        "text": ") at a bus of a power network are as shown in Case-1. Due to a disturbance, the bus voltage phasors changed in phase by a small angle "
+      },
+      {
+        "type": "math",
+        "value": "\\Delta\\theta"
+      },
+      {
+        "type": "text",
+        "text": ", and the magnitudes remained the same as depicted in Case-2."
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q19"
+      },
+      {
+        "type": "text",
+        "text": "Which one of the following statements is correct about the zero sequence components?"
+      }
+    ],
+    "options": {
+      "A": "The zero sequence components in Case-1 and Case-2 have the same phase angle and magnitude",
+      "B": "The magnitude of the zero sequence component in Case-1 is greater than that in Case-2",
+      "C": "The magnitude of the zero sequence component in Case-2 is greater than that in Case-1",
+      "D": "The zero sequence components in Case-1 and Case-2 have the same magnitude but different phase angles"
+    },
+    "topics": [
+      "ee-symmetrical-components-and-fault-analysis"
+    ],
+    "answer": "D",
+    "page": 18
+  },
+  {
+    "n": 20,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "A certain application requires power at a frequency of 16.67 Hz, while the available grid frequency is 50 Hz. A 3-phase synchronous motor connected to the 50 Hz, 3-phase grid, driving a synchronous generator, is used for this application."
+      },
+      {
+        "type": "text",
+        "text": "Which one of the following combinations is a suitable choice for the number of poles in the motor and generator, respectively?"
+      }
+    ],
+    "options": {
+      "A": "2, 6",
+      "B": "6, 2",
+      "C": "4, 6",
+      "D": "6, 4"
+    },
+    "topics": [
+      "ee-synchronous-machines"
+    ],
+    "answer": "B",
+    "page": 19
+  },
+  {
+    "n": 21,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Which one of the following options is correct regarding the typical double-squirrel-cage structure used in induction motors?"
+      }
+    ],
+    "options": {
+      "A": "At starting, a larger portion of the rotor current flows in the outer cage",
+      "B": "At starting, a larger portion of the rotor current flows in the inner cage",
+      "C": "At rated speed, most of the rotor current flows in the outer cage",
+      "D": "The purpose of the double-squirrel-cage structure is to lower the effective rotor resistance at starting"
+    },
+    "topics": [
+      "ee-three-phase-induction-machines"
+    ],
+    "answer": "A",
+    "page": 19
+  },
+  {
+    "n": 22,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "The figure shows the single-line diagram of a synchronous generator delivering "
+      },
+      {
+        "type": "math",
+        "value": "P = 50\\ \\text{MW}"
+      },
+      {
+        "type": "text",
+        "text": " of power at unity power factor to an infinite bus."
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q22"
+      },
+      {
+        "type": "math",
+        "value": "I_s"
+      },
+      {
+        "type": "text",
+        "text": " denotes the stator current phasor. If the field excitation is increased, which one of the following options correctly describes its effect on the stator current, power factor, and load angle of the machine?"
+      }
+    ],
+    "options": {
+      "A": "Stator current increases, power factor becomes lagging, load angle remains the same",
+      "B": "Stator current decreases, power factor becomes leading, load angle remains the same",
+      "C": "Stator current increases, power factor becomes lagging, load angle decreases",
+      "D": "Stator current increases, power factor becomes leading, load angle increases"
+    },
+    "topics": [
+      "ee-synchronous-machines"
+    ],
+    "answer": "C",
+    "page": 20
+  },
+  {
+    "n": 23,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "A circuit with ideal elements is shown."
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q23"
+      },
+      {
+        "type": "text",
+        "text": "Which one of the following options correctly identifies all the linear elements in the circuit?"
+      }
+    ],
+    "options": {
+      "A": "R only",
+      "B": "R, L, and C only",
+      "C": "D only",
+      "D": "L, C, and D only"
+    },
+    "topics": [
+      "ee-ideal-and-dependent-sources-rlcm",
+      "ee-diode-circuits-clipping-clamping-rectifiers"
+    ],
+    "answer": "B",
+    "page": 21
+  },
+  {
+    "n": 24,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "For the circuit shown, which one of the following options correctly identifies the Thevenin’s equivalent parameters between nodes Y and Z?"
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q24"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "V_{\\mathrm{TH}} = 100\\ \\mathrm{V},\\ R_{\\mathrm{TH}} = 10\\ \\mathrm{k}\\Omega"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "V_{\\mathrm{TH}} = 140\\ \\mathrm{V},\\ R_{\\mathrm{TH}} = 0\\ \\Omega"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "V_{\\mathrm{TH}} = 100\\ \\mathrm{V},\\ R_{\\mathrm{TH}} = 0\\ \\Omega"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "V_{\\mathrm{TH}} = 140\\ \\mathrm{V},\\ R_{\\mathrm{TH}} = 10\\ \\mathrm{k}\\Omega"
+        }
+      ]
+    },
+    "topics": [
+      "ee-network-theorems"
+    ],
+    "answer": "B",
+    "page": 22
+  },
+  {
+    "n": 25,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Refer to the four circuits shown."
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q25"
+      },
+      {
+        "type": "text",
+        "text": "Which one of the following options for "
+      },
+      {
+        "type": "math",
+        "value": "k_1, k_2, k_3, \\text{ and } k_4",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " makes all of them realizable?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "k_1 = 1,\\ k_4 = -1/3",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": ", for all values of "
+        },
+        {
+          "type": "math",
+          "value": "k_2 \\text{ and } k_3",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "k_2 = -2,\\ k_3 = +1/3",
+          "display": false
+        },
+        {
+          "type": "text",
+          "text": ", for all values of "
+        },
+        {
+          "type": "math",
+          "value": "k_1 \\text{ and } k_4",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "k_1 = 2,\\ k_2 = 0.5,\\ k_3 = -2/3,\\ k_4 = -3",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "k_1 = 2,\\ k_2 = -0.5,\\ k_3 = -2/3,\\ k_4 = +3",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ee-ideal-and-dependent-sources-rlcm",
+      "ee-kcl-kvl-node-and-mesh-analysis"
+    ],
+    "answer": "A",
+    "page": 23
+  },
+  {
+    "n": 26,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "A single-phase voltage source "
+      },
+      {
+        "type": "math",
+        "value": "v_s = 325\\sin(2\\pi 50t)\\ \\mathrm{V}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " delivers a current, "
+      },
+      {
+        "type": "math",
+        "value": "i = 12\\sin(2\\pi 50t) + 9\\sin(2\\pi 150t)\\ \\mathrm{A}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " to a load.\n\nThe load power factor, correct up to two decimal places, is:"
+      }
+    ],
+    "options": {
+      "A": "1.00",
+      "B": "0.80",
+      "C": "0.65",
+      "D": "0.57"
+    },
+    "topics": [
+      "ee-complex-power-and-power-factor",
+      "ee-rms-and-average-value-of-waveforms"
+    ],
+    "answer": "B",
+    "page": 24
+  },
+  {
+    "n": 27,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "The figure shows a straight-line approximation for the forward characteristics of a power diode. A continuous on-state current of 15 A is flowing through the diode."
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q27"
+      },
+      {
+        "type": "text",
+        "text": "What is the power loss in the diode?"
+      }
+    ],
+    "options": {
+      "A": "32.8 W",
+      "B": "21.2 W",
+      "C": "18.6 W",
+      "D": "23.1 W"
+    },
+    "topics": [
+      "ee-diode-circuits-clipping-clamping-rectifiers"
+    ],
+    "answer": "C",
+    "page": 25
+  },
+  {
+    "n": 28,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the circuit shown in Figure (a). A gate pulse "
+      },
+      {
+        "type": "math",
+        "value": "v_g",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is applied between time instants "
+      },
+      {
+        "type": "math",
+        "value": "t_0",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "t_1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". After "
+      },
+      {
+        "type": "math",
+        "value": "t_1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", during the MOSFET turn OFF process, it experiences a voltage overshoot."
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q28"
+      },
+      {
+        "type": "text",
+        "text": "Based on the "
+      },
+      {
+        "type": "math",
+        "value": "v_{ds}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " waveforms shown in Figure (b), which one of the following options is correct?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "R_1 > R_2 > R_3",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "R_1 > R_3 > R_2",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "R_3 > R_2 > R_1",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "R_2 > R_3 > R_1",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ee-thyristor-mosfet-igbt-characteristics-and-gating"
+    ],
+    "answer": "B",
+    "page": 26
+  },
+  {
+    "n": 29,
+    "type": "MCQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "The asymptotic Bode magnitude plot of a system is shown."
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q29"
+      },
+      {
+        "type": "text",
+        "text": "Which one of the following options best represents the transfer function of the system?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "G(s) = \\frac{1 + \\frac{s}{\\omega_0}}{\\frac{s}{\\omega_0}}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "G(s) = \\frac{\\frac{s}{\\omega_0}}{1 + \\frac{s}{\\omega_0}}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "G(s) = \\frac{1 + \\frac{s}{\\omega_0}}{1 - \\frac{s}{\\omega_0}}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "G(s) = \\frac{1 - \\frac{s}{\\omega_0}}{1 + \\frac{s}{\\omega_0}}",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ee-bode-plots-and-root-loci"
+    ],
+    "answer": "A",
+    "page": 27
+  },
+  {
+    "n": 30,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Two "
+      },
+      {
+        "type": "math",
+        "value": "n \\times n",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " matrices "
+      },
+      {
+        "type": "math",
+        "value": "A",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "B",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " have a common eigenvalue 2, and the same corresponding nonzero eigenvector.\n\nWhich of the following options is/are correct?\n\n(Note: "
+      },
+      {
+        "type": "math",
+        "value": "I",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is the "
+      },
+      {
+        "type": "math",
+        "value": "n \\times n",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " identity matrix.)"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "Determinant "
+        },
+        {
+          "type": "math",
+          "value": "(A - 2I) = 0",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "Determinant "
+        },
+        {
+          "type": "math",
+          "value": "(B - 2I) = 0",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "Determinant "
+        },
+        {
+          "type": "math",
+          "value": "(A + B - 2I) = 0",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "Determinant "
+        },
+        {
+          "type": "math",
+          "value": "(A + B - 4I) = 0",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ee-eigenvalues-and-eigenvectors"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "page": 28
+  },
+  {
+    "n": 31,
+    "type": "MSQ",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "A 220V/12V single-phase transformer is designed for use in India and rated 100 VA at 50 Hz. Later, this unit is shipped to the USA where it is used as a 110V/6V transformer at 60 Hz.\n\nWhich of the following statements is/are correct?"
+      }
+    ],
+    "options": {
+      "A": "No-load current drawn would be smaller for operation in the USA compared to that in India",
+      "B": "For the same load current, the losses would be higher in the USA compared to that in India",
+      "C": "The peak magnetic flux density in the core would be higher while operating in the USA compared to that in India",
+      "D": "The eddy current losses in the core would be approximately 44% higher while operating in the USA compared to that in India"
+    },
+    "topics": [
+      "ee-single-phase-transformer-tests-and-efficiency"
+    ],
+    "answer": [
+      "A"
+    ],
+    "page": 29
+  },
+  {
+    "n": 32,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Given that "
+      },
+      {
+        "type": "math",
+        "value": "\\vec{F}(x,y,z) = \\sin(y)\\,\\hat{x} + \\cos(x)\\,\\hat{y} + 5\\,\\hat{z}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", the integral "
+      },
+      {
+        "type": "math",
+        "value": "\\oiint_S \\vec{F}(x,y,z) \\cdot d\\vec{s}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " over the unit sphere "
+      },
+      {
+        "type": "math",
+        "value": "S",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " centered at the origin evaluates to ________\n\n(Round off to one decimal place)"
+      }
+    ],
+    "topics": [
+      "ee-stokes-gauss-divergence-green-theorems",
+      "ee-line-surface-and-volume-integrals"
+    ],
+    "answer": 0,
+    "page": 30
+  },
+  {
+    "n": 33,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "In the linear regulator circuit shown, the base to emitter voltage "
+      },
+      {
+        "type": "math",
+        "value": "V_{BE}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " of the BJT is 0.6 V. The Zener diode clamps the base voltage to 5.4 V. Ignore the biasing current of the Zener diode and BJT.\n\nThe maximum possible efficiency of the regulator circuit is ___________ %\n\n(Round off to one decimal place)"
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q32"
+      }
+    ],
+    "topics": [
+      "ee-amplifiers-biasing-and-frequency-response",
+      "ee-diode-circuits-clipping-clamping-rectifiers"
+    ],
+    "answer": {
+      "min": 47.5,
+      "max": 48
+    },
+    "page": 30
+  },
+  {
+    "n": 34,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the circuit shown. Assume that the diode "
+      },
+      {
+        "type": "math",
+        "value": "D",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is ideal. The supply voltage "
+      },
+      {
+        "type": "math",
+        "value": "v_s = 325\\sin(2\\pi 50t)\\ \\mathrm{V},\\ L = 500\\ \\mu\\mathrm{H}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", and "
+      },
+      {
+        "type": "math",
+        "value": "R = 10\\ \\Omega",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The peak diode current (in amperes) is ______________\n\n(Round off to one decimal place)"
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q34"
+      }
+    ],
+    "topics": [
+      "ee-uncontrolled-and-thyristor-rectifiers",
+      "ee-transient-response-of-dc-and-ac-networks"
+    ],
+    "answer": {
+      "min": 32.3,
+      "max": 32.5
+    },
+    "page": 30
+  },
+  {
+    "n": 35,
+    "type": "NAT",
+    "marks": 1,
+    "content": [
+      {
+        "type": "math",
+        "value": "A",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is an "
+      },
+      {
+        "type": "math",
+        "value": "m \\times m",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " skew-symmetric matrix with real-valued entries, and "
+      },
+      {
+        "type": "math",
+        "value": "\\boldsymbol{x}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is an "
+      },
+      {
+        "type": "math",
+        "value": "m",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "-dimensional column vector with real-valued entries such that "
+      },
+      {
+        "type": "math",
+        "value": "\\boldsymbol{x}^{\\mathrm{T}}\\boldsymbol{x} = 1",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". The quantity "
+      },
+      {
+        "type": "math",
+        "value": "\\boldsymbol{x}^{\\mathrm{T}}A\\boldsymbol{x}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " evaluates to _________\n\n(Answer in integer)"
+      }
+    ],
+    "topics": [
+      "ee-matrix-algebra"
+    ],
+    "answer": 0,
+    "page": 31
+  },
+  {
+    "n": 36,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A time-limited waveform "
+      },
+      {
+        "type": "math",
+        "value": "\\mathrm{g}(x)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is specified as follows:"
+      },
+      {
+        "type": "math",
+        "value": "\\mathrm{g}(x) = \\begin{cases} -k, & -\\pi < x \\leq 0 \\\\ +k, & 0 < x \\leq \\pi \\\\ 0, & \\text{otherwise} \\end{cases}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "A new waveform "
+      },
+      {
+        "type": "math",
+        "value": "\\mathrm{f}(x)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is constructed from "
+      },
+      {
+        "type": "math",
+        "value": "\\mathrm{g}(x)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " as follows:"
+      },
+      {
+        "type": "math",
+        "value": "\\mathrm{f}(x) = \\sum_{m=-\\infty}^{\\infty} \\mathrm{g}(x + 2\\pi m), \\qquad \\text{for all } x \\in R",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "The sum of the coefficients of the third harmonics of the sine and cosine terms in the trigonometric Fourier series expansion of "
+      },
+      {
+        "type": "math",
+        "value": "\\mathrm{f}(x)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is "
+      },
+      {
+        "type": "math",
+        "value": "\\frac{2}{3\\pi}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ".\n\nWhat is the value of "
+      },
+      {
+        "type": "math",
+        "value": "k",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " ?"
+      }
+    ],
+    "options": {
+      "A": "1",
+      "B": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{2}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{3}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{1}{4}",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ee-fourier-series",
+      "ee-fourier-series-and-fourier-transform"
+    ],
+    "answer": "B",
+    "page": 32
+  },
+  {
+    "n": 37,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "In the circuit shown, the open loop gain of the operational amplifier is "
+      },
+      {
+        "type": "math",
+        "value": "A_0 = 105",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "."
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q37"
+      },
+      {
+        "type": "text",
+        "text": "What is the voltage gain of the circuit?"
+      },
+      {
+        "type": "text",
+        "text": "(Round off to two decimal places)"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "−16.67"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "−20.00"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "−21.00"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "−12.67"
+        }
+      ]
+    },
+    "topics": [
+      "ee-operational-amplifiers-and-active-filters"
+    ],
+    "answer": "A",
+    "page": 33
+  },
+  {
+    "n": 38,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Three single-phase 11kV/3.3kV transformers are connected to form a three-phase transformer bank with connections as shown."
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q38"
+      },
+      {
+        "type": "text",
+        "text": "Considering ABC phase sequence, the vector group of the transformer is:"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "Dd0"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "Dd4"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "Dd6"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "Dd10"
+        }
+      ]
+    },
+    "topics": [
+      "ee-three-phase-transformers-and-auto-transformer"
+    ],
+    "answer": "D",
+    "page": 34
+  },
+  {
+    "n": 39,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "In the circuit shown, the phase currents are"
+      },
+      {
+        "type": "math",
+        "value": "I_A = 572.812 + j50.115\\ \\mathrm{A}",
+        "display": true
+      },
+      {
+        "type": "math",
+        "value": "I_B = -254.525 - j459.175\\ \\mathrm{A}",
+        "display": true
+      },
+      {
+        "type": "math",
+        "value": "I_C = -207.083 + j444.091\\ \\mathrm{A}",
+        "display": true
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q39"
+      },
+      {
+        "type": "text",
+        "text": "Given that the CTs are ideal with no saturation, and the turns ratio of the Main CT is 300:5 and that of the Auxiliary Transformer (YnΔ) is 2:1 on every phase, the value of "
+      },
+      {
+        "type": "math",
+        "value": "I_{AR}",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", rounded off to three decimal places, is:"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "0\\ \\mathrm{A}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "0.653\\angle 17.556^\\circ\\ \\mathrm{A}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "537.240\\angle 4.105^\\circ\\ \\mathrm{A}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "8.954\\angle 4.105^\\circ\\ \\mathrm{A}",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ee-power-system-protection-and-circuit-breakers",
+      "ee-instrument-transformers"
+    ],
+    "answer": "D",
+    "page": 35
+  },
+  {
+    "n": 40,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "The operating characteristic of a reactance relay is given by "
+      },
+      {
+        "type": "math",
+        "value": "X \\leq 1\\ \\Omega",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", where "
+      },
+      {
+        "type": "math",
+        "value": "X",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is the reactance calculated by the relay. Its operating characteristic in the admittance plane (G-B plane, where G and B denote conductance and susceptance, respectively, expressed in ℧) is given by:"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "G^2 + (B + 0.5)^2 \\geq \\frac{1}{4}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "B \\geq 1",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "(G - 1)^2 + B^2 \\leq \\frac{1}{2}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "G^2 + (B - 1)^2 \\geq \\frac{1}{2}",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ee-power-system-protection-and-circuit-breakers"
+    ],
+    "answer": "A",
+    "page": 36
+  },
+  {
+    "n": 41,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A three-phase two-winding transformer has a voltage transformation ratio "
+      },
+      {
+        "type": "math",
+        "value": "\\frac{V_P}{V_S} = 0.866 + j0.5",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", where "
+      },
+      {
+        "type": "math",
+        "value": "V_P",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is the primary side voltage in p.u., and "
+      },
+      {
+        "type": "math",
+        "value": "V_S",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " is the secondary side voltage in p.u. "
+      },
+      {
+        "type": "math",
+        "value": "I_P",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "I_S",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " represent the currents injected into the primary and secondary sides of the transformer, respectively. The admittance corresponding to the leakage impedance of the transformer referred to the secondary is "
+      },
+      {
+        "type": "math",
+        "value": "y_t",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " p.u. Neglect the magnetizing branch."
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q41"
+      },
+      {
+        "type": "text",
+        "text": "The Y bus representation of this transformer is:"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\begin{bmatrix}I_P\\\\I_S\\end{bmatrix}=\\begin{bmatrix}\\frac{y_t}{0.866+j0.5}&-\\frac{y_t}{0.866+j0.5}\\\\-\\frac{y_t}{0.866+j0.5}&\\frac{y_t}{0.866+j0.5}\\end{bmatrix}\\begin{bmatrix}V_P\\\\V_S\\end{bmatrix}",
+          "display": true
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\begin{bmatrix}I_P\\\\I_S\\end{bmatrix}=\\begin{bmatrix}y_t&-y_t\\\\-y_t&y_t\\end{bmatrix}\\begin{bmatrix}V_P\\\\V_S\\end{bmatrix}",
+          "display": true
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\begin{bmatrix}I_P\\\\I_S\\end{bmatrix}=\\begin{bmatrix}y_t&-\\frac{y_t}{0.866+j0.5}\\\\-\\frac{y_t}{0.866+j0.5}&y_t\\end{bmatrix}\\begin{bmatrix}V_P\\\\V_S\\end{bmatrix}",
+          "display": true
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\begin{bmatrix}I_P\\\\I_S\\end{bmatrix}=\\begin{bmatrix}y_t&-\\frac{y_t}{0.866-j0.5}\\\\-\\frac{y_t}{0.866+j0.5}&y_t\\end{bmatrix}\\begin{bmatrix}V_P\\\\V_S\\end{bmatrix}",
+          "display": true
+        }
+      ]
+    },
+    "topics": [
+      "ee-per-unit-and-bus-admittance-matrix",
+      "ee-three-phase-transformers-and-auto-transformer"
+    ],
+    "answer": "D",
+    "page": 37
+  },
+  {
+    "n": 42,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "An electrical component has voltage drop "
+      },
+      {
+        "type": "math",
+        "value": "v=V_m\\sin(\\omega t)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", when the current through it is "
+      },
+      {
+        "type": "math",
+        "value": "i=I_m\\sin(\\omega t-\\theta)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ". What is the average power dissipated over a half cycle corresponding to "
+      },
+      {
+        "type": "math",
+        "value": "\\omega",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": "?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "0",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "V_m I_m\\cos\\theta",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\frac{V_m I_m}{2}\\cos\\theta",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\frac{V_m I_m}{4}\\cos\\theta",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ee-complex-power-and-power-factor",
+      "ee-rms-and-average-value-of-waveforms"
+    ],
+    "answer": "C",
+    "page": 38
+  },
+  {
+    "n": 43,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "The electrical network shown has an independent voltage source (10 V) and a current source (1 u(t) mA)."
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q43"
+      },
+      {
+        "type": "text",
+        "text": "The voltage across the capacitor at time instants (in seconds) "
+      },
+      {
+        "type": "math",
+        "value": "t = 0^+,\\ t = 0.50,\\ \\text{and}\\ t = \\infty",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": ", respectively, is:"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "8.00 V, 28.00 V, 26.36 V"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "8.00 V, 26.36 V, 28.00 V"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "10.00 V, 26.36 V, 28.00 V"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "10.00 V, 28.00 V, 26.36 V"
+        }
+      ]
+    },
+    "topics": [
+      "ee-transient-response-of-dc-and-ac-networks"
+    ],
+    "answer": "B",
+    "page": 39
+  },
+  {
+    "n": 44,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "The terminal voltage and current of a linear electrical network shown in Figure (a) are given in the table."
+      },
+      {
+        "type": "table",
+        "header": [
+          "Terminal voltage (vₜ)",
+          "Terminal current (iₜ)"
+        ],
+        "rows": [
+          [
+            "18 V",
+            "−0.5 A"
+          ],
+          [
+            "30 V",
+            "0.5 A"
+          ],
+          [
+            "36 V",
+            "1.0 A"
+          ]
+        ]
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q44"
+      },
+      {
+        "type": "text",
+        "text": "The correct choice for the parameters "
+      },
+      {
+        "type": "math",
+        "value": "(I_N, R_N)",
+        "display": false
+      },
+      {
+        "type": "text",
+        "text": " of the Norton equivalent circuit shown in Figure (b) is:"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "I_N = 3.0\\ \\mathrm{A},\\ R_N = 24.0\\ \\Omega",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "I_N = 12.0\\ \\mathrm{A},\\ R_N = 2.0\\ \\Omega",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "I_N = 2.0\\ \\mathrm{A},\\ R_N = 12.0\\ \\Omega",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "I_N = 2.0\\ \\mathrm{A},\\ R_N = 24.0\\ \\Omega",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ee-network-theorems"
+    ],
+    "answer": "C",
+    "page": 40
+  },
+  {
+    "n": 45,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "The digital circuit shown has 3 inputs (x, y, and z)."
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q45"
+      },
+      {
+        "type": "text",
+        "text": "The simplified logical expression for the output (OUT) is:"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\bar{x}\\,\\overline{yz}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "0",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\bar{x}(y+z)",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "1",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ee-combinatorial-and-sequential-logic-circuits"
+    ],
+    "answer": "B",
+    "page": 41
+  },
+  {
+    "n": 46,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "The MOSFET switches shown in the circuit are ideal."
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q46"
+      },
+      {
+        "type": "text",
+        "text": "Which of the following is the correct option for Boolean logical expression of the output (OUT), and the maximum possible power (P) consumed by the circuit?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\mathrm{OUT}=\\overline{AB+\\bar{C}},\\ P=5\\ \\mathrm{mW}",
+          "display": false
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\mathrm{OUT}=\\overline{(A+B)\\bar{C}},\\ P=5\\ \\mathrm{mW}",
+          "display": false
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\mathrm{OUT}=\\overline{AB\\bar{C}}+\\bar{C},\\ P=7.5\\ \\mathrm{mW}",
+          "display": false
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\mathrm{OUT}=\\overline{AB}C,\\ P=7.5\\ \\mathrm{mW}",
+          "display": false
+        }
+      ]
+    },
+    "topics": [
+      "ee-combinatorial-and-sequential-logic-circuits"
+    ],
+    "answer": "D",
+    "page": 42
+  },
+  {
+    "n": 47,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the single-phase voltage source inverter circuit feeding an inductive load ("
+      },
+      {
+        "type": "math",
+        "value": "L"
+      },
+      {
+        "type": "text",
+        "text": "). Assume that the power MOSFET switches are ideal. "
+      },
+      {
+        "type": "math",
+        "value": "S_1"
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "S_2"
+      },
+      {
+        "type": "text",
+        "text": " are switched on during the first 10 µs, and "
+      },
+      {
+        "type": "math",
+        "value": "S_3"
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "S_4"
+      },
+      {
+        "type": "text",
+        "text": " are switched on during the next 10 µs in a switching cycle. The switches in the same leg are thus switched in a complementary fashion. Neglect the dead time. The waveform of the inductor current ("
+      },
+      {
+        "type": "math",
+        "value": "i_L"
+      },
+      {
+        "type": "text",
+        "text": ") in the steady state is triangular with a peak value of 5 A as shown."
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q47"
+      },
+      {
+        "type": "text",
+        "text": "The rms value of the current through the switch "
+      },
+      {
+        "type": "math",
+        "value": "S_1"
+      },
+      {
+        "type": "text",
+        "text": " is:"
+      }
+    ],
+    "options": {
+      "A": "2.88 A",
+      "B": "2.04 A",
+      "C": "3.54 A",
+      "D": "2.50 A"
+    },
+    "topics": [
+      "ee-single-and-three-phase-vsi-csi-and-spwm"
+    ],
+    "answer": "B",
+    "page": 43
+  },
+  {
+    "n": 48,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the boost converter circuit shown. Assume that the semiconductor devices are ideal. In steady state, the inductor current rises linearly from 0 A to 6 A in the first 10 µs and then falls linearly from 6 A to 0 A in the next 10 µs of every switching cycle as shown. The load resistance "
+      },
+      {
+        "type": "math",
+        "value": "R"
+      },
+      {
+        "type": "text",
+        "text": " is 10 Ω and the capacitance "
+      },
+      {
+        "type": "math",
+        "value": "C"
+      },
+      {
+        "type": "text",
+        "text": " is 500 µF."
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q48"
+      },
+      {
+        "type": "text",
+        "text": "Neglect the ripple in the output voltage. What is the input voltage "
+      },
+      {
+        "type": "math",
+        "value": "V_{dc}"
+      },
+      {
+        "type": "text",
+        "text": "?"
+      }
+    ],
+    "options": {
+      "A": "10.0 V",
+      "B": "15.0 V",
+      "C": "7.5 V",
+      "D": "12.5 V"
+    },
+    "topics": [
+      "ee-buck-boost-and-buck-boost-converters"
+    ],
+    "answer": "C",
+    "page": 44
+  },
+  {
+    "n": 49,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Which one of the following statements is ALWAYS correct about a collection of "
+      },
+      {
+        "type": "math",
+        "value": "p"
+      },
+      {
+        "type": "text",
+        "text": " column vectors, each having "
+      },
+      {
+        "type": "math",
+        "value": "n"
+      },
+      {
+        "type": "text",
+        "text": " real-valued entries?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "If "
+        },
+        {
+          "type": "math",
+          "value": "p > n"
+        },
+        {
+          "type": "text",
+          "text": ", then the column vectors must be linearly dependent"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "If "
+        },
+        {
+          "type": "math",
+          "value": "p > n"
+        },
+        {
+          "type": "text",
+          "text": ", then the column vectors must be linearly independent"
+        }
+      ],
+      "C": [
+        {
+          "type": "text",
+          "text": "If "
+        },
+        {
+          "type": "math",
+          "value": "p = n"
+        },
+        {
+          "type": "text",
+          "text": ", then the column vectors must be orthogonal"
+        }
+      ],
+      "D": [
+        {
+          "type": "text",
+          "text": "If "
+        },
+        {
+          "type": "math",
+          "value": "p < n"
+        },
+        {
+          "type": "text",
+          "text": ", then the column vectors must be linearly independent"
+        }
+      ]
+    },
+    "topics": [
+      "ee-matrix-algebra"
+    ],
+    "answer": "A",
+    "page": 45
+  },
+  {
+    "n": 50,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the second-order differential equation"
+      },
+      {
+        "type": "math",
+        "value": "\\frac{d^2y}{dx^2} + \\frac{dy}{dx} + y = 0",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "with initial conditions"
+      },
+      {
+        "type": "math",
+        "value": "y(0) = 1, \\qquad \\left.\\frac{dy}{dx}\\right|_{x=0} = 1",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "The solution is given by"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "y(x) = \\exp(-x/2)\\left(\\cos\\left(\\frac{\\sqrt{3}x}{2}\\right) + \\sqrt{3}\\sin\\left(\\frac{\\sqrt{3}x}{2}\\right)\\right)"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "y(x) = \\exp(-x/2)\\left(\\cos\\left(\\frac{\\sqrt{3}x}{2}\\right) + \\frac{1}{\\sqrt{3}}\\sin\\left(\\frac{\\sqrt{3}x}{2}\\right)\\right)"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "y(x) = \\exp(-x/2)\\left(\\cos\\left(\\frac{\\sqrt{3}x}{2}\\right) - \\frac{1}{\\sqrt{3}}\\sin\\left(\\frac{\\sqrt{3}x}{2}\\right)\\right)"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "y(x) = \\exp(-x/2)\\left(\\cos\\left(\\frac{\\sqrt{3}x}{2}\\right) - \\sqrt{3}\\sin\\left(\\frac{\\sqrt{3}x}{2}\\right)\\right)"
+        }
+      ]
+    },
+    "topics": [
+      "ee-higher-order-linear-differential-equations",
+      "ee-initial-and-boundary-value-problems"
+    ],
+    "answer": "A",
+    "page": 46
+  },
+  {
+    "n": 51,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "The figure shows an arbitrarily shaped planar conducting loop A in the XY plane. Two nonintersecting regions with areas "
+      },
+      {
+        "type": "math",
+        "value": "a_1"
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "a_2"
+      },
+      {
+        "type": "text",
+        "text": " within the loop are subjected to magnetic fields "
+      },
+      {
+        "type": "math",
+        "value": "\\vec{B}_1 = \\frac{m}{\\sqrt{2}}\\sin(\\omega t)\\,(1\\,\\hat{x} + 0\\,\\hat{y} + 1\\,\\hat{z})"
+      },
+      {
+        "type": "text",
+        "text": ", and "
+      },
+      {
+        "type": "math",
+        "value": "\\vec{B}_2 = -\\frac{n}{\\sqrt{2}}\\cos(2\\omega t + \\pi/4)\\,(0\\,\\hat{x} + 1\\,\\hat{y} + 1\\,\\hat{z})"
+      },
+      {
+        "type": "text",
+        "text": ", respectively."
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q51"
+      },
+      {
+        "type": "text",
+        "text": "What is the expression for the induced rms voltage in loop A?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\sqrt{\\frac{a_1^2\\omega^2m^2 + 4a_2^2\\omega^2n^2}{4}}"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\sqrt{\\frac{a_1^2\\omega^2m^2 + 4a_2^2\\omega^2n^2}{2}}"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\sqrt{\\frac{a_1^2\\omega^2m^2 - 2a_2^2\\omega^2n^2}{2}}"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\sqrt{a_1^2\\omega^2m^2 + 2a_2^2\\omega^2n^2}"
+        }
+      ]
+    },
+    "topics": [
+      "ee-faradays-law-and-lorentz-force",
+      "ee-rms-and-average-value-of-waveforms"
+    ],
+    "answer": "A",
+    "page": 47
+  },
+  {
+    "n": 52,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A system is characterized by the following state equation and output equation ("
+      },
+      {
+        "type": "math",
+        "value": "u"
+      },
+      {
+        "type": "text",
+        "text": ": input, "
+      },
+      {
+        "type": "math",
+        "value": "\\mathbf{x}"
+      },
+      {
+        "type": "text",
+        "text": ": state vector, "
+      },
+      {
+        "type": "math",
+        "value": "y"
+      },
+      {
+        "type": "text",
+        "text": ": output)"
+      },
+      {
+        "type": "math",
+        "value": "\\dot{\\mathbf{x}} = \\begin{bmatrix} a & b \\\\ -a & 0 \\end{bmatrix}\\mathbf{x} + \\begin{bmatrix} 1 \\\\ 0 \\end{bmatrix}u",
+        "display": true
+      },
+      {
+        "type": "math",
+        "value": "y = \\begin{bmatrix} 1 & 2 \\end{bmatrix}\\mathbf{x}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "What are the values of "
+      },
+      {
+        "type": "math",
+        "value": "a"
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "b"
+      },
+      {
+        "type": "text",
+        "text": " for which the poles of the transfer function are at "
+      },
+      {
+        "type": "math",
+        "value": "-2 + \\mathrm{j}3"
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "-2 - \\mathrm{j}3"
+      },
+      {
+        "type": "text",
+        "text": " ?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "a = 4,\\ b = 3.25"
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "a = -4,\\ b = 3.25"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "a = 4,\\ b = -3.25"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "a = -4,\\ b = -3.25"
+        }
+      ]
+    },
+    "topics": [
+      "ee-state-space-model-and-lti-solutions",
+      "ee-feedback-transfer-function-block-diagrams-sfg"
+    ],
+    "answer": "D",
+    "page": 48
+  },
+  {
+    "n": 53,
+    "type": "MCQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A system is represented in state-space form as follows: ("
+      },
+      {
+        "type": "math",
+        "value": "u"
+      },
+      {
+        "type": "text",
+        "text": ": input, "
+      },
+      {
+        "type": "math",
+        "value": "\\mathbf{x}"
+      },
+      {
+        "type": "text",
+        "text": ": state vector, "
+      },
+      {
+        "type": "math",
+        "value": "y"
+      },
+      {
+        "type": "text",
+        "text": ": output)"
+      },
+      {
+        "type": "math",
+        "value": "\\dot{\\mathbf{x}} = \\begin{bmatrix} 1 & 2 \\\\ -3 & 0 \\end{bmatrix}\\mathbf{x} + \\begin{bmatrix} 1 \\\\ 2 \\end{bmatrix}u",
+        "display": true
+      },
+      {
+        "type": "math",
+        "value": "y = \\begin{bmatrix} 1 & 2 \\end{bmatrix}\\mathbf{x}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "Consider the new state vector "
+      },
+      {
+        "type": "math",
+        "value": "\\mathbf{z} = \\begin{bmatrix} 2 & 1 \\\\ -1 & 0 \\end{bmatrix}\\mathbf{x}"
+      },
+      {
+        "type": "text",
+        "text": "What is the state-space representation of the system in terms of the new state vector "
+      },
+      {
+        "type": "math",
+        "value": "\\mathbf{z}"
+      },
+      {
+        "type": "text",
+        "text": " ?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "\\dot{\\mathbf{z}} = \\begin{bmatrix} -1 & 4 \\\\ -1 & -2 \\end{bmatrix}\\mathbf{z} + \\begin{bmatrix} 4 \\\\ -1 \\end{bmatrix}u",
+          "display": true
+        },
+        {
+          "type": "math",
+          "value": "y = \\begin{bmatrix} 2 & 3 \\end{bmatrix}\\mathbf{z}",
+          "display": true
+        }
+      ],
+      "B": [
+        {
+          "type": "math",
+          "value": "\\dot{\\mathbf{z}} = \\begin{bmatrix} 2 & 3 \\\\ 0 & 3 \\end{bmatrix}\\mathbf{z} + \\begin{bmatrix} 3 \\\\ 5 \\end{bmatrix}u",
+          "display": true
+        },
+        {
+          "type": "math",
+          "value": "y = \\begin{bmatrix} 2 & 3 \\end{bmatrix}\\mathbf{z}",
+          "display": true
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\dot{\\mathbf{z}} = \\begin{bmatrix} 4 & 9 \\\\ -2 & -3 \\end{bmatrix}\\mathbf{z} + \\begin{bmatrix} 4 \\\\ -1 \\end{bmatrix}u",
+          "display": true
+        },
+        {
+          "type": "math",
+          "value": "y = \\begin{bmatrix} 2 & 3 \\end{bmatrix}\\mathbf{z}",
+          "display": true
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\dot{\\mathbf{z}} = \\begin{bmatrix} 2 & 1 \\\\ -4 & 1 \\end{bmatrix}\\mathbf{z} + \\begin{bmatrix} 4 \\\\ -1 \\end{bmatrix}u",
+          "display": true
+        },
+        {
+          "type": "math",
+          "value": "y = \\begin{bmatrix} 4 & -1 \\end{bmatrix}\\mathbf{z}",
+          "display": true
+        }
+      ]
+    },
+    "topics": [
+      "ee-state-space-model-and-lti-solutions"
+    ],
+    "answer": "C",
+    "page": 49
+  },
+  {
+    "n": 54,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "For the balanced 3-phase transmission line shown, consider the following cases:"
+      },
+      {
+        "type": "text",
+        "text": "Case-1: "
+      },
+      {
+        "type": "math",
+        "value": "|V_1| = 1.1\\ \\text{p.u.},\\ |V_2| = 0.9\\ \\text{p.u.},\\ Z = 0.75\\angle 0^\\circ\\ \\text{p.u.}"
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "\\theta_{12} = \\theta_1 - \\theta_2 = 0^\\circ"
+      },
+      {
+        "type": "text",
+        "text": "Case-2: "
+      },
+      {
+        "type": "math",
+        "value": "|V_1| = 1.1\\ \\text{p.u.},\\ |V_2| = 0.9\\ \\text{p.u.},\\ Z = 0.75\\angle 90^\\circ\\ \\text{p.u.}"
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "\\theta_{12} = \\theta_1 - \\theta_2 = 90^\\circ"
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q54"
+      },
+      {
+        "type": "text",
+        "text": "Which of the following statements is/are correct about real power loss and reactive power loss in the line?"
+      }
+    ],
+    "options": {
+      "A": "Real power loss in Case-1 is more than that in Case-2",
+      "B": "Real power loss in Case-2 is more than that in Case-1",
+      "C": "Reactive power loss in Case-1 is more than that in Case-2",
+      "D": "Reactive power loss in Case-2 is more than that in Case-1"
+    },
+    "topics": [
+      "ee-transmission-lines-cables-and-insulators",
+      "ee-complex-power-and-power-factor"
+    ],
+    "answer": [
+      "A",
+      "D"
+    ],
+    "page": 50
+  },
+  {
+    "n": 55,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider an "
+      },
+      {
+        "type": "math",
+        "value": "n \\times n"
+      },
+      {
+        "type": "text",
+        "text": " orthogonal matrix "
+      },
+      {
+        "type": "math",
+        "value": "A"
+      },
+      {
+        "type": "text",
+        "text": " with real entries and each column having unit Euclidean norm."
+      },
+      {
+        "type": "text",
+        "text": "Which of the following statements is/are correct?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "text",
+          "text": "The value of the determinant of "
+        },
+        {
+          "type": "math",
+          "value": "A"
+        },
+        {
+          "type": "text",
+          "text": " is either +1 or −1"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "The eigenvalues of "
+        },
+        {
+          "type": "math",
+          "value": "A"
+        },
+        {
+          "type": "text",
+          "text": " have modulus 1"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\lVert A\\boldsymbol{x}\\rVert = \\lVert\\boldsymbol{x}\\rVert"
+        },
+        {
+          "type": "text",
+          "text": ", for all "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{x} \\in R^n"
+        },
+        {
+          "type": "text",
+          "text": ", where "
+        },
+        {
+          "type": "math",
+          "value": "\\lVert\\boldsymbol{x}\\rVert"
+        },
+        {
+          "type": "text",
+          "text": " denotes the Euclidean norm of "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{x}"
+        },
+        {
+          "type": "text",
+          "text": ", and "
+        },
+        {
+          "type": "math",
+          "value": "(A\\boldsymbol{x})^T(A\\boldsymbol{y}) \\ne \\boldsymbol{x}^T\\boldsymbol{y}"
+        },
+        {
+          "type": "text",
+          "text": ", for all distinct "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{x},\\boldsymbol{y} \\in R^n"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\lVert A\\boldsymbol{x}\\rVert = \\lVert\\boldsymbol{x}\\rVert"
+        },
+        {
+          "type": "text",
+          "text": ", for all "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{x} \\in R^n"
+        },
+        {
+          "type": "text",
+          "text": ", where "
+        },
+        {
+          "type": "math",
+          "value": "\\lVert\\boldsymbol{x}\\rVert"
+        },
+        {
+          "type": "text",
+          "text": " denotes the Euclidean norm of "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{x}"
+        },
+        {
+          "type": "text",
+          "text": ", and "
+        },
+        {
+          "type": "math",
+          "value": "(A\\boldsymbol{x})^T(A\\boldsymbol{y}) = \\boldsymbol{x}^T\\boldsymbol{y}"
+        },
+        {
+          "type": "text",
+          "text": ", for all "
+        },
+        {
+          "type": "math",
+          "value": "\\boldsymbol{x},\\boldsymbol{y} \\in R^n"
+        }
+      ]
+    },
+    "topics": [
+      "ee-matrix-algebra",
+      "ee-eigenvalues-and-eigenvectors"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "page": 51
+  },
+  {
+    "n": 56,
+    "type": "MSQ",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the system of linear equations: "
+      },
+      {
+        "type": "math",
+        "value": "A\\boldsymbol{x} = \\boldsymbol{b}"
+      },
+      {
+        "type": "text",
+        "text": ", where "
+      },
+      {
+        "type": "math",
+        "value": "A"
+      },
+      {
+        "type": "text",
+        "text": " is an "
+      },
+      {
+        "type": "math",
+        "value": "n \\times n"
+      },
+      {
+        "type": "text",
+        "text": " matrix, and "
+      },
+      {
+        "type": "math",
+        "value": "\\boldsymbol{x}"
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "\\boldsymbol{b}"
+      },
+      {
+        "type": "text",
+        "text": " are "
+      },
+      {
+        "type": "math",
+        "value": "n"
+      },
+      {
+        "type": "text",
+        "text": "-dimensional column vectors."
+      },
+      {
+        "type": "text",
+        "text": "Suppose this system of equations has a unique solution. Which of the following statements is/are correct?"
+      }
+    ],
+    "options": {
+      "A": [
+        {
+          "type": "math",
+          "value": "A^{-1}"
+        },
+        {
+          "type": "text",
+          "text": " exists"
+        }
+      ],
+      "B": [
+        {
+          "type": "text",
+          "text": "The system of equations "
+        },
+        {
+          "type": "math",
+          "value": "A^m\\boldsymbol{x} = \\boldsymbol{b}"
+        },
+        {
+          "type": "text",
+          "text": " also has a unique solution for "
+        },
+        {
+          "type": "math",
+          "value": "m = 1, 2, 3, \\ldots"
+        }
+      ],
+      "C": [
+        {
+          "type": "math",
+          "value": "\\operatorname{rank}(A) = \\operatorname{rank}(A^m)"
+        },
+        {
+          "type": "text",
+          "text": ", for "
+        },
+        {
+          "type": "math",
+          "value": "m = 1, 2, 3, \\ldots"
+        }
+      ],
+      "D": [
+        {
+          "type": "math",
+          "value": "\\operatorname{rank}(A) < \\operatorname{rank}([A \\mid \\boldsymbol{b}])"
+        },
+        {
+          "type": "text",
+          "text": ", where "
+        },
+        {
+          "type": "math",
+          "value": "[A \\mid \\boldsymbol{b}]"
+        },
+        {
+          "type": "text",
+          "text": " denotes the augmented matrix."
+        }
+      ]
+    },
+    "topics": [
+      "ee-systems-of-linear-equations",
+      "ee-matrix-algebra"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "page": 52
+  },
+  {
+    "n": 57,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "The resistance values of the Wheatstone bridge shown are: P = 2000 Ω, Q = 500 Ω, R = 3000 Ω. The battery voltage E = 50 V. The battery has an internal resistance of 1 Ω and the Galvanometer (G) has a resistance of 50 Ω."
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q57"
+      },
+      {
+        "type": "text",
+        "text": "The value of the resistance S for balanced condition is _____________ Ω (Answer in integer)"
+      }
+    ],
+    "topics": [
+      "ee-bridges-and-potentiometers"
+    ],
+    "answer": 750,
+    "page": 53
+  },
+  {
+    "n": 58,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A system with two generators G1 and G2 (without generator limits) is shown."
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q58"
+      },
+      {
+        "type": "text",
+        "text": "The total load on the system is 1184 MW. The expressions for the cost of generation ("
+      },
+      {
+        "type": "math",
+        "value": "C_1"
+      },
+      {
+        "type": "text",
+        "text": " and "
+      },
+      {
+        "type": "math",
+        "value": "C_2"
+      },
+      {
+        "type": "text",
+        "text": ") and real power loss ("
+      },
+      {
+        "type": "math",
+        "value": "P_{Loss}"
+      },
+      {
+        "type": "text",
+        "text": ") are as follows:"
+      },
+      {
+        "type": "math",
+        "value": "C_1(P_{G1}) = 1000 + 50P_{G1} + 0.01(P_{G1})^2\\quad \\text{Rs/MWh}",
+        "display": true
+      },
+      {
+        "type": "math",
+        "value": "C_2(P_{G2}) = 2000 + 50P_{G2} + 0.001(P_{G2})^2\\quad \\text{Rs/MWh}",
+        "display": true
+      },
+      {
+        "type": "math",
+        "value": "P_{Loss} = 0.001(P_{G2} - 50)^2\\quad \\text{MW}",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "When the generators are operating at their optimal generation, meeting the total load requirement, the real power loss in the system is ________ MW (Round off to one decimal place)"
+      },
+      {
+        "type": "text",
+        "text": "Consider the Lagrange multiplier "
+      },
+      {
+        "type": "math",
+        "value": "\\lambda = 70.25"
+      },
+      {
+        "type": "text",
+        "text": " for optimal generation.\n\nNote: The official answer key awarded marks to all candidates. The recorded numerical answer is a practice reference."
+      }
+    ],
+    "topics": [
+      "ee-economic-load-dispatch"
+    ],
+    "answer": 20,
+    "page": 53
+  },
+  {
+    "n": 59,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A balanced three-phase supply is given to a 30 kW, 4-pole, 400 V, 50 Hz, wound rotor induction motor with Y-connected stator and rotor windings. The motor is driving a constant torque load. With shorted sliprings, the machine runs at 1476 rpm."
+      },
+      {
+        "type": "text",
+        "text": "When an external non-inductive resistance of 0.27 Ω per phase is connected in series in the rotor circuit, the steady-state speed drops to 1404 rpm."
+      },
+      {
+        "type": "text",
+        "text": "Neglecting rotational losses, the actual per phase rotor winding resistance is ____ Ω (Round off to two decimal places)"
+      }
+    ],
+    "topics": [
+      "ee-three-phase-induction-machines"
+    ],
+    "answer": 0.09,
+    "page": 54
+  },
+  {
+    "n": 60,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the two-port network shown. For maximum power transfer to the resistive load ("
+      },
+      {
+        "type": "math",
+        "value": "R_L"
+      },
+      {
+        "type": "text",
+        "text": "), the value of "
+      },
+      {
+        "type": "math",
+        "value": "R_L"
+      },
+      {
+        "type": "text",
+        "text": " should be __________ Ω (Round off to two decimal places)"
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q60"
+      }
+    ],
+    "topics": [
+      "ee-network-theorems",
+      "ee-two-port-networks"
+    ],
+    "answer": {
+      "min": 2.81,
+      "max": 2.91
+    },
+    "page": 54
+  },
+  {
+    "n": 61,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Consider the circuit shown. Assume that the diode ("
+      },
+      {
+        "type": "math",
+        "value": "D"
+      },
+      {
+        "type": "text",
+        "text": ") is ideal."
+      },
+      {
+        "type": "image",
+        "assetId": "ee2026_q61"
+      },
+      {
+        "type": "text",
+        "text": "Given "
+      },
+      {
+        "type": "math",
+        "value": "v_s = 100\\sin(2\\pi 50t)\\ \\text{V}"
+      },
+      {
+        "type": "text",
+        "text": ", "
+      },
+      {
+        "type": "math",
+        "value": "V_{dc} = 50\\ \\text{V}"
+      },
+      {
+        "type": "text",
+        "text": ", and "
+      },
+      {
+        "type": "math",
+        "value": "R = 10\\ \\Omega"
+      },
+      {
+        "type": "text",
+        "text": ", the average value of the current through the diode is ___________ A (Round off to two decimal places)"
+      }
+    ],
+    "topics": [
+      "ee-diode-circuits-clipping-clamping-rectifiers"
+    ],
+    "answer": {
+      "min": 1.04,
+      "max": 1.14
+    },
+    "page": 54
+  },
+  {
+    "n": 62,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "The magnitude of the contour integral"
+      },
+      {
+        "type": "math",
+        "value": "\\oint_C \\left(\\frac{(z+1)^2}{(z-i)(z-2)}\\right)\\,dz",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "over the contour "
+      },
+      {
+        "type": "math",
+        "value": "C: |z - 2 - i| = 3/2"
+      },
+      {
+        "type": "text",
+        "text": " is ______ (Round off to two decimal places)"
+      },
+      {
+        "type": "text",
+        "text": "Note: "
+      },
+      {
+        "type": "math",
+        "value": "z"
+      },
+      {
+        "type": "text",
+        "text": " is a complex variable and "
+      },
+      {
+        "type": "math",
+        "value": "i = \\sqrt{-1}"
+      }
+    ],
+    "topics": [
+      "ee-residue-theorem-and-solution-integrals",
+      "ee-cauchy-integral-theorem-and-formula"
+    ],
+    "answer": {
+      "min": 25,
+      "max": 25.6
+    },
+    "page": 55
+  },
+  {
+    "n": 63,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "A uniform spherical volume charge distribution of radius 2 m, centered at the origin, has a strength of "
+      },
+      {
+        "type": "math",
+        "value": "\\frac{3}{\\pi} \\times 10^{-6}\\ \\text{C/m}^3"
+      },
+      {
+        "type": "text",
+        "text": ". A point charge of strength "
+      },
+      {
+        "type": "math",
+        "value": "\\pi \\times 8.854 \\times 10^{-12}\\ \\text{C}"
+      },
+      {
+        "type": "text",
+        "text": " is moved from "
+      },
+      {
+        "type": "math",
+        "value": "(-3, 0, -4)"
+      },
+      {
+        "type": "text",
+        "text": " to "
+      },
+      {
+        "type": "math",
+        "value": "(0, 0, 4)"
+      },
+      {
+        "type": "text",
+        "text": " in Cartesian coordinate system. The relative permittivity of the medium is 1 and the coordinate values are in meters."
+      },
+      {
+        "type": "text",
+        "text": "The work done during the process is ______ µJ (Round off to two decimal places)"
+      }
+    ],
+    "topics": [
+      "ee-electric-field-potential-charge-distributions",
+      "ee-gauss-law-and-divergence"
+    ],
+    "answer": {
+      "min": 0.38,
+      "max": 0.42
+    },
+    "page": 55
+  },
+  {
+    "n": 64,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "Let X and Y be two real-valued random variables with "
+      },
+      {
+        "type": "math",
+        "value": "\\mathrm{E}(X) = 1,\\ \\mathrm{E}(Y) = 2,\\ \\mathrm{E}(X^2) = 4,\\ \\mathrm{E}(Y^2) = 9"
+      },
+      {
+        "type": "text",
+        "text": ", and "
+      },
+      {
+        "type": "math",
+        "value": "\\mathrm{E}(XY) = 0.9"
+      },
+      {
+        "type": "text",
+        "text": ", where E denotes the expectation operator."
+      },
+      {
+        "type": "text",
+        "text": "The value of "
+      },
+      {
+        "type": "math",
+        "value": "\\alpha"
+      },
+      {
+        "type": "text",
+        "text": " that minimizes "
+      },
+      {
+        "type": "math",
+        "value": "\\mathrm{E}((X-\\alpha Y)^2)"
+      },
+      {
+        "type": "text",
+        "text": " is __________ (Round off to one decimal place)"
+      }
+    ],
+    "topics": [
+      "ee-random-variables-and-distributions",
+      "ee-correlation-and-regression-analysis",
+      "ee-maxima-and-minima"
+    ],
+    "answer": 0.1,
+    "page": 55
+  },
+  {
+    "n": 65,
+    "type": "NAT",
+    "marks": 2,
+    "content": [
+      {
+        "type": "text",
+        "text": "The integral"
+      },
+      {
+        "type": "math",
+        "value": "\\frac{1}{\\pi}\\int_0^\\infty \\frac{x^{2026}}{(1+x^{2026})(1+x^2)}\\,dx",
+        "display": true
+      },
+      {
+        "type": "text",
+        "text": "evaluates to _________ (Round off to two decimal places)"
+      }
+    ],
+    "topics": [
+      "ee-definite-and-improper-integrals"
+    ],
+    "answer": 0.25,
+    "page": 55
+  }
+]

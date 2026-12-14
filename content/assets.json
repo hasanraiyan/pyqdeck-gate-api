@@ -4906,7 +4906,7 @@
   {
     "id": "ee2026_q09",
     "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3rLxmz7uq2U4byPEegR3GhcWZFadCf1Y6ztsD",
-    "altText": "Row of six bulbs in Initial, Step 1, and Step 2 states showing ON (white) and OFF (black) bulbs"
+    "altText": "Row of seven bulbs in Initial, Step 1, and Step 2 states showing ON (white) and OFF (black) bulbs"
   },
   {
     "id": "ee2026_q19",
@@ -4941,7 +4941,7 @@
   {
     "id": "ee2026_q28",
     "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3KUdbjF0gw8AkvRDjSbdt4xXzNi6Wq1U2TZMn",
-    "altText": "(a) MOSFET switching circuit with inductive load and freewheeling diode; (b) vds turn-off waveforms for gate resistances R1, R2, R3"
+    "altText": "(a) MOSFET switching circuit with inductive load and freewheeling diode; (b) vds turn-off waveforms for freewheeling resistances R1, R2, R3"
   },
   {
     "id": "ee2026_q29",
@@ -4961,7 +4961,7 @@
   {
     "id": "ee2026_q37",
     "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt3v5oZJG1mBozHjNdfUqyJIihOQwCGpTbZ84mt",
-    "altText": "Inverting op-amp circuit with 100 mV input, 5 kOhm input resistor, 100 kOhm feedback resistor, and finite open-loop gain A0 = 10^5"
+    "altText": "Inverting op-amp circuit with 100 mV input, 5 kOhm input resistor, 100 kOhm feedback resistor, and finite open-loop gain A0 = 105"
   },
   {
     "id": "ee2026_q38",
@@ -5031,7 +5031,7 @@
   {
     "id": "ee2026_q60",
     "url": "https://z09dgra413.ufs.sh/f/wvPY9Yi7gLt34QBuZrJjIMPTZ9RCABxkHD5aSXs3NKLzlWyo",
-    "altText": "Two-port T-network (5 Ohm, 10 Ohm, 4 Ohm) fed by 10 V source and terminated in load RL"
+    "altText": "Two-port pi-network (5 Ohm, 10 Ohm, 4 Ohm) fed by 10 V source and terminated in load RL"
   },
   {
     "id": "ee2026_q61",
