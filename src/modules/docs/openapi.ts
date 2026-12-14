@@ -11,6 +11,7 @@ import {
   syllabusQuery,
 } from '@/modules/content/content.schema';
 import { repeatsQuery, searchQuery, similarQuery } from '@/modules/search/search.schema';
+import { ExamInfoQuerySchema, ExamInfoSchema } from '@/modules/exam-info/exam-info.schema';
 
 type Json = Record<string, unknown>;
 
@@ -281,6 +282,17 @@ export const operations: Operation[] = [
     tag: 'Health',
     summary: 'Is the server up',
     data: z.toJSONSchema(Health) as Json,
+  },
+  {
+    method: 'get',
+    path: '/exam-info',
+    tag: 'App',
+    summary: 'Active GATE exam schedule, milestones, announcements, and official links',
+    description:
+      'Returns the verified schedule, important dates, announcements, and official links for the active GATE exam cycle (or `?year=2027`). Supports `ETag` / `If-None-Match`.',
+    query: ExamInfoQuerySchema,
+    data: z.toJSONSchema(ExamInfoSchema) as Json,
+    errors: [400, 404],
   },
   {
     method: 'get',

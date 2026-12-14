@@ -12,6 +12,7 @@ import { logger } from '@/config/logger';
 import { createAdminRouter } from '@/modules/admin/admin.routes';
 import { EmbedJob } from '@/modules/search/embed-job';
 import { createAppConfigRouter } from '@/modules/app-config/app-config.routes';
+import { createExamInfoRouter } from '@/modules/exam-info/exam-info.routes';
 import { ClientVersionStore } from '@/common/metrics/client-version-store';
 import { clientVersion } from '@/common/middlewares/client-version';
 import { createDocsRouter } from '@/modules/docs/docs.routes';
@@ -87,6 +88,7 @@ export function createApiRouter(
   );
   apiRouter.use(createContentRouter(lazyDb, { ...options, service: contentService }));
   apiRouter.use(createAppConfigRouter(lazyDb));
+  apiRouter.use(createExamInfoRouter());
   const resolvedAuthConfig: AuthConfig | null =
     options.authConfig !== undefined
       ? options.authConfig

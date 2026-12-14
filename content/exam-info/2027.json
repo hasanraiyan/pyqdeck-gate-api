@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "examYear": 2027,
+  "timezone": "Asia/Kolkata",
+  "organizer": "IIT Madras",
+  "officialSite": "https://gate2027.iitm.ac.in",
+  "scheduleStatus": "tentative",
+  "revision": "2026-12-15.1",
+  "verifiedAt": "2026-12-15T00:00:00.000Z",
+  "publishedAt": "2026-12-14T12:00:00.000Z",
+  "sources": [
+    "https://gate2027.iitm.ac.in/examination_schedule",
+    "https://gate2027.iitm.ac.in/important_dates",
+    "https://gate2027.iitm.ac.in/notifications"
+  ],
+  "slots": [
+    { "id": "2027-cs1", "paperCode": "CS", "sessionCode": "CS1", "startAt": "2027-02-06T04:00:00.000Z", "endAt": "2027-02-06T07:00:00.000Z" },
+    { "id": "2027-mt",  "paperCode": "MT", "sessionCode": "MT",  "startAt": "2027-02-06T04:00:00.000Z", "endAt": "2027-02-06T07:00:00.000Z" },
+    { "id": "2027-cs2", "paperCode": "CS", "sessionCode": "CS2", "startAt": "2027-02-06T09:00:00.000Z", "endAt": "2027-02-06T12:00:00.000Z" },
+    { "id": "2027-es",  "paperCode": "ES", "sessionCode": "ES",  "startAt": "2027-02-06T09:00:00.000Z", "endAt": "2027-02-06T12:00:00.000Z" },
+    { "id": "2027-cs3", "paperCode": "CS", "sessionCode": "CS3", "startAt": "2027-02-07T04:00:00.000Z", "endAt": "2027-02-07T07:00:00.000Z" },
+    { "id": "2027-gg",  "paperCode": "GG", "sessionCode": "GG",  "startAt": "2027-02-07T04:00:00.000Z", "endAt": "2027-02-07T07:00:00.000Z" },
+    { "id": "2027-ra",  "paperCode": "RA", "sessionCode": "RA",  "startAt": "2027-02-07T04:00:00.000Z", "endAt": "2027-02-07T07:00:00.000Z" },
+    { "id": "2027-ag",  "paperCode": "AG", "sessionCode": "AG",  "startAt": "2027-02-07T09:00:00.000Z", "endAt": "2027-02-07T12:00:00.000Z" },
+    { "id": "2027-bm",  "paperCode": "BM", "sessionCode": "BM",  "startAt": "2027-02-07T09:00:00.000Z", "endAt": "2027-02-07T12:00:00.000Z" },
+    { "id": "2027-ee",  "paperCode": "EE", "sessionCode": "EE",  "startAt": "2027-02-07T09:00:00.000Z", "endAt": "2027-02-07T12:00:00.000Z" },
+    { "id": "2027-ge",  "paperCode": "GE", "sessionCode": "GE",  "startAt": "2027-02-07T09:00:00.000Z", "endAt": "2027-02-07T12:00:00.000Z" },
+    { "id": "2027-mn",  "paperCode": "MN", "sessionCode": "MN",  "startAt": "2027-02-07T09:00:00.000Z", "endAt": "2027-02-07T12:00:00.000Z" },
+    { "id": "2027-xh",  "paperCode": "XH", "sessionCode": "XH",  "startAt": "2027-02-07T09:00:00.000Z", "endAt": "2027-02-07T12:00:00.000Z" },
+    { "id": "2027-ec1", "paperCode": "EC", "sessionCode": "EC1", "startAt": "2027-02-13T04:00:00.000Z", "endAt": "2027-02-13T07:00:00.000Z" },
+    { "id": "2027-st",  "paperCode": "ST", "sessionCode": "ST",  "startAt": "2027-02-13T04:00:00.000Z", "endAt": "2027-02-13T07:00:00.000Z" },
+    { "id": "2027-xe",  "paperCode": "XE", "sessionCode": "XE",  "startAt": "2027-02-13T04:00:00.000Z", "endAt": "2027-02-13T07:00:00.000Z" },
+    { "id": "2027-xl",  "paperCode": "XL", "sessionCode": "XL",  "startAt": "2027-02-13T04:00:00.000Z", "endAt": "2027-02-13T07:00:00.000Z" },
+    { "id": "2027-ec2", "paperCode": "EC", "sessionCode": "EC2", "startAt": "2027-02-13T09:00:00.000Z", "endAt": "2027-02-13T12:00:00.000Z" },
+    { "id": "2027-me",  "paperCode": "ME", "sessionCode": "ME",  "startAt": "2027-02-13T09:00:00.000Z", "endAt": "2027-02-13T12:00:00.000Z" },
+    { "id": "2027-ae",  "paperCode": "AE", "sessionCode": "AE",  "startAt": "2027-02-14T04:00:00.000Z", "endAt": "2027-02-14T07:00:00.000Z" },
+    { "id": "2027-ar",  "paperCode": "AR", "sessionCode": "AR",  "startAt": "2027-02-14T04:00:00.000Z", "endAt": "2027-02-14T07:00:00.000Z" },
+    { "id": "2027-da1", "paperCode": "DA", "sessionCode": "DA1", "startAt": "2027-02-14T04:00:00.000Z", "endAt": "2027-02-14T07:00:00.000Z" },
+    { "id": "2027-ey",  "paperCode": "EY", "sessionCode": "EY",  "startAt": "2027-02-14T04:00:00.000Z", "endAt": "2027-02-14T07:00:00.000Z" },
+    { "id": "2027-in",  "paperCode": "IN", "sessionCode": "IN",  "startAt": "2027-02-14T04:00:00.000Z", "endAt": "2027-02-14T07:00:00.000Z" },
+    { "id": "2027-pe",  "paperCode": "PE", "sessionCode": "PE",  "startAt": "2027-02-14T04:00:00.000Z", "endAt": "2027-02-14T07:00:00.000Z" },
+    { "id": "2027-ch",  "paperCode": "CH", "sessionCode": "CH",  "startAt": "2027-02-14T09:00:00.000Z", "endAt": "2027-02-14T12:00:00.000Z" },
+    { "id": "2027-da2", "paperCode": "DA", "sessionCode": "DA2", "startAt": "2027-02-14T09:00:00.000Z", "endAt": "2027-02-14T12:00:00.000Z" },
+    { "id": "2027-pi",  "paperCode": "PI", "sessionCode": "PI",  "startAt": "2027-02-14T09:00:00.000Z", "endAt": "2027-02-14T12:00:00.000Z" },
+    { "id": "2027-ce1", "paperCode": "CE", "sessionCode": "CE1", "startAt": "2027-02-20T04:00:00.000Z", "endAt": "2027-02-20T07:00:00.000Z" },
+    { "id": "2027-ce2", "paperCode": "CE", "sessionCode": "CE2", "startAt": "2027-02-20T09:00:00.000Z", "endAt": "2027-02-20T12:00:00.000Z" },
+    { "id": "2027-bt",  "paperCode": "BT", "sessionCode": "BT",  "startAt": "2027-02-21T04:00:00.000Z", "endAt": "2027-02-21T07:00:00.000Z" },
+    { "id": "2027-ma",  "paperCode": "MA", "sessionCode": "MA",  "startAt": "2027-02-21T04:00:00.000Z", "endAt": "2027-02-21T07:00:00.000Z" },
+    { "id": "2027-cy",  "paperCode": "CY", "sessionCode": "CY",  "startAt": "2027-02-21T09:00:00.000Z", "endAt": "2027-02-21T12:00:00.000Z" },
+    { "id": "2027-nm",  "paperCode": "NM", "sessionCode": "NM",  "startAt": "2027-02-21T09:00:00.000Z", "endAt": "2027-02-21T12:00:00.000Z" },
+    { "id": "2027-ph",  "paperCode": "PH", "sessionCode": "PH",  "startAt": "2027-02-21T09:00:00.000Z", "endAt": "2027-02-21T12:00:00.000Z" }
+  ],
+  "milestones": [
+    {
+      "id": "2027-city-allotment",
+      "title": "Exam city allotment",
+      "date": "2027-01-04T00:00:00.000Z",
+      "status": "scheduled",
+      "url": "https://gate2027.iitm.ac.in/important_dates"
+    },
+    {
+      "id": "2027-admit-card",
+      "title": "Admit card release",
+      "date": null,
+      "status": "tba",
+      "url": "https://goaps.iitm.ac.in/login"
+    },
+    {
+      "id": "2027-exams",
+      "title": "GATE 2027 examinations",
+      "date": "2027-02-06T00:00:00.000Z",
+      "status": "tentative",
+      "url": "https://gate2027.iitm.ac.in/examination_schedule"
+    },
+    {
+      "id": "2027-results",
+      "title": "GATE 2027 results",
+      "date": "2027-03-19T00:00:00.000Z",
+      "status": "scheduled",
+      "url": "https://gate2027.iitm.ac.in/important_dates"
+    }
+  ],
+  "announcements": [
+    {
+      "id": "2027-tentative-schedule",
+      "title": "Tentative paper-wise examination schedule published",
+      "publishedDate": "2026-12-14T00:00:00.000Z",
+      "url": "https://gate2027.iitm.ac.in/examination_schedule"
+    },
+    {
+      "id": "2027-mock-tests",
+      "title": "Official GATE 2027 mock test links live",
+      "publishedDate": "2026-11-26T00:00:00.000Z",
+      "url": "https://gate2027.iitm.ac.in/notifications"
+    }
+  ],
+  "officialLinks": [
+    {
+      "id": "schedule",
+      "label": "Examination schedule",
+      "url": "https://gate2027.iitm.ac.in/examination_schedule",
+      "iconKey": "schedule",
+      "showOnHome": true
+    },
+    {
+      "id": "important-dates",
+      "label": "Important dates",
+      "url": "https://gate2027.iitm.ac.in/important_dates",
+      "iconKey": "dates",
+      "showOnHome": true
+    },
+    {
+      "id": "goaps",
+      "label": "Application portal (GOAPS)",
+      "url": "https://goaps.iitm.ac.in/login",
+      "iconKey": "goaps",
+      "showOnHome": true
+    },
+    {
+      "id": "notifications",
+      "label": "Official notifications",
+      "url": "https://gate2027.iitm.ac.in/notifications",
+      "iconKey": "notifications",
+      "showOnHome": true
+    },
+    {
+      "id": "syllabus",
+      "label": "Test papers and syllabus",
+      "url": "https://gate2027.iitm.ac.in/exam_papers_and_syllabus",
+      "iconKey": "syllabus",
+      "showOnHome": true
+    },
+    {
+      "id": "pattern",
+      "label": "Question paper pattern",
+      "url": "https://gate2027.iitm.ac.in/question_paper_pattern",
+      "iconKey": "pattern",
+      "showOnHome": true
+    },
+    {
+      "id": "combinations",
+      "label": "Two-paper combinations",
+      "url": "https://gate2027.iitm.ac.in/two_paper_combinations",
+      "iconKey": "combinations",
+      "showOnHome": true
+    },
+    {
+      "id": "eligibility",
+      "label": "Eligibility criteria",
+      "url": "https://gate2027.iitm.ac.in/eligibility_criteria",
+      "iconKey": "eligibility",
+      "showOnHome": true
+    },
+    {
+      "id": "cutoff",
+      "label": "Previous year cut-off",
+      "url": "https://gate2026.iitg.ac.in/cut-off.html",
+      "iconKey": "cutoff",
+      "showOnHome": true
+    },
+    {
+      "id": "downloads",
+      "label": "Downloads",
+      "url": "https://gate2027.iitm.ac.in/download",
+      "iconKey": "downloads",
+      "showOnHome": true
+    },
+    {
+      "id": "faqs",
+      "label": "FAQs",
+      "url": "https://gate2027.iitm.ac.in/faqs",
+      "iconKey": "faq",
+      "showOnHome": true
+    },
+    {
+      "id": "helpdesk",
+      "label": "Contact and helpdesk",
+      "url": "https://gate2027.iitm.ac.in/contact_us",
+      "iconKey": "helpdesk",
+      "showOnHome": true
+    }
+  ]
+}
