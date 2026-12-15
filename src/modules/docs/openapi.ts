@@ -31,6 +31,19 @@ named(
   z.object({
     paperCode: z.string(),
     subjects: z.record(z.string(), z.string()),
+    topics: z
+      .record(
+        z.string(),
+        z.object({
+          name: z.string(),
+          subjectId: z.string(),
+          q1: z.number().int(),
+          q2: z.number().int(),
+          otherQ: z.number().int(),
+          marks: z.number(),
+        }),
+      )
+      .optional(),
     editions: z.array(
       z.object({
         editionId: z.string(),

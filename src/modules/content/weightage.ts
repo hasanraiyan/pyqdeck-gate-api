@@ -5,6 +5,7 @@ export interface WeightageRow {
   type: string;
   marks: number;
   subjects: Record<string, string>;
+  topics?: Record<string, { name: string; subjectId: string }>;
 }
 
 type Scores = Record<string, number>;
@@ -12,6 +13,10 @@ type Types = Record<string, { questions: number; marks: number }>;
 type SubjectBreakdown = Record<
   string,
   { q1: number; q2: number; otherQ: number; marks: number }
+>;
+type TopicBreakdown = Record<
+  string,
+  { name: string; subjectId: string; q1: number; q2: number; otherQ: number; marks: number }
 >;
 
 function add(scores: Scores, id: string, marks: number) {
@@ -36,6 +41,7 @@ export function weightage(
     byEdition.set(row.editionId, list);
   }
   const subjects = new Map<string, string>();
+  const topics: TopicBreakdown = Object.create(null);
   const years = new Map<number, { year: number; papers: number; subjectMarks: Scores }>();
   const papers = [];
   for (const e of editions) {
@@ -65,6 +71,24 @@ export function weightage(
         else sb.otherQ++;
         sb.marks += share;
       }
+      const topicEntries = Object.entries(q.topics ?? {});
+      if (topicEntries.length) {
+        const topicShare = q.marks / topicEntries.length;
+        for (const [tid, tinfo] of topicEntries) {
+          const tb = (topics[tid] ??= {
+            name: tinfo.name,
+            subjectId: tinfo.subjectId,
+            q1: 0,
+            q2: 0,
+            otherQ: 0,
+            marks: 0,
+          });
+          if (Math.abs(q.marks - 1) < 1e-6) tb.q1++;
+          else if (Math.abs(q.marks - 2) < 1e-6) tb.q2++;
+          else tb.otherQ++;
+          tb.marks += topicShare;
+        }
+      }
     }
     papers.push({
       editionId: e.id,
@@ -87,5 +111,11 @@ export function weightage(
   for (const y of timeline) {
     for (const id of subjects.keys()) y.subjectMarks[id] = (y.subjectMarks[id] ?? 0) / y.papers;
   }
-  return { paperCode, subjects: Object.fromEntries(subjects), editions: papers, years: timeline };
+  return {
+    paperCode,
+    subjects: Object.fromEntries(subjects),
+    topics,
+    editions: papers,
+    years: timeline,
+  };
 }

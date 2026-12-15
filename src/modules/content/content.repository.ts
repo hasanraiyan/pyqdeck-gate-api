@@ -165,7 +165,8 @@ export class ContentRepository {
   async weightageRows(paperCode: string): Promise<WeightageRow[]> {
     const { rows } = await this.db.query<WeightageRow>(
       `select q.edition_id as "editionId", q.type, q.marks::float8 as marks,
-              coalesce(jsonb_object_agg(s.id,s.name) filter (where s.id is not null), '{}'::jsonb) as subjects
+              coalesce(jsonb_object_agg(s.id,s.name) filter (where s.id is not null), '{}'::jsonb) as subjects,
+              coalesce(jsonb_object_agg(t.id, jsonb_build_object('name', t.name, 'subjectId', t.subject_id)) filter (where t.id is not null), '{}'::jsonb) as topics
          from questions q
          join editions e on e.id=q.edition_id
          left join question_topics qt on qt.question_id=q.id
