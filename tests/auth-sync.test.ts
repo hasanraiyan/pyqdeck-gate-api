@@ -453,4 +453,161 @@ describe('Website-free Google auth & progress sync', () => {
       await pg.close();
     }
   });
+
+  it('syncs late-arriving offline attempts with opt-in attemptCursor while keeping legacy pull unchanged', { timeout: 60_000 }, async () => {
+    const { pg, db } = await seededDb();
+    try {
+      const app = createApp({
+        db,
+        authConfig: makeAuthConfig(),
+        googleVerifier: makeFakeVerifier(),
+      });
+
+      const chRes = await request(app).post('/api/v1/auth/challenge').send({ client: 'android' });
+      expect(chRes.status).toBe(200);
+      const loginRes = await request(app)
+        .post('/api/v1/auth/google')
+        .send({
+          client: 'android',
+          id_token: `sub-cursor-1|${chRes.body.data.nonce}|cursor@example.com`,
+          device_label: 'Device B',
+        });
+      expect(loginRes.status).toBe(200);
+      const token = loginRes.body.data.access_token as string;
+
+      // Device B syncs at 10:00 before Device A's 09:00 offline attempt is pushed.
+      const pullAt10 = await request(app)
+        .get('/api/v1/sync/pull?attemptCursor=0')
+        .set('Authorization', `Bearer ${token}`);
+      expect(pullAt10.status).toBe(200);
+      expect(pullAt10.body.data.attempts).toEqual([]);
+      expect(pullAt10.body.data.attemptCursor).toBe(0);
+      expect(pullAt10.body.data.attemptsHasMore).toBe(false);
+      const t10 = pullAt10.body.data.serverTime as string;
+
+      // Device A comes online at 11:00 and pushes its 09:00 offline attempt.
+      const t09 = new Date(Date.parse(t10) - 60 * 60 * 1000).toISOString();
+      const pushA = await request(app)
+        .post('/api/v1/sync/push')
+        .set('Authorization', `Bearer ${token}`)
+        .send({
+          attempts: [
+            {
+              clientAttemptId: 'att-offline-0900',
+              questionId: 'CS-2025-1',
+              paperCode: 'CS',
+              responseJson: '{"choice":1}',
+              correct: false,
+              createdAt: t09,
+            },
+          ],
+        });
+      expect(pushA.status).toBe(200);
+
+      // Legacy pull with since=t10 misses the 09:00 attempt and has no cursor fields.
+      const legacyPull = await request(app)
+        .get(`/api/v1/sync/pull?since=${encodeURIComponent(t10)}`)
+        .set('Authorization', `Bearer ${token}`);
+      expect(legacyPull.status).toBe(200);
+      expect(legacyPull.body.data.attempts).toEqual([]);
+      expect(legacyPull.body.data).not.toHaveProperty('attemptCursor');
+      expect(legacyPull.body.data).not.toHaveProperty('attemptsHasMore');
+
+      // Opt-in cursor pull with since=t10&attemptCursor=0 receives the 09:00 attempt once.
+      const cursorPull1 = await request(app)
+        .get(`/api/v1/sync/pull?since=${encodeURIComponent(t10)}&attemptCursor=0`)
+        .set('Authorization', `Bearer ${token}`);
+      expect(cursorPull1.status).toBe(200);
+      expect(cursorPull1.body.data.attempts).toHaveLength(1);
+      expect(cursorPull1.body.data.attempts[0].clientAttemptId).toBe('att-offline-0900');
+      expect(cursorPull1.body.data.attempts[0].createdAt).toBe(t09);
+      expect(cursorPull1.body.data.attemptCursor).toBe(1);
+      expect(cursorPull1.body.data.attemptsHasMore).toBe(false);
+
+      // Idempotent retry of the same attempt does not advance the cursor or duplicate rows.
+      const retryPush = await request(app)
+        .post('/api/v1/sync/push')
+        .set('Authorization', `Bearer ${token}`)
+        .send({
+          attempts: [
+            {
+              clientAttemptId: 'att-offline-0900',
+              questionId: 'CS-2025-1',
+              paperCode: 'CS',
+              responseJson: '{"choice":1}',
+              correct: false,
+              createdAt: t09,
+            },
+          ],
+        });
+      expect(retryPush.status).toBe(200);
+
+      const cursorPullAfterRetry = await request(app)
+        .get('/api/v1/sync/pull?attemptCursor=1')
+        .set('Authorization', `Bearer ${token}`);
+      expect(cursorPullAfterRetry.status).toBe(200);
+      expect(cursorPullAfterRetry.body.data.attempts).toEqual([]);
+      expect(cursorPullAfterRetry.body.data.attemptCursor).toBe(1);
+
+      // Concurrent pushes serialize cleanly and paginate via attemptLimit.
+      const [p1, p2] = await Promise.all([
+        request(app)
+          .post('/api/v1/sync/push')
+          .set('Authorization', `Bearer ${token}`)
+          .send({
+            attempts: [
+              {
+                clientAttemptId: 'att-concurrent-1',
+                questionId: 'CS-2025-2',
+                paperCode: 'CS',
+                responseJson: '{"choice":0}',
+                correct: true,
+                createdAt: t10,
+              },
+            ],
+          }),
+        request(app)
+          .post('/api/v1/sync/push')
+          .set('Authorization', `Bearer ${token}`)
+          .send({
+            attempts: [
+              {
+                clientAttemptId: 'att-concurrent-2',
+                questionId: 'CS-2025-3',
+                paperCode: 'CS',
+                responseJson: '{"choice":2}',
+                correct: true,
+                createdAt: t10,
+              },
+            ],
+          }),
+      ]);
+      expect(p1.status).toBe(200);
+      expect(p2.status).toBe(200);
+
+      const page1 = await request(app)
+        .get('/api/v1/sync/pull?attemptCursor=1&attemptLimit=1')
+        .set('Authorization', `Bearer ${token}`);
+      expect(page1.status).toBe(200);
+      expect(page1.body.data.attempts).toHaveLength(1);
+      expect(page1.body.data.attemptCursor).toBe(2);
+      expect(page1.body.data.attemptsHasMore).toBe(true);
+
+      const page2 = await request(app)
+        .get('/api/v1/sync/pull?attemptCursor=2&attemptLimit=1')
+        .set('Authorization', `Bearer ${token}`);
+      expect(page2.status).toBe(200);
+      expect(page2.body.data.attempts).toHaveLength(1);
+      expect(page2.body.data.attemptCursor).toBe(3);
+      expect(page2.body.data.attemptsHasMore).toBe(false);
+
+      const seenIds = new Set([
+        page1.body.data.attempts[0].clientAttemptId,
+        page2.body.data.attempts[0].clientAttemptId,
+      ]);
+      expect(seenIds).toEqual(new Set(['att-concurrent-1', 'att-concurrent-2']));
+    } finally {
+      await pg.close();
+    }
+  });
 });

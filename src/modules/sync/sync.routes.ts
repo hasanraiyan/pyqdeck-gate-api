@@ -4,7 +4,7 @@ import { validate } from '@/common/middlewares/validate';
 import type { Db } from '@/db/db';
 import { getPrincipal, requireAuth } from '@/modules/auth/auth.middleware';
 import type { AuthService } from '@/modules/auth/auth.service';
-import { pullQuerySchema, pushBodySchema, type PushBody } from '@/modules/sync/sync.schema';
+import { pullQuerySchema, pushBodySchema, type PullQuery, type PushBody } from '@/modules/sync/sync.schema';
 import { SyncService } from '@/modules/sync/sync.service';
 
 export function createSyncRouter(
@@ -25,8 +25,11 @@ export function createSyncRouter(
     validate({ query: pullQuerySchema }),
     async (_req, res) => {
       const principal = getPrincipal(res);
-      const { since } = res.locals.validated.query as { since?: string };
-      const snapshot = await syncService.pull(db, principal.user.id, since);
+      const { since, attemptCursor, attemptLimit } = res.locals.validated.query as PullQuery;
+      const snapshot = await syncService.pull(db, principal.user.id, since, {
+        attemptCursor,
+        attemptLimit,
+      });
       return ok(res, snapshot);
     },
   );

@@ -12,6 +12,7 @@ import {
 } from '@/modules/content/content.schema';
 import { repeatsQuery, searchQuery, similarQuery } from '@/modules/search/search.schema';
 import { ExamInfoQuerySchema, ExamInfoSchema } from '@/modules/exam-info/exam-info.schema';
+import { pullQuerySchema } from '@/modules/sync/sync.schema';
 
 type Json = Record<string, unknown>;
 
@@ -748,6 +749,7 @@ export const operations: Operation[] = [
     path: '/sync/pull',
     tag: 'Sync',
     summary: 'Pull cloud study progress snapshot or delta',
+    query: pullQuerySchema,
     errors: [400, 401, 503],
     data: { type: 'object', additionalProperties: true },
   },

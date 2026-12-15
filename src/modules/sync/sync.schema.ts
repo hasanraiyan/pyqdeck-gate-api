@@ -2,9 +2,24 @@ import { z } from 'zod';
 
 const isoTimestamp = z.string().datetime({ offset: true });
 
+const nonNegativeIntQuery = z
+  .string()
+  .regex(/^\d{1,15}$/, 'Must be a non-negative integer')
+  .transform((v) => Number(v));
+
+const positiveLimitQuery = z
+  .string()
+  .regex(/^\d{1,4}$/, 'Must be a positive integer')
+  .transform((v) => Number(v))
+  .refine((v) => v >= 1 && v <= 1000, 'Must be between 1 and 1000');
+
 export const pullQuerySchema = z.object({
   since: isoTimestamp.optional(),
+  attemptCursor: nonNegativeIntQuery.optional(),
+  attemptLimit: positiveLimitQuery.optional(),
 });
+
+export type PullQuery = z.infer<typeof pullQuerySchema>;
 
 export const bookmarkSyncSchema = z.object({
   questionId: z.string().min(1).max(200),

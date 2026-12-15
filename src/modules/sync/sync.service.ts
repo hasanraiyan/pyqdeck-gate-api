@@ -1,10 +1,18 @@
 import type { Db } from '@/db/db';
 import type { PushBody } from '@/modules/sync/sync.schema';
 
+export interface PullOptions {
+  attemptCursor?: number;
+  attemptLimit?: number;
+}
+
 export class SyncService {
-  async pull(db: Db, userId: string, since?: string) {
+  async pull(db: Db, userId: string, since?: string, options?: PullOptions) {
     const serverTime = new Date().toISOString();
     const sinceDate = since ? new Date(since) : null;
+    const useAttemptCursor = options?.attemptCursor !== undefined;
+    const attemptCursor = options?.attemptCursor ?? 0;
+    const attemptLimit = options?.attemptLimit ?? 500;
 
     const [
       bookmarks,
@@ -61,15 +69,25 @@ export class SyncService {
         response_json: string;
         correct: boolean | null;
         created_at: Date;
+        sync_seq?: string;
       }>(
-        sinceDate
-          ? `SELECT client_attempt_id, question_id, paper_code, response_json, correct, created_at
-             FROM user_attempts WHERE user_id = $1 AND created_at > $2
-             ORDER BY created_at ASC`
-          : `SELECT client_attempt_id, question_id, paper_code, response_json, correct, created_at
-             FROM user_attempts WHERE user_id = $1
-             ORDER BY created_at ASC`,
-        sinceDate ? [userId, sinceDate] : [userId],
+        useAttemptCursor
+          ? `SELECT client_attempt_id, question_id, paper_code, response_json, correct, created_at, sync_seq
+             FROM user_attempts WHERE user_id = $1 AND sync_seq > $2
+             ORDER BY sync_seq ASC
+             LIMIT $3`
+          : sinceDate
+            ? `SELECT client_attempt_id, question_id, paper_code, response_json, correct, created_at
+               FROM user_attempts WHERE user_id = $1 AND created_at > $2
+               ORDER BY created_at ASC`
+            : `SELECT client_attempt_id, question_id, paper_code, response_json, correct, created_at
+               FROM user_attempts WHERE user_id = $1
+               ORDER BY created_at ASC`,
+        useAttemptCursor
+          ? [userId, attemptCursor, attemptLimit + 1]
+          : sinceDate
+            ? [userId, sinceDate]
+            : [userId],
       ),
       db.query<{
         id: string;
@@ -122,8 +140,22 @@ export class SyncService {
       ),
     ]);
 
+    const attemptsHasMore = useAttemptCursor && attempts.rows.length > attemptLimit;
+    const attemptRows = useAttemptCursor ? attempts.rows.slice(0, attemptLimit) : attempts.rows;
+    const nextAttemptCursor = useAttemptCursor
+      ? attemptRows.length > 0
+        ? Number(attemptRows[attemptRows.length - 1]!.sync_seq)
+        : attemptCursor
+      : undefined;
+
     return {
       serverTime,
+      ...(useAttemptCursor
+        ? {
+            attemptCursor: nextAttemptCursor,
+            attemptsHasMore,
+          }
+        : {}),
       bookmarks: bookmarks.rows.map((r) => ({
         questionId: r.question_id,
         createdAt: new Date(r.created_at).toISOString(),
@@ -142,7 +174,7 @@ export class SyncService {
         covered: r.covered,
         updatedAt: new Date(r.updated_at).toISOString(),
       })),
-      attempts: attempts.rows.map((r) => ({
+      attempts: attemptRows.map((r) => ({
         clientAttemptId: r.client_attempt_id,
         questionId: r.question_id,
         paperCode: r.paper_code,
@@ -221,20 +253,45 @@ export class SyncService {
         );
       }
 
-      for (const a of body.attempts) {
+      if (body.attempts.length > 0) {
         await tx.query(
-          `INSERT INTO user_attempts (user_id, client_attempt_id, question_id, paper_code, response_json, correct, created_at)
-           VALUES ($1, $2, $3, $4, $5, $6, $7)
-           ON CONFLICT (user_id, client_attempt_id) DO NOTHING`,
-          [
-            userId,
-            a.clientAttemptId,
-            a.questionId,
-            a.paperCode,
-            a.responseJson,
-            a.correct ?? null,
-            a.createdAt,
-          ],
+          `INSERT INTO user_sync_cursors (user_id, last_attempt_seq)
+           VALUES ($1, 0)
+           ON CONFLICT (user_id) DO NOTHING`,
+          [userId],
+        );
+        const cursorRes = await tx.query<{ last_attempt_seq: string }>(
+          `SELECT last_attempt_seq FROM user_sync_cursors WHERE user_id = $1 FOR UPDATE`,
+          [userId],
+        );
+        let nextSeq = Number(cursorRes.rows[0]!.last_attempt_seq) + 1;
+
+        for (const a of body.attempts) {
+          const insRes = await tx.query<{ client_attempt_id: string }>(
+            `INSERT INTO user_attempts
+               (user_id, client_attempt_id, question_id, paper_code, response_json, correct, created_at, sync_seq)
+             VALUES ($1, $2, $3, $4, $5, $6, $7, $8)
+             ON CONFLICT (user_id, client_attempt_id) DO NOTHING
+             RETURNING client_attempt_id`,
+            [
+              userId,
+              a.clientAttemptId,
+              a.questionId,
+              a.paperCode,
+              a.responseJson,
+              a.correct ?? null,
+              a.createdAt,
+              nextSeq,
+            ],
+          );
+          if (insRes.rows.length > 0) {
+            nextSeq += 1;
+          }
+        }
+
+        await tx.query(
+          `UPDATE user_sync_cursors SET last_attempt_seq = $2 WHERE user_id = $1`,
+          [userId, nextSeq - 1],
         );
       }
 
