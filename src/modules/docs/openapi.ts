@@ -35,7 +35,19 @@ named(
       z.object({
         editionId: z.string(),
         year: z.number().int(),
+        session: z.string().nullable().optional(),
         subjectMarks,
+        subjectBreakdown: z
+          .record(
+            z.string(),
+            z.object({
+              q1: z.number().int(),
+              q2: z.number().int(),
+              otherQ: z.number().int(),
+              marks: z.number(),
+            }),
+          )
+          .optional(),
         types: z.record(z.string(), z.object({ questions: z.number().int(), marks: z.number() })),
       }),
     ),

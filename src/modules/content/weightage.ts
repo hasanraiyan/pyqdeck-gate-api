@@ -9,6 +9,10 @@ export interface WeightageRow {
 
 type Scores = Record<string, number>;
 type Types = Record<string, { questions: number; marks: number }>;
+type SubjectBreakdown = Record<
+  string,
+  { q1: number; q2: number; otherQ: number; marks: number }
+>;
 
 function add(scores: Scores, id: string, marks: number) {
   scores[id] = (scores[id] ?? 0) + marks;
@@ -20,7 +24,9 @@ function add(scores: Scores, id: string, marks: number) {
  */
 export function weightage(
   paperCode: string,
-  editions: Pick<EditionRow, 'id' | 'year' | 'totalQuestions' | 'totalMarks'>[],
+  editions: (Pick<EditionRow, 'id' | 'year' | 'totalQuestions' | 'totalMarks'> & {
+    session?: string | null;
+  })[],
   rows: WeightageRow[],
 ) {
   const byEdition = new Map<string, WeightageRow[]>();
@@ -42,6 +48,7 @@ export function weightage(
       continue;
     const types: Types = Object.create(null);
     const subjectMarks: Scores = Object.create(null);
+    const subjectBreakdown: SubjectBreakdown = Object.create(null);
     for (const q of questions) {
       const group = (types[q.type] ??= { questions: 0, marks: 0 });
       group.questions++;
@@ -50,10 +57,23 @@ export function weightage(
       if (!entries.length) entries.push(['_other', 'Unclassified']);
       for (const [id, name] of entries) {
         subjects.set(id, name);
-        add(subjectMarks, id, q.marks / entries.length);
+        const share = q.marks / entries.length;
+        add(subjectMarks, id, share);
+        const sb = (subjectBreakdown[id] ??= { q1: 0, q2: 0, otherQ: 0, marks: 0 });
+        if (Math.abs(q.marks - 1) < 1e-6) sb.q1++;
+        else if (Math.abs(q.marks - 2) < 1e-6) sb.q2++;
+        else sb.otherQ++;
+        sb.marks += share;
       }
     }
-    papers.push({ editionId: e.id, year: e.year, types, subjectMarks });
+    papers.push({
+      editionId: e.id,
+      year: e.year,
+      session: e.session ?? null,
+      types,
+      subjectMarks,
+      subjectBreakdown,
+    });
     const annual = years.get(e.year) ?? {
       year: e.year,
       papers: 0,
