@@ -8,6 +8,7 @@ import {
   type AssetRow,
   type DocumentRow,
   type EditionRow,
+  type EditionTypeRow,
   type QuestionFilter,
   type QuestionRow,
   type SyllabusTree,
@@ -23,7 +24,44 @@ const documentJson = (d: DocumentRow) => ({
   ...(d.sourcePageUrl ? { sourcePageUrl: d.sourcePageUrl } : {}),
 });
 
-const editionJson = (e: EditionRow) => ({
+type TypeTotals = Record<string, { questions: number; marks: number }>;
+
+function completeTypeTotals(
+  e: Pick<EditionRow, 'totalQuestions' | 'totalMarks'>,
+  rows: { type: string; questions: number; marks: number }[],
+): TypeTotals | undefined {
+  if (!rows.length) return undefined;
+  let totalQ = 0;
+  let totalM = 0;
+  const totals: TypeTotals = Object.create(null);
+  for (const r of rows) {
+    totalQ += r.questions;
+    totalM += r.marks;
+    totals[r.type] = { questions: r.questions, marks: r.marks };
+  }
+  if (totalQ !== e.totalQuestions || Math.abs(totalM - e.totalMarks) > 1e-6) return undefined;
+  return totals;
+}
+
+function groupTypeTotals(
+  editions: EditionRow[],
+  rows: EditionTypeRow[],
+): Map<string, TypeTotals> {
+  const byEdition = new Map<string, EditionTypeRow[]>();
+  for (const r of rows) {
+    const list = byEdition.get(r.editionId) ?? [];
+    list.push(r);
+    byEdition.set(r.editionId, list);
+  }
+  const out = new Map<string, TypeTotals>();
+  for (const e of editions) {
+    const totals = completeTypeTotals(e, byEdition.get(e.id) ?? []);
+    if (totals) out.set(e.id, totals);
+  }
+  return out;
+}
+
+const editionJson = (e: EditionRow, typeTotals?: TypeTotals) => ({
   id: e.id,
   paperCode: e.paperCode,
   year: e.year,
@@ -33,6 +71,7 @@ const editionJson = (e: EditionRow) => ({
   totalQuestions: e.totalQuestions,
   totalMarks: e.totalMarks,
   markingScheme: e.markingScheme,
+  ...(typeTotals ? { typeTotals } : {}),
 });
 
 const versionJson = (v: VersionRow, doc?: DocumentRow) => ({
@@ -137,8 +176,16 @@ export class ContentService {
       ]);
       if (!edition) throw AppError.notFound('Edition not found');
       const questions = rows.map(questionJson);
+      const grouped = new Map<string, { type: string; questions: number; marks: number }>();
+      for (const q of rows) {
+        const entry = grouped.get(q.type) ?? { type: q.type, questions: 0, marks: 0 };
+        entry.questions++;
+        entry.marks += q.marks;
+        grouped.set(q.type, entry);
+      }
+      const typeTotals = completeTypeTotals(edition, [...grouped.values()]);
       return {
-        edition: editionJson(edition),
+        edition: editionJson(edition, typeTotals),
         documents: documents.map(documentJson),
         questions,
         assets: await this.assetsOf(questions),
@@ -192,12 +239,16 @@ export class ContentService {
 
   editions(paperCode: string) {
     return this.cached(`editions:${paperCode}`, async () => {
-      const rows = await this.repo.editions(paperCode);
+      const [rows, typeRows] = await Promise.all([
+        this.repo.editions(paperCode),
+        this.repo.editionTypeTotals({ paperCode }),
+      ]);
       // The common case is one query; only an empty answer needs to tell "no editions" from "no paper".
       if (rows.length === 0 && !(await this.repo.paperExists(paperCode))) {
         throw AppError.notFound('Paper not found');
       }
-      return rows.map(editionJson);
+      const byEdition = groupTypeTotals(rows, typeRows);
+      return rows.map((e) => editionJson(e, byEdition.get(e.id)));
     });
   }
 
@@ -210,9 +261,12 @@ export class ContentService {
 
   edition(id: string) {
     return this.cached(`edition:${id}`, async () => {
-      const edition = await this.repo.edition(id);
+      const [edition, typeRows] = await Promise.all([
+        this.repo.edition(id),
+        this.repo.editionTypeTotals({ editionId: id }),
+      ]);
       if (!edition) throw AppError.notFound('Edition not found');
-      return editionJson(edition);
+      return editionJson(edition, completeTypeTotals(edition, typeRows));
     });
   }
 

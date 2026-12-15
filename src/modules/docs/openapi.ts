@@ -54,6 +54,9 @@ named(
     totalQuestions: z.number().int(),
     totalMarks: z.number(),
     markingScheme: z.unknown(),
+    typeTotals: z
+      .record(z.string(), z.object({ questions: z.number().int(), marks: z.number() }))
+      .optional(),
   }),
 );
 named(

@@ -1,6 +1,13 @@
 import type { Db } from '@/db/db';
 import type { WeightageRow } from './weightage';
 
+export interface EditionTypeRow {
+  editionId: string;
+  type: string;
+  questions: number;
+  marks: number;
+}
+
 export interface PaperRow {
   id: string;
   code: string;
@@ -186,6 +193,27 @@ export class ContentRepository {
       [id],
     );
     return rows[0];
+  }
+
+  async editionTypeTotals(filter: {
+    paperCode?: string;
+    editionId?: string;
+  }): Promise<EditionTypeRow[]> {
+    const byPaper = filter.paperCode !== undefined;
+    const param = byPaper ? filter.paperCode : filter.editionId;
+    if (!param) return [];
+    const { rows } = await this.db.query<EditionTypeRow>(
+      `select q.edition_id as "editionId", q.type,
+              count(*)::int as questions,
+              sum(q.marks)::float8 as marks
+         from questions q
+         join editions e on e.id = q.edition_id
+        where q.status = 'published'
+          and ${byPaper ? 'e.paper_code = $1' : 'q.edition_id = $1'}
+        group by q.edition_id, q.type`,
+      [param],
+    );
+    return rows;
   }
 
   async versions(paperCode: string): Promise<VersionRow[]> {
