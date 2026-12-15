@@ -128,6 +128,9 @@ export function createContentRouter(
   });
 
   router.get('/papers', async (_req, res) => ok(res, await service.papers()));
+  router.get('/papers/:code/weightage', validate({ params: codeParam }), async (_req, res) =>
+    ok(res, await service.weightage(checked(res).params.code!)),
+  );
   router.get('/papers/:code', validate({ params: codeParam }), async (_req, res) =>
     ok(res, await service.editions(checked(res).params.code!)),
   );

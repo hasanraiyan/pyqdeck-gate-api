@@ -24,6 +24,23 @@ const named = <T extends z.ZodType>(id: string, schema: T): T => {
 };
 
 named('Paper', z.object({ id: z.string(), code: z.string(), name: z.string() }));
+const subjectMarks = z.record(z.string(), z.number());
+named(
+  'PaperWeightage',
+  z.object({
+    paperCode: z.string(),
+    subjects: z.record(z.string(), z.string()),
+    editions: z.array(
+      z.object({
+        editionId: z.string(),
+        year: z.number().int(),
+        subjectMarks,
+        types: z.record(z.string(), z.object({ questions: z.number().int(), marks: z.number() })),
+      }),
+    ),
+    years: z.array(z.object({ year: z.number().int(), papers: z.number().int(), subjectMarks })),
+  }),
+);
 named(
   'Edition',
   z.object({
@@ -328,6 +345,17 @@ export const operations: Operation[] = [
     summary: 'Editions (years and sessions) of a paper',
     params: codeParam,
     data: list('Edition'),
+    errors: [404],
+  },
+  {
+    method: 'get',
+    path: '/papers/{code}/weightage',
+    tag: 'Content',
+    summary: 'Question types and historical subject marks by paper',
+    description:
+      'Complete published editions only. A question is split equally across distinct subjects. Each year averages its available editions. Missing years are omitted. No answers.',
+    params: codeParam,
+    data: ref('PaperWeightage'),
     errors: [404],
   },
   {

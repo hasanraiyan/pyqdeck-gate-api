@@ -39,6 +39,21 @@ describe('papers and editions', () => {
     expect(res.body.data.map((e: Json) => e.year)).toEqual([2026, 2025]);
   });
 
+  it('reports published marks without question or answer content', async () => {
+    const res = await get('/papers/CS/weightage');
+    expect(res.status).toBe(200);
+    expect(res.headers['x-content-version']).toBeTruthy();
+    expect(res.body.data.years.map((row: Json) => row.year)).toEqual([2025, 2026]);
+    const edition = res.body.data.editions.find((e: Json) => e.editionId === 'ed_cs_2025');
+    const types: { marks: number; questions: number }[] = Object.values(edition.types);
+    expect(types.reduce((n, t) => n + t.questions, 0)).toBe(10);
+    expect(
+      (Object.values(edition.subjectMarks) as number[]).reduce((n, v) => n + v, 0),
+    ).toBeCloseTo(types.reduce((n, t) => n + t.marks, 0));
+    expect(JSON.stringify(res.body)).not.toMatch(/"answer"|"correctOptions"|"content"|"solution"/);
+    expect((await get('/papers/XX/weightage')).status).toBe(404);
+  });
+
   it('returns an edition with its marking scheme', async () => {
     const res = await get('/editions/ed_cs_2025');
     expect(res.body.data).toMatchObject({

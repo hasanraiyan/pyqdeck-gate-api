@@ -1,4 +1,5 @@
 import type { Db } from '@/db/db';
+import type { WeightageRow } from './weightage';
 
 export interface PaperRow {
   id: string;
@@ -152,6 +153,22 @@ export class ContentRepository {
       [code],
     );
     return rows[0];
+  }
+
+  async weightageRows(paperCode: string): Promise<WeightageRow[]> {
+    const { rows } = await this.db.query<WeightageRow>(
+      `select q.edition_id as "editionId", q.type, q.marks::float8 as marks,
+              coalesce(jsonb_object_agg(s.id,s.name) filter (where s.id is not null), '{}'::jsonb) as subjects
+         from questions q
+         join editions e on e.id=q.edition_id
+         left join question_topics qt on qt.question_id=q.id
+         left join topics t on t.id=qt.topic_id
+         left join subjects s on s.id=t.subject_id
+        where q.status='published' and e.paper_code=$1
+        group by q.id order by q.edition_id,q.original_number`,
+      [paperCode],
+    );
+    return rows;
   }
 
   async editions(paperCode: string): Promise<EditionRow[]> {

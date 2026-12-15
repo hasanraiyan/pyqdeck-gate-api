@@ -1,4 +1,5 @@
 import { createHash } from 'node:crypto';
+import { weightage } from './weightage';
 import { AppError } from '@/common/errors/app-error';
 import { makeCached } from '@/modules/search/cache';
 import {
@@ -197,6 +198,13 @@ export class ContentService {
         throw AppError.notFound('Paper not found');
       }
       return rows.map(editionJson);
+    });
+  }
+
+  weightage(code: string) {
+    return this.cached(`weightage:${code}`, async () => {
+      const editions = await this.editions(code);
+      return weightage(code, editions, await this.repo.weightageRows(code));
     });
   }
 
