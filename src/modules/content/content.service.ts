@@ -176,16 +176,8 @@ export class ContentService {
       ]);
       if (!edition) throw AppError.notFound('Edition not found');
       const questions = rows.map(questionJson);
-      const grouped = new Map<string, { type: string; questions: number; marks: number }>();
-      for (const q of rows) {
-        const entry = grouped.get(q.type) ?? { type: q.type, questions: 0, marks: 0 };
-        entry.questions++;
-        entry.marks += q.marks;
-        grouped.set(q.type, entry);
-      }
-      const typeTotals = completeTypeTotals(edition, [...grouped.values()]);
       return {
-        edition: editionJson(edition, typeTotals),
+        edition: editionJson(edition),
         documents: documents.map(documentJson),
         questions,
         assets: await this.assetsOf(questions),
@@ -237,16 +229,18 @@ export class ContentService {
     return this.cached('papers', () => this.repo.papers());
   }
 
-  editions(paperCode: string) {
-    return this.cached(`editions:${paperCode}`, async () => {
+  editions(paperCode: string, includeBreakdown = false) {
+    const key = includeBreakdown ? `editions:breakdown:${paperCode}` : `editions:${paperCode}`;
+    return this.cached(key, async () => {
       const [rows, typeRows] = await Promise.all([
         this.repo.editions(paperCode),
-        this.repo.editionTypeTotals({ paperCode }),
+        includeBreakdown ? this.repo.editionTypeTotals({ paperCode }) : Promise.resolve([]),
       ]);
       // The common case is one query; only an empty answer needs to tell "no editions" from "no paper".
       if (rows.length === 0 && !(await this.repo.paperExists(paperCode))) {
         throw AppError.notFound('Paper not found');
       }
+      if (!includeBreakdown) return rows.map((e) => editionJson(e));
       const byEdition = groupTypeTotals(rows, typeRows);
       return rows.map((e) => editionJson(e, byEdition.get(e.id)));
     });
@@ -259,14 +253,18 @@ export class ContentService {
     });
   }
 
-  edition(id: string) {
-    return this.cached(`edition:${id}`, async () => {
+  edition(id: string, includeBreakdown = false) {
+    const key = includeBreakdown ? `edition:breakdown:${id}` : `edition:${id}`;
+    return this.cached(key, async () => {
       const [edition, typeRows] = await Promise.all([
         this.repo.edition(id),
-        this.repo.editionTypeTotals({ editionId: id }),
+        includeBreakdown ? this.repo.editionTypeTotals({ editionId: id }) : Promise.resolve([]),
       ]);
       if (!edition) throw AppError.notFound('Edition not found');
-      return editionJson(edition, completeTypeTotals(edition, typeRows));
+      return editionJson(
+        edition,
+        includeBreakdown ? completeTypeTotals(edition, typeRows) : undefined,
+      );
     });
   }
 

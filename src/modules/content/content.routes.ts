@@ -131,8 +131,14 @@ export function createContentRouter(
   router.get('/papers/:code/weightage', validate({ params: codeParam }), async (_req, res) =>
     ok(res, await service.weightage(checked(res).params.code!)),
   );
-  router.get('/papers/:code', validate({ params: codeParam }), async (_req, res) =>
-    ok(res, await service.editions(checked(res).params.code!)),
+  const expandBreakdownQuery = z.object({ expand: z.literal('breakdown').optional() });
+  router.get(
+    '/papers/:code',
+    validate({ params: codeParam, query: expandBreakdownQuery }),
+    async (_req, res) => {
+      const { params, query } = checked<{ code: string }, { expand?: string }>(res);
+      ok(res, await service.editions(params.code, query.expand === 'breakdown'));
+    },
   );
   router.get(
     '/papers/:code/syllabus/versions',
@@ -148,8 +154,13 @@ export function createContentRouter(
     },
   );
 
-  router.get('/editions/:id', validate({ params: idParam }), async (_req, res) =>
-    ok(res, await service.edition(checked(res).params.id!)),
+  router.get(
+    '/editions/:id',
+    validate({ params: idParam, query: expandBreakdownQuery }),
+    async (_req, res) => {
+      const { params, query } = checked<{ id: string }, { expand?: string }>(res);
+      ok(res, await service.edition(params.id, query.expand === 'breakdown'));
+    },
   );
   router.get(
     '/editions/:id/questions',
