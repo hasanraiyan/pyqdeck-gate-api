@@ -319,7 +319,7 @@ const ASSETS_NOTE =
 const assetMap = { type: 'object', additionalProperties: ref('Asset') };
 
 const QUESTION_FILTERS =
-  'Filters: `paper` and `topic` take comma-separated lists; `year`, `yearFrom`, `yearTo`, `session`, `subject`, `type` (MCQ, MSQ, NAT), `marks`, `edition`. Pages are 1-based, `limit` is at most 100. Add `expand=assets` to also get an `assets` object next to `data`: the images the questions use, keyed by asset id, so the app needs no extra request per image.';
+  'The `paper`, `subject` and `topic` filters accept comma-separated IDs. A question can match any ID within each filter. Combine them with `year`, `yearFrom`, `yearTo`, `session`, `type` (MCQ, MSQ, NAT), `marks` and `edition`. Pages are 1-based, `limit` is at most 100. Add `expand=assets` to also get an `assets` object next to `data`: the images the questions use, keyed by asset id, so the app needs no extra request per image.';
 
 export const operations: Operation[] = [
   {

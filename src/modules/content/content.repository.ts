@@ -119,7 +119,7 @@ export interface QuestionFilter {
   yearFrom?: number;
   yearTo?: number;
   session?: string;
-  subject?: string;
+  subjects?: string[];
   /** Any of these topics, each with its subtopics. */
   topics?: string[];
   type?: string;
@@ -484,11 +484,11 @@ export function buildWhere(f: QuestionFilter) {
   if (f.session) add('e.session = ?', f.session);
   if (f.type) add('q.type = ?', f.type);
   if (f.marks !== undefined) add('q.marks = ?', f.marks);
-  if (f.subject) {
+  if (f.subjects?.length) {
     add(
       `exists (select 1 from question_topics qt join topics t on t.id = qt.topic_id
-               where qt.question_id = q.id and t.subject_id = ?)`,
-      f.subject,
+               where qt.question_id = q.id and t.subject_id = any(?))`,
+      f.subjects,
     );
   }
   if (f.topics?.length) {

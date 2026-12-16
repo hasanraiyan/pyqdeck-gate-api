@@ -17,7 +17,7 @@ export const questionsQuery = z
     yearFrom: z.coerce.number().int().optional(),
     yearTo: z.coerce.number().int().optional(),
     session: z.string().min(1).optional(),
-    subject: z.string().min(1).optional(),
+    subject: csv.pipe(z.array(z.string()).min(1)).optional(),
     /** One topic id, or several separated by commas (any of them). */
     topic: csv.optional(),
     type: z.enum(['MCQ', 'MSQ', 'NAT']).optional(),

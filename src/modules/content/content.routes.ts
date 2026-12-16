@@ -74,11 +74,12 @@ export function createContentRouter(
     (scope: 'all' | 'edition'): RequestHandler =>
     async (req, res) => {
       const { query, params } = checked<{ id?: string }, z.infer<typeof questionsQuery>>(res);
-      const { page, limit, paper, topic, expand, ...rest } = query;
+      const { page, limit, paper, subject, topic, expand, ...rest } = query;
       const result = await service.questions(
         {
           ...rest,
           papers: paper,
+          subjects: subject,
           topics: topic,
           edition: scope === 'edition' ? params.id : rest.edition,
         },

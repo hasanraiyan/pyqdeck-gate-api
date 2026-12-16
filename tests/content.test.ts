@@ -194,6 +194,21 @@ describe('questions', () => {
     }
   });
 
+  it('combines subjects without duplicates and respects the other filters', async () => {
+    const ids = async (subjects: string) => {
+      const res = await get(`/questions?paper=CS&year=2025&subject=${subjects}&limit=100`);
+      expect(res.status).toBe(200);
+      return res.body.data.map((q: Json) => q.id) as string[];
+    };
+    const first = await ids('algorithms');
+    const second = await ids('engineering-mathematics');
+    expect(first.length).toBeGreaterThan(0);
+    expect(second.length).toBeGreaterThan(0);
+    const both = await ids('algorithms,engineering-mathematics');
+    expect(both.sort()).toEqual([...new Set([...first, ...second])].sort());
+    expect((await get('/questions?subject=,')).status).toBe(400);
+  });
+
   it('filters by several topics at once (any of them)', async () => {
     const one = await get('/questions?topic=sorting-searching&limit=100');
     const two = await get('/questions?topic=sorting-searching,complexity&limit=100');

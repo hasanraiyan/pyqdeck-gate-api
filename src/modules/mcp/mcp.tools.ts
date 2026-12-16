@@ -327,7 +327,7 @@ Examples: "2024 CS questions on graphs" -> action=search, level=question, paper=
         yearFrom: args.yearFrom,
         yearTo: args.yearTo,
         session: args.session,
-        subject: args.subject,
+        subjects: args.subject ? [args.subject] : undefined,
         topics: args.topic,
         type: args.type,
         marks: args.marks,
