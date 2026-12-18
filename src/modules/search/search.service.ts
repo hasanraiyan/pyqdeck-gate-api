@@ -57,8 +57,10 @@ export class SearchService {
     page: number,
     limit: number,
     mode: 'semantic' | 'fuzzy' = 'fuzzy',
+    options: { includeDifficulty?: boolean } = {},
   ) {
-    if (mode === 'fuzzy') return this.fuzzyQuestions(query, filter, page, limit);
+    const includeDifficulty = options.includeDifficulty ?? false;
+    if (mode === 'fuzzy') return this.fuzzyQuestions(query, filter, page, limit, includeDifficulty);
 
     const ready = this.currentIndex();
     // An index that was built is almost always still there, so its check runs alongside the
@@ -81,13 +83,19 @@ export class SearchService {
     const total = scored.length;
     const ids = scored.slice((page - 1) * limit, page * limit).map((s) => s.id);
     return {
-      items: await this.load(ids),
+      items: await this.load(ids, includeDifficulty),
       meta: { page, limit, total, totalPages: Math.max(1, Math.ceil(total / limit)) },
     };
   }
 
   /** Fuzzy text search over published question wording; it does not need the vector index. */
-  private async fuzzyQuestions(query: string, filter: QuestionFilter, page: number, limit: number) {
+  private async fuzzyQuestions(
+    query: string,
+    filter: QuestionFilter,
+    page: number,
+    limit: number,
+    includeDifficulty = false,
+  ) {
     const candidateIds = await this.search.candidates(filter);
     const rows = await this.content.questionsByIds(candidateIds);
     const fuse = new Fuse(
@@ -111,7 +119,7 @@ export class SearchService {
     const total = matches.length;
     const ids = matches.slice((page - 1) * limit, page * limit).map((match) => match.item.id);
     return {
-      items: await this.load(ids),
+      items: await this.load(ids, includeDifficulty),
       meta: { page, limit, total, totalPages: Math.max(1, Math.ceil(total / limit)) },
     };
   }
@@ -223,11 +231,11 @@ export class SearchService {
   }
 
   /** Full questions in the order of `ids`. Never carries an answer (FR-API-02). */
-  private async load(ids: string[]) {
+  private async load(ids: string[], includeDifficulty = false) {
     const byId = new Map((await this.content.questionsByIds(ids)).map((r) => [r.id, r]));
     return ids.flatMap((id) => {
       const row = byId.get(id);
-      return row ? [questionJson(row)] : [];
+      return row ? [questionJson(row, includeDifficulty)] : [];
     });
   }
 }

@@ -9,7 +9,7 @@ import { env } from '@/config/env';
 import type { Db } from '@/db/db';
 import { ContentRepository } from '@/modules/content/content.repository';
 import { publicAssets } from '@/modules/content/content.routes';
-import { idParam, wantsAssets } from '@/modules/content/content.schema';
+import { idParam, wantsAssets, wantsDifficulty } from '@/modules/content/content.schema';
 import { ContentService } from '@/modules/content/content.service';
 import type { Embedder } from '@/modules/search/embeddings';
 import { SearchRepository } from '@/modules/search/search.repository';
@@ -50,7 +50,7 @@ export function createSearchRouter(
 
   router.get('/search', searchLimiter, validate({ query: searchQuery }), async (req, res) => {
     const { query } = checked<unknown, z.infer<typeof searchQuery>>(res);
-    const { q, mode, page, limit, paper, subject, topic, year, type, marks, expand, ...rest } = query;
+    const { q, mode, page, limit, paper, subject, topic, year, type, marks, difficulty, expand, ...rest } = query;
     const result = await service.questions(
       q,
       {
@@ -61,10 +61,12 @@ export function createSearchRouter(
         years: year,
         types: type,
         marksIn: marks,
+        difficulty,
       },
       page,
       limit,
       mode,
+      { includeDifficulty: wantsDifficulty(expand) },
     );
     const extra = wantsAssets(expand)
       ? { assets: publicAssets(req, await contentService.assetsOf(result.items)) }

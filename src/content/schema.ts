@@ -287,6 +287,7 @@ export const questionsFile = z.array(
     n: z.number().int().positive(),
     type: questionType,
     marks: z.number().positive(),
+    difficulty: z.enum(['easy', 'medium', 'hard']).optional(),
     /** Only when the edition's scheme should not decide it. */
     negativeMarks: z.number().min(0).optional(),
     content: blocks,

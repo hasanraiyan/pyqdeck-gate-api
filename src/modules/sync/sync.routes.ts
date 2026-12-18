@@ -31,10 +31,12 @@ export function createSyncRouter(
     validate({ query: pullQuerySchema }),
     async (_req, res) => {
       const principal = getPrincipal(res);
-      const { since, attemptCursor, attemptLimit } = res.locals.validated.query as PullQuery;
+      const { since, attemptCursor, attemptLimit, includeCustom } =
+        res.locals.validated.query as PullQuery;
       const snapshot = await syncService.pull(db, principal.user.id, since, {
         attemptCursor,
         attemptLimit,
+        includeCustom,
       });
       return ok(res, snapshot);
     },

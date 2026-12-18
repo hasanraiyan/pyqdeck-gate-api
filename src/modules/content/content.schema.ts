@@ -24,6 +24,7 @@ export const questionsQuery = z
     topic: csv.optional(),
     type: csv.pipe(z.array(z.enum(['MCQ', 'MSQ', 'NAT'])).min(1)).optional(),
     marks: csv.pipe(z.array(numItem.pipe(z.number().positive())).min(1)).optional(),
+    difficulty: csv.pipe(z.array(z.enum(['easy', 'medium', 'hard'])).min(1)).optional(),
     page: z.coerce.number().int().min(1).default(1),
     limit: z.coerce.number().int().min(1).max(MAX_PAGE_SIZE).default(20),
     /** Opt-in extras, comma-separated. `assets` adds the images the questions use as a sibling `assets` map. */
@@ -66,6 +67,10 @@ export const wantsAssets = (expand: string[] | undefined) => expand?.includes('a
 
 /** Whether the request asked for per-subject year ranges on syllabus responses. */
 export const wantsYears = (expand: string[] | undefined) => expand?.includes('years') ?? false;
+
+/** Whether the request asked for question difficulty labels (`FR-CST-BE-01`). */
+export const wantsDifficulty = (expand: string[] | undefined) =>
+  expand?.includes('difficulty') ?? false;
 
 /** Query of `GET /questions/:id`: only the opt-in extras. */
 export const expandQuery = z.object({ expand: csv.optional() });

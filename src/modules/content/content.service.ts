@@ -175,7 +175,7 @@ export class ContentService {
         this.repo.editionQuestions(id),
       ]);
       if (!edition) throw AppError.notFound('Edition not found');
-      const questions = rows.map(questionJson);
+      const questions = rows.map((r) => questionJson(r));
       return {
         edition: editionJson(edition),
         documents: documents.map(documentJson),
@@ -194,11 +194,11 @@ export class ContentService {
   }
 
   /** Published questions in the order of `ids`; ids the server does not have are left out. */
-  async questionsByIds(ids: string[]) {
+  async questionsByIds(ids: string[], includeDifficulty = false) {
     const rows = new Map((await this.repo.questionsByIds(ids)).map((r) => [r.id, r]));
     return ids.flatMap((id) => {
       const row = rows.get(id);
-      return row ? [questionJson(row)] : [];
+      return row ? [questionJson(row, includeDifficulty)] : [];
     });
   }
 
@@ -372,21 +372,37 @@ export class ContentService {
     };
   }
 
-  questions(filter: QuestionFilter, page: number, limit: number) {
-    return this.cached(`questions:${JSON.stringify([filter, page, limit])}`, async () => {
-      const { rows, total } = await this.repo.questions(filter, (page - 1) * limit, limit);
-      return {
-        items: rows.map(questionJson),
-        meta: { page, limit, total, totalPages: Math.max(1, Math.ceil(total / limit)) },
-      };
-    });
+  questions(
+    filter: QuestionFilter,
+    page: number,
+    limit: number,
+    options: { includeDifficulty?: boolean } = {},
+  ) {
+    const includeDifficulty = options.includeDifficulty ?? false;
+    return this.cached(
+      `questions:${JSON.stringify([filter, page, limit, includeDifficulty])}`,
+      async () => {
+        const { rows, total } = await this.repo.questions(filter, (page - 1) * limit, limit);
+        return {
+          items: rows.map((r) => questionJson(r, includeDifficulty)),
+          meta: { page, limit, total, totalPages: Math.max(1, Math.ceil(total / limit)) },
+        };
+      },
+    );
   }
 
-  question(id: string) {
-    return this.cached(`question:${id}`, async () => {
+  /** All published question candidates matching `filter` for custom-test generation (FR-CST-BE-03). */
+  customTestCandidates(filter: QuestionFilter) {
+    return this.cached(`custom-test-candidates:${JSON.stringify(filter)}`, () =>
+      this.repo.customTestCandidates(filter),
+    );
+  }
+
+  question(id: string, includeDifficulty = false) {
+    return this.cached(`question:${id}:${includeDifficulty ? 'diff' : ''}`, async () => {
       const row = await this.repo.question(id);
       if (!row) throw AppError.notFound('Question not found');
-      return questionJson(row);
+      return questionJson(row, includeDifficulty);
     });
   }
 
@@ -470,7 +486,7 @@ export class ContentService {
 }
 
 /** A question as the app reads it. Never carries an answer (FR-API-02). */
-export function questionJson(q: QuestionRow) {
+export function questionJson(q: QuestionRow, includeDifficulty = false) {
   return {
     id: q.id,
     paper: { code: q.paperCode, name: q.paperName },
@@ -478,6 +494,7 @@ export function questionJson(q: QuestionRow) {
     originalNumber: q.originalNumber,
     type: q.type,
     marks: q.marks,
+    ...(includeDifficulty && q.difficulty ? { difficulty: q.difficulty } : {}),
     negativeMarks: q.negativeMarks,
     content: q.content,
     options: q.options,

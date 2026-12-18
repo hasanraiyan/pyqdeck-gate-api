@@ -17,6 +17,10 @@ export const pullQuerySchema = z.object({
   since: isoTimestamp.optional(),
   attemptCursor: nonNegativeIntQuery.optional(),
   attemptLimit: positiveLimitQuery.optional(),
+  includeCustom: z
+    .enum(['true', 'false'])
+    .transform((v) => v === 'true')
+    .optional(),
 });
 
 export type PullQuery = z.infer<typeof pullQuerySchema>;
@@ -55,12 +59,26 @@ export const examSessionSyncSchema = z.object({
   id: z.string().min(1).max(128),
   editionId: z.string().min(1).max(128),
   paperCode: z.string().min(1).max(32),
+  sessionType: z.enum(['edition', 'custom']).optional(),
+  title: z.string().max(200).nullable().optional(),
+  questionIdsJson: z.string().max(50000).nullable().optional(),
+  configJson: z.string().max(20000).nullable().optional(),
   startedAt: isoTimestamp,
   durationMinutes: z.number().int().positive().max(600),
   state: z.string().min(1).max(64),
   submittedAt: isoTimestamp.nullable().optional(),
   score: z.number().nullable().optional(),
   maxScore: z.number().nullable().optional(),
+  updatedAt: isoTimestamp,
+  deletedAt: isoTimestamp.nullable().optional(),
+});
+
+export const revisionItemSyncSchema = z.object({
+  questionId: z.string().min(1).max(200),
+  dueAt: isoTimestamp,
+  intervalDays: z.number().int().min(0).max(3650),
+  repetitions: z.number().int().min(0).max(1000),
+  lastReviewedAt: isoTimestamp.nullable().optional(),
   updatedAt: isoTimestamp,
   deletedAt: isoTimestamp.nullable().optional(),
 });
@@ -87,6 +105,7 @@ export const pushBodySchema = z.object({
   attempts: z.array(attemptSyncSchema).max(1000).default([]),
   examSessions: z.array(examSessionSyncSchema).max(200).default([]),
   examResponses: z.array(examResponseSyncSchema).max(2000).default([]),
+  revisionItems: z.array(revisionItemSyncSchema).max(1000).default([]),
   preferences: preferencesSyncSchema.optional(),
 });
 

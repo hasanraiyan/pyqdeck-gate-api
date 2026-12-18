@@ -347,6 +347,7 @@ async function importEdition(tx: Db, e: LoadedEdition, options: ImportOptions) {
       original_number: q.n,
       type: q.type,
       marks: q.marks,
+      difficulty: q.difficulty ?? null,
       negative_marks: q.negativeMarks ?? rule?.negativeMarks ?? 0,
       content: q.content,
       options: q.options ?? [],
@@ -360,15 +361,15 @@ async function importEdition(tx: Db, e: LoadedEdition, options: ImportOptions) {
     // New questions are drafts; an existing one keeps its status, unless --publish.
     const status = options.publish ? 'published' : 'draft';
     await tx.query(
-      `insert into questions (id, edition_id, original_number, type, marks, negative_marks, content,
+      `insert into questions (id, edition_id, original_number, type, marks, difficulty, negative_marks, content,
          options, source_document_id, source_page, status)
-       select x.id, x.edition_id, x.original_number, x.type, x.marks, x.negative_marks, x.content,
+       select x.id, x.edition_id, x.original_number, x.type, x.marks, x.difficulty, x.negative_marks, x.content,
          x.options, x.source_document_id, x.source_page, $2
        from jsonb_to_recordset($1::jsonb) as x(id text, edition_id text, original_number int, type text,
-         marks float8, negative_marks float8, content jsonb, options jsonb, source_document_id text, source_page int)
+         marks float8, difficulty text, negative_marks float8, content jsonb, options jsonb, source_document_id text, source_page int)
        on conflict (id) do update set edition_id = excluded.edition_id,
          original_number = excluded.original_number, type = excluded.type, marks = excluded.marks,
-         negative_marks = excluded.negative_marks, content = excluded.content, options = excluded.options,
+         difficulty = excluded.difficulty, negative_marks = excluded.negative_marks, content = excluded.content, options = excluded.options,
          source_document_id = excluded.source_document_id, source_page = excluded.source_page,
          version = questions.version + 1,
          status = case when $3::boolean then 'published' else questions.status end`,
