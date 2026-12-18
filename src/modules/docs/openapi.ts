@@ -152,6 +152,7 @@ named(
     originalNumber: z.number().int(),
     type: z.enum(['MCQ', 'MSQ', 'NAT']),
     marks: z.number(),
+    difficulty: z.enum(['easy', 'medium', 'hard']).optional(),
     negativeMarks: z.number(),
     content: z.unknown().describe('Question body (structured blocks)'),
     options: z.unknown().describe('Answer options; empty for NAT'),
@@ -773,6 +774,36 @@ export const operations: Operation[] = [
     params: idParam,
     errors: [400, 401, 403, 404, 503],
     data: { type: 'object', additionalProperties: true },
+  },
+  {
+    method: 'post',
+    path: '/custom-tests/preview',
+    withAssets: true,
+    tag: 'CustomTests',
+    summary: 'Preview ordered question sets for a custom test (never carries answers)',
+    description:
+      'Accepts filter, ordering (`sequential`, `random`, `adaptive`), and balance (`as_it_comes`, `equal_per_subject`, `equal_per_paper`) options in JSON body and splits matching questions into deterministic seeded sets.',
+    errors: [400],
+    data: {
+      type: 'object',
+      properties: {
+        totalMatching: { type: 'integer' },
+        tests: {
+          type: 'array',
+          items: {
+            type: 'object',
+            properties: {
+              index: { type: 'integer' },
+              questionIds: { type: 'array', items: { type: 'string' } },
+              sourceEditionIds: { type: 'array', items: { type: 'string' } },
+              questionCount: { type: 'integer' },
+              totalMarks: { type: 'number' },
+              questions: list('Question'),
+            },
+          },
+        },
+      },
+    },
   },
   {
     method: 'delete',

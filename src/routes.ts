@@ -23,6 +23,7 @@ import { LiveGoogleVerifier } from '@/modules/auth/google';
 import { Tokens } from '@/modules/auth/tokens';
 import type { AuthConfig, GoogleVerifier } from '@/modules/auth/types';
 import { createSyncRouter } from '@/modules/sync/sync.routes';
+import { createCustomTestsRouter } from '@/modules/custom-tests/custom-tests.routes';
 
 /** Mounts every module under /api/v1. Add new module routers here. */
 export type ApiRouter = Router & {
@@ -87,6 +88,7 @@ export function createApiRouter(
     createSearchRouter(lazyDb, embedder, options.httpMaxAgeSeconds, contentService, searchService),
   );
   apiRouter.use(createContentRouter(lazyDb, { ...options, service: contentService }));
+  apiRouter.use(createCustomTestsRouter(contentService));
   apiRouter.use(createAppConfigRouter(lazyDb));
   apiRouter.use(createExamInfoRouter());
   const resolvedAuthConfig: AuthConfig | null =

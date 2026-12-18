@@ -97,6 +97,7 @@ export interface QuestionRow {
   originalNumber: number;
   type: string;
   marks: number;
+  difficulty: string | null;
   negativeMarks: number;
   content: unknown;
   options: unknown;
@@ -127,6 +128,9 @@ export interface QuestionFilter {
   types?: string[];
   marks?: number;
   marksIn?: number[];
+  difficulty?: string[];
+  includeQuestionIds?: string[];
+  excludeQuestionIds?: string[];
 }
 
 const EDITION_COLUMNS = `id, paper_code as "paperCode", year, session,
@@ -392,6 +396,17 @@ export class ContentRepository {
     return rows;
   }
 
+  /** Matching published questions for custom test generation (`FR-CST-BE-03`). */
+  async customTestCandidates(filter: QuestionFilter): Promise<QuestionRow[]> {
+    const { where, params } = buildWhere(filter);
+    const { rows } = await this.db.query<QuestionRow>(
+      `${QUESTION_SELECT} ${where}
+       order by e.year desc, e.paper_code, e.session nulls first, q.original_number`,
+      params,
+    );
+    return rows;
+  }
+
   async questions(
     filter: QuestionFilter,
     offset: number,
@@ -473,7 +488,7 @@ export class ContentRepository {
 
 const QUESTION_SELECT = `select q.id, e.paper_code as "paperCode", p.name as "paperName",
     q.edition_id as "editionId", e.year, e.session, q.original_number as "originalNumber",
-    q.type, q.marks, q.negative_marks as "negativeMarks", q.content, q.options,
+    q.type, q.marks, q.difficulty, q.negative_marks as "negativeMarks", q.content, q.options,
     q.source_document_id as "sourceDocumentId", q.source_page as "sourcePage", q.version,
     coalesce((select json_agg(json_build_object('id', t.id, 'name', t.name, 'subject', s.name)
                               order by qt.position, t.id)
@@ -510,6 +525,9 @@ export function buildWhere(f: QuestionFilter) {
   if (types?.length) add('q.type = any(?::text[])', types);
   const marksIn = f.marksIn?.length ? f.marksIn : f.marks !== undefined ? [f.marks] : undefined;
   if (marksIn?.length) add('q.marks = any(?::double precision[])', marksIn);
+  if (f.difficulty?.length) add('q.difficulty = any(?::text[])', f.difficulty);
+  if (f.includeQuestionIds?.length) add('q.id = any(?::text[])', f.includeQuestionIds);
+  if (f.excludeQuestionIds?.length) add('not (q.id = any(?::text[]))', f.excludeQuestionIds);
   if (f.subjects?.length) {
     add(
       `exists (select 1 from question_topics qt join topics t on t.id = qt.topic_id

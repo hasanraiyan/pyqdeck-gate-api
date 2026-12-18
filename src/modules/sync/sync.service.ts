@@ -4,6 +4,7 @@ import type { PushBody } from '@/modules/sync/sync.schema';
 export interface PullOptions {
   attemptCursor?: number;
   attemptLimit?: number;
+  includeCustom?: boolean;
 }
 
 export class SyncService {
@@ -15,6 +16,7 @@ export class SyncService {
     return db.transaction(async (tx) => {
       await tx.query('DELETE FROM user_exam_responses WHERE user_id = $1', [userId]);
       await tx.query('DELETE FROM user_exam_sessions WHERE user_id = $1', [userId]);
+      await tx.query('DELETE FROM user_revision_items WHERE user_id = $1', [userId]);
       await tx.query('DELETE FROM user_attempts WHERE user_id = $1', [userId]);
       await tx.query('DELETE FROM user_bookmarks WHERE user_id = $1', [userId]);
       await tx.query('DELETE FROM user_review_flags WHERE user_id = $1', [userId]);
@@ -30,6 +32,7 @@ export class SyncService {
     const useAttemptCursor = options?.attemptCursor !== undefined;
     const attemptCursor = options?.attemptCursor ?? 0;
     const attemptLimit = options?.attemptLimit ?? 500;
+    const includeCustom = options?.includeCustom ?? false;
 
     const [
       bookmarks,
@@ -38,6 +41,7 @@ export class SyncService {
       attempts,
       examSessions,
       examResponses,
+      revisionItems,
       preferences,
     ] = await Promise.all([
       db.query<{
@@ -110,6 +114,10 @@ export class SyncService {
         id: string;
         edition_id: string;
         paper_code: string;
+        session_type: string;
+        title: string | null;
+        question_ids_json: string | null;
+        config_json: string | null;
         started_at: Date;
         duration_minutes: number;
         state: string;
@@ -120,12 +128,20 @@ export class SyncService {
         deleted_at: Date | null;
       }>(
         sinceDate
-          ? `SELECT id, edition_id, paper_code, started_at, duration_minutes, state,
-                    submitted_at, score, max_score, updated_at, deleted_at
-             FROM user_exam_sessions WHERE user_id = $1 AND updated_at > $2`
-          : `SELECT id, edition_id, paper_code, started_at, duration_minutes, state,
-                    submitted_at, score, max_score, updated_at, deleted_at
-             FROM user_exam_sessions WHERE user_id = $1`,
+          ? includeCustom
+            ? `SELECT id, edition_id, paper_code, session_type, title, question_ids_json, config_json,
+                      started_at, duration_minutes, state, submitted_at, score, max_score, updated_at, deleted_at
+               FROM user_exam_sessions WHERE user_id = $1 AND updated_at > $2`
+            : `SELECT id, edition_id, paper_code, session_type, title, question_ids_json, config_json,
+                      started_at, duration_minutes, state, submitted_at, score, max_score, updated_at, deleted_at
+               FROM user_exam_sessions WHERE user_id = $1 AND session_type = 'edition' AND updated_at > $2`
+          : includeCustom
+            ? `SELECT id, edition_id, paper_code, session_type, title, question_ids_json, config_json,
+                      started_at, duration_minutes, state, submitted_at, score, max_score, updated_at, deleted_at
+               FROM user_exam_sessions WHERE user_id = $1`
+            : `SELECT id, edition_id, paper_code, session_type, title, question_ids_json, config_json,
+                      started_at, duration_minutes, state, submitted_at, score, max_score, updated_at, deleted_at
+               FROM user_exam_sessions WHERE user_id = $1 AND session_type = 'edition'`,
         sinceDate ? [userId, sinceDate] : [userId],
       ),
       db.query<{
@@ -143,6 +159,24 @@ export class SyncService {
              FROM user_exam_responses WHERE user_id = $1`,
         sinceDate ? [userId, sinceDate] : [userId],
       ),
+      includeCustom
+        ? db.query<{
+            question_id: string;
+            due_at: Date;
+            interval_days: number;
+            repetitions: number;
+            last_reviewed_at: Date | null;
+            updated_at: Date;
+            deleted_at: Date | null;
+          }>(
+            sinceDate
+              ? `SELECT question_id, due_at, interval_days, repetitions, last_reviewed_at, updated_at, deleted_at
+                 FROM user_revision_items WHERE user_id = $1 AND updated_at > $2`
+              : `SELECT question_id, due_at, interval_days, repetitions, last_reviewed_at, updated_at, deleted_at
+                 FROM user_revision_items WHERE user_id = $1`,
+            sinceDate ? [userId, sinceDate] : [userId],
+          )
+        : Promise.resolve({ rows: [] }),
       db.query<{
         selected_papers_json: string;
         settings_json: string;
@@ -203,6 +237,14 @@ export class SyncService {
         id: r.id,
         editionId: r.edition_id,
         paperCode: r.paper_code,
+        ...(includeCustom
+          ? {
+              sessionType: r.session_type,
+              title: r.title,
+              questionIdsJson: r.question_ids_json,
+              configJson: r.config_json,
+            }
+          : {}),
         startedAt: new Date(r.started_at).toISOString(),
         durationMinutes: r.duration_minutes,
         state: r.state,
@@ -220,6 +262,21 @@ export class SyncService {
         secondsSpent: r.seconds_spent,
         updatedAt: new Date(r.updated_at).toISOString(),
       })),
+      ...(includeCustom
+        ? {
+            revisionItems: revisionItems.rows.map((r) => ({
+              questionId: r.question_id,
+              dueAt: new Date(r.due_at).toISOString(),
+              intervalDays: r.interval_days,
+              repetitions: r.repetitions,
+              lastReviewedAt: r.last_reviewed_at
+                ? new Date(r.last_reviewed_at).toISOString()
+                : null,
+              updatedAt: new Date(r.updated_at).toISOString(),
+              deletedAt: r.deleted_at ? new Date(r.deleted_at).toISOString() : null,
+            })),
+          }
+        : {}),
       preferences: preferences.rows[0]
         ? {
             selectedPapersJson: preferences.rows[0].selected_papers_json,
@@ -315,10 +372,14 @@ export class SyncService {
       for (const s of body.examSessions) {
         await tx.query(
           `INSERT INTO user_exam_sessions
-             (user_id, id, edition_id, paper_code, started_at, duration_minutes, state,
-              submitted_at, score, max_score, updated_at, deleted_at)
-           VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12)
+             (user_id, id, edition_id, paper_code, session_type, title, question_ids_json, config_json,
+              started_at, duration_minutes, state, submitted_at, score, max_score, updated_at, deleted_at)
+           VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14, $15, $16)
            ON CONFLICT (user_id, id) DO UPDATE SET
+             session_type = EXCLUDED.session_type,
+             title = COALESCE(EXCLUDED.title, user_exam_sessions.title),
+             question_ids_json = COALESCE(EXCLUDED.question_ids_json, user_exam_sessions.question_ids_json),
+             config_json = COALESCE(EXCLUDED.config_json, user_exam_sessions.config_json),
              state = EXCLUDED.state,
              submitted_at = COALESCE(EXCLUDED.submitted_at, user_exam_sessions.submitted_at),
              score = COALESCE(EXCLUDED.score, user_exam_sessions.score),
@@ -331,6 +392,10 @@ export class SyncService {
             s.id,
             s.editionId,
             s.paperCode,
+            s.sessionType ?? 'edition',
+            s.title ?? null,
+            s.questionIdsJson ?? null,
+            s.configJson ?? null,
             s.startedAt,
             s.durationMinutes,
             s.state,
@@ -339,6 +404,32 @@ export class SyncService {
             s.maxScore ?? null,
             s.updatedAt,
             s.deletedAt ?? null,
+          ],
+        );
+      }
+
+      for (const r of body.revisionItems) {
+        await tx.query(
+          `INSERT INTO user_revision_items
+             (user_id, question_id, due_at, interval_days, repetitions, last_reviewed_at, updated_at, deleted_at)
+           VALUES ($1, $2, $3, $4, $5, $6, $7, $8)
+           ON CONFLICT (user_id, question_id) DO UPDATE SET
+             due_at = EXCLUDED.due_at,
+             interval_days = EXCLUDED.interval_days,
+             repetitions = EXCLUDED.repetitions,
+             last_reviewed_at = EXCLUDED.last_reviewed_at,
+             updated_at = EXCLUDED.updated_at,
+             deleted_at = EXCLUDED.deleted_at
+           WHERE EXCLUDED.updated_at >= user_revision_items.updated_at`,
+          [
+            userId,
+            r.questionId,
+            r.dueAt,
+            r.intervalDays,
+            r.repetitions,
+            r.lastReviewedAt ?? null,
+            r.updatedAt,
+            r.deletedAt ?? null,
           ],
         );
       }
@@ -390,6 +481,7 @@ export class SyncService {
         attempts: body.attempts.length,
         examSessions: body.examSessions.length,
         examResponses: body.examResponses.length,
+        revisionItems: body.revisionItems.length,
         preferences: body.preferences ? 1 : 0,
       },
     };

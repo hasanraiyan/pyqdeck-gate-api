@@ -17,6 +17,7 @@ import {
   questionsQuery,
   syllabusQuery,
   wantsAssets,
+  wantsDifficulty,
   wantsYears,
 } from '@/modules/content/content.schema';
 import { ContentService } from '@/modules/content/content.service';
@@ -89,6 +90,7 @@ export function createContentRouter(
         },
         page,
         limit,
+        { includeDifficulty: wantsDifficulty(expand) },
       );
       ok(
         res,
@@ -122,7 +124,7 @@ export function createContentRouter(
   // Several questions in one request, for example the bookmarks.
   router.get('/batch/questions', validate({ query: batchQuestionsQuery }), async (req, res) => {
     const { query } = checked<unknown, z.infer<typeof batchQuestionsQuery>>(res);
-    const items = await service.questionsByIds(query.ids);
+    const items = await service.questionsByIds(query.ids, wantsDifficulty(query.expand));
     ok(res, items, undefined, await withAssets(req, query.expand, items));
   });
 
@@ -187,8 +189,11 @@ export function createContentRouter(
     '/questions/:id',
     validate({ params: idParam, query: expandQuery }),
     async (req, res) => {
-      const question = await service.question(checked(res).params.id!);
       const { query } = checked<unknown, z.infer<typeof expandQuery>>(res);
+      const question = await service.question(
+        checked(res).params.id!,
+        wantsDifficulty(query.expand),
+      );
       ok(res, question, undefined, await withAssets(req, query.expand, question));
     },
   );
