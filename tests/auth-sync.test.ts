@@ -739,6 +739,24 @@ describe('Website-free Google auth & progress sync', () => {
                 updatedAt: nowIso,
               },
             ],
+            examResponses: [
+              {
+                sessionId: 'sess-ed-1',
+                questionId: 'CS-2025-1',
+                responseJson: '{"choice":0}',
+                markedForReview: false,
+                secondsSpent: 20,
+                updatedAt: nowIso,
+              },
+              {
+                sessionId: 'sess-custom-1',
+                questionId: 'CS-2025-2',
+                responseJson: '{"choice":1}',
+                markedForReview: true,
+                secondsSpent: 35,
+                updatedAt: nowIso,
+              },
+            ],
             revisionItems: [
               {
                 questionId: 'CS-2025-1',
@@ -755,7 +773,7 @@ describe('Website-free Google auth & progress sync', () => {
         expect(pushRes.body.data.accepted.examSessions).toBe(2);
         expect(pushRes.body.data.accepted.revisionItems).toBe(1);
 
-        // Legacy pull (no includeCustom param) must hide custom sessions and omit revisionItems.
+        // Legacy pull (no includeCustom param) must hide custom sessions, their responses, and omit revisionItems.
         const legacyPull = await request(app)
           .get('/api/v1/sync/pull')
           .set('Authorization', `Bearer ${token}`);
@@ -763,14 +781,17 @@ describe('Website-free Google auth & progress sync', () => {
         expect(legacyPull.body.data.examSessions).toHaveLength(1);
         expect(legacyPull.body.data.examSessions[0].id).toBe('sess-ed-1');
         expect(legacyPull.body.data.examSessions[0]).not.toHaveProperty('sessionType');
+        expect(legacyPull.body.data.examResponses).toHaveLength(1);
+        expect(legacyPull.body.data.examResponses[0].sessionId).toBe('sess-ed-1');
         expect(legacyPull.body.data).not.toHaveProperty('revisionItems');
 
-        // Opt-in pull returns custom sessions with metadata plus revisionItems.
+        // Opt-in pull returns custom sessions with metadata, responses, plus revisionItems.
         const customPull = await request(app)
           .get('/api/v1/sync/pull?includeCustom=true')
           .set('Authorization', `Bearer ${token}`);
         expect(customPull.status).toBe(200);
         expect(customPull.body.data.examSessions).toHaveLength(2);
+        expect(customPull.body.data.examResponses).toHaveLength(2);
         const pulledCustom = customPull.body.data.examSessions.find(
           (s: { id: string }) => s.id === 'sess-custom-1',
         );

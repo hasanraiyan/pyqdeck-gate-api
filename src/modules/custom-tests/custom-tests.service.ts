@@ -1,3 +1,4 @@
+import { randomUUID } from 'node:crypto';
 import type { QuestionFilter, QuestionRow } from '@/modules/content/content.repository';
 import { wantsDifficulty } from '@/modules/content/content.schema';
 import { ContentService, questionJson } from '@/modules/content/content.service';
@@ -128,7 +129,7 @@ export class CustomTestsService {
     const candidates = await this.content.customTestCandidates(filter);
     const totalMatching = candidates.length;
     const includeDifficulty = wantsDifficulty(input.expand);
-    const rand = mulberry32(hashSeed(input.seed ?? 'custom-test-default'));
+    const rand = mulberry32(hashSeed(input.seed ?? randomUUID()));
     const ordered = balanceQuestions(candidates, input.order, input.balance, rand);
 
     const tests = [];

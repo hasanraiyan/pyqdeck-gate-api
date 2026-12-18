@@ -153,10 +153,20 @@ export class SyncService {
         updated_at: Date;
       }>(
         sinceDate
-          ? `SELECT session_id, question_id, response_json, marked_for_review, seconds_spent, updated_at
-             FROM user_exam_responses WHERE user_id = $1 AND updated_at > $2`
-          : `SELECT session_id, question_id, response_json, marked_for_review, seconds_spent, updated_at
-             FROM user_exam_responses WHERE user_id = $1`,
+          ? includeCustom
+            ? `SELECT session_id, question_id, response_json, marked_for_review, seconds_spent, updated_at
+               FROM user_exam_responses WHERE user_id = $1 AND updated_at > $2`
+            : `SELECT r.session_id, r.question_id, r.response_json, r.marked_for_review, r.seconds_spent, r.updated_at
+               FROM user_exam_responses r
+               JOIN user_exam_sessions s ON s.user_id = r.user_id AND s.id = r.session_id
+               WHERE r.user_id = $1 AND s.session_type = 'edition' AND r.updated_at > $2`
+          : includeCustom
+            ? `SELECT session_id, question_id, response_json, marked_for_review, seconds_spent, updated_at
+               FROM user_exam_responses WHERE user_id = $1`
+            : `SELECT r.session_id, r.question_id, r.response_json, r.marked_for_review, r.seconds_spent, r.updated_at
+               FROM user_exam_responses r
+               JOIN user_exam_sessions s ON s.user_id = r.user_id AND s.id = r.session_id
+               WHERE r.user_id = $1 AND s.session_type = 'edition'`,
         sinceDate ? [userId, sinceDate] : [userId],
       ),
       includeCustom
