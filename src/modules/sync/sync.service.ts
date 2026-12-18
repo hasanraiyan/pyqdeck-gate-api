@@ -7,6 +7,23 @@ export interface PullOptions {
 }
 
 export class SyncService {
+  /**
+   * Permanently removes only the authenticated student's learning progress.
+   * Content, account identity, sessions and preferences are intentionally kept.
+   */
+  async resetProgress(db: Db, userId: string) {
+    return db.transaction(async (tx) => {
+      await tx.query('DELETE FROM user_exam_responses WHERE user_id = $1', [userId]);
+      await tx.query('DELETE FROM user_exam_sessions WHERE user_id = $1', [userId]);
+      await tx.query('DELETE FROM user_attempts WHERE user_id = $1', [userId]);
+      await tx.query('DELETE FROM user_bookmarks WHERE user_id = $1', [userId]);
+      await tx.query('DELETE FROM user_review_flags WHERE user_id = $1', [userId]);
+      await tx.query('DELETE FROM user_topic_progress WHERE user_id = $1', [userId]);
+      await tx.query('DELETE FROM user_sync_cursors WHERE user_id = $1', [userId]);
+      return { reset: true };
+    });
+  }
+
   async pull(db: Db, userId: string, since?: string, options?: PullOptions) {
     const serverTime = new Date().toISOString();
     const sinceDate = since ? new Date(since) : null;
