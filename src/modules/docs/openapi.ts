@@ -773,15 +773,6 @@ export const operations: Operation[] = [
     data: { type: 'object', additionalProperties: true },
   },
   {
-    method: 'delete',
-    path: '/sync/progress',
-    tag: 'Sync',
-    summary: "Permanently reset the signed-in user's cloud study progress",
-    description: 'Deletes attempts, bookmarks, review flags, topic progress and exam records while preserving the account, sessions and preferences.',
-    errors: [401, 503],
-    data: { type: 'object', additionalProperties: true },
-  },
-  {
     method: 'get',
     path: '/sync/pull',
     tag: 'Sync',
