@@ -202,6 +202,17 @@ describe('questions', () => {
     for (const q of both.body.data) {
       expect([q.paper.code, q.edition.year, q.type]).toEqual(['CS', 2025, 'MSQ']);
     }
+    const multi = await get('/questions?paper=CS&year=2025,2026&type=MCQ,MSQ&marks=1,2&limit=100');
+    expect(multi.status).toBe(200);
+    expect(multi.body.data.length).toBeGreaterThan(0);
+    for (const q of multi.body.data) {
+      expect(q.paper.code).toBe('CS');
+      expect([2025, 2026]).toContain(q.edition.year);
+      expect(['MCQ', 'MSQ']).toContain(q.type);
+      expect([1, 2]).toContain(q.marks);
+    }
+    expect((await get('/questions?year=notanumber')).status).toBe(400);
+    expect((await get('/questions?marks=0')).status).toBe(400);
     const range = await get('/questions?paper=CS&yearFrom=2026&yearTo=2026&limit=100');
     expect(range.body.meta.total).toBe(10);
     expect((await get('/questions?edition=ed_cs_2025')).body.meta.total).toBe(10);

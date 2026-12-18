@@ -50,10 +50,18 @@ export function createSearchRouter(
 
   router.get('/search', searchLimiter, validate({ query: searchQuery }), async (req, res) => {
     const { query } = checked<unknown, z.infer<typeof searchQuery>>(res);
-    const { q, mode, page, limit, paper, subject, topic, expand, ...rest } = query;
+    const { q, mode, page, limit, paper, subject, topic, year, type, marks, expand, ...rest } = query;
     const result = await service.questions(
       q,
-      { ...rest, papers: paper, subjects: subject, topics: topic },
+      {
+        ...rest,
+        papers: paper,
+        subjects: subject,
+        topics: topic,
+        years: year,
+        types: type,
+        marksIn: marks,
+      },
       page,
       limit,
       mode,
