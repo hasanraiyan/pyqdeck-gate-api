@@ -369,6 +369,26 @@ export class ContentRepository {
     return rows;
   }
 
+  /**
+   * Earliest and latest published edition years per topic for a paper across all years.
+   */
+  async topicYearRanges(
+    paperCode: string,
+  ): Promise<{ topicId: string; minYear: number; maxYear: number }[]> {
+    const { rows } = await this.db.query<{ topicId: string; minYear: number; maxYear: number }>(
+      `select qt.topic_id as "topicId",
+              min(e.year)::int as "minYear",
+              max(e.year)::int as "maxYear"
+       from question_topics qt
+       join questions q on q.id = qt.question_id
+       join editions e on e.id = q.edition_id
+       where q.status = 'published' and e.paper_code = $1
+       group by qt.topic_id`,
+      [paperCode],
+    );
+    return rows;
+  }
+
   async questions(
     filter: QuestionFilter,
     offset: number,

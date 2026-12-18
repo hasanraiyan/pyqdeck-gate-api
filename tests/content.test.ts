@@ -145,6 +145,32 @@ describe('syllabus', () => {
     expect(topics.length).toBeGreaterThan(0);
     for (const t of topics) expect(typeof t.questionCount).toBe('number');
   });
+
+  it('includes opt-in yearFrom and yearTo per subject only when expand=years is passed', async () => {
+    const plain = (await get('/papers/CS/syllabus')).body.data;
+    const plainSubjects = plain.sections.flatMap((s: Json) => s.subjects) as Json[];
+    for (const s of plainSubjects) {
+      expect(s).not.toHaveProperty('yearFrom');
+      expect(s).not.toHaveProperty('yearTo');
+    }
+
+    const expanded = (await get('/papers/CS/syllabus?expand=years')).body.data;
+    const expandedSubjects = expanded.sections.flatMap((s: Json) => s.subjects) as Json[];
+    expect(expandedSubjects.length).toBeGreaterThan(0);
+    for (const s of expandedSubjects) {
+      expect(s).toHaveProperty('yearFrom');
+      expect(s).toHaveProperty('yearTo');
+      const allYears = await get(`/questions?paper=CS&subject=${s.id}&limit=100`);
+      const years = (allYears.body.data as Json[]).map((q) => q.edition.year as number);
+      if (years.length === 0) {
+        expect(s.yearFrom, s.id).toBeNull();
+        expect(s.yearTo, s.id).toBeNull();
+      } else {
+        expect(s.yearFrom, s.id).toBe(Math.min(...years));
+        expect(s.yearTo, s.id).toBe(Math.max(...years));
+      }
+    }
+  });
 });
 
 describe('questions', () => {

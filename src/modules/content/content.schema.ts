@@ -34,7 +34,10 @@ export const questionsQuery = z
 
 export const idParam = z.object({ id: z.string().min(1) });
 export const codeParam = z.object({ code: z.string().min(1) });
-export const syllabusQuery = z.object({ version: z.string().min(1).optional() });
+export const syllabusQuery = z.object({
+  version: z.string().min(1).optional(),
+  expand: csv.optional(),
+});
 
 /** Most ids one batch request may carry. */
 export const MAX_BATCH_IDS = 100;
@@ -51,10 +54,16 @@ export const batchQuestionsQuery = z.object({
 export const batchAnswersQuery = z.object({ ids: idList });
 
 /** Query of `GET /bootstrap`: the papers to include (all when omitted). */
-export const bootstrapQuery = z.object({ papers: csv.optional() });
+export const bootstrapQuery = z.object({
+  papers: csv.optional(),
+  expand: csv.optional(),
+});
 
 /** Whether the request asked for the images alongside the questions. */
 export const wantsAssets = (expand: string[] | undefined) => expand?.includes('assets') ?? false;
+
+/** Whether the request asked for per-subject year ranges on syllabus responses. */
+export const wantsYears = (expand: string[] | undefined) => expand?.includes('years') ?? false;
 
 /** Query of `GET /questions/:id`: only the opt-in extras. */
 export const expandQuery = z.object({ expand: csv.optional() });
