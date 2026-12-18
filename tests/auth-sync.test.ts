@@ -801,6 +801,35 @@ describe('Website-free Google auth & progress sync', () => {
         expect(customPull.body.data.revisionItems).toHaveLength(1);
         expect(customPull.body.data.revisionItems[0].intervalDays).toBe(3);
 
+        // Transitioning a session (e.g. ready -> inProgress on another device) updates startedAt.
+        const laterIso = new Date(Date.now() + 60_000).toISOString();
+        const startPush = await request(app)
+          .post('/api/v1/sync/push')
+          .set('Authorization', `Bearer ${token}`)
+          .send({
+            examSessions: [
+              {
+                id: 'sess-custom-1',
+                editionId: 'custom',
+                paperCode: 'CS',
+                sessionType: 'custom',
+                startedAt: laterIso,
+                durationMinutes: 6,
+                state: 'inProgress',
+                updatedAt: laterIso,
+              },
+            ],
+          });
+        expect(startPush.status).toBe(200);
+        const pullAfterStart = await request(app)
+          .get('/api/v1/sync/pull?includeCustom=true')
+          .set('Authorization', `Bearer ${token}`);
+        const restartedCustom = pullAfterStart.body.data.examSessions.find(
+          (s: { id: string }) => s.id === 'sess-custom-1',
+        );
+        expect(restartedCustom.state).toBe('inProgress');
+        expect(restartedCustom.startedAt).toBe(laterIso);
+
         // Progress reset clears revisionItems too.
         const resetRes = await request(app)
           .delete('/api/v1/sync/progress')

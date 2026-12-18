@@ -390,6 +390,7 @@ export class SyncService {
              title = COALESCE(EXCLUDED.title, user_exam_sessions.title),
              question_ids_json = COALESCE(EXCLUDED.question_ids_json, user_exam_sessions.question_ids_json),
              config_json = COALESCE(EXCLUDED.config_json, user_exam_sessions.config_json),
+             started_at = EXCLUDED.started_at,
              state = EXCLUDED.state,
              submitted_at = COALESCE(EXCLUDED.submitted_at, user_exam_sessions.submitted_at),
              score = COALESCE(EXCLUDED.score, user_exam_sessions.score),
