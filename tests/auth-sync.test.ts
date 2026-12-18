@@ -170,6 +170,79 @@ describe('Website-free Google auth & progress sync', () => {
       expect(pullRes.body.data.examSessions).toHaveLength(1);
       expect(pullRes.body.data.preferences.selectedPapersJson).toBe('["CS"]');
 
+      // A progress reset removes study data but leaves the account/session alive.
+      const resetRes = await request(app)
+        .delete('/api/v1/sync/progress')
+        .set('Authorization', `Bearer ${at1}`);
+      expect(resetRes.status).toBe(204);
+
+      const resetMe = await request(app)
+        .get('/api/v1/me')
+        .set('Authorization', `Bearer ${at1}`);
+      expect(resetMe.status).toBe(200);
+      const resetPull = await request(app)
+        .get('/api/v1/sync/pull?attemptCursor=0')
+        .set('Authorization', `Bearer ${at1}`);
+      expect(resetPull.status).toBe(200);
+      expect(resetPull.body.data.bookmarks).toEqual([]);
+      expect(resetPull.body.data.reviewFlags).toEqual([]);
+      expect(resetPull.body.data.topicProgress).toEqual([]);
+      expect(resetPull.body.data.attempts).toEqual([]);
+      expect(resetPull.body.data.examSessions).toEqual([]);
+      expect(resetPull.body.data.examResponses).toEqual([]);
+      expect(resetPull.body.data.preferences.selectedPapersJson).toBe('["CS"]');
+
+      // Re-push the fixture so the existing account deletion checks below
+      // continue to cover account deletion independently of progress reset.
+      const restoreFixture = await request(app)
+        .post('/api/v1/sync/push')
+        .set('Authorization', `Bearer ${at1}`)
+        .send({
+          bookmarks: [
+            { questionId: 'CS-2025-1', createdAt: nowIso, updatedAt: nowIso, deletedAt: null },
+          ],
+          reviewFlags: [
+            { questionId: 'CS-2025-1', flagType: 'hard', createdAt: nowIso, updatedAt: nowIso, deletedAt: null },
+          ],
+          topicProgress: [{ topicId: 'cs-algo-dp', covered: true, updatedAt: nowIso }],
+          attempts: [
+            {
+              clientAttemptId: 'att-uuid-restore',
+              questionId: 'CS-2025-1',
+              paperCode: 'CS',
+              responseJson: '{"choice":0}',
+              correct: true,
+              createdAt: nowIso,
+            },
+          ],
+          examSessions: [
+            {
+              id: 'exam-restore',
+              editionId: 'CS-2025',
+              paperCode: 'CS',
+              startedAt: nowIso,
+              durationMinutes: 180,
+              state: 'scored',
+              submittedAt: nowIso,
+              score: 62.5,
+              maxScore: 100,
+              updatedAt: nowIso,
+              deletedAt: null,
+            },
+          ],
+          examResponses: [
+            {
+              sessionId: 'exam-restore',
+              questionId: 'CS-2025-1',
+              responseJson: '{"choice":0}',
+              markedForReview: false,
+              secondsSpent: 45,
+              updatedAt: nowIso,
+            },
+          ],
+        });
+      expect(restoreFixture.status).toBe(200);
+
       // 5. Refresh rotation & replay revocation
       const refRes = await request(app)
         .post('/api/v1/auth/refresh')
