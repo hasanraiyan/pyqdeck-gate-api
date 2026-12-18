@@ -1,5 +1,5 @@
-# Render blueprint: the API as a free web service. The database is Neon
-# (free Postgres), so DATABASE_URL is pasted in the Render dashboard.
+# Render blueprint: the API as a free web service. The database is managed
+# PostgreSQL (Supabase / Neon), so DATABASE_URL is pasted in the Render dashboard.
 services:
   - type: web
     name: pyqdeck-gate-api

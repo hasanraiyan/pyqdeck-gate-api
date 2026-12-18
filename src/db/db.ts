@@ -25,11 +25,14 @@ export function normalizeConnectionString(url: string): string {
   return url.replace(/([?&]sslmode=)(require|prefer|verify-ca)(?=&|$)/, '$1verify-full');
 }
 
-/** Advice for a Neon address that is not the pooled one. `undefined` when there is nothing to say. */
+/** Advice for a direct (unpooled) database address. `undefined` when there is nothing to say. */
 export function connectionHint(url: string): string | undefined {
   const host = /@([^/:?]+)/.exec(url)?.[1] ?? '';
   if (host.endsWith('.neon.tech') && !host.includes('-pooler')) {
     return 'DATABASE_URL is a direct Neon address. Use the "-pooler" connection string for faster connects and fewer connections.';
+  }
+  if (host.endsWith('.supabase.co') && !host.includes('.pooler.')) {
+    return 'DATABASE_URL is a direct Supabase address. Use the Supavisor pooler connection string (host ending in .pooler.supabase.com) for faster connects and fewer connections.';
   }
   return undefined;
 }
@@ -62,7 +65,7 @@ export function getDb(): Db {
     pool = new Pool({
       connectionString: normalizeConnectionString(env.DATABASE_URL),
       max: env.DATABASE_POOL_MAX,
-      // A sleeping database (Neon) needs a few seconds to wake up.
+      // A sleeping or remote database (Neon, Supabase) needs a few seconds to wake up.
       connectionTimeoutMillis: 15_000,
       // Keeps idle sockets alive so a pooled connection is not silently dropped between requests.
       keepAlive: true,

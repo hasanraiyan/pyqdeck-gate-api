@@ -22,7 +22,7 @@ const schema = z.object({
     .transform((v) => v === 'true'),
   /** Repeat that sync every N minutes while the server is awake. 0 = off. */
   EMBED_INTERVAL_MINUTES: z.coerce.number().int().min(0).default(0),
-  /** While the server is awake, run `select 1` this often so Neon (suspends after ~5 min idle) stays warm. 0 = off. */
+  /** While the server is awake, run `select 1` this often to keep the database warm. 0 = off. */
   DATABASE_KEEPALIVE_MINUTES: z.coerce.number().int().min(0).default(4),
   /**
    * Host that serves the MCP server, e.g. gate.mcp.pyqdeck.in. Set: that host answers MCP at / and

@@ -7,7 +7,7 @@ import path from 'node:path';
 import { Command } from 'commander';
 import { isProduction } from '@/config/env';
 import { closeDb, getDb } from '@/db/db';
-import { migrate } from '@/db/migrate';
+import { migrateWithRetry } from '@/db/migrate';
 import {
   contentCounts,
   importContent,
@@ -1021,7 +1021,14 @@ db.command('migrate')
   .description('apply new migrations')
   .action(
     run(async () => {
-      const ran = await migrate(getDb());
+      const ran = await migrateWithRetry(getDb(), undefined, {
+        onRetry: (err, attempt, delayMs) => {
+          const message = err instanceof Error ? err.message : String(err);
+          console.error(
+            `Database not ready (attempt ${attempt}): ${message}. Retrying in ${Math.round(delayMs / 1000)}s...`,
+          );
+        },
+      });
       print({ applied: ran }, ran.length ? `Applied: ${ran.join(', ')}` : 'Nothing to apply');
     }),
   );

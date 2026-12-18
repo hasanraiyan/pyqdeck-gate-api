@@ -17,7 +17,7 @@ describe('normalizeConnectionString', () => {
 });
 
 describe('connectionHint', () => {
-  it('asks for the pooler only on a direct Neon address', () => {
+  it('asks for the pooler on a direct Neon address', () => {
     expect(connectionHint('postgres://u:p@ep-abc-123.ap-south-1.aws.neon.tech/db')).toMatch(
       /pooler/,
     );
@@ -25,5 +25,14 @@ describe('connectionHint', () => {
       connectionHint('postgres://u:p@ep-abc-123-pooler.ap-south-1.aws.neon.tech/db'),
     ).toBeUndefined();
     expect(connectionHint('postgres://u:p@localhost:5432/db')).toBeUndefined();
+  });
+
+  it('asks for the pooler on a direct Supabase address', () => {
+    expect(connectionHint('postgres://u:p@db.abcdefgh.supabase.co:5432/postgres')).toMatch(
+      /pooler/,
+    );
+    expect(
+      connectionHint('postgres://u:p@aws-0-ap-south-1.pooler.supabase.com:6543/postgres'),
+    ).toBeUndefined();
   });
 });
