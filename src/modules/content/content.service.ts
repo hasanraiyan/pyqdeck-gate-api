@@ -141,7 +141,7 @@ export class ContentService {
    * What the app needs to draw its first screens, in one answer: the papers and, for each wanted
    * paper, its editions, syllabus versions and latest syllabus. Replaces 3 to 5 separate requests.
    */
-  async bootstrap(codes?: string[]) {
+  async bootstrap(codes?: string[], includeYears = false) {
     const papers = await this.papers();
     const wanted = codes?.length ? [...new Set(codes)] : papers.map((p) => p.code);
     for (const code of wanted) {
@@ -154,7 +154,7 @@ export class ContentService {
           const [editions, syllabusVersions, syllabus] = await Promise.all([
             this.editions(code),
             this.syllabusVersions(code),
-            this.syllabus(code),
+            this.syllabus(code, undefined, includeYears),
           ]);
           return [code, { editions, syllabusVersions, syllabus }] as const;
         }),
@@ -287,18 +287,20 @@ export class ContentService {
   }
 
   /** The latest version when `versionId` is missing. Counts are computed here, never stored. */
-  syllabus(paperCode: string, versionId?: string) {
-    return this.cached(`syllabus:${paperCode}:${versionId ?? ''}`, () =>
-      this.buildSyllabus(paperCode, versionId),
+  syllabus(paperCode: string, versionId?: string, includeYears = false) {
+    return this.cached(
+      `syllabus:${paperCode}:${versionId ?? ''}:${includeYears ? 'years' : ''}`,
+      () => this.buildSyllabus(paperCode, versionId, includeYears),
     );
   }
 
-  private async buildSyllabus(paperCode: string, versionId?: string) {
-    const [paper, versions, shared, docs] = await Promise.all([
+  private async buildSyllabus(paperCode: string, versionId?: string, includeYears = false) {
+    const [paper, versions, shared, docs, yearRows] = await Promise.all([
       this.repo.paper(paperCode),
       this.repo.versions(paperCode),
       this.repo.sharedSubjectIds(),
       this.repo.syllabusDocumentsOfPaper(paperCode),
+      includeYears ? this.repo.topicYearRanges(paperCode) : Promise.resolve([]),
     ]);
     if (!paper) throw AppError.notFound('Paper not found');
     const version = versionId ? versions.find((v) => v.id === versionId) : versions[0];
@@ -311,6 +313,10 @@ export class ContentService {
       set.add(h.questionId);
       byTopic.set(h.topicId, set);
     }
+    const yearsByTopic = new Map<string, { minYear: number; maxYear: number }>();
+    for (const r of yearRows) {
+      yearsByTopic.set(r.topicId, { minYear: r.minYear, maxYear: r.maxYear });
+    }
     const countFor = (topics: TreeTopic[]) => {
       const ids = new Set<string>();
       const walk = (list: TreeTopic[]) => {
@@ -321,6 +327,22 @@ export class ContentService {
       };
       walk(topics);
       return ids.size;
+    };
+    const yearRangeFor = (topics: TreeTopic[]) => {
+      let min: number | null = null;
+      let max: number | null = null;
+      const walk = (list: TreeTopic[]) => {
+        for (const t of list) {
+          const range = yearsByTopic.get(t.id);
+          if (range) {
+            min = min === null ? range.minYear : Math.min(min, range.minYear);
+            max = max === null ? range.maxYear : Math.max(max, range.maxYear);
+          }
+          walk(t.subtopics ?? []);
+        }
+      };
+      walk(topics);
+      return { yearFrom: min, yearTo: max };
     };
     const topicJson = (t: TreeTopic): object => ({
       id: t.id,
@@ -343,6 +365,7 @@ export class ContentService {
           name: s.name,
           shared: shared.has(s.id),
           questionCount: countFor(s.topics),
+          ...(includeYears ? yearRangeFor(s.topics) : {}),
           topics: s.topics.map(topicJson),
         })),
       })),

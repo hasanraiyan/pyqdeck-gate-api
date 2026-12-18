@@ -17,6 +17,7 @@ import {
   questionsQuery,
   syllabusQuery,
   wantsAssets,
+  wantsYears,
 } from '@/modules/content/content.schema';
 import { ContentService } from '@/modules/content/content.service';
 
@@ -99,7 +100,7 @@ export function createContentRouter(
   // One answer for the first screens, instead of papers + editions + syllabus per paper.
   router.get('/bootstrap', validate({ query: bootstrapQuery }), async (_req, res) => {
     const { query } = checked<unknown, z.infer<typeof bootstrapQuery>>(res);
-    ok(res, await service.bootstrap(query.papers));
+    ok(res, await service.bootstrap(query.papers, wantsYears(query.expand)));
   });
 
   // Lets an app check whether the content it stored on the device is still current.
@@ -150,8 +151,8 @@ export function createContentRouter(
     '/papers/:code/syllabus',
     validate({ params: codeParam, query: syllabusQuery }),
     async (_req, res) => {
-      const { params, query } = checked<{ code: string }, { version?: string }>(res);
-      ok(res, await service.syllabus(params.code, query.version));
+      const { params, query } = checked<{ code: string }, z.infer<typeof syllabusQuery>>(res);
+      ok(res, await service.syllabus(params.code, query.version, wantsYears(query.expand)));
     },
   );
 

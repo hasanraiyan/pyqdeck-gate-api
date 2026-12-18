@@ -47,6 +47,11 @@ describe('GET /bootstrap', () => {
       (await get('/papers/CS/syllabus/versions')).body.data,
     );
     expect(body.data.papers).toEqual((await get('/papers')).body.data);
+
+    const expanded = await get('/bootstrap?papers=CS&expand=years');
+    expect(expanded.body.data.byPaper.CS.syllabus).toEqual(
+      (await get('/papers/CS/syllabus?expand=years')).body.data,
+    );
   });
 
   it('answers 404 for an unknown paper', async () => {

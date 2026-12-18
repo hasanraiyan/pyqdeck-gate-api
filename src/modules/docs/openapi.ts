@@ -130,6 +130,8 @@ named(
             name: z.string(),
             shared: z.boolean(),
             questionCount: z.number().int(),
+            yearFrom: z.number().int().nullable().optional(),
+            yearTo: z.number().int().nullable().optional(),
             topics: z.array(TopicNode),
           }),
         ),
