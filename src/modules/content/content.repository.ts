@@ -116,6 +116,7 @@ export interface QuestionFilter {
   papers?: string[];
   edition?: string;
   year?: number;
+  years?: number[];
   yearFrom?: number;
   yearTo?: number;
   session?: string;
@@ -123,7 +124,9 @@ export interface QuestionFilter {
   /** Any of these topics, each with its subtopics. */
   topics?: string[];
   type?: string;
+  types?: string[];
   marks?: number;
+  marksIn?: number[];
 }
 
 const EDITION_COLUMNS = `id, paper_code as "paperCode", year, session,
@@ -498,12 +501,15 @@ export function buildWhere(f: QuestionFilter) {
   };
   if (f.papers?.length) add('e.paper_code = any(?)', f.papers);
   if (f.edition) add('q.edition_id = ?', f.edition);
-  if (f.year !== undefined) add('e.year = ?', f.year);
+  const years = f.years?.length ? f.years : f.year !== undefined ? [f.year] : undefined;
+  if (years?.length) add('e.year = any(?::int[])', years);
   if (f.yearFrom !== undefined) add('e.year >= ?', f.yearFrom);
   if (f.yearTo !== undefined) add('e.year <= ?', f.yearTo);
   if (f.session) add('e.session = ?', f.session);
-  if (f.type) add('q.type = ?', f.type);
-  if (f.marks !== undefined) add('q.marks = ?', f.marks);
+  const types = f.types?.length ? f.types : f.type ? [f.type] : undefined;
+  if (types?.length) add('q.type = any(?::text[])', types);
+  const marksIn = f.marksIn?.length ? f.marksIn : f.marks !== undefined ? [f.marks] : undefined;
+  if (marksIn?.length) add('q.marks = any(?::double precision[])', marksIn);
   if (f.subjects?.length) {
     add(
       `exists (select 1 from question_topics qt join topics t on t.id = qt.topic_id

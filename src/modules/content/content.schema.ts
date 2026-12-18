@@ -8,20 +8,22 @@ const csv = z.string().transform((s) =>
     .filter(Boolean),
 );
 
+const numItem = z.string().transform((s) => Number(s));
+
 /** Query of `GET /questions` (SRS Appendix B.2). */
 export const questionsQuery = z
   .object({
     paper: csv.optional(),
     edition: z.string().min(1).optional(),
-    year: z.coerce.number().int().optional(),
+    year: csv.pipe(z.array(numItem.pipe(z.number().int())).min(1)).optional(),
     yearFrom: z.coerce.number().int().optional(),
     yearTo: z.coerce.number().int().optional(),
     session: z.string().min(1).optional(),
     subject: csv.pipe(z.array(z.string()).min(1)).optional(),
     /** One topic id, or several separated by commas (any of them). */
     topic: csv.optional(),
-    type: z.enum(['MCQ', 'MSQ', 'NAT']).optional(),
-    marks: z.coerce.number().positive().optional(),
+    type: csv.pipe(z.array(z.enum(['MCQ', 'MSQ', 'NAT'])).min(1)).optional(),
+    marks: csv.pipe(z.array(numItem.pipe(z.number().positive())).min(1)).optional(),
     page: z.coerce.number().int().min(1).default(1),
     limit: z.coerce.number().int().min(1).max(MAX_PAGE_SIZE).default(20),
     /** Opt-in extras, comma-separated. `assets` adds the images the questions use as a sibling `assets` map. */
