@@ -20,6 +20,12 @@ export function createSyncRouter(
     next();
   });
 
+  router.delete('/sync/progress', async (_req, res) => {
+    const principal = getPrincipal(res);
+    await syncService.resetProgress(db, principal.user.id);
+    return res.status(204).end();
+  });
+
   router.get(
     '/sync/pull',
     validate({ query: pullQuerySchema }),
