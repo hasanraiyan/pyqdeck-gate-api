@@ -5,6 +5,11 @@ import { gracefulShutdown } from '@/common/http/graceful-shutdown';
 import { closeDb, getDb, warmDb } from '@/db/db';
 import { providerEmbedder } from '@/modules/search/embeddings';
 import { EmbedJob, scheduleEmbedSync } from '@/modules/search/embed-job';
+import { closeAgentMongo, isAgentMongoConfigured } from '@/modules/agent/core/agent.mongo';
+import { initAgentTelemetry, shutdownAgentTelemetry } from '@/modules/agent/core/agent.telemetry';
+
+// Initialize non-blocking OTel/OTLP + LangSmith status before creating app.
+initAgentTelemetry();
 
 // Routes and the scheduler share one job, so they never run two syncs at once.
 const METRICS_FLUSH_MS = 5 * 60_000;
@@ -27,6 +32,11 @@ const server = app.listen(env.PORT, () => {
     setInterval(() => {
       app.flushMetrics().catch((err: unknown) => logger.warn({ err }, 'metrics flush failed'));
     }, METRICS_FLUSH_MS).unref();
+  }
+  if (env.AGENT_ENABLED && isAgentMongoConfigured()) {
+    void app.agentRuntime
+      .recoverStaleRuns()
+      .catch((err: unknown) => logger.warn({ err }, 'stale agent run recovery failed'));
   }
   if (env.EMBED_ON_START || env.EMBED_INTERVAL_MINUTES > 0) {
     if (env.EMBEDDING_API_KEY) {
@@ -51,6 +61,9 @@ const shutdown = gracefulShutdown({
   onClose: async () => {
     // Do not lose the last minutes of counts on a deploy.
     if (env.DATABASE_URL) await app.flushMetrics().catch(() => undefined);
+    await app.agentRuntime.shutdown().catch(() => undefined);
+    await closeAgentMongo();
+    await shutdownAgentTelemetry();
     await closeDb();
   },
 });

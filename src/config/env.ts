@@ -96,6 +96,47 @@ const schema = z.object({
   AUTH_ACCESS_SECONDS: z.coerce.number().int().min(60).max(900).default(300),
   AUTH_REFRESH_DAYS: z.coerce.number().int().min(1).max(90).default(30),
   AUTH_CHALLENGE_SECONDS: z.coerce.number().int().min(60).max(600).default(300),
+  /** Core Agent Server (Layer 1). Disabled unless AGENT_ENABLED=true. */
+  AGENT_ENABLED: z
+    .enum(['true', 'false'])
+    .default('false')
+    .transform((v) => v === 'true'),
+  /** MongoDB connection string for chatbot threads, runs, replay events, and LangGraph checkpoints. */
+  MONGODB_URI: z.string().trim().optional(),
+  MONGODB_DB_NAME: z.string().trim().default('pyqdeck_agent'),
+  /** LLM provider resolver for agent.factory.ts. */
+  AGENT_PROVIDER: z.enum(['openai', 'google_genai', 'anthropic']).default('openai'),
+  AGENT_MODEL: z.string().trim().default('gpt-4o-mini'),
+  AGENT_API_KEY: z.string().trim().optional(),
+  /** Optional base URL for OpenAI-compatible gateways (used when AGENT_PROVIDER=openai). */
+  AGENT_BASE_URL: z.string().trim().optional(),
+  AGENT_RUN_TIMEOUT_MS: z.coerce.number().int().positive().default(120_000),
+  AGENT_MAX_CONCURRENT_RUNS: z.coerce.number().int().positive().default(5),
+  AGENT_MAX_USER_CONCURRENT_RUNS: z.coerce.number().int().positive().default(2),
+  AGENT_EVENT_TTL_DAYS: z.coerce.number().int().positive().default(14),
+  AGENT_RATE_LIMIT_MAX: z.coerce.number().int().positive().default(30),
+  /** Configurable backend Speech-to-Text for POST /api/v1/agent/transcribe. */
+  AGENT_STT_PROVIDER: z.enum(['openai', 'google_genai']).default('openai'),
+  AGENT_STT_MODEL: z.string().trim().default('whisper-1'),
+  AGENT_STT_API_KEY: z.string().trim().optional(),
+  AGENT_STT_BASE_URL: z.string().trim().optional(),
+  AGENT_STT_MAX_BYTES: z.coerce.number().int().positive().default(10 * 1024 * 1024),
+  /** Non-blocking observability: OTel/OTLP + optional native LangSmith (no-op when unset). */
+  OTEL_EXPORTER_OTLP_ENDPOINT: z.string().trim().optional(),
+  OTEL_EXPORTER_OTLP_HEADERS: z.string().trim().optional(),
+  OTEL_SERVICE_NAME: z.string().trim().default('pyqdeck-gate-api'),
+  OTEL_TRACES_SAMPLE_RATE: z.coerce.number().min(0).max(1).default(1),
+  AGENT_TRACE_CONTENT: z
+    .enum(['true', 'false'])
+    .default('false')
+    .transform((v) => v === 'true'),
+  LANGSMITH_TRACING: z
+    .enum(['true', 'false'])
+    .default('false')
+    .transform((v) => v === 'true'),
+  LANGSMITH_API_KEY: z.string().trim().optional(),
+  LANGSMITH_PROJECT: z.string().trim().optional(),
+  LANGSMITH_ENDPOINT: z.string().trim().optional(),
 });
 
 const parsed = schema.safeParse(process.env);
