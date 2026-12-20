@@ -90,12 +90,16 @@ export function buildDeepAgentForRun(
       const stateBackend = new StateBackend(config);
       if (!store) return stateBackend;
       return new CompositeBackend(stateBackend, {
-        '/memories/': new StoreBackend(config, {
-          namespace: () => [agent.id, ctx.userId],
-        }),
-        // '/skills/': new StoreBackend(config, { // Deferred to Phase 2
-        //   namespace: () => [agent.id, 'skills'],
-        // }),
+        '/memories/': new StoreBackend(
+          { ...config, store: config.store ?? store },
+          {
+            namespace: () => [agent.id, ctx.userId],
+          },
+        ),
+        // '/skills/': new StoreBackend( // Deferred to Phase 2
+        //   { ...config, store: config.store ?? store },
+        //   { namespace: () => [agent.id, 'skills'] },
+        // ),
       });
     },
   });

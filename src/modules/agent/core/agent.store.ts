@@ -21,8 +21,10 @@ interface StoreDoc {
   updatedAt: Date;
 }
 
+const NS_SEP = '/';
+
 function nsKey(namespace: string[]): string {
-  return namespace.join('\0');
+  return namespace.map((part) => encodeURIComponent(part)).join(NS_SEP);
 }
 
 function matchesPrefix(ns: string[], prefix?: readonly string[]): boolean {
@@ -102,7 +104,7 @@ export class MongoBaseStore extends BaseStore {
       } else if (this.isSearchOp(op)) {
         const prefixRegex =
           op.namespacePrefix.length > 0
-            ? new RegExp(`^${this.escapeRegex(nsKey(op.namespacePrefix))}(\\0|$)`)
+            ? new RegExp(`^${this.escapeRegex(nsKey(op.namespacePrefix))}(${NS_SEP}|$)`)
             : undefined;
         const docs = await this.col
           .find(prefixRegex ? { namespaceKey: { $regex: prefixRegex } } : {})
