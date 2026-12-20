@@ -18,6 +18,7 @@ import type {
   AgentDefinition,
   AgentRuntimeContext,
   AgentUsage,
+  ChatAttachment,
   ChatRunRecord,
   ChatThreadRecord,
   JsonPatchOp,
@@ -110,6 +111,7 @@ export class AgentRunner {
     mode: string;
     state: Record<string, unknown>;
     clientRequestId?: string;
+    attachments?: ChatAttachment[];
   }): Promise<{ run: ChatRunRecord; existing: boolean }> {
     const repo = await this.getRepo();
     const agent = this.registry.get(params.thread.agentId);
@@ -185,6 +187,9 @@ export class AgentRunner {
       runId,
       role: 'user',
       text: params.message,
+      ...(params.attachments && params.attachments.length > 0
+        ? { attachments: params.attachments }
+        : {}),
       uiBlocks: [],
       status: 'completed',
       createdAt: now,
@@ -206,7 +211,16 @@ export class AgentRunner {
     this.activeRuns.set(runId, handle);
     this.activeByThread.set(params.thread._id, runId);
 
-    handle.done = this.executeRun(handle, agent, run, params.message, params.state, repo, span);
+    handle.done = this.executeRun(
+      handle,
+      agent,
+      run,
+      params.message,
+      params.state,
+      repo,
+      span,
+      params.attachments,
+    );
     return { run, existing: false };
   }
 
@@ -255,6 +269,7 @@ export class AgentRunner {
     initialState: Record<string, unknown>,
     repo: AgentRepository,
     span: ReturnType<typeof startAgentSpan>,
+    attachments?: ChatAttachment[],
   ): Promise<void> {
     const { runId, threadId, userId } = handle;
     const state = { ...initialState };
@@ -409,8 +424,18 @@ export class AgentRunner {
           this.getStore ? this.getStore() : Promise.resolve(undefined),
         ]);
         const graph = buildDeepAgentForRun(agent, ctx, checkpointer, store);
+        const userContent =
+          attachments && attachments.length > 0
+            ? [
+                { type: 'text' as const, text: message },
+                ...attachments.map((a) => ({
+                  type: 'image_url' as const,
+                  image_url: { url: `data:${a.mimeType};base64,${a.dataBase64}` },
+                })),
+              ]
+            : message;
         const eventStream = graph.streamEvents(
-          { messages: [{ role: 'user', content: message }] },
+          { messages: [{ role: 'user', content: userContent }] },
           {
             version: 'v2',
             configurable: { thread_id: threadId },

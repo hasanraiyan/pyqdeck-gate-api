@@ -5,6 +5,7 @@ import type { AgentRegistry } from '@/modules/agent/core/agent.registry';
 import type { AgentRepository } from '@/modules/agent/core/agent.repository';
 import type { AgentRunner } from '@/modules/agent/core/agent.runner';
 import type {
+  ChatAttachment,
   ChatMessageRecord,
   ChatRunRecord,
   ChatThreadRecord,
@@ -108,6 +109,7 @@ export class AgentService {
       mode?: string;
       state?: Record<string, unknown>;
       clientRequestId?: string;
+      attachments?: ChatAttachment[];
     },
   ): Promise<{ run: ChatRunRecord; existing: boolean }> {
     const repo = await this.getRepo();
@@ -121,6 +123,7 @@ export class AgentService {
       mode: input.mode ?? thread.mode,
       state: input.state ?? thread.state,
       clientRequestId: input.clientRequestId,
+      attachments: input.attachments,
     });
   }
 

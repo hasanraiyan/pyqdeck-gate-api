@@ -20,7 +20,11 @@ import {
 } from '@/modules/agent/core/agent.schema';
 import type { AgentService } from '@/modules/agent/core/agent.service';
 import { defaultTranscribe, type TranscribeFn } from '@/modules/agent/core/agent.stt';
-import type { RunEventBus, StoredAgUiEvent } from '@/modules/agent/core/agent.types';
+import type {
+  ChatAttachment,
+  RunEventBus,
+  StoredAgUiEvent,
+} from '@/modules/agent/core/agent.types';
 
 const SSE_PING_MS = 15_000;
 
@@ -194,6 +198,7 @@ export function createAgentRouter(
 
   router.post(
     '/agent/threads/:threadId/runs',
+    express.json({ limit: '12mb' }),
     validate({ params: threadIdParam, body: startRunBody }),
     async (_req, res) => {
       requireEnabled();
@@ -204,6 +209,7 @@ export function createAgentRouter(
         mode?: string;
         state?: Record<string, unknown>;
         clientRequestId?: string;
+        attachments?: ChatAttachment[];
       };
       const { run, existing } = await options.service.startRun(
         threadId,

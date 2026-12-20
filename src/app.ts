@@ -95,7 +95,12 @@ export function createApp(
       },
     }),
   );
-  app.use(express.json({ limit: '1mb' }));
+  app.use((req, res, next) => {
+    if (req.method === 'POST' && /^\/api\/v1\/agent\/threads\/[^/]+\/runs$/.test(req.path)) {
+      return next();
+    }
+    return express.json({ limit: '1mb' })(req, res, next);
+  });
   app.use(
     limiter({
       windowMs: env.RATE_LIMIT_WINDOW_MS,

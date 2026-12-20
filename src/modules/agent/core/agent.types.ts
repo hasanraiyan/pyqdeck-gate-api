@@ -124,12 +124,20 @@ export interface ChatRunRecord {
   finishedAt: Date | null;
 }
 
+export interface ChatAttachment {
+  type: 'image';
+  mimeType: 'image/png' | 'image/jpeg' | 'image/webp';
+  dataBase64: string;
+  name?: string;
+}
+
 export interface ChatMessageRecord {
   _id: string;
   threadId: string;
   runId: string | null;
   role: 'user' | 'assistant';
   text: string;
+  attachments?: ChatAttachment[];
   uiBlocks: UiBlockEnvelope[];
   status: 'completed' | 'cancelled' | 'failed';
   createdAt: Date;
