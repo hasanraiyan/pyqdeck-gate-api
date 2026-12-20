@@ -111,13 +111,19 @@ const SyllabusVersion = named(
     document: z.object({ id: z.string(), officialUrl: z.string() }).optional(),
   }),
 );
-const TopicNode = named(
+interface TopicNodeShape {
+  id: string;
+  name: string;
+  questionCount: number;
+  subtopics: TopicNodeShape[];
+}
+const TopicNode: z.ZodType<TopicNodeShape> = named(
   'TopicNode',
   z.object({
     id: z.string(),
     name: z.string(),
     questionCount: z.number().int(),
-    get subtopics() {
+    get subtopics(): z.ZodArray<z.ZodType<TopicNodeShape>> {
       return z.array(TopicNode);
     },
   }),
