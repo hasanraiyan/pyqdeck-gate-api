@@ -475,6 +475,7 @@ export class AgentRunner {
             if (ev.name === 'write_todos' && ev.data?.input && typeof ev.data.input === 'object') {
               const todos = (ev.data.input as { todos?: unknown }).todos;
               if (Array.isArray(todos)) {
+                state.planTodos = todos;
                 await emit(
                   agUiEvents.activitySnapshot(`plan_${runId}`, 'PLAN', { todos }),
                 );
