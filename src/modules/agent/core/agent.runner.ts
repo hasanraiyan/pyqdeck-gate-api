@@ -4,7 +4,7 @@ import { AppError } from '@/common/errors/app-error';
 import { env } from '@/config/env';
 import { logger } from '@/config/logger';
 import { agUiEvents, isTerminalAgUiEvent } from '@/modules/agent/core/agent.agui';
-import { buildDeepAgentForRun } from '@/modules/agent/core/agent.factory';
+import { buildDeepAgentForRun, resolveChatModel } from '@/modules/agent/core/agent.factory';
 import type { AgentRegistry } from '@/modules/agent/core/agent.registry';
 import type { AgentRepository } from '@/modules/agent/core/agent.repository';
 import {
@@ -220,6 +220,7 @@ export class AgentRunner {
       repo,
       span,
       params.attachments,
+      params.thread.lastSeq === 0 ? params.thread.title : null,
     );
     return { run, existing: false };
   }
@@ -270,6 +271,7 @@ export class AgentRunner {
     repo: AgentRepository,
     span: ReturnType<typeof startAgentSpan>,
     attachments?: ChatAttachment[],
+    autoTitleOriginal: string | null = null,
   ): Promise<void> {
     const { runId, threadId, userId } = handle;
     const state = { ...initialState };
@@ -377,6 +379,24 @@ export class AgentRunner {
 
     let finalStatus: Exclude<RunStatus, 'running'> = 'completed';
     let finalError: { code: string; message: string } | null = null;
+    let runActive = true;
+
+    // Fire-and-forget parallel thread title generation (0ms added to agent answer time).
+    if (autoTitleOriginal !== null && !agent.runCustom && env.AGENT_API_KEY) {
+      void this.generateThreadTitleSafe({
+        agent,
+        repo,
+        threadId,
+        userId,
+        originalTitle: autoTitleOriginal,
+        message,
+        emitIfActive: async (event) => {
+          if (runActive && !handle.abortController.signal.aborted) {
+            await emit(event);
+          }
+        },
+      });
+    }
 
     try {
       await emit(
@@ -521,6 +541,7 @@ export class AgentRunner {
         logger.error({ err, runId, threadId, agentId: agent.id }, 'Agent run failed');
       }
     } finally {
+      runActive = false;
       clearTimeout(timeoutTimer);
       clearInterval(flushTimer);
 
@@ -592,6 +613,76 @@ export class AgentRunner {
           });
         }
       }
+    }
+  }
+
+  /**
+   * Generates a concise 3–5 word thread title in parallel without affecting
+   * the main agent run. Any failure or timeout is logged and safely ignored.
+   */
+  private async generateThreadTitleSafe(params: {
+    agent: AgentDefinition;
+    repo: AgentRepository;
+    threadId: string;
+    userId: string;
+    originalTitle: string;
+    message: string;
+    emitIfActive: (event: Record<string, unknown>) => Promise<void>;
+  }): Promise<void> {
+    try {
+      const model = resolveChatModel({
+        provider: params.agent.provider,
+        model: env.AGENT_TITLE_MODEL || params.agent.model,
+      });
+      const response = await model.invoke(
+        [
+          {
+            role: 'system',
+            content:
+              'Generate a concise 3 to 5 word title summarizing the user message. Return only the plain title with no quotes, markdown, or trailing punctuation.',
+          },
+          { role: 'user', content: params.message.slice(0, 600) },
+        ],
+        { signal: AbortSignal.timeout(8_000) },
+      );
+
+      const raw =
+        typeof response.content === 'string'
+          ? response.content
+          : Array.isArray(response.content)
+            ? response.content
+                .map((part) =>
+                  typeof part === 'string'
+                    ? part
+                    : part && typeof part === 'object' && 'text' in part
+                      ? String((part as { text: unknown }).text ?? '')
+                      : '',
+                )
+                .join('')
+            : '';
+
+      const title = raw
+        .replace(/^["'`]+|["'`]+$/g, '')
+        .replace(/[.!?]+$/g, '')
+        .replace(/\s+/g, ' ')
+        .trim()
+        .slice(0, 80);
+
+      if (!title) return;
+
+      // Avoid overwriting if the user manually renamed the thread in the meantime.
+      const latest = await params.repo.getThread(params.threadId, params.userId);
+      if (!latest || latest.title !== params.originalTitle) return;
+
+      await params.repo.updateThread(params.threadId, params.userId, { title });
+      await params.emitIfActive(
+        agUiEvents.custom('thread.title', {
+          threadId: params.threadId,
+          title,
+        }),
+      );
+    } catch (err) {
+      logger.warn({ err, threadId: params.threadId }, 'Parallel thread title generation failed');
     }
   }
 }
