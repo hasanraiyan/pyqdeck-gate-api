@@ -13,6 +13,13 @@ import {
 import { repeatsQuery, searchQuery, similarQuery } from '@/modules/search/search.schema';
 import { ExamInfoQuerySchema, ExamInfoSchema } from '@/modules/exam-info/exam-info.schema';
 import { pullQuerySchema } from '@/modules/sync/sync.schema';
+import {
+  listThreadsQuery,
+  runIdParam,
+  streamRunQuery,
+  threadIdParam,
+  transcribeQuery,
+} from '@/modules/agent/core/agent.schema';
 
 type Json = Record<string, unknown>;
 
@@ -297,7 +304,7 @@ const list = (name: string) => ({ type: 'array', items: ref(name) });
 // ---- The operations ----------------------------------------------------------------------------
 
 interface Operation {
-  method: 'get' | 'post' | 'delete';
+  method: 'get' | 'post' | 'patch' | 'delete';
   path: string;
   tag: string;
   summary: string;
@@ -831,6 +838,112 @@ export const operations: Operation[] = [
     errors: [400, 401, 503],
     data: { type: 'object', additionalProperties: true },
   },
+  {
+    method: 'get',
+    path: '/agent/status',
+    tag: 'Agent',
+    summary: 'Agent server status and registered plugins (auth-only)',
+    errors: [401, 503],
+    data: { type: 'object', additionalProperties: true },
+  },
+  {
+    method: 'post',
+    path: '/agent/transcribe',
+    tag: 'Agent',
+    summary: 'Transcribe raw audio bytes to text using configurable STT provider',
+    query: transcribeQuery,
+    errors: [400, 401, 502, 503],
+    data: {
+      type: 'object',
+      properties: {
+        text: { type: 'string' },
+        provider: { type: 'string' },
+        model: { type: 'string' },
+      },
+    },
+  },
+  {
+    method: 'post',
+    path: '/agent/threads',
+    tag: 'Agent',
+    summary: 'Create a conversation thread for a registered agent',
+    errors: [400, 401, 404, 503],
+    data: { type: 'object', additionalProperties: true },
+  },
+  {
+    method: 'get',
+    path: '/agent/threads',
+    tag: 'Agent',
+    summary: 'List conversation threads for the signed-in user',
+    query: listThreadsQuery,
+    errors: [400, 401, 503],
+    data: { type: 'array', items: { type: 'object', additionalProperties: true } },
+    paged: true,
+  },
+  {
+    method: 'get',
+    path: '/agent/threads/{threadId}',
+    tag: 'Agent',
+    summary: 'Hydrate a conversation thread with activeRunId and messages',
+    params: threadIdParam,
+    errors: [400, 401, 404, 503],
+    data: { type: 'object', additionalProperties: true },
+  },
+  {
+    method: 'patch',
+    path: '/agent/threads/{threadId}',
+    tag: 'Agent',
+    summary: 'Rename, pin, or update state/mode of a conversation thread',
+    params: threadIdParam,
+    errors: [400, 401, 404, 503],
+    data: { type: 'object', additionalProperties: true },
+  },
+  {
+    method: 'delete',
+    path: '/agent/threads/{threadId}',
+    tag: 'Agent',
+    summary: 'Soft-delete a conversation thread and purge data asynchronously',
+    params: threadIdParam,
+    errors: [400, 401, 404, 503],
+    data: { type: 'object', additionalProperties: true },
+  },
+  {
+    method: 'post',
+    path: '/agent/threads/{threadId}/runs',
+    tag: 'Agent',
+    summary: 'Start a detached AG-UI agent run (202 Accepted)',
+    params: threadIdParam,
+    errors: [400, 401, 404, 409, 429, 503],
+    data: { type: 'object', additionalProperties: true },
+  },
+  {
+    method: 'get',
+    path: '/agent/runs/{runId}',
+    tag: 'Agent',
+    summary: 'Get status, lastSeq, traceId, and usage snapshot for a run',
+    params: runIdParam,
+    errors: [400, 401, 404, 503],
+    data: { type: 'object', additionalProperties: true },
+  },
+  {
+    method: 'post',
+    path: '/agent/runs/{runId}/cancel',
+    tag: 'Agent',
+    summary: 'Idempotently cancel an active agent run from chat',
+    params: runIdParam,
+    errors: [400, 401, 404, 503],
+    data: { type: 'object', additionalProperties: true },
+  },
+  {
+    method: 'get',
+    path: '/agent/runs/{runId}/stream',
+    tag: 'Agent',
+    summary: 'Rejoinable AG-UI SSE event stream (supports Last-Event-ID / afterSeq)',
+    params: runIdParam,
+    query: streamRunQuery,
+    errors: [400, 401, 404, 503],
+    data: { type: 'object', additionalProperties: true },
+  },
 ];
 
 const errorResponse = (description: string, headers?: Json) => ({
@@ -934,6 +1047,7 @@ export function buildOpenApi(): Json {
       'Admin',
       'Auth',
       'Sync',
+      'Agent',
     ].map((name) => ({ name })),
     paths,
     components: {

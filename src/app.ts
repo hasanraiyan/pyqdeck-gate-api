@@ -19,6 +19,7 @@ import type { EmbedJob } from '@/modules/search/embed-job';
 import type { SearchService } from '@/modules/search/search.service';
 import { genRequestId } from '@/common/utils/request-id';
 import type { AuthConfig, GoogleVerifier } from '@/modules/auth/types';
+import type { AgentIntegrationOptions } from '@/routes';
 
 /** `db` and `embedder` are injectable so tests run on an in-process Postgres with no provider. */
 export function createApp(
@@ -38,6 +39,7 @@ export function createApp(
     searchService?: SearchService;
     authConfig?: AuthConfig | null;
     googleVerifier?: GoogleVerifier;
+    agent?: AgentIntegrationOptions;
   } = {},
 ) {
   const app = express();
@@ -68,6 +70,7 @@ export function createApp(
         'X-Inline-Assets',
         'Mcp-Session-Id',
         'Mcp-Protocol-Version',
+        'Last-Event-ID',
       ],
       // Browser apps can only read these response headers when they are listed.
       exposedHeaders: [
@@ -82,7 +85,16 @@ export function createApp(
       ],
     }),
   );
-  app.use(compression());
+  app.use(
+    compression({
+      filter: (req, res) => {
+        const accept = req.headers.accept;
+        if (typeof accept === 'string' && accept.includes('text/event-stream')) return false;
+        if (req.path.endsWith('/stream')) return false;
+        return compression.filter(req, res);
+      },
+    }),
+  );
   app.use(express.json({ limit: '1mb' }));
   app.use(
     limiter({
@@ -112,5 +124,9 @@ export function createApp(
   app.use(notFound);
   app.use(errorHandler);
 
-  return Object.assign(app, { warm: api.warm, flushMetrics: api.flushMetrics });
+  return Object.assign(app, {
+    warm: api.warm,
+    flushMetrics: api.flushMetrics,
+    agentRuntime: api.agentRuntime,
+  });
 }

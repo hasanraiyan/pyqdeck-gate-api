@@ -24,6 +24,42 @@ import { Tokens } from '@/modules/auth/tokens';
 import type { AuthConfig, GoogleVerifier } from '@/modules/auth/types';
 import { createSyncRouter } from '@/modules/sync/sync.routes';
 import { createCustomTestsRouter } from '@/modules/custom-tests/custom-tests.routes';
+import type { BaseCheckpointSaver, BaseStore } from '@langchain/langgraph';
+import { InMemoryRunEventBus } from '@/modules/agent/core/agent.bus';
+import { createMongoCheckpointer } from '@/modules/agent/core/agent.checkpointer';
+import { getAgentMongoClient, getAgentMongoDb, isAgentMongoConfigured } from '@/modules/agent/core/agent.mongo';
+import { AgentRegistry } from '@/modules/agent/core/agent.registry';
+import { MongoAgentRepository, type AgentRepository } from '@/modules/agent/core/agent.repository';
+import { createAgentRouter } from '@/modules/agent/core/agent.routes';
+import { AgentRunner } from '@/modules/agent/core/agent.runner';
+import { AgentService } from '@/modules/agent/core/agent.service';
+import { MongoBaseStore } from '@/modules/agent/core/agent.store';
+import type { TranscribeFn } from '@/modules/agent/core/agent.stt';
+import type { RunEventBus, UsageMeter } from '@/modules/agent/core/agent.types';
+import { AsyncUsageMeter } from '@/modules/agent/core/agent.usage';
+
+export interface AgentIntegrationOptions {
+  enabled?: boolean;
+  registry?: AgentRegistry;
+  repository?: AgentRepository;
+  checkpointer?: BaseCheckpointSaver;
+  store?: BaseStore;
+  bus?: RunEventBus;
+  usageMeter?: UsageMeter;
+  runTimeoutMs?: number;
+  maxConcurrentRuns?: number;
+  maxUserConcurrentRuns?: number;
+  rateLimitMax?: number;
+  transcribe?: TranscribeFn;
+}
+
+export interface AgentRuntimeHandle {
+  registry: AgentRegistry;
+  runner: AgentRunner;
+  usageMeter: UsageMeter;
+  recoverStaleRuns: () => Promise<number>;
+  shutdown: () => Promise<void>;
+}
 
 /** Mounts every module under /api/v1. Add new module routers here. */
 export type ApiRouter = Router & {
@@ -33,6 +69,8 @@ export type ApiRouter = Router & {
   mcp: RequestHandler;
   /** Writes the counted requests per app version to the database (FR-VER-05). */
   flushMetrics(): Promise<number>;
+  /** Core Agent Server runtime hooks for boot recovery and graceful shutdown. */
+  agentRuntime: AgentRuntimeHandle;
 };
 
 export function createApiRouter(
@@ -47,6 +85,7 @@ export function createApiRouter(
     searchService?: SearchService;
     authConfig?: AuthConfig | null;
     googleVerifier?: GoogleVerifier;
+    agent?: AgentIntegrationOptions;
   } = {},
 ): ApiRouter {
   const apiRouter = Router();
@@ -118,7 +157,79 @@ export function createApiRouter(
   const getAuth = () => authService;
   apiRouter.use(createAuthRouter(lazyDb, getAuth));
   apiRouter.use(createSyncRouter(lazyDb, getAuth));
+
+  // Core Agent Server (Layer 1 — domain-agnostic, auth-only, MongoDB + AG-UI)
+  const agentOpts = options.agent ?? {};
+  const agentRegistry = agentOpts.registry ?? new AgentRegistry();
+  const agentBus = agentOpts.bus ?? new InMemoryRunEventBus();
+  let mongoRepoPromise: Promise<AgentRepository> | null = null;
+  const getAgentRepo = async (): Promise<AgentRepository> => {
+    if (agentOpts.repository) return agentOpts.repository;
+    if (!mongoRepoPromise) {
+      mongoRepoPromise = getAgentMongoDb().then((db) => new MongoAgentRepository(db));
+    }
+    return mongoRepoPromise;
+  };
+  let mongoCheckpointerPromise: Promise<BaseCheckpointSaver> | null = null;
+  const getAgentCheckpointer = async (): Promise<BaseCheckpointSaver> => {
+    if (agentOpts.checkpointer) return agentOpts.checkpointer;
+    if (!mongoCheckpointerPromise) {
+      mongoCheckpointerPromise = getAgentMongoClient().then((c) => createMongoCheckpointer(c));
+    }
+    return mongoCheckpointerPromise;
+  };
+  let mongoStorePromise: Promise<BaseStore> | null = null;
+  const getAgentStore = async (): Promise<BaseStore> => {
+    if (agentOpts.store) return agentOpts.store;
+    if (!mongoStorePromise) {
+      mongoStorePromise = getAgentMongoDb().then((db) => new MongoBaseStore(db));
+    }
+    return mongoStorePromise;
+  };
+  const agentUsageMeter = agentOpts.usageMeter ?? new AsyncUsageMeter(getAgentRepo);
+  const agentRunner = new AgentRunner(
+    agentRegistry,
+    getAgentRepo,
+    getAgentCheckpointer,
+    agentBus,
+    agentUsageMeter,
+    {
+      runTimeoutMs: agentOpts.runTimeoutMs,
+      maxConcurrentRuns: agentOpts.maxConcurrentRuns,
+      maxUserConcurrentRuns: agentOpts.maxUserConcurrentRuns,
+    },
+    getAgentStore,
+  );
+  const agentService = new AgentService(agentRegistry, getAgentRepo, agentRunner);
+  const isAgentDbReady = () => Boolean(agentOpts.repository) || isAgentMongoConfigured();
+
+  apiRouter.use(
+    createAgentRouter(lazyDb, getAuth, {
+      enabled: agentOpts.enabled,
+      isDbReady: isAgentDbReady,
+      service: agentService,
+      bus: agentBus,
+      rateLimitMax: agentOpts.rateLimitMax,
+      transcribe: agentOpts.transcribe,
+    }),
+  );
+
+  const agentRuntime: AgentRuntimeHandle = {
+    registry: agentRegistry,
+    runner: agentRunner,
+    usageMeter: agentUsageMeter,
+    recoverStaleRuns: async () => {
+      if (!isAgentDbReady()) return 0;
+      return agentRunner.recoverStaleRuns();
+    },
+    shutdown: async () => {
+      await agentRunner.shutdownAll();
+      if (agentUsageMeter instanceof AsyncUsageMeter) agentUsageMeter.dispose();
+      await agentUsageMeter.flush().catch(() => undefined);
+    },
+  };
+
   const flushMetrics = () => metrics.flush(lazyDb);
   const mcp = createMcpRouter(contentService, searchService);
-  return Object.assign(apiRouter, { warm, flushMetrics, mcp });
+  return Object.assign(apiRouter, { warm, flushMetrics, mcp, agentRuntime });
 }
