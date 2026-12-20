@@ -37,6 +37,7 @@ import { MongoBaseStore } from '@/modules/agent/core/agent.store';
 import type { TranscribeFn } from '@/modules/agent/core/agent.stt';
 import type { RunEventBus, UsageMeter } from '@/modules/agent/core/agent.types';
 import { AsyncUsageMeter } from '@/modules/agent/core/agent.usage';
+import { generalChatAgent } from '@/modules/agent/agents/general.agent';
 
 export interface AgentIntegrationOptions {
   enabled?: boolean;
@@ -161,6 +162,9 @@ export function createApiRouter(
   // Core Agent Server (Layer 1 — domain-agnostic, auth-only, MongoDB + AG-UI)
   const agentOpts = options.agent ?? {};
   const agentRegistry = agentOpts.registry ?? new AgentRegistry();
+  if (!agentOpts.registry) {
+    agentRegistry.register(generalChatAgent);
+  }
   const agentBus = agentOpts.bus ?? new InMemoryRunEventBus();
   let mongoRepoPromise: Promise<AgentRepository> | null = null;
   const getAgentRepo = async (): Promise<AgentRepository> => {
