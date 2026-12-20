@@ -107,6 +107,8 @@ const schema = z.object({
   /** LLM provider resolver for agent.factory.ts. */
   AGENT_PROVIDER: z.enum(['openai', 'google_genai', 'anthropic']).default('openai'),
   AGENT_MODEL: z.string().trim().default('gpt-4o-mini'),
+  /** Optional lightweight model override for background thread title generation. */
+  AGENT_TITLE_MODEL: z.string().trim().optional(),
   AGENT_API_KEY: z.string().trim().optional(),
   /** Optional base URL for OpenAI-compatible gateways (used when AGENT_PROVIDER=openai). */
   AGENT_BASE_URL: z.string().trim().optional(),
