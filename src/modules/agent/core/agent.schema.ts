@@ -32,11 +32,19 @@ export const updateThreadBody = z
     message: 'At least one field must be provided',
   });
 
+export const chatAttachmentSchema = z.object({
+  type: z.literal('image'),
+  mimeType: z.enum(['image/png', 'image/jpeg', 'image/webp']),
+  dataBase64: z.string().min(1).max(7_000_000),
+  name: z.string().trim().max(120).optional(),
+});
+
 export const startRunBody = z.object({
   message: z.string().trim().min(1).max(16_000),
   mode: z.string().min(1).max(40).optional(),
   state: z.record(z.string(), z.unknown()).optional(),
   clientRequestId: z.string().trim().min(1).max(120).optional(),
+  attachments: z.array(chatAttachmentSchema).max(4).optional(),
 });
 
 export const streamRunQuery = z.object({
