@@ -7,7 +7,19 @@ import { env } from '@/config/env';
 import type { Db } from '@/db/db';
 import { getPrincipal, requireAuth } from '@/modules/auth/auth.middleware';
 import type { AuthService } from '@/modules/auth/auth.service';
-import { encodeAgUiSseFrame, isTerminalAgUiEvent } from '@/modules/agent/core/agent.agui';
+import {
+  agUiEvents,
+  encodeAgUiSseFrame,
+  isTerminalAgUiEvent,
+} from '@/modules/agent/core/agent.agui';
+import {
+  interactionIdParam,
+  submitInteractionAnswerBody,
+} from '@/modules/agent/core/agent.ask-user';
+import {
+  approvalDecisionBody,
+  approvalIdParam,
+} from '@/modules/agent/core/agent.hitl';
 import {
   createThreadBody,
   listThreadsQuery,
@@ -261,6 +273,60 @@ export function createAgentRouter(
     },
   );
 
+  // Issue #13: Authorized, atomic, idempotent Human-in-the-Loop approval decision
+  router.post(
+    '/agent/approvals/:approvalId/decision',
+    validate({ params: approvalIdParam, body: approvalDecisionBody }),
+    async (_req, res) => {
+      requireEnabled();
+      const principal = getPrincipal(res);
+      const { approvalId } = res.locals.validated.params as { approvalId: string };
+      const body = res.locals.validated.body as {
+        type: 'approve' | 'edit' | 'reject' | 'respond';
+        editedArgs?: Record<string, unknown>;
+        message?: string;
+        idempotencyKey?: string;
+      };
+      const result = await options.service.decideApproval(approvalId, principal.user.id, body);
+      return res.status(result.duplicate ? 200 : 202).json({
+        data: {
+          approval: result.approval,
+          runId: result.run?._id ?? result.approval.runId,
+          status: result.run?.status ?? null,
+          duplicate: result.duplicate,
+        },
+      });
+    },
+  );
+
+  // Issue #14: Authorized, validated, atomic, idempotent Ask User Question answer
+  router.post(
+    '/agent/interactions/:interactionId/answer',
+    validate({ params: interactionIdParam, body: submitInteractionAnswerBody }),
+    async (_req, res) => {
+      requireEnabled();
+      const principal = getPrincipal(res);
+      const { interactionId } = res.locals.validated.params as { interactionId: string };
+      const body = res.locals.validated.body as {
+        answers: Record<string, unknown>;
+        idempotencyKey?: string;
+      };
+      const result = await options.service.answerInteraction(
+        interactionId,
+        principal.user.id,
+        body,
+      );
+      return res.status(result.duplicate ? 200 : 202).json({
+        data: {
+          interaction: result.interaction,
+          runId: result.run?._id ?? result.interaction.runId,
+          status: result.run?.status ?? null,
+          duplicate: result.duplicate,
+        },
+      });
+    },
+  );
+
   /**
    * Gapless, rejoinable AG-UI SSE endpoint.
    *
@@ -328,6 +394,31 @@ export function createAgentRouter(
       });
 
       req.on('close', closeStream);
+      res.on('close', closeStream);
+      res.on('finish', closeStream);
+
+      // Issue #12: Detect TTL expiry / replay gaps so clients know to re-hydrate snapshot.
+      const bounds = await options.service.getEventBounds(runId);
+      if (
+        bounds.earliestSeq !== null &&
+        ((afterSeq > 0 && bounds.earliestSeq > afterSeq + 1) ||
+          (afterSeq === 0 && bounds.earliestSeq > 1))
+      ) {
+        res.write(
+          encodeAgUiSseFrame({
+            runId,
+            threadId: run.threadId,
+            seq: afterSeq,
+            event: agUiEvents.custom('replay.gap', {
+              requestedAfterSeq: afterSeq,
+              earliestAvailableSeq: bounds.earliestSeq,
+              latestSeq: bounds.latestSeq,
+              replayComplete: false,
+            }),
+            createdAt: new Date(),
+          }),
+        );
+      }
 
       const missed = await options.service.listEventsAfter(runId, afterSeq);
       for (const ev of missed) {

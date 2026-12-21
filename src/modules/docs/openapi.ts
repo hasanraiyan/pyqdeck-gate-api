@@ -20,6 +20,8 @@ import {
   threadIdParam,
   transcribeQuery,
 } from '@/modules/agent/core/agent.schema';
+import { approvalIdParam } from '@/modules/agent/core/agent.hitl';
+import { interactionIdParam } from '@/modules/agent/core/agent.ask-user';
 
 type Json = Record<string, unknown>;
 
@@ -935,9 +937,27 @@ export const operations: Operation[] = [
     method: 'post',
     path: '/agent/runs/{runId}/cancel',
     tag: 'Agent',
-    summary: 'Idempotently cancel an active agent run from chat',
+    summary: 'Idempotently cancel an active or paused agent run from chat',
     params: runIdParam,
     errors: [400, 401, 404, 503],
+    data: { type: 'object', additionalProperties: true },
+  },
+  {
+    method: 'post',
+    path: '/agent/approvals/{approvalId}/decision',
+    tag: 'Agent',
+    summary: 'Submit an authorized approve/edit/reject/respond HITL decision',
+    params: approvalIdParam,
+    errors: [400, 401, 404, 409, 410, 503],
+    data: { type: 'object', additionalProperties: true },
+  },
+  {
+    method: 'post',
+    path: '/agent/interactions/{interactionId}/answer',
+    tag: 'Agent',
+    summary: 'Submit validated structured answers for an ask_user_question interaction',
+    params: interactionIdParam,
+    errors: [400, 401, 404, 409, 410, 503],
     data: { type: 'object', additionalProperties: true },
   },
   {

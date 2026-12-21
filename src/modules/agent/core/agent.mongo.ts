@@ -9,6 +9,8 @@ export const AGENT_COLLECTIONS = {
   messages: 'chat_messages',
   usageDays: 'chat_usage_days',
   store: 'chat_store',
+  approvals: 'chat_approvals',
+  interactions: 'chat_interactions',
 } as const;
 
 let client: MongoClient | null = null;
@@ -88,6 +90,20 @@ export async function ensureAgentIndexes(db: MongoDb): Promise<void> {
     db.collection(AGENT_COLLECTIONS.store).createIndexes([
       { key: { namespaceKey: 1, key: 1 }, unique: true },
       { key: { namespacePrefix: 1, updatedAt: -1 } },
+    ]),
+    db.collection(AGENT_COLLECTIONS.approvals).createIndexes([
+      { key: { userId: 1, status: 1, createdAt: -1 } },
+      { key: { threadId: 1, status: 1 } },
+      { key: { runId: 1, interruptId: 1 }, unique: true },
+      {
+        key: { _id: 1, decisionIdempotencyKey: 1 },
+        partialFilterExpression: { decisionIdempotencyKey: { $type: 'string' } },
+      },
+    ]),
+    db.collection(AGENT_COLLECTIONS.interactions).createIndexes([
+      { key: { userId: 1, status: 1, createdAt: -1 } },
+      { key: { threadId: 1, status: 1 } },
+      { key: { runId: 1, interruptId: 1 }, unique: true },
     ]),
   ]);
 }
