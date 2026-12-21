@@ -1,7 +1,28 @@
 import type { ErrorRequestHandler } from 'express';
-import { AgentError } from '@hasanraiyan/agent-core';
 import { AppError } from '@/common/errors/app-error';
 import { isProduction } from '@/config/env';
+
+interface AgentErrorLike {
+  name: 'AgentError';
+  statusCode: number;
+  code: string;
+  message: string;
+  details?: unknown;
+}
+
+// `@hasanraiyan/agent-core` bundles its Express adapter separately, so errors thrown
+// by the adapter are instances of a different AgentError class copy than the root
+// export. Match structurally instead of using `instanceof`.
+function isAgentError(err: unknown): err is AgentErrorLike {
+  if (typeof err !== 'object' || err === null) return false;
+  const candidate = err as Partial<AgentErrorLike>;
+  return (
+    candidate.name === 'AgentError' &&
+    typeof candidate.statusCode === 'number' &&
+    typeof candidate.code === 'string' &&
+    typeof candidate.message === 'string'
+  );
+}
 
 export const errorHandler: ErrorRequestHandler = (err, req, res, next) => {
   if (res.headersSent) {
@@ -18,7 +39,7 @@ export const errorHandler: ErrorRequestHandler = (err, req, res, next) => {
     return;
   }
 
-  if (err instanceof AgentError) {
+  if (isAgentError(err)) {
     res.status(err.statusCode).json({
       error: { code: err.code, message: err.message, details: err.details, requestId: req.id },
     });
