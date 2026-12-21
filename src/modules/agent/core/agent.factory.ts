@@ -6,6 +6,7 @@ import { ChatOpenAI } from '@langchain/openai';
 import { CompositeBackend, createDeepAgent, StateBackend, StoreBackend } from 'deepagents';
 import { todoListMiddleware } from 'langchain';
 import { env } from '@/config/env';
+import { createAskUserQuestionTool } from '@/modules/agent/core/agent.ask-user';
 import type { AgentDefinition, AgentRuntimeContext } from '@/modules/agent/core/agent.types';
 
 /**
@@ -64,7 +65,10 @@ export function buildDeepAgentForRun(
   store?: BaseStore,
 ) {
   const model = resolveChatModel(agent);
-  const tools = agent.buildTools(ctx);
+  const tools = [
+    ...agent.buildTools(ctx),
+    ...(agent.enableAskUserQuestion ? [createAskUserQuestionTool()] : []),
+  ];
   const subagents = agent.buildSubagents?.(ctx);
   const memoryPaths = agent.memoryPaths ?? ['/memories/AGENTS.md'];
   // const skillsPaths = agent.skillsPaths ?? ['/skills/']; // Deferred to Phase 2
@@ -75,6 +79,7 @@ export function buildDeepAgentForRun(
     tools,
     ...(subagents && subagents.length > 0 ? { subagents } : {}),
     ...(agent.enableTodos ? { middleware: [todoListMiddleware()] } : {}),
+    ...(agent.interruptOn ? { interruptOn: agent.interruptOn } : {}),
     checkpointer,
     ...(store
       ? {

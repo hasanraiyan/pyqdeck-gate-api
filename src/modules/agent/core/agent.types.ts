@@ -1,5 +1,6 @@
 import type { z } from 'zod';
 import type { StructuredToolInterface } from '@langchain/core/tools';
+import type { InterruptOnConfig } from 'langchain';
 import type { SubAgent } from 'deepagents';
 
 /** RFC 6902 JSON Patch operation used with AG-UI STATE_DELTA events. */
@@ -54,6 +55,10 @@ export interface AgentDefinition {
   maxSteps?: number;
   /** Opt-in built-in `write_todos` planning middleware (`todoListMiddleware`). Defaults to `false`. */
   enableTodos?: boolean;
+  /** Opt-in durable `ask_user_question` tool (Issue #14). Defaults to `false`. */
+  enableAskUserQuestion?: boolean;
+  /** Opt-in native Deep Agents HITL approval policy per tool (Issue #13). */
+  interruptOn?: Record<string, boolean | InterruptOnConfig>;
   /** Optional long-term memory file paths under `/memories/` (e.g. `['/memories/AGENTS.md']`). */
   memoryPaths?: string[];
   /** Optional procedural skill paths (read-only/on-demand in Deep Agents). */
@@ -68,7 +73,7 @@ export interface AgentDefinition {
    * When omitted, `agent.factory.ts` runs `createDeepAgent`.
    */
   runCustom?: (
-    input: { message: string; ctx: AgentRuntimeContext },
+    input: { message: string; ctx: AgentRuntimeContext; resume?: unknown },
     callbacks: {
       onTextDelta: (delta: string, messageId: string) => Promise<void>;
       onStepStart: (stepName: string) => Promise<void>;
@@ -78,7 +83,13 @@ export interface AgentDefinition {
       onToolResult: (toolCallId: string, messageId: string, content: string) => Promise<void>;
       onUsage: (usage: Partial<AgentUsage>) => void;
     },
-  ) => Promise<void>;
+  ) => Promise<{
+    interrupts?: Array<{
+      id: string;
+      kind: 'approval' | 'ask_user_question';
+      payload: Record<string, unknown>;
+    }>;
+  } | void>;
 }
 
 /** Standard AG-UI event envelope stored with monotonic `seq` per run. */
@@ -90,7 +101,27 @@ export interface StoredAgUiEvent {
   createdAt: Date;
 }
 
-export type RunStatus = 'running' | 'completed' | 'failed' | 'cancelled';
+export type RunStatus =
+  | 'running'
+  | 'waiting_for_approval'
+  | 'waiting_for_input'
+  | 'completed'
+  | 'failed'
+  | 'cancelled';
+
+/** Explicit run lifecycle state-machine transitions (Issues #12, #13, #14). */
+export const RUN_TRANSITIONS: Record<RunStatus, readonly RunStatus[]> = {
+  running: ['waiting_for_approval', 'waiting_for_input', 'completed', 'failed', 'cancelled'],
+  waiting_for_approval: ['running', 'failed', 'cancelled'],
+  waiting_for_input: ['running', 'failed', 'cancelled'],
+  completed: [],
+  failed: [],
+  cancelled: [],
+};
+
+export function canTransitionRunStatus(from: RunStatus, to: RunStatus): boolean {
+  return RUN_TRANSITIONS[from].includes(to);
+}
 
 export interface ChatThreadRecord {
   _id: string;
@@ -99,6 +130,8 @@ export interface ChatThreadRecord {
   title: string;
   mode: string;
   state: Record<string, unknown>;
+  /** Monotonic version incremented whenever canonical `state` is persisted (Issue #12). */
+  stateVersion?: number;
   activeRunId: string | null;
   lastSeq: number;
   pinned: boolean;
@@ -150,6 +183,97 @@ export interface ChatUsageDayRecord {
   inputTokens: number;
   outputTokens: number;
   updatedAt: Date;
+}
+
+// ── Issue #13: Durable Human-in-the-Loop Approvals ───────────────────────────
+
+export type ApprovalDecisionType = 'approve' | 'edit' | 'reject' | 'respond';
+export type ApprovalStatus =
+  | 'pending'
+  | 'approved'
+  | 'edited'
+  | 'rejected'
+  | 'responded'
+  | 'expired'
+  | 'cancelled';
+
+export interface ApprovalDecisionPayload {
+  type: ApprovalDecisionType;
+  editedArgs?: Record<string, unknown>;
+  message?: string;
+}
+
+export interface AgentApprovalRecord {
+  _id: string;
+  runId: string;
+  threadId: string;
+  userId: string;
+  agentId: string;
+  interruptId: string;
+  toolName: string;
+  description: string;
+  /** Redacted, client-safe preview of the tool arguments (no secrets). */
+  argsPreview: Record<string, unknown>;
+  allowedDecisions: ApprovalDecisionType[];
+  status: ApprovalStatus;
+  decision: ApprovalDecisionPayload | null;
+  decisionBy: string | null;
+  decisionIdempotencyKey: string | null;
+  expiresAt: Date;
+  createdAt: Date;
+  resolvedAt: Date | null;
+}
+
+// ── Issue #14: Durable Ask User Question Interactions ────────────────────────
+
+export type InteractionQuestionType =
+  | 'single_select'
+  | 'multi_select'
+  | 'text'
+  | 'number'
+  | 'boolean';
+
+export interface InteractionQuestionOption {
+  label: string;
+  description?: string;
+  value?: string;
+}
+
+export interface InteractionQuestionSpec {
+  id: string;
+  question: string;
+  description?: string;
+  type: InteractionQuestionType;
+  options?: InteractionQuestionOption[];
+  required: boolean;
+  allowCustomAnswer: boolean;
+  placeholder?: string;
+  validation?: {
+    minLength?: number;
+    maxLength?: number;
+    min?: number;
+    max?: number;
+  };
+}
+
+export type InteractionStatus = 'pending' | 'answered' | 'expired' | 'cancelled';
+
+export interface AgentInteractionRecord {
+  _id: string;
+  runId: string;
+  threadId: string;
+  userId: string;
+  agentId: string;
+  interruptId: string;
+  title?: string;
+  context?: string;
+  questions: InteractionQuestionSpec[];
+  status: InteractionStatus;
+  answers: Record<string, unknown> | null;
+  answerIdempotencyKey: string | null;
+  expiresAt: Date;
+  createdAt: Date;
+  answeredAt: Date | null;
 }
 
 /**

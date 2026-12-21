@@ -1,10 +1,12 @@
 import crypto from 'node:crypto';
-import type { BaseCheckpointSaver, BaseStore } from '@langchain/langgraph';
+import { Command, type BaseCheckpointSaver, type BaseStore } from '@langchain/langgraph';
 import { AppError } from '@/common/errors/app-error';
 import { env } from '@/config/env';
 import { logger } from '@/config/logger';
 import { agUiEvents, isTerminalAgUiEvent } from '@/modules/agent/core/agent.agui';
 import { buildDeepAgentForRun, resolveChatModel } from '@/modules/agent/core/agent.factory';
+import { buildNativeHitlResumePayload, redactArgsPreview } from '@/modules/agent/core/agent.hitl';
+import { applyJsonPatch } from '@/modules/agent/core/agent.patch';
 import type { AgentRegistry } from '@/modules/agent/core/agent.registry';
 import type { AgentRepository } from '@/modules/agent/core/agent.repository';
 import {
@@ -15,12 +17,17 @@ import {
   startAgentSpan,
 } from '@/modules/agent/core/agent.telemetry';
 import type {
+  AgentApprovalRecord,
   AgentDefinition,
+  AgentInteractionRecord,
   AgentRuntimeContext,
   AgentUsage,
+  ApprovalDecisionPayload,
+  ApprovalDecisionType,
   ChatAttachment,
   ChatRunRecord,
   ChatThreadRecord,
+  InteractionQuestionSpec,
   JsonPatchOp,
   RunEventBus,
   RunStatus,
@@ -30,6 +37,8 @@ import type {
 } from '@/modules/agent/core/agent.types';
 
 const FLUSH_INTERVAL_MS = 150;
+const FLUSH_RETRY_DELAYS_MS = [50, 150, 300] as const;
+const DEFAULT_PENDING_TTL_MS = 24 * 60 * 60 * 1000;
 const CRITICAL_EVENT_TYPES = new Set([
   'RUN_STARTED',
   'RUN_FINISHED',
@@ -37,6 +46,7 @@ const CRITICAL_EVENT_TYPES = new Set([
   'TOOL_CALL_RESULT',
   'STATE_SNAPSHOT',
   'STATE_DELTA',
+  'CUSTOM',
 ]);
 
 interface ActiveRunHandle {
@@ -49,13 +59,46 @@ interface ActiveRunHandle {
   done: Promise<void>;
 }
 
+interface PendingInterruptDescriptor {
+  id: string;
+  kind: 'approval' | 'ask_user_question';
+  payload: Record<string, unknown>;
+}
+
+function sleep(ms: number): Promise<void> {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+function extractLangGraphInterrupts(value: unknown): PendingInterruptDescriptor[] {
+  if (!value || typeof value !== 'object') return [];
+  const rawList = (value as { __interrupt__?: unknown }).__interrupt__;
+  if (!Array.isArray(rawList) || rawList.length === 0) return [];
+  const out: PendingInterruptDescriptor[] = [];
+  for (const item of rawList) {
+    if (!item || typeof item !== 'object') continue;
+    const obj = item as { id?: unknown; value?: unknown };
+    const id = typeof obj.id === 'string' && obj.id.length > 0 ? obj.id : `int_${crypto.randomUUID()}`;
+    const payload =
+      obj.value && typeof obj.value === 'object' && !Array.isArray(obj.value)
+        ? (obj.value as Record<string, unknown>)
+        : {};
+    const kind: 'approval' | 'ask_user_question' =
+      payload.kind === 'ask_user_question' ? 'ask_user_question' : 'approval';
+    out.push({ id, kind, payload });
+  }
+  return out;
+}
+
 /**
- * Detached Run Manager.
+ * Detached Run Manager (hardened for Issues #12, #13, #14).
  *
- * Runs execute completely independently of any HTTP response socket so
- * disconnects never abort an active run. Events are published immediately
- * to `RunEventBus` and persisted asynchronously in micro-batches (~150ms,
- * flushed immediately on critical lifecycle/UI events).
+ * - Runs execute independently of any HTTP response socket.
+ * - `emitStateDelta` applies validated RFC 6902 JSON Patch ops to canonical `state`.
+ * - Event persistence retries failed batches with bounded backoff (no silent drops).
+ * - Atomic thread claiming prevents concurrent runs on the same thread.
+ * - Durable-first finalization persists messages/run/thread state BEFORE emitting `RUN_FINISHED`.
+ * - Supports native LangGraph/Deep Agents durable pause/resume for HITL approvals (#13)
+ *   and structured Ask User Question interactions (#14).
  */
 export class AgentRunner {
   private readonly activeRuns = new Map<string, ActiveRunHandle>();
@@ -133,10 +176,6 @@ export class AgentRunner {
       }
     }
 
-    // Concurrency caps: 1 active run per thread, N per user, global server cap.
-    if (this.activeByThread.has(params.thread._id) || params.thread.activeRunId) {
-      throw new AppError(409, 'A run is already active in this thread', 'RUN_ALREADY_ACTIVE');
-    }
     if (this.countActiveForUser(params.userId) >= this.maxUserConcurrentRuns) {
       throw new AppError(429, 'Too many active runs for this user', 'USER_CONCURRENCY_LIMIT');
     }
@@ -151,6 +190,17 @@ export class AgentRunner {
     }
 
     const runId = `run_${crypto.randomUUID()}`;
+    // Atomic claim prevents race conditions across concurrent requests / workers (Issue #12).
+    const claimed = await repo.claimThreadRun(
+      params.thread._id,
+      params.userId,
+      runId,
+      params.state,
+    );
+    if (!claimed || this.activeByThread.has(params.thread._id)) {
+      throw new AppError(409, 'A run is already active in this thread', 'RUN_ALREADY_ACTIVE');
+    }
+
     const now = new Date();
     const span = startAgentSpan('agent.run', {
       'session.id': params.thread._id,
@@ -179,21 +229,26 @@ export class AgentRunner {
       finishedAt: null,
     };
 
-    await repo.createRun(run);
-    await repo.setThreadActiveRun(params.thread._id, runId, 0, params.state);
-    await repo.insertMessage({
-      _id: `msg_${crypto.randomUUID()}`,
-      threadId: params.thread._id,
-      runId,
-      role: 'user',
-      text: params.message,
-      ...(params.attachments && params.attachments.length > 0
-        ? { attachments: params.attachments }
-        : {}),
-      uiBlocks: [],
-      status: 'completed',
-      createdAt: now,
-    });
+    try {
+      await repo.createRun(run);
+      await repo.insertMessage({
+        _id: `msg_${crypto.randomUUID()}`,
+        threadId: params.thread._id,
+        runId,
+        role: 'user',
+        text: params.message,
+        ...(params.attachments && params.attachments.length > 0
+          ? { attachments: params.attachments }
+          : {}),
+        uiBlocks: [],
+        status: 'completed',
+        createdAt: now,
+      });
+    } catch (err) {
+      await repo.setThreadActiveRun(params.thread._id, null).catch(() => undefined);
+      finishAgentSpanError(span, err);
+      throw err;
+    }
 
     this.usageMeter.recordTurnAsync(params.userId);
 
@@ -221,11 +276,113 @@ export class AgentRunner {
       span,
       params.attachments,
       params.thread.lastSeq === 0 ? params.thread.title : null,
+      undefined,
     );
     return { run, existing: false };
   }
 
-  /** Idempotent cancel: aborts active LLM/tool/subagent stream instantly. */
+  /** Resumes a paused run after an authorized HITL approval decision (Issue #13). */
+  async resumeFromApproval(
+    approval: AgentApprovalRecord,
+    decision: ApprovalDecisionPayload,
+  ): Promise<ChatRunRecord> {
+    const repo = await this.getRepo();
+    const run = await repo.getRun(approval.runId, approval.userId);
+    if (!run) throw AppError.notFound('Run not found');
+    const thread = await repo.getThread(approval.threadId, approval.userId);
+    if (!thread) throw AppError.notFound('Thread not found');
+    const agent = this.registry.get(run.agentId);
+
+    const resumePayload = buildNativeHitlResumePayload(decision, approval.toolName);
+    await repo.setRunStatus(run._id, 'running', run.lastSeq);
+    const updatedRun: ChatRunRecord = { ...run, status: 'running' };
+
+    const abortController = new AbortController();
+    const handle: ActiveRunHandle = {
+      runId: run._id,
+      threadId: thread._id,
+      userId: approval.userId,
+      abortController,
+      cancelRequested: false,
+      seq: run.lastSeq,
+      done: Promise.resolve(),
+    };
+    const span = startAgentSpan('agent.run.resume_approval', {
+      'session.id': thread._id,
+      'run.id': run._id,
+      'approval.id': approval._id,
+      'approval.decision': decision.type,
+    });
+
+    this.activeRuns.set(run._id, handle);
+    this.activeByThread.set(thread._id, run._id);
+
+    handle.done = this.executeRun(
+      handle,
+      agent,
+      updatedRun,
+      '',
+      thread.state,
+      repo,
+      span,
+      undefined,
+      null,
+      resumePayload,
+    );
+    return updatedRun;
+  }
+
+  /** Resumes a paused run after validated Ask User Question answers (Issue #14). */
+  async resumeFromInteraction(
+    interaction: AgentInteractionRecord,
+    answers: Record<string, unknown>,
+  ): Promise<ChatRunRecord> {
+    const repo = await this.getRepo();
+    const run = await repo.getRun(interaction.runId, interaction.userId);
+    if (!run) throw AppError.notFound('Run not found');
+    const thread = await repo.getThread(interaction.threadId, interaction.userId);
+    if (!thread) throw AppError.notFound('Thread not found');
+    const agent = this.registry.get(run.agentId);
+
+    const resumePayload = { answers };
+    await repo.setRunStatus(run._id, 'running', run.lastSeq);
+    const updatedRun: ChatRunRecord = { ...run, status: 'running' };
+
+    const abortController = new AbortController();
+    const handle: ActiveRunHandle = {
+      runId: run._id,
+      threadId: thread._id,
+      userId: interaction.userId,
+      abortController,
+      cancelRequested: false,
+      seq: run.lastSeq,
+      done: Promise.resolve(),
+    };
+    const span = startAgentSpan('agent.run.resume_interaction', {
+      'session.id': thread._id,
+      'run.id': run._id,
+      'interaction.id': interaction._id,
+    });
+
+    this.activeRuns.set(run._id, handle);
+    this.activeByThread.set(thread._id, run._id);
+
+    handle.done = this.executeRun(
+      handle,
+      agent,
+      updatedRun,
+      '',
+      thread.state,
+      repo,
+      span,
+      undefined,
+      null,
+      resumePayload,
+    );
+    return updatedRun;
+  }
+
+  /** Idempotent cancel: aborts active LLM/tool/subagent stream or closes paused run cleanly. */
   async cancelRun(runId: string, userId: string): Promise<ChatRunRecord> {
     const repo = await this.getRepo();
     const run = await repo.getRun(runId, userId);
@@ -236,6 +393,24 @@ export class AgentRunner {
     if (handle) {
       handle.cancelRequested = true;
       handle.abortController.abort(new Error('CANCELLED_BY_USER'));
+      return run;
+    }
+    // If paused waiting for approval or user input, close cleanly immediately.
+    if (run.status === 'waiting_for_approval' || run.status === 'waiting_for_input') {
+      await Promise.all([
+        repo.cancelPendingApprovalsForRun(runId),
+        repo.cancelPendingInteractionsForRun(runId),
+      ]);
+      const finishedAt = new Date();
+      await repo.finishRun(runId, {
+        status: 'cancelled',
+        lastSeq: run.lastSeq,
+        usage: run.usage,
+        error: null,
+        finishedAt,
+      });
+      await repo.setThreadActiveRun(run.threadId, null, run.lastSeq);
+      return { ...run, status: 'cancelled', finishedAt };
     }
     return run;
   }
@@ -272,16 +447,18 @@ export class AgentRunner {
     span: ReturnType<typeof startAgentSpan>,
     attachments?: ChatAttachment[],
     autoTitleOriginal: string | null = null,
+    resumePayload?: unknown,
   ): Promise<void> {
     const { runId, threadId, userId } = handle;
-    const state = { ...initialState };
+    let state: Record<string, unknown> = structuredClone(initialState);
     const uiBlocks: UiBlockEnvelope[] = [];
-    const usage: AgentUsage = { inputTokens: 0, outputTokens: 0, totalTokens: 0 };
+    const usage: AgentUsage = { ...run.usage };
     const assistantMsgId = `msg_${crypto.randomUUID()}`;
     let assistantText = '';
     let textMessageOpen = false;
+    let pendingInterrupts: PendingInterruptDescriptor[] = [];
 
-    // Non-blocking micro-batch persistence queue
+    // Retryable micro-batch persistence queue (Issue #12: never silently drop failed batches).
     let eventQueue: StoredAgUiEvent[] = [];
     let flushing: Promise<void> = Promise.resolve();
     const flushEvents = async (): Promise<void> => {
@@ -292,15 +469,26 @@ export class AgentRunner {
         'run.id': runId,
         'batch.size': batch.length,
       });
-      try {
-        await repo.appendEvents(batch);
-        const last = batch[batch.length - 1];
-        if (last) await repo.updateRunProgress(runId, last.seq);
-        finishAgentSpanOk(flushSpan);
-      } catch (err) {
-        logger.warn({ err, runId }, 'Failed to persist agent run event batch');
-        finishAgentSpanError(flushSpan, err);
+      let lastErr: unknown;
+      for (let attempt = 0; attempt <= FLUSH_RETRY_DELAYS_MS.length; attempt++) {
+        try {
+          await repo.appendEvents(batch);
+          const last = batch[batch.length - 1];
+          if (last) await repo.updateRunProgress(runId, last.seq);
+          finishAgentSpanOk(flushSpan);
+          return;
+        } catch (err) {
+          lastErr = err;
+          const delay = FLUSH_RETRY_DELAYS_MS[attempt];
+          if (delay !== undefined) {
+            await sleep(delay);
+          }
+        }
       }
+      // Put failed batch back at front so it is never silently discarded.
+      eventQueue = [...batch, ...eventQueue];
+      logger.error({ err: lastErr, runId, batchSize: batch.length }, 'Failed to persist agent run events after retries');
+      finishAgentSpanError(flushSpan, lastErr);
     };
     const scheduleFlush = () => {
       flushing = flushing.then(() => flushEvents());
@@ -317,7 +505,6 @@ export class AgentRunner {
         event,
         createdAt: new Date(),
       };
-      // Publish live FIRST — zero DB latency on streaming tokens!
       this.bus.publish(runId, stored);
       eventQueue.push(stored);
       const eventType = typeof event.type === 'string' ? event.type : '';
@@ -353,9 +540,14 @@ export class AgentRunner {
         };
         uiBlocks.push(normalized);
         const toolCallId = `ui_${block.blockId}`;
-        await emit(agUiEvents.toolCallResult(`tmsg_${block.blockId}`, toolCallId, JSON.stringify(normalized)));
+        await emit(
+          agUiEvents.toolCallResult(`tmsg_${block.blockId}`, toolCallId, JSON.stringify(normalized)),
+        );
       },
+      // Issue #12 fix: apply validated JSON Patch to canonical `state` BEFORE emitting!
       emitStateDelta: async (patch: JsonPatchOp[]) => {
+        state = applyJsonPatch(state, patch);
+        ctx.state = state;
         await emit(agUiEvents.stateDelta(patch));
       },
       emitStepStatus: async (stepAgent: string, label: string) => {
@@ -406,8 +598,8 @@ export class AgentRunner {
       );
 
       if (agent.runCustom) {
-        await agent.runCustom(
-          { message, ctx },
+        const result = await agent.runCustom(
+          { message, ctx, resume: resumePayload },
           {
             onTextDelta: async (delta, msgId) => {
               if (handle.abortController.signal.aborted) return;
@@ -438,6 +630,9 @@ export class AgentRunner {
             },
           },
         );
+        if (result?.interrupts && result.interrupts.length > 0) {
+          pendingInterrupts = result.interrupts;
+        }
       } else {
         const [checkpointer, store] = await Promise.all([
           this.getCheckpointer(),
@@ -454,15 +649,17 @@ export class AgentRunner {
                 })),
               ]
             : message;
-        const eventStream = graph.streamEvents(
-          { messages: [{ role: 'user', content: userContent }] },
-          {
-            version: 'v2',
-            configurable: { thread_id: threadId },
-            signal: handle.abortController.signal,
-            ...(agent.maxSteps ? { recursionLimit: agent.maxSteps } : {}),
-          },
-        );
+        const graphInput =
+          resumePayload !== undefined
+            ? new Command({ resume: resumePayload })
+            : { messages: [{ role: 'user', content: userContent }] };
+
+        const eventStream = graph.streamEvents(graphInput, {
+          version: 'v2',
+          configurable: { thread_id: threadId },
+          signal: handle.abortController.signal,
+          ...(agent.maxSteps ? { recursionLimit: agent.maxSteps } : {}),
+        });
 
         for await (const ev of eventStream) {
           if (handle.abortController.signal.aborted) break;
@@ -495,14 +692,20 @@ export class AgentRunner {
             if (ev.name === 'write_todos' && ev.data?.input && typeof ev.data.input === 'object') {
               const todos = (ev.data.input as { todos?: unknown }).todos;
               if (Array.isArray(todos)) {
-                state.planTodos = todos;
-                await emit(
-                  agUiEvents.activitySnapshot(`plan_${runId}`, 'PLAN', { todos }),
-                );
+                state = applyJsonPatch(state, [
+                  { op: 'add', path: '/planTodos', value: todos },
+                ]);
+                ctx.state = state;
+                await emit(agUiEvents.activitySnapshot(`plan_${runId}`, 'PLAN', { todos }));
               }
             }
           } else if (ev.event === 'on_tool_end') {
             await emit(agUiEvents.toolCallEnd(ev.run_id));
+          } else if (ev.event === 'on_chain_end') {
+            const found = extractLangGraphInterrupts(ev.data?.output);
+            if (found.length > 0) {
+              pendingInterrupts = found;
+            }
           } else if (ev.event === 'on_chat_model_end') {
             const out = ev.data?.output as
               | { usage_metadata?: { input_tokens?: number; output_tokens?: number } }
@@ -528,6 +731,10 @@ export class AgentRunner {
           finalStatus = 'cancelled';
           finalError = { code: reasonMsg || 'ABORTED', message: 'Run stopped' };
         }
+      } else if (pendingInterrupts.length > 0) {
+        finalStatus = pendingInterrupts.some((i) => i.kind === 'approval')
+          ? 'waiting_for_approval'
+          : 'waiting_for_input';
       }
     } catch (err) {
       if (handle.abortController.signal.aborted && handle.cancelRequested) {
@@ -547,15 +754,156 @@ export class AgentRunner {
 
       try {
         await closeTextIfOpen(assistantMsgId);
+
+        // 1) Persist any pending HITL approvals (#13) or Ask User Questions (#14) BEFORE notifying clients!
+        const persistedInterrupts: Array<Record<string, unknown>> = [];
+        if (finalStatus === 'waiting_for_approval' || finalStatus === 'waiting_for_input') {
+          const expiresAt = new Date(Date.now() + DEFAULT_PENDING_TTL_MS);
+          for (const intr of pendingInterrupts) {
+            if (intr.kind === 'approval') {
+              const toolName =
+                typeof intr.payload.toolName === 'string'
+                  ? intr.payload.toolName
+                  : 'protected_tool';
+              const description =
+                typeof intr.payload.description === 'string'
+                  ? intr.payload.description
+                  : `Approval required for tool '${toolName}'`;
+              const allowedRaw = intr.payload.allowedDecisions;
+              const allowedDecisions: ApprovalDecisionType[] = Array.isArray(allowedRaw)
+                ? (allowedRaw.filter((d) =>
+                    d === 'approve' || d === 'edit' || d === 'reject' || d === 'respond',
+                  ) as ApprovalDecisionType[])
+                : ['approve', 'edit', 'reject'];
+              const record: AgentApprovalRecord = {
+                _id: `apr_${crypto.randomUUID()}`,
+                runId,
+                threadId,
+                userId,
+                agentId: agent.id,
+                interruptId: intr.id,
+                toolName,
+                description,
+                argsPreview: redactArgsPreview(intr.payload.args),
+                allowedDecisions,
+                status: 'pending',
+                decision: null,
+                decisionBy: null,
+                decisionIdempotencyKey: null,
+                expiresAt,
+                createdAt: new Date(),
+                resolvedAt: null,
+              };
+              await repo.createApproval(record);
+              persistedInterrupts.push({
+                id: record._id,
+                interruptId: record.interruptId,
+                kind: 'approval',
+                toolName: record.toolName,
+                description: record.description,
+                argsPreview: record.argsPreview,
+                allowedDecisions: record.allowedDecisions,
+                expiresAt: record.expiresAt.toISOString(),
+              });
+              await emit(
+                agUiEvents.custom('approval.required', persistedInterrupts[persistedInterrupts.length - 1]),
+              );
+            } else {
+              const questions = Array.isArray(intr.payload.questions)
+                ? (intr.payload.questions as InteractionQuestionSpec[])
+                : [];
+              const record: AgentInteractionRecord = {
+                _id: `intq_${crypto.randomUUID()}`,
+                runId,
+                threadId,
+                userId,
+                agentId: agent.id,
+                interruptId: intr.id,
+                ...(typeof intr.payload.title === 'string' ? { title: intr.payload.title } : {}),
+                ...(typeof intr.payload.context === 'string' ? { context: intr.payload.context } : {}),
+                questions,
+                status: 'pending',
+                answers: null,
+                answerIdempotencyKey: null,
+                expiresAt,
+                createdAt: new Date(),
+                answeredAt: null,
+              };
+              await repo.createInteraction(record);
+              persistedInterrupts.push({
+                id: record._id,
+                interruptId: record.interruptId,
+                kind: 'ask_user_question',
+                title: record.title,
+                context: record.context,
+                questions: record.questions,
+                expiresAt: record.expiresAt.toISOString(),
+              });
+              await emit(
+                agUiEvents.custom('interaction.required', persistedInterrupts[persistedInterrupts.length - 1]),
+              );
+            }
+          }
+        }
+
+        // 2) DURABLE-FIRST FINALIZATION ORDER (Issue #12):
+        //    Persist message, run status, and thread state BEFORE emitting terminal AG-UI event!
+        const isPaused =
+          finalStatus === 'waiting_for_approval' || finalStatus === 'waiting_for_input';
+
+        if (assistantText.length > 0 || uiBlocks.length > 0) {
+          const msgStatus: 'completed' | 'cancelled' | 'failed' =
+            finalStatus === 'failed'
+              ? 'failed'
+              : finalStatus === 'cancelled'
+                ? 'cancelled'
+                : 'completed';
+          await repo.insertMessage({
+            _id: assistantMsgId,
+            threadId,
+            runId,
+            role: 'assistant',
+            text: assistantText,
+            uiBlocks,
+            status: msgStatus,
+            createdAt: new Date(),
+          });
+        }
+
+        const nextSeqEstimate = handle.seq + 1;
+        if (isPaused) {
+          await repo.setRunStatus(runId, finalStatus, nextSeqEstimate);
+          await repo.setThreadActiveRun(threadId, runId, nextSeqEstimate, state);
+        } else {
+          await repo.finishRun(runId, {
+            status: finalStatus,
+            lastSeq: nextSeqEstimate,
+            usage,
+            error: finalError,
+            finishedAt: new Date(),
+          });
+          await repo.setThreadActiveRun(threadId, null, nextSeqEstimate, state);
+        }
+
+        // 3) Now emit the terminal AG-UI event so clients observing it are guaranteed durability!
         if (finalStatus === 'failed' && finalError) {
           await emit(agUiEvents.runError(finalError.message, finalError.code));
+        } else if (isPaused) {
+          await emit(
+            agUiEvents.runFinished(threadId, runId, {
+              result: { outcome: finalStatus, usage },
+              outcome: { type: 'interrupt', interrupts: persistedInterrupts },
+              metadata: {
+                usage,
+                outcome: finalStatus,
+                ...(run.traceId ? { traceId: run.traceId } : {}),
+              },
+            }),
+          );
         } else {
           await emit(
             agUiEvents.runFinished(threadId, runId, {
-              result: {
-                outcome: finalStatus,
-                usage,
-              },
+              result: { outcome: finalStatus, usage },
               outcome: { type: 'success' },
               metadata: {
                 usage,
@@ -565,32 +913,9 @@ export class AgentRunner {
             }),
           );
         }
+
         scheduleFlush();
         await flushing;
-
-        if (assistantText.length > 0 || uiBlocks.length > 0) {
-          await repo.insertMessage({
-            _id: assistantMsgId,
-            threadId,
-            runId,
-            role: 'assistant',
-            text: assistantText,
-            uiBlocks,
-            status: finalStatus,
-            createdAt: new Date(),
-          });
-        }
-
-        const finishedAt = new Date();
-        await repo.finishRun(runId, {
-          status: finalStatus,
-          lastSeq: handle.seq,
-          usage,
-          error: finalError,
-          finishedAt,
-        });
-        await repo.setThreadActiveRun(threadId, null, handle.seq, state);
-        // Non-blocking background token recording
         this.usageMeter.recordUsageAsync(userId, usage);
       } catch (cleanupErr) {
         logger.error({ err: cleanupErr, runId }, 'Failed to finalize agent run');
@@ -670,7 +995,6 @@ export class AgentRunner {
 
       if (!title) return;
 
-      // Avoid overwriting if the user manually renamed the thread in the meantime.
       const latest = await params.repo.getThread(params.threadId, params.userId);
       if (!latest || latest.title !== params.originalTitle) return;
 
