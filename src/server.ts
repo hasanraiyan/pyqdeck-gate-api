@@ -5,8 +5,44 @@ import { gracefulShutdown } from '@/common/http/graceful-shutdown';
 import { closeDb, getDb, warmDb } from '@/db/db';
 import { providerEmbedder } from '@/modules/search/embeddings';
 import { EmbedJob, scheduleEmbedSync } from '@/modules/search/embed-job';
-import { closeAgentMongo, isAgentMongoConfigured } from '@/modules/agent/core/agent.mongo';
-import { initAgentTelemetry, shutdownAgentTelemetry } from '@/modules/agent/core/agent.telemetry';
+import {
+  configureAgentCore,
+  initAgentTelemetry,
+  shutdownAgentTelemetry,
+} from '@hasanraiyan/agent-core';
+import { closeAgentMongo, isAgentMongoConfigured } from '@hasanraiyan/agent-core/mongo';
+
+configureAgentCore(
+  {
+    enabled: env.AGENT_ENABLED,
+    provider: env.AGENT_PROVIDER,
+    model: env.AGENT_MODEL,
+    titleModel: env.AGENT_TITLE_MODEL,
+    apiKey: env.AGENT_API_KEY,
+    baseUrl: env.AGENT_BASE_URL,
+    mongoUri: env.MONGODB_URI,
+    mongoDbName: env.MONGODB_DB_NAME,
+    eventTtlDays: env.AGENT_EVENT_TTL_DAYS,
+    runTimeoutMs: env.AGENT_RUN_TIMEOUT_MS,
+    maxConcurrentRuns: env.AGENT_MAX_CONCURRENT_RUNS,
+    maxUserConcurrentRuns: env.AGENT_MAX_USER_CONCURRENT_RUNS,
+    rateLimitMax: env.AGENT_RATE_LIMIT_MAX,
+    sttProvider: env.AGENT_STT_PROVIDER,
+    sttModel: env.AGENT_STT_MODEL,
+    sttApiKey: env.AGENT_STT_API_KEY,
+    sttBaseUrl: env.AGENT_STT_BASE_URL,
+    sttMaxBytes: env.AGENT_STT_MAX_BYTES,
+    otelServiceName: env.OTEL_SERVICE_NAME,
+    otelOtlpEndpoint: env.OTEL_EXPORTER_OTLP_ENDPOINT,
+    otelOtlpHeaders: env.OTEL_EXPORTER_OTLP_HEADERS,
+    otelTracesSampleRate: env.OTEL_TRACES_SAMPLE_RATE,
+    traceContent: env.AGENT_TRACE_CONTENT,
+    langsmithTracing: env.LANGSMITH_TRACING,
+    langsmithApiKey: env.LANGSMITH_API_KEY,
+    langsmithProject: env.LANGSMITH_PROJECT,
+  },
+  logger,
+);
 
 // Initialize non-blocking OTel/OTLP + LangSmith status before creating app.
 initAgentTelemetry();

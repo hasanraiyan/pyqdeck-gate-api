@@ -24,27 +24,40 @@ import { Tokens } from '@/modules/auth/tokens';
 import type { AuthConfig, GoogleVerifier } from '@/modules/auth/types';
 import { createSyncRouter } from '@/modules/sync/sync.routes';
 import { createCustomTestsRouter } from '@/modules/custom-tests/custom-tests.routes';
-import type { BaseCheckpointSaver, BaseStore } from '@langchain/langgraph';
-import { InMemoryRunEventBus } from '@/modules/agent/core/agent.bus';
-import { createMongoCheckpointer } from '@/modules/agent/core/agent.checkpointer';
-import { getAgentMongoClient, getAgentMongoDb, isAgentMongoConfigured } from '@/modules/agent/core/agent.mongo';
-import { AgentRegistry } from '@/modules/agent/core/agent.registry';
-import { MongoAgentRepository, type AgentRepository } from '@/modules/agent/core/agent.repository';
-import { createAgentRouter } from '@/modules/agent/core/agent.routes';
-import { AgentRunner } from '@/modules/agent/core/agent.runner';
-import { AgentService } from '@/modules/agent/core/agent.service';
-import { MongoBaseStore } from '@/modules/agent/core/agent.store';
-import type { TranscribeFn } from '@/modules/agent/core/agent.stt';
-import type { RunEventBus, UsageMeter } from '@/modules/agent/core/agent.types';
-import { AsyncUsageMeter } from '@/modules/agent/core/agent.usage';
+import {
+  AgentRegistry,
+  AsyncUsageMeter,
+  InMemoryRunEventBus,
+  createAgentServer,
+  type AgentServerOptions,
+  type RunEventBus,
+  type TranscribeFn,
+  type UsageMeter,
+} from '@hasanraiyan/agent-core';
+import {
+  MongoAgentRepository,
+  MongoBaseStore,
+  createMongoCheckpointer,
+  getAgentMongoClient,
+  getAgentMongoDb,
+  isAgentMongoConfigured,
+  type AgentRepository,
+} from '@hasanraiyan/agent-core/mongo';
+import { createAgentRouter } from '@hasanraiyan/agent-core/express';
+import type { AgentRunner } from '@hasanraiyan/agent-core';
+import { limiter } from '@/common/middlewares/rate-limit';
+import { getPrincipal, requireAuth } from '@/modules/auth/auth.middleware';
 import { generalChatAgent } from '@/modules/agent/agents/general.agent';
+
+type AgentCheckpointer = Awaited<ReturnType<NonNullable<AgentServerOptions['getCheckpointer']>>>;
+type AgentStore = Awaited<ReturnType<NonNullable<AgentServerOptions['getStore']>>>;
 
 export interface AgentIntegrationOptions {
   enabled?: boolean;
   registry?: AgentRegistry;
   repository?: AgentRepository;
-  checkpointer?: BaseCheckpointSaver;
-  store?: BaseStore;
+  checkpointer?: AgentCheckpointer;
+  store?: AgentStore;
   bus?: RunEventBus;
   usageMeter?: UsageMeter;
   runTimeoutMs?: number;
@@ -159,7 +172,7 @@ export function createApiRouter(
   apiRouter.use(createAuthRouter(lazyDb, getAuth));
   apiRouter.use(createSyncRouter(lazyDb, getAuth));
 
-  // Core Agent Server (Layer 1 — domain-agnostic, auth-only, MongoDB + AG-UI)
+  // Core Agent Server (powered by @hasanraiyan/agent-core)
   const agentOpts = options.agent ?? {};
   const agentRegistry = agentOpts.registry ?? new AgentRegistry();
   if (!agentOpts.registry) {
@@ -174,16 +187,16 @@ export function createApiRouter(
     }
     return mongoRepoPromise;
   };
-  let mongoCheckpointerPromise: Promise<BaseCheckpointSaver> | null = null;
-  const getAgentCheckpointer = async (): Promise<BaseCheckpointSaver> => {
+  let mongoCheckpointerPromise: Promise<AgentCheckpointer> | null = null;
+  const getAgentCheckpointer = async (): Promise<AgentCheckpointer> => {
     if (agentOpts.checkpointer) return agentOpts.checkpointer;
     if (!mongoCheckpointerPromise) {
       mongoCheckpointerPromise = getAgentMongoClient().then((c) => createMongoCheckpointer(c));
     }
     return mongoCheckpointerPromise;
   };
-  let mongoStorePromise: Promise<BaseStore> | null = null;
-  const getAgentStore = async (): Promise<BaseStore> => {
+  let mongoStorePromise: Promise<AgentStore> | null = null;
+  const getAgentStore = async (): Promise<AgentStore> => {
     if (agentOpts.store) return agentOpts.store;
     if (!mongoStorePromise) {
       mongoStorePromise = getAgentMongoDb().then((db) => new MongoBaseStore(db));
@@ -191,43 +204,76 @@ export function createApiRouter(
     return mongoStorePromise;
   };
   const agentUsageMeter = agentOpts.usageMeter ?? new AsyncUsageMeter(getAgentRepo);
-  const agentRunner = new AgentRunner(
-    agentRegistry,
-    getAgentRepo,
-    getAgentCheckpointer,
-    agentBus,
-    agentUsageMeter,
-    {
-      runTimeoutMs: agentOpts.runTimeoutMs,
-      maxConcurrentRuns: agentOpts.maxConcurrentRuns,
-      maxUserConcurrentRuns: agentOpts.maxUserConcurrentRuns,
-    },
-    getAgentStore,
-  );
-  const agentService = new AgentService(agentRegistry, getAgentRepo, agentRunner);
   const isAgentDbReady = () => Boolean(agentOpts.repository) || isAgentMongoConfigured();
 
+  const agentServer = createAgentServer({
+    config: {
+      enabled: agentOpts.enabled ?? env.AGENT_ENABLED,
+      provider: env.AGENT_PROVIDER,
+      model: env.AGENT_MODEL,
+      titleModel: env.AGENT_TITLE_MODEL,
+      apiKey: env.AGENT_API_KEY,
+      baseUrl: env.AGENT_BASE_URL,
+      mongoUri: env.MONGODB_URI,
+      mongoDbName: env.MONGODB_DB_NAME,
+      eventTtlDays: env.AGENT_EVENT_TTL_DAYS,
+      runTimeoutMs: agentOpts.runTimeoutMs ?? env.AGENT_RUN_TIMEOUT_MS,
+      maxConcurrentRuns: agentOpts.maxConcurrentRuns ?? env.AGENT_MAX_CONCURRENT_RUNS,
+      maxUserConcurrentRuns: agentOpts.maxUserConcurrentRuns ?? env.AGENT_MAX_USER_CONCURRENT_RUNS,
+      rateLimitMax: agentOpts.rateLimitMax ?? env.AGENT_RATE_LIMIT_MAX,
+      sttProvider: env.AGENT_STT_PROVIDER,
+      sttModel: env.AGENT_STT_MODEL,
+      sttApiKey: env.AGENT_STT_API_KEY,
+      sttBaseUrl: env.AGENT_STT_BASE_URL,
+      sttMaxBytes: env.AGENT_STT_MAX_BYTES,
+      otelServiceName: env.OTEL_SERVICE_NAME,
+      otelOtlpEndpoint: env.OTEL_EXPORTER_OTLP_ENDPOINT,
+      otelOtlpHeaders: env.OTEL_EXPORTER_OTLP_HEADERS,
+      otelTracesSampleRate: env.OTEL_TRACES_SAMPLE_RATE,
+      traceContent: env.AGENT_TRACE_CONTENT,
+      langsmithTracing: env.LANGSMITH_TRACING,
+      langsmithApiKey: env.LANGSMITH_API_KEY,
+      langsmithProject: env.LANGSMITH_PROJECT,
+    },
+    logger,
+    agents: agentRegistry.list().map((entry) => agentRegistry.get(entry.id)),
+    getRepository: getAgentRepo,
+    getCheckpointer: getAgentCheckpointer,
+    getStore: getAgentStore,
+    bus: agentBus,
+    usageMeter: agentUsageMeter,
+    isDbReady: isAgentDbReady,
+  });
+
   apiRouter.use(
-    createAgentRouter(lazyDb, getAuth, {
+    createAgentRouter(agentServer, {
+      requireAuth: requireAuth(getAuth, lazyDb),
+      getUser: (_req, res) => {
+        const principal = getPrincipal(res);
+        return {
+          userId: principal.user.id,
+          deviceSessionId: principal.session.id,
+        };
+      },
+      rateLimiter: limiter({
+        windowMs: env.RATE_LIMIT_WINDOW_MS,
+        limit: agentOpts.rateLimitMax ?? env.AGENT_RATE_LIMIT_MAX,
+      }),
       enabled: agentOpts.enabled,
-      isDbReady: isAgentDbReady,
-      service: agentService,
-      bus: agentBus,
-      rateLimitMax: agentOpts.rateLimitMax,
       transcribe: agentOpts.transcribe,
     }),
   );
 
   const agentRuntime: AgentRuntimeHandle = {
-    registry: agentRegistry,
-    runner: agentRunner,
+    registry: agentServer.registry,
+    runner: agentServer.runner,
     usageMeter: agentUsageMeter,
     recoverStaleRuns: async () => {
       if (!isAgentDbReady()) return 0;
-      return agentRunner.recoverStaleRuns();
+      return agentServer.runner.recoverStaleRuns();
     },
     shutdown: async () => {
-      await agentRunner.shutdownAll();
+      await agentServer.runner.shutdownAll();
       if (agentUsageMeter instanceof AsyncUsageMeter) agentUsageMeter.dispose();
       await agentUsageMeter.flush().catch(() => undefined);
     },

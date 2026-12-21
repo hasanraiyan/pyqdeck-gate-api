@@ -3,16 +3,17 @@ import request from 'supertest';
 import { describe, expect, it } from 'vitest';
 import { createApp } from '@/app';
 import {
+  AgentRegistry,
+  InMemoryAgentRepository,
+  applyJsonPatch,
   askUserQuestionInputSchema,
+  computeTitleCacheHash,
+  createMemoryCheckpointer,
+  redactArgsPreview,
   validateInteractionAnswers,
-} from '@/modules/agent/core/agent.ask-user';
-import { createMemoryCheckpointer } from '@/modules/agent/core/agent.checkpointer';
-import { redactArgsPreview } from '@/modules/agent/core/agent.hitl';
-import { applyJsonPatch } from '@/modules/agent/core/agent.patch';
-import { AgentRegistry } from '@/modules/agent/core/agent.registry';
-import { InMemoryAgentRepository } from '@/modules/agent/core/agent.repository';
-import { computeTitleCacheHash } from '@/modules/agent/core/agent.runner';
-import type { AgentDefinition, StoredAgUiEvent } from '@/modules/agent/core/agent.types';
+  type AgentDefinition,
+  type StoredAgUiEvent,
+} from '@hasanraiyan/agent-core';
 import type { AuthConfig, GoogleIdentity, GoogleVerifier } from '@/modules/auth/types';
 import { seededDb } from './test-db';
 

@@ -14,14 +14,14 @@ import { repeatsQuery, searchQuery, similarQuery } from '@/modules/search/search
 import { ExamInfoQuerySchema, ExamInfoSchema } from '@/modules/exam-info/exam-info.schema';
 import { pullQuerySchema } from '@/modules/sync/sync.schema';
 import {
+  approvalIdParam,
+  interactionIdParam,
   listThreadsQuery,
   runIdParam,
   streamRunQuery,
   threadIdParam,
   transcribeQuery,
-} from '@/modules/agent/core/agent.schema';
-import { approvalIdParam } from '@/modules/agent/core/agent.hitl';
-import { interactionIdParam } from '@/modules/agent/core/agent.ask-user';
+} from '@hasanraiyan/agent-core';
 
 type Json = Record<string, unknown>;
 

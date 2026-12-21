@@ -3,10 +3,12 @@ import request from 'supertest';
 import { describe, expect, it } from 'vitest';
 import { z } from 'zod';
 import { createApp } from '@/app';
-import { createMemoryCheckpointer } from '@/modules/agent/core/agent.checkpointer';
-import { AgentRegistry } from '@/modules/agent/core/agent.registry';
-import { InMemoryAgentRepository } from '@/modules/agent/core/agent.repository';
-import type { AgentDefinition } from '@/modules/agent/core/agent.types';
+import {
+  AgentRegistry,
+  InMemoryAgentRepository,
+  createMemoryCheckpointer,
+  type AgentDefinition,
+} from '@hasanraiyan/agent-core';
 import type { AuthConfig, GoogleIdentity, GoogleVerifier } from '@/modules/auth/types';
 import { seededDb } from './test-db';
 

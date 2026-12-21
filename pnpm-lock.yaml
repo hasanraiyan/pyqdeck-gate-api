@@ -8,45 +8,15 @@ importers:
 
   .:
     dependencies:
-      '@ag-ui/core':
-        specifier: ^1.0.5
-        version: 1.0.5(zod@4.6.7)
-      '@ag-ui/encoder':
-        specifier: ^1.0.5
-        version: 1.0.5(zod@4.6.7)
-      '@langchain/anthropic':
-        specifier: ^1.6.10
-        version: 1.6.10(@langchain/core@1.5.6(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.80.0(zod@4.6.7)))
-      '@langchain/core':
-        specifier: ^1.5.6
-        version: 1.5.6(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.80.0(zod@4.6.7))
-      '@langchain/google-genai':
-        specifier: ^2.3.11
-        version: 2.3.11(@langchain/core@1.5.6(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.80.0(zod@4.6.7)))
-      '@langchain/langgraph':
-        specifier: ^1.8.1
-        version: 1.8.1(@langchain/core@1.5.6(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.80.0(zod@4.6.7)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
-      '@langchain/langgraph-checkpoint-mongodb':
-        specifier: ^2.0.0
-        version: 2.0.0(@langchain/core@1.5.6(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.80.0(zod@4.6.7)))(@langchain/langgraph-checkpoint@1.2.3(@langchain/core@1.5.6(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.80.0(zod@4.6.7))))
-      '@langchain/openai':
-        specifier: ^1.9.0
-        version: 1.9.0(@langchain/core@1.5.6(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.80.0(zod@4.6.7)))
+      '@hasanraiyan/agent-core':
+        specifier: github:hasanraiyan/agent-core#e3a4a28
+        version: https://codeload.github.com/hasanraiyan/agent-core/tar.gz/e3a4a288781c7fa47d8c444d8a0c8c052a5c3b3d(@langchain/langgraph-checkpoint@1.2.3(@langchain/core@1.5.6(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.80.0(zod@4.6.7))))(@langchain/langgraph-sdk@1.18.3(@langchain/core@1.5.6(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.80.0(zod@4.6.7)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(express@5.3.0)(langsmith@0.16.1(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.80.0(zod@4.6.7)))(mongodb@7.10.1)(openai@7.80.0(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@modelcontextprotocol/node':
         specifier: ^2.1.1
         version: 2.1.1(@modelcontextprotocol/server@2.3.1)
       '@modelcontextprotocol/server':
         specifier: ^2.3.1
         version: 2.3.1
-      '@opentelemetry/api':
-        specifier: ^1.10.0
-        version: 1.10.0
-      '@opentelemetry/exporter-trace-otlp-http':
-        specifier: ^0.303.0
-        version: 0.303.0(@opentelemetry/api@1.10.0)
-      '@opentelemetry/sdk-trace-node':
-        specifier: ^2.12.0
-        version: 2.12.0(@opentelemetry/api@1.10.0)
       commander:
         specifier: ^14.0.3
         version: 14.0.3
@@ -56,9 +26,6 @@ importers:
       cors:
         specifier: ^2.8.6
         version: 2.8.6
-      deepagents:
-        specifier: ^1.17.3
-        version: 1.17.3(42ce1b870e6345892e2eb15f744912d0)
       dotenv:
         specifier: ^18.0.8
         version: 18.0.8
@@ -77,9 +44,6 @@ importers:
       jose:
         specifier: ^6.3.0
         version: 6.3.0
-      langchain:
-        specifier: ^1.6.13
-        version: 1.6.13(@langchain/core@1.5.6(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.80.0(zod@4.6.7)))(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.80.0(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       mongodb:
         specifier: ^7.10.1
         version: 7.10.1
@@ -436,6 +400,19 @@ packages:
   '@google/generative-ai@0.24.1':
     resolution: {integrity: sha512-MqO+MLfM6kjxcKoy0p1wRzG3b4ZZXtPI+z2IE26UogS2Cm/XHO+7gGRBh6gcJsOiIVoH93UwKvW4HdgiOZCy9Q==}
     engines: {node: '>=18.0.0'}
+
+  '@hasanraiyan/agent-core@https://codeload.github.com/hasanraiyan/agent-core/tar.gz/e3a4a288781c7fa47d8c444d8a0c8c052a5c3b3d':
+    resolution: {tarball: https://codeload.github.com/hasanraiyan/agent-core/tar.gz/e3a4a288781c7fa47d8c444d8a0c8c052a5c3b3d}
+    version: 0.1.0
+    engines: {node: '>=22'}
+    peerDependencies:
+      express: ^5.0.0
+      mongodb: ^7.0.0
+    peerDependenciesMeta:
+      express:
+        optional: true
+      mongodb:
+        optional: true
 
   '@hono/node-server@1.19.17':
     resolution: {integrity: sha512-dSneS5qhiauZWGDCeK4o695Xd9nUNjviSZCMQrj10eetr8Uln1ucn6bbphOM6UynAMMtNIzZNSpL9vnASJwrPQ==}
@@ -2767,6 +2744,49 @@ snapshots:
       levn: 0.4.1
 
   '@google/generative-ai@0.24.1': {}
+
+  '@hasanraiyan/agent-core@https://codeload.github.com/hasanraiyan/agent-core/tar.gz/e3a4a288781c7fa47d8c444d8a0c8c052a5c3b3d(@langchain/langgraph-checkpoint@1.2.3(@langchain/core@1.5.6(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.80.0(zod@4.6.7))))(@langchain/langgraph-sdk@1.18.3(@langchain/core@1.5.6(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.80.0(zod@4.6.7)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(express@5.3.0)(langsmith@0.16.1(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.80.0(zod@4.6.7)))(mongodb@7.10.1)(openai@7.80.0(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@ag-ui/core': 1.0.5(zod@4.6.7)
+      '@ag-ui/encoder': 1.0.5(zod@4.6.7)
+      '@langchain/anthropic': 1.6.10(@langchain/core@1.5.6(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.80.0(zod@4.6.7)))
+      '@langchain/core': 1.5.6(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.80.0(zod@4.6.7))
+      '@langchain/google-genai': 2.3.11(@langchain/core@1.5.6(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.80.0(zod@4.6.7)))
+      '@langchain/langgraph': 1.8.1(@langchain/core@1.5.6(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.80.0(zod@4.6.7)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
+      '@langchain/langgraph-checkpoint-mongodb': 2.0.0(@langchain/core@1.5.6(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.80.0(zod@4.6.7)))(@langchain/langgraph-checkpoint@1.2.3(@langchain/core@1.5.6(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.80.0(zod@4.6.7))))
+      '@langchain/openai': 1.9.0(@langchain/core@1.5.6(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.80.0(zod@4.6.7)))
+      '@opentelemetry/api': 1.10.0
+      '@opentelemetry/exporter-trace-otlp-http': 0.303.0(@opentelemetry/api@1.10.0)
+      '@opentelemetry/sdk-trace-node': 2.12.0(@opentelemetry/api@1.10.0)
+      deepagents: 1.17.3(42ce1b870e6345892e2eb15f744912d0)
+      langchain: 1.6.13(@langchain/core@1.5.6(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.80.0(zod@4.6.7)))(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.10.0))(openai@7.80.0(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      zod: 4.6.7
+    optionalDependencies:
+      express: 5.3.0
+      mongodb: 7.10.1
+    transitivePeerDependencies:
+      - '@aws-sdk/credential-provider-node'
+      - '@aws-sdk/credential-providers'
+      - '@langchain/langgraph-checkpoint'
+      - '@langchain/langgraph-sdk'
+      - '@modelcontextprotocol/sdk'
+      - '@mongodb-js/zstd'
+      - '@opentelemetry/exporter-trace-otlp-proto'
+      - '@opentelemetry/sdk-trace-base'
+      - '@smithy/hash-node'
+      - '@smithy/signature-v4'
+      - gcp-metadata
+      - google-auth-library
+      - kerberos
+      - langsmith
+      - mongodb-client-encryption
+      - openai
+      - react
+      - react-dom
+      - snappy
+      - socks
+      - undici
+      - ws
 
   '@hono/node-server@1.19.17(hono@4.13.13)':
     dependencies:
