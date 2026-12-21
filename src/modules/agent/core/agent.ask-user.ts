@@ -14,21 +14,50 @@ export const interactionOptionSchema = z.object({
   value: z.string().trim().min(1).max(160).optional(),
 });
 
+const ISO_DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+const TIME_24H_RE = /^([01]\d|2[0-3]):[0-5]\d$/;
+
+function isValidIsoDate(value: string): boolean {
+  if (!ISO_DATE_RE.test(value)) return false;
+  const parsed = new Date(`${value}T00:00:00Z`);
+  return !Number.isNaN(parsed.getTime()) && parsed.toISOString().slice(0, 10) === value;
+}
+
 export const interactionQuestionSchema = z.object({
   id: z.string().trim().min(1).max(80),
   question: z.string().trim().min(1).max(500),
   description: z.string().trim().max(500).optional(),
-  type: z.enum(['single_select', 'multi_select', 'text', 'number', 'boolean']).default('text'),
+  type: z
+    .enum([
+      'single_select',
+      'multi_select',
+      'text',
+      'textarea',
+      'number',
+      'slider',
+      'rating',
+      'date',
+      'date_range',
+      'time',
+      'boolean',
+    ])
+    .default('text'),
   options: z.array(interactionOptionSchema).max(12).optional(),
   required: z.boolean().default(true),
   allowCustomAnswer: z.boolean().default(false),
   placeholder: z.string().trim().max(160).optional(),
+  defaultValue: z.unknown().optional(),
   validation: z
     .object({
       minLength: z.number().int().min(0).max(4_000).optional(),
       maxLength: z.number().int().min(1).max(4_000).optional(),
       min: z.number().optional(),
       max: z.number().optional(),
+      step: z.number().positive().optional(),
+      unit: z.string().trim().max(24).optional(),
+      minDate: z.string().regex(ISO_DATE_RE).optional(),
+      maxDate: z.string().regex(ISO_DATE_RE).optional(),
+      maxStars: z.number().int().min(3).max(10).optional(),
     })
     .optional(),
 });
@@ -77,6 +106,32 @@ export const askUserQuestionInputSchema = z
         ctx.addIssue({
           code: 'custom',
           message: `min cannot exceed max for '${q.id}'`,
+          path: ['questions', i, 'validation'],
+        });
+      }
+      if (q.type === 'slider') {
+        if (q.validation?.min === undefined || q.validation?.max === undefined) {
+          ctx.addIssue({
+            code: 'custom',
+            message: `Question '${q.id}' of type 'slider' requires validation.min and validation.max`,
+            path: ['questions', i, 'validation'],
+          });
+        } else if (q.validation.min >= q.validation.max) {
+          ctx.addIssue({
+            code: 'custom',
+            message: `slider min must be less than max for '${q.id}'`,
+            path: ['questions', i, 'validation'],
+          });
+        }
+      }
+      if (
+        q.validation?.minDate &&
+        q.validation?.maxDate &&
+        q.validation.minDate > q.validation.maxDate
+      ) {
+        ctx.addIssue({
+          code: 'custom',
+          message: `minDate cannot exceed maxDate for '${q.id}'`,
           path: ['questions', i, 'validation'],
         });
       }
@@ -142,7 +197,7 @@ export function validateInteractionAnswers(
         }
       }
       validated[q.id] = [...new Set(val as string[])];
-    } else if (q.type === 'text') {
+    } else if (q.type === 'text' || q.type === 'textarea') {
       if (typeof val !== 'string') {
         throw AppError.badRequest(`Question '${q.id}' expects a text string`);
       }
@@ -153,7 +208,7 @@ export function validateInteractionAnswers(
         throw AppError.badRequest(`Answer for '${q.id}' is too long`);
       }
       validated[q.id] = val;
-    } else if (q.type === 'number') {
+    } else if (q.type === 'number' || q.type === 'slider') {
       if (typeof val !== 'number' || !Number.isFinite(val)) {
         throw AppError.badRequest(`Question '${q.id}' expects a valid number`);
       }
@@ -162,6 +217,51 @@ export function validateInteractionAnswers(
       }
       if (q.validation?.max !== undefined && val > q.validation.max) {
         throw AppError.badRequest(`Answer for '${q.id}' exceeds maximum`);
+      }
+      validated[q.id] = val;
+    } else if (q.type === 'rating') {
+      const maxStars = q.validation?.maxStars ?? 5;
+      if (typeof val !== 'number' || !Number.isInteger(val) || val < 1 || val > maxStars) {
+        throw AppError.badRequest(`Question '${q.id}' expects an integer rating between 1 and ${maxStars}`);
+      }
+      validated[q.id] = val;
+    } else if (q.type === 'date') {
+      if (typeof val !== 'string' || !isValidIsoDate(val)) {
+        throw AppError.badRequest(`Question '${q.id}' expects a YYYY-MM-DD date string`);
+      }
+      if (q.validation?.minDate && val < q.validation.minDate) {
+        throw AppError.badRequest(`Date for '${q.id}' is before minimum date`);
+      }
+      if (q.validation?.maxDate && val > q.validation.maxDate) {
+        throw AppError.badRequest(`Date for '${q.id}' is after maximum date`);
+      }
+      validated[q.id] = val;
+    } else if (q.type === 'date_range') {
+      if (!val || typeof val !== 'object' || Array.isArray(val)) {
+        throw AppError.badRequest(`Question '${q.id}' expects a { start, end } date range object`);
+      }
+      const range = val as { start?: unknown; end?: unknown };
+      if (
+        typeof range.start !== 'string' ||
+        typeof range.end !== 'string' ||
+        !isValidIsoDate(range.start) ||
+        !isValidIsoDate(range.end)
+      ) {
+        throw AppError.badRequest(`Question '${q.id}' expects valid YYYY-MM-DD start and end dates`);
+      }
+      if (range.start > range.end) {
+        throw AppError.badRequest(`Start date cannot be after end date for '${q.id}'`);
+      }
+      if (q.validation?.minDate && range.start < q.validation.minDate) {
+        throw AppError.badRequest(`Start date for '${q.id}' is before minimum date`);
+      }
+      if (q.validation?.maxDate && range.end > q.validation.maxDate) {
+        throw AppError.badRequest(`End date for '${q.id}' is after maximum date`);
+      }
+      validated[q.id] = { start: range.start, end: range.end };
+    } else if (q.type === 'time') {
+      if (typeof val !== 'string' || !TIME_24H_RE.test(val)) {
+        throw AppError.badRequest(`Question '${q.id}' expects a 24-hour HH:mm time string`);
       }
       validated[q.id] = val;
     } else if (q.type === 'boolean') {

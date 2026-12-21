@@ -2,6 +2,10 @@ import { generateKeyPairSync, randomBytes } from 'node:crypto';
 import request from 'supertest';
 import { describe, expect, it } from 'vitest';
 import { createApp } from '@/app';
+import {
+  askUserQuestionInputSchema,
+  validateInteractionAnswers,
+} from '@/modules/agent/core/agent.ask-user';
 import { createMemoryCheckpointer } from '@/modules/agent/core/agent.checkpointer';
 import { redactArgsPreview } from '@/modules/agent/core/agent.hitl';
 import { applyJsonPatch } from '@/modules/agent/core/agent.patch';
@@ -373,5 +377,90 @@ describe('Agent Core Hardening (#12), HITL (#13), and Ask User Question (#14)', 
 
     await repo.setCachedTitle(h3, 'Expired Title', -1);
     expect(await repo.getCachedTitle(h3)).toBeNull();
+  });
+
+  it('validates rich ask_user_question input types (date, date_range, time, slider, rating, textarea)', () => {
+    const parsed = askUserQuestionInputSchema.parse({
+      title: 'Study plan setup',
+      questions: [
+        {
+          id: 'exam_date',
+          question: 'Target exam date?',
+          type: 'date',
+          validation: { minDate: '2026-01-01', maxDate: '2028-12-31' },
+        },
+        {
+          id: 'sprint',
+          question: 'Revision window?',
+          type: 'date_range',
+          validation: { minDate: '2026-01-01' },
+        },
+        {
+          id: 'daily_hrs',
+          question: 'Daily hours?',
+          type: 'slider',
+          defaultValue: 4,
+          validation: { min: 1, max: 12, step: 0.5, unit: 'hrs' },
+        },
+        {
+          id: 'confidence',
+          question: 'Current confidence?',
+          type: 'rating',
+          validation: { maxStars: 5 },
+        },
+      ],
+    });
+
+    expect(
+      validateInteractionAnswers(parsed.questions, {
+        exam_date: '2027-02-07',
+        sprint: { start: '2027-01-01', end: '2027-01-31' },
+        daily_hrs: 5.5,
+        confidence: 4,
+      }),
+    ).toEqual({
+      exam_date: '2027-02-07',
+      sprint: { start: '2027-01-01', end: '2027-01-31' },
+      daily_hrs: 5.5,
+      confidence: 4,
+    });
+
+    expect(() =>
+      validateInteractionAnswers(parsed.questions, {
+        exam_date: '2025-01-01',
+        sprint: { start: '2027-01-01', end: '2027-01-31' },
+        daily_hrs: 5,
+        confidence: 3,
+      }),
+    ).toThrow(/minimum date/);
+
+    expect(() =>
+      validateInteractionAnswers(
+        [{ id: 't', question: 'Time?', type: 'time', required: true, allowCustomAnswer: false }],
+        { t: '25:99' },
+      ),
+    ).toThrow(/HH:mm/);
+
+    expect(() =>
+      validateInteractionAnswers(
+        [
+          {
+            id: 'notes',
+            question: 'Goals?',
+            type: 'textarea',
+            required: true,
+            allowCustomAnswer: false,
+            validation: { minLength: 5 },
+          },
+        ],
+        { notes: 'hi' },
+      ),
+    ).toThrow(/too short/);
+
+    expect(() =>
+      askUserQuestionInputSchema.parse({
+        questions: [{ id: 's', question: 'Pick?', type: 'slider' }],
+      }),
+    ).toThrow();
   });
 });
