@@ -7,6 +7,7 @@ import { redactArgsPreview } from '@/modules/agent/core/agent.hitl';
 import { applyJsonPatch } from '@/modules/agent/core/agent.patch';
 import { AgentRegistry } from '@/modules/agent/core/agent.registry';
 import { InMemoryAgentRepository } from '@/modules/agent/core/agent.repository';
+import { computeTitleCacheHash } from '@/modules/agent/core/agent.runner';
 import type { AgentDefinition, StoredAgUiEvent } from '@/modules/agent/core/agent.types';
 import type { AuthConfig, GoogleIdentity, GoogleVerifier } from '@/modules/auth/types';
 import { seededDb } from './test-db';
@@ -358,4 +359,19 @@ describe('Agent Core Hardening (#12), HITL (#13), and Ask User Question (#14)', 
       }
     },
   );
+
+  it('normalizes and caches thread title hashes with TTL', async () => {
+    const h1 = computeTitleCacheHash('general-chat', 'gpt-5.4-nano', '  Hello   GATE  World! ');
+    const h2 = computeTitleCacheHash('general-chat', 'gpt-5.4-nano', 'hello gate world!');
+    const h3 = computeTitleCacheHash('general-chat', 'other-model', 'hello gate world!');
+    expect(h1).toBe(h2);
+    expect(h1).not.toBe(h3);
+
+    const repo = new InMemoryAgentRepository();
+    await repo.setCachedTitle(h1, 'GATE Study Greeting', 60_000);
+    expect(await repo.getCachedTitle(h1)).toBe('GATE Study Greeting');
+
+    await repo.setCachedTitle(h3, 'Expired Title', -1);
+    expect(await repo.getCachedTitle(h3)).toBeNull();
+  });
 });

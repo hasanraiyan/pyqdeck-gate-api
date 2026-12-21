@@ -39,6 +39,13 @@ import type {
 const FLUSH_INTERVAL_MS = 150;
 const FLUSH_RETRY_DELAYS_MS = [50, 150, 300] as const;
 const DEFAULT_PENDING_TTL_MS = 24 * 60 * 60 * 1000;
+const TITLE_CACHE_MAX = 500;
+const TITLE_CACHE_TTL_MS = 30 * 24 * 60 * 60 * 1000;
+
+export function computeTitleCacheHash(agentId: string, model: string, message: string): string {
+  const normalized = message.slice(0, 600).toLowerCase().replace(/\s+/g, ' ').trim();
+  return crypto.createHash('sha256').update(`${agentId}|${model}|${normalized}`).digest('hex');
+}
 const CRITICAL_EVENT_TYPES = new Set([
   'RUN_STARTED',
   'RUN_FINISHED',
@@ -130,6 +137,7 @@ function extractInterruptsFromState(snapshot: unknown): PendingInterruptDescript
 export class AgentRunner {
   private readonly activeRuns = new Map<string, ActiveRunHandle>();
   private readonly activeByThread = new Map<string, string>();
+  private readonly titleCacheL1 = new Map<string, { title: string; expiresAt: number }>();
 
   constructor(
     private readonly registry: AgentRegistry,
@@ -979,7 +987,8 @@ export class AgentRunner {
 
   /**
    * Generates a concise 3–5 word thread title in parallel without affecting
-   * the main agent run. Any failure or timeout is logged and safely ignored.
+   * the main agent run. Uses a SHA-256 normalized cache (L1 memory + L2 MongoDB)
+   * so repeated prompts skip the LLM call. Any failure is logged and ignored.
    */
   private async generateThreadTitleSafe(params: {
     agent: AgentDefinition;
@@ -991,45 +1000,61 @@ export class AgentRunner {
     emitIfActive: (event: Record<string, unknown>) => Promise<void>;
   }): Promise<void> {
     try {
-      const model = resolveChatModel({
-        provider: params.agent.provider,
-        model: env.AGENT_TITLE_MODEL || params.agent.model,
-      });
-      const response = await model.invoke(
-        [
-          {
-            role: 'system',
-            content:
-              'Generate a concise 3 to 5 word title summarizing the user message. Return only the plain title with no quotes, markdown, or trailing punctuation.',
-          },
-          { role: 'user', content: params.message.slice(0, 600) },
-        ],
-        { signal: AbortSignal.timeout(8_000) },
-      );
+      const resolvedModelName = env.AGENT_TITLE_MODEL || params.agent.model || 'default';
+      const cacheKey = computeTitleCacheHash(params.agent.id, resolvedModelName, params.message);
 
-      const raw =
-        typeof response.content === 'string'
-          ? response.content
-          : Array.isArray(response.content)
+      let title: string | null = this.getTitleL1(cacheKey);
+      if (!title && params.repo.getCachedTitle) {
+        title = await params.repo.getCachedTitle(cacheKey);
+        if (title) this.setTitleL1(cacheKey, title);
+      }
+
+      if (!title) {
+        const model = resolveChatModel({
+          provider: params.agent.provider,
+          model: env.AGENT_TITLE_MODEL || params.agent.model,
+        });
+        const response = await model.invoke(
+          [
+            {
+              role: 'system',
+              content:
+                'Generate a concise 3 to 5 word title summarizing the user message. Return only the plain title with no quotes, markdown, or trailing punctuation.',
+            },
+            { role: 'user', content: params.message.slice(0, 600) },
+          ],
+          { signal: AbortSignal.timeout(8_000) },
+        );
+
+        const raw =
+          typeof response.content === 'string'
             ? response.content
-                .map((part) =>
-                  typeof part === 'string'
-                    ? part
-                    : part && typeof part === 'object' && 'text' in part
-                      ? String((part as { text: unknown }).text ?? '')
-                      : '',
-                )
-                .join('')
-            : '';
+            : Array.isArray(response.content)
+              ? response.content
+                  .map((part) =>
+                    typeof part === 'string'
+                      ? part
+                      : part && typeof part === 'object' && 'text' in part
+                        ? String((part as { text: unknown }).text ?? '')
+                        : '',
+                  )
+                  .join('')
+              : '';
 
-      const title = raw
-        .replace(/^["'`]+|["'`]+$/g, '')
-        .replace(/[.!?]+$/g, '')
-        .replace(/\s+/g, ' ')
-        .trim()
-        .slice(0, 80);
+        title = raw
+          .replace(/^["'`]+|["'`]+$/g, '')
+          .replace(/[.!?]+$/g, '')
+          .replace(/\s+/g, ' ')
+          .trim()
+          .slice(0, 80);
 
-      if (!title) return;
+        if (!title) return;
+
+        this.setTitleL1(cacheKey, title);
+        if (params.repo.setCachedTitle) {
+          await params.repo.setCachedTitle(cacheKey, title, TITLE_CACHE_TTL_MS);
+        }
+      }
 
       const latest = await params.repo.getThread(params.threadId, params.userId);
       if (!latest || latest.title !== params.originalTitle) return;
@@ -1044,5 +1069,26 @@ export class AgentRunner {
     } catch (err) {
       logger.warn({ err, threadId: params.threadId }, 'Parallel thread title generation failed');
     }
+  }
+
+  private getTitleL1(key: string): string | null {
+    const entry = this.titleCacheL1.get(key);
+    if (!entry) return null;
+    if (entry.expiresAt <= Date.now()) {
+      this.titleCacheL1.delete(key);
+      return null;
+    }
+    // Refresh recency for simple LRU eviction.
+    this.titleCacheL1.delete(key);
+    this.titleCacheL1.set(key, entry);
+    return entry.title;
+  }
+
+  private setTitleL1(key: string, title: string): void {
+    if (this.titleCacheL1.size >= TITLE_CACHE_MAX) {
+      const oldestKey = this.titleCacheL1.keys().next().value;
+      if (oldestKey) this.titleCacheL1.delete(oldestKey);
+    }
+    this.titleCacheL1.set(key, { title, expiresAt: Date.now() + TITLE_CACHE_TTL_MS });
   }
 }
