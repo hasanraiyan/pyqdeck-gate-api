@@ -19,7 +19,7 @@
   },
   "type": "commonjs",
   "dependencies": {
-    "@hasanraiyan/agent-core": "github:hasanraiyan/agent-core#17254cf",
+    "@hasanraiyan/agent-core": "github:hasanraiyan/agent-core#ce7074e",
     "@modelcontextprotocol/node": "^2.1.1",
     "@modelcontextprotocol/server": "^2.3.1",
     "commander": "^14.0.3",
