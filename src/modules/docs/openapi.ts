@@ -956,6 +956,8 @@ export const operations: Operation[] = [
     path: '/agent/interactions/{interactionId}/answer',
     tag: 'Agent',
     summary: 'Submit validated structured answers for an ask_user_question interaction',
+    description:
+      'Supports question types: `single_select`, `multi_select`, `text`, `textarea`, `number`, `slider`, `rating`, `date` (`YYYY-MM-DD`), `date_range` (`{ start, end }`), `time` (`HH:mm`), and `boolean`.',
     params: interactionIdParam,
     errors: [400, 401, 404, 409, 410, 503],
     data: { type: 'object', additionalProperties: true },
