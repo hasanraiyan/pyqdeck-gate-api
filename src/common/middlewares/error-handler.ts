@@ -1,4 +1,5 @@
 import type { ErrorRequestHandler } from 'express';
+import { AgentError } from '@hasanraiyan/agent-core';
 import { AppError } from '@/common/errors/app-error';
 import { isProduction } from '@/config/env';
 
@@ -11,6 +12,13 @@ export const errorHandler: ErrorRequestHandler = (err, req, res, next) => {
 
   if (err instanceof AppError) {
     if (err.headers) res.set(err.headers);
+    res.status(err.statusCode).json({
+      error: { code: err.code, message: err.message, details: err.details, requestId: req.id },
+    });
+    return;
+  }
+
+  if (err instanceof AgentError) {
     res.status(err.statusCode).json({
       error: { code: err.code, message: err.message, details: err.details, requestId: req.id },
     });

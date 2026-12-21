@@ -1,4 +1,4 @@
-import type { AgentDefinition } from '@/modules/agent/core/agent.types';
+import type { AgentDefinition } from '@hasanraiyan/agent-core';
 
 /**
  * Generic, domain-agnostic assistant registered for verifying the Phase 1 Core
