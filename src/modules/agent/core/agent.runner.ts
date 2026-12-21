@@ -69,22 +69,49 @@ function sleep(ms: number): Promise<void> {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
+function normalizeInterruptItem(item: unknown): PendingInterruptDescriptor | null {
+  if (!item || typeof item !== 'object') return null;
+  const obj = item as { id?: unknown; value?: unknown };
+  const id = typeof obj.id === 'string' && obj.id.length > 0 ? obj.id : `int_${crypto.randomUUID()}`;
+  const payload =
+    obj.value && typeof obj.value === 'object' && !Array.isArray(obj.value)
+      ? (obj.value as Record<string, unknown>)
+      : {};
+  const kind: 'approval' | 'ask_user_question' =
+    payload.kind === 'ask_user_question' ? 'ask_user_question' : 'approval';
+  return { id, kind, payload };
+}
+
 function extractLangGraphInterrupts(value: unknown): PendingInterruptDescriptor[] {
   if (!value || typeof value !== 'object') return [];
   const rawList = (value as { __interrupt__?: unknown }).__interrupt__;
   if (!Array.isArray(rawList) || rawList.length === 0) return [];
   const out: PendingInterruptDescriptor[] = [];
   for (const item of rawList) {
-    if (!item || typeof item !== 'object') continue;
-    const obj = item as { id?: unknown; value?: unknown };
-    const id = typeof obj.id === 'string' && obj.id.length > 0 ? obj.id : `int_${crypto.randomUUID()}`;
-    const payload =
-      obj.value && typeof obj.value === 'object' && !Array.isArray(obj.value)
-        ? (obj.value as Record<string, unknown>)
-        : {};
-    const kind: 'approval' | 'ask_user_question' =
-      payload.kind === 'ask_user_question' ? 'ask_user_question' : 'approval';
-    out.push({ id, kind, payload });
+    const normalized = normalizeInterruptItem(item);
+    if (normalized) out.push(normalized);
+  }
+  return out;
+}
+
+/**
+ * Official LangGraph JS fallback: reads pending interrupts directly from
+ * `graph.getState({ configurable: { thread_id } }).tasks[].interrupts`,
+ * since `streamEvents` v2 does not always emit `__interrupt__` in `on_chain_end`.
+ */
+function extractInterruptsFromState(snapshot: unknown): PendingInterruptDescriptor[] {
+  if (!snapshot || typeof snapshot !== 'object') return [];
+  const tasks = (snapshot as { tasks?: unknown }).tasks;
+  if (!Array.isArray(tasks)) return [];
+  const out: PendingInterruptDescriptor[] = [];
+  for (const task of tasks) {
+    if (!task || typeof task !== 'object') continue;
+    const interrupts = (task as { interrupts?: unknown }).interrupts;
+    if (!Array.isArray(interrupts)) continue;
+    for (const item of interrupts) {
+      const normalized = normalizeInterruptItem(item);
+      if (normalized) out.push(normalized);
+    }
   }
   return out;
 }
@@ -715,6 +742,15 @@ export class AgentRunner {
               usage.outputTokens += out.usage_metadata.output_tokens ?? 0;
               usage.totalTokens = usage.inputTokens + usage.outputTokens;
             }
+          }
+        }
+
+        // Reliable interrupt detection from persisted checkpoint state (works for both #13 & #14).
+        if (!handle.abortController.signal.aborted && pendingInterrupts.length === 0) {
+          const snapshot = await graph.getState({ configurable: { thread_id: threadId } });
+          const fromState = extractInterruptsFromState(snapshot);
+          if (fromState.length > 0) {
+            pendingInterrupts = fromState;
           }
         }
       }
