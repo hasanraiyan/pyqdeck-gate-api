@@ -86,6 +86,7 @@ export interface AgentRepository {
   createApproval(approval: AgentApprovalRecord): Promise<AgentApprovalRecord>;
   getApproval(approvalId: string, userId: string): Promise<AgentApprovalRecord | null>;
   listPendingApprovals(threadId: string, userId: string): Promise<AgentApprovalRecord[]>;
+  listResolvedApprovals?(threadId: string, userId: string): Promise<AgentApprovalRecord[]>;
   resolveApprovalAtomic(
     approvalId: string,
     userId: string,
@@ -103,6 +104,7 @@ export interface AgentRepository {
   createInteraction(interaction: AgentInteractionRecord): Promise<AgentInteractionRecord>;
   getInteraction(interactionId: string, userId: string): Promise<AgentInteractionRecord | null>;
   listPendingInteractions(threadId: string, userId: string): Promise<AgentInteractionRecord[]>;
+  listResolvedInteractions?(threadId: string, userId: string): Promise<AgentInteractionRecord[]>;
   answerInteractionAtomic(
     interactionId: string,
     userId: string,
@@ -407,6 +409,13 @@ export class MongoAgentRepository implements AgentRepository {
       .toArray();
   }
 
+  async listResolvedApprovals(threadId: string, userId: string): Promise<AgentApprovalRecord[]> {
+    return this.approvals
+      .find({ threadId, userId, status: { $ne: 'pending' } })
+      .sort({ createdAt: 1 })
+      .toArray();
+  }
+
   async resolveApprovalAtomic(
     approvalId: string,
     userId: string,
@@ -451,6 +460,16 @@ export class MongoAgentRepository implements AgentRepository {
   ): Promise<AgentInteractionRecord[]> {
     return this.interactions
       .find({ threadId, userId, status: 'pending' })
+      .sort({ createdAt: 1 })
+      .toArray();
+  }
+
+  async listResolvedInteractions(
+    threadId: string,
+    userId: string,
+  ): Promise<AgentInteractionRecord[]> {
+    return this.interactions
+      .find({ threadId, userId, status: { $ne: 'pending' } })
       .sort({ createdAt: 1 })
       .toArray();
   }
@@ -780,6 +799,13 @@ export class InMemoryAgentRepository implements AgentRepository {
       .map((a) => structuredClone(a));
   }
 
+  async listResolvedApprovals(threadId: string, userId: string): Promise<AgentApprovalRecord[]> {
+    return [...this.approvals.values()]
+      .filter((a) => a.threadId === threadId && a.userId === userId && a.status !== 'pending')
+      .sort((a, b) => a.createdAt.getTime() - b.createdAt.getTime())
+      .map((a) => structuredClone(a));
+  }
+
   async resolveApprovalAtomic(
     approvalId: string,
     userId: string,
@@ -831,6 +857,16 @@ export class InMemoryAgentRepository implements AgentRepository {
   ): Promise<AgentInteractionRecord[]> {
     return [...this.interactions.values()]
       .filter((i) => i.threadId === threadId && i.userId === userId && i.status === 'pending')
+      .sort((a, b) => a.createdAt.getTime() - b.createdAt.getTime())
+      .map((i) => structuredClone(i));
+  }
+
+  async listResolvedInteractions(
+    threadId: string,
+    userId: string,
+  ): Promise<AgentInteractionRecord[]> {
+    return [...this.interactions.values()]
+      .filter((i) => i.threadId === threadId && i.userId === userId && i.status !== 'pending')
       .sort((a, b) => a.createdAt.getTime() - b.createdAt.getTime())
       .map((i) => structuredClone(i));
   }

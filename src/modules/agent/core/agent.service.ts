@@ -73,16 +73,33 @@ export class AgentService {
     messages: ChatMessageRecord[];
     pendingApprovals: AgentApprovalRecord[];
     pendingInteractions: AgentInteractionRecord[];
+    resolvedApprovals: AgentApprovalRecord[];
+    resolvedInteractions: AgentInteractionRecord[];
   }> {
     const repo = await this.getRepo();
     const thread = await repo.getThread(threadId, userId);
     if (!thread) throw AppError.notFound('Thread not found');
-    const [messages, pendingApprovals, pendingInteractions] = await Promise.all([
+    const [
+      messages,
+      pendingApprovals,
+      pendingInteractions,
+      resolvedApprovals,
+      resolvedInteractions,
+    ] = await Promise.all([
       repo.listMessages(threadId),
       repo.listPendingApprovals(threadId, userId),
       repo.listPendingInteractions(threadId, userId),
+      repo.listResolvedApprovals ? repo.listResolvedApprovals(threadId, userId) : [],
+      repo.listResolvedInteractions ? repo.listResolvedInteractions(threadId, userId) : [],
     ]);
-    return { thread, messages, pendingApprovals, pendingInteractions };
+    return {
+      thread,
+      messages,
+      pendingApprovals,
+      pendingInteractions,
+      resolvedApprovals,
+      resolvedInteractions,
+    };
   }
 
   async updateThread(
