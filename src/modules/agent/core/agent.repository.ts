@@ -113,6 +113,10 @@ export interface AgentRepository {
     },
   ): Promise<AgentInteractionRecord | null>;
   cancelPendingInteractionsForRun(runId: string): Promise<void>;
+
+  // Parallel thread title SHA-256 cache (L2)
+  getCachedTitle?(hash: string): Promise<string | null>;
+  setCachedTitle?(hash: string, title: string, ttlMs?: number): Promise<void>;
 }
 
 function isDuplicateKeyError(err: unknown): boolean {
@@ -148,6 +152,15 @@ export class MongoAgentRepository implements AgentRepository {
   }
   private get interactions() {
     return this.db.collection<AgentInteractionRecord>(AGENT_COLLECTIONS.interactions);
+  }
+  private get titleCache() {
+    return this.db.collection<{
+      _id: string;
+      title: string;
+      createdAt: Date;
+      updatedAt: Date;
+      expiresAt: Date;
+    }>(AGENT_COLLECTIONS.titleCache);
   }
 
   async createThread(thread: ChatThreadRecord): Promise<ChatThreadRecord> {
@@ -465,6 +478,28 @@ export class MongoAgentRepository implements AgentRepository {
       { $set: { status: 'cancelled', answeredAt: new Date() } },
     );
   }
+
+  async getCachedTitle(hash: string): Promise<string | null> {
+    const doc = await this.titleCache.findOne({ _id: hash, expiresAt: { $gt: new Date() } });
+    return doc?.title ?? null;
+  }
+
+  async setCachedTitle(
+    hash: string,
+    title: string,
+    ttlMs = 30 * 24 * 60 * 60 * 1000,
+  ): Promise<void> {
+    const now = new Date();
+    const expiresAt = new Date(now.getTime() + ttlMs);
+    await this.titleCache.updateOne(
+      { _id: hash },
+      {
+        $set: { title, updatedAt: now, expiresAt },
+        $setOnInsert: { createdAt: now },
+      },
+      { upsert: true },
+    );
+  }
 }
 
 /** In-memory repository for DB-free unit/integration tests. */
@@ -475,6 +510,7 @@ export class InMemoryAgentRepository implements AgentRepository {
   readonly messages: ChatMessageRecord[] = [];
   readonly approvals = new Map<string, AgentApprovalRecord>();
   readonly interactions = new Map<string, AgentInteractionRecord>();
+  readonly titleCache = new Map<string, { title: string; expiresAt: number }>();
   readonly usage = new Map<string, { turns: number; inputTokens: number; outputTokens: number }>();
 
   async createThread(thread: ChatThreadRecord): Promise<ChatThreadRecord> {
@@ -825,5 +861,23 @@ export class InMemoryAgentRepository implements AgentRepository {
         i.answeredAt = now;
       }
     }
+  }
+
+  async getCachedTitle(hash: string): Promise<string | null> {
+    const entry = this.titleCache.get(hash);
+    if (!entry) return null;
+    if (entry.expiresAt <= Date.now()) {
+      this.titleCache.delete(hash);
+      return null;
+    }
+    return entry.title;
+  }
+
+  async setCachedTitle(
+    hash: string,
+    title: string,
+    ttlMs = 30 * 24 * 60 * 60 * 1000,
+  ): Promise<void> {
+    this.titleCache.set(hash, { title, expiresAt: Date.now() + ttlMs });
   }
 }

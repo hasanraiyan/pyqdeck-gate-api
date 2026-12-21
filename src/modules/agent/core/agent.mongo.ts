@@ -11,6 +11,7 @@ export const AGENT_COLLECTIONS = {
   store: 'chat_store',
   approvals: 'chat_approvals',
   interactions: 'chat_interactions',
+  titleCache: 'chat_title_cache',
 } as const;
 
 let client: MongoClient | null = null;
@@ -104,6 +105,9 @@ export async function ensureAgentIndexes(db: MongoDb): Promise<void> {
       { key: { userId: 1, status: 1, createdAt: -1 } },
       { key: { threadId: 1, status: 1 } },
       { key: { runId: 1, interruptId: 1 }, unique: true },
+    ]),
+    db.collection(AGENT_COLLECTIONS.titleCache).createIndexes([
+      { key: { expiresAt: 1 }, expireAfterSeconds: 0 },
     ]),
   ]);
 }
