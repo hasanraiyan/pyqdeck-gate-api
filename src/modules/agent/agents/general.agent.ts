@@ -13,7 +13,7 @@ export const generalChatAgent: AgentDefinition = {
   defaultMode: 'default',
   enableTodos: true,
   enableAskUserQuestion: true,
-  memoryPaths: ['/memories/AGENTS.md'],
+  enableMemory: true,
   systemPrompt: () =>
     [
       'You are a helpful, concise AI assistant running on the PYQDeck Agent Core.',

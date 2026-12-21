@@ -29,7 +29,8 @@ import {
   AsyncUsageMeter,
   InMemoryRunEventBus,
   createAgentServer,
-  type AgentServerOptions,
+  type BaseCheckpointSaver,
+  type BaseStore,
   type RunEventBus,
   type TranscribeFn,
   type UsageMeter,
@@ -49,15 +50,12 @@ import { limiter } from '@/common/middlewares/rate-limit';
 import { getPrincipal, requireAuth } from '@/modules/auth/auth.middleware';
 import { generalChatAgent } from '@/modules/agent/agents/general.agent';
 
-type AgentCheckpointer = Awaited<ReturnType<NonNullable<AgentServerOptions['getCheckpointer']>>>;
-type AgentStore = Awaited<ReturnType<NonNullable<AgentServerOptions['getStore']>>>;
-
 export interface AgentIntegrationOptions {
   enabled?: boolean;
   registry?: AgentRegistry;
   repository?: AgentRepository;
-  checkpointer?: AgentCheckpointer;
-  store?: AgentStore;
+  checkpointer?: BaseCheckpointSaver;
+  store?: BaseStore;
   bus?: RunEventBus;
   usageMeter?: UsageMeter;
   runTimeoutMs?: number;
@@ -187,16 +185,16 @@ export function createApiRouter(
     }
     return mongoRepoPromise;
   };
-  let mongoCheckpointerPromise: Promise<AgentCheckpointer> | null = null;
-  const getAgentCheckpointer = async (): Promise<AgentCheckpointer> => {
+  let mongoCheckpointerPromise: Promise<BaseCheckpointSaver> | null = null;
+  const getAgentCheckpointer = async (): Promise<BaseCheckpointSaver> => {
     if (agentOpts.checkpointer) return agentOpts.checkpointer;
     if (!mongoCheckpointerPromise) {
       mongoCheckpointerPromise = getAgentMongoClient().then((c) => createMongoCheckpointer(c));
     }
     return mongoCheckpointerPromise;
   };
-  let mongoStorePromise: Promise<AgentStore> | null = null;
-  const getAgentStore = async (): Promise<AgentStore> => {
+  let mongoStorePromise: Promise<BaseStore> | null = null;
+  const getAgentStore = async (): Promise<BaseStore> => {
     if (agentOpts.store) return agentOpts.store;
     if (!mongoStorePromise) {
       mongoStorePromise = getAgentMongoDb().then((db) => new MongoBaseStore(db));
