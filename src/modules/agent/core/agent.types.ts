@@ -230,7 +230,13 @@ export type InteractionQuestionType =
   | 'single_select'
   | 'multi_select'
   | 'text'
+  | 'textarea'
   | 'number'
+  | 'slider'
+  | 'rating'
+  | 'date'
+  | 'date_range'
+  | 'time'
   | 'boolean';
 
 export interface InteractionQuestionOption {
@@ -248,11 +254,17 @@ export interface InteractionQuestionSpec {
   required: boolean;
   allowCustomAnswer: boolean;
   placeholder?: string;
+  defaultValue?: unknown;
   validation?: {
     minLength?: number;
     maxLength?: number;
     min?: number;
     max?: number;
+    step?: number;
+    unit?: string;
+    minDate?: string;
+    maxDate?: string;
+    maxStars?: number;
   };
 }
 
